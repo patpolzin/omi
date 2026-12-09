@@ -8,6 +8,7 @@ from typing import Any, TypeAlias, cast
 import yaml
 from pydantic import BaseModel, ConfigDict
 
+from config.private_llm import PrivateLLMSettings, is_private_provider, private_llm_settings
 from config.jev_decisions import (
     JEV_AUTO_LANE_ID,
     JEV_GATEWAY_REQUEST_MS,
@@ -26,6 +27,7 @@ from utils.llm.model_config import (
     get_provider,
     get_route_options,
     is_structured_output_feature,
+    private_text_tier,
 )
 
 DEFAULT_CONFIG_DIR = Path(__file__).resolve().parents[1] / 'config'
@@ -53,6 +55,9 @@ def load_gateway_config(config_dir: str | Path | None = None, *, prod_mode: bool
     lane_items = _load_config_list(resolved_config_dir / 'lanes.yaml', 'lanes')
     artifact_items = _load_config_list(resolved_config_dir / 'route_artifacts.yaml', 'route_artifacts')
     bundle_items = _load_config_list(resolved_config_dir / 'feature_bundles.yaml', 'feature_bundles')
+    private = private_llm_settings()
+    if private is not None:
+        artifact_items = [_private_static_artifact(item, private) for item in artifact_items]
 
     generated_route_overrides = load_generated_route_overrides(resolved_config_dir)
     generated_lane_items, generated_artifact_items, generated_bundle_items = _generated_feature_route_items(
@@ -243,8 +248,12 @@ def _generated_feature_route_items(
         legacy_model = get_model(feature)
         legacy_provider = get_provider(feature)
         override = route_overrides.get(feature)
-        model = override.primary.model if override is not None else legacy_model
-        provider = override.primary.provider if override is not None else legacy_provider
+        # An override pins a reviewed OpenAI model. A private route keeps the model the
+        # operator configured and takes only the override's effort and deadline.
+        private = is_private_provider(legacy_provider)
+        pinned = override is not None and not private
+        model = override.primary.model if pinned else legacy_model
+        provider = override.primary.provider if pinned else legacy_provider
         lane_id = feature_lane_id(feature)
         route_id = f"route.{feature}.model_config.001"
         surface = _surface_for_feature(feature, provider)
@@ -276,10 +285,13 @@ def _generated_feature_route_items(
                 'provider_options': provider_options,
                 'output_budget': None,
                 'timeouts': {
-                    'request_ms': (
-                        override.request_timeout_ms
-                        if override is not None and override.request_timeout_ms is not None
-                        else (120000 if capabilities['streaming'] else 30000)
+                    'request_ms': _private_request_ms(
+                        (
+                            override.request_timeout_ms
+                            if override is not None and override.request_timeout_ms is not None
+                            else (120000 if capabilities['streaming'] else 30000)
+                        ),
+                        private=private,
                     )
                 },
                 'retry': {'max_attempts': 1},
@@ -417,8 +429,13 @@ def _generated_embedding_items() -> tuple[list[ConfigItem], list[ConfigItem]]:
     (task type passed per request); ``omi:auto:openai-embeddings`` serves the
     text-embedding-3-large vector pipeline.
     """
+    private = private_llm_settings()
+    text_embeddings = ('openai', 'text-embedding-3-large')
+    if private is not None and private.embedding_model is not None:
+        # The lane keeps its name (clients address it by id); only the destination moves.
+        text_embeddings = (private.provider, private.embedding_model)
     entries = (
-        ('openai-embeddings', 'openai', 'text-embedding-3-large'),
+        ('openai-embeddings', *text_embeddings),
         ('gemini-embeddings', 'gemini', ptr.DESKTOP_EMBEDDING_MODEL),
     )
     lanes: list[ConfigItem] = []
@@ -453,7 +470,7 @@ def _generated_embedding_items() -> tuple[list[ConfigItem], list[ConfigItem]]:
                 'fallbacks': [],
                 'provider_options': {},
                 'output_budget': None,
-                'timeouts': {'request_ms': 60000},
+                'timeouts': {'request_ms': _private_request_ms(60000, private=is_private_provider(provider))},
                 'retry': {'max_attempts': 1},
                 'capabilities': capabilities,
                 'evidence': {
@@ -551,6 +568,35 @@ def _generated_systemone_items() -> tuple[list[ConfigItem], list[ConfigItem]]:
     return lanes, artifacts
 
 
+def _private_request_ms(request_ms: int, *, private: bool) -> int:
+    """Give a private route at least the operator's private deadline; never shorten one."""
+    settings = private_llm_settings() if private else None
+    if settings is None:
+        return request_ms
+    return max(request_ms, int(settings.request_timeout_seconds * 1000))
+
+
+def _private_static_artifact(item: ConfigItem, settings: PrivateLLMSettings) -> ConfigItem:
+    """Point a hand-written OpenAI route at the private provider.
+
+    The checked-in artifacts describe reviewed OpenAI routes, so their digest no longer
+    describes the rewritten route and is dropped. A private route has no fallback: a
+    failed private call must not be retried against another company's API.
+    """
+    primary = item.get('primary')
+    if not isinstance(primary, Mapping) or primary.get('provider') != 'openai':
+        return item
+    tier = private_text_tier(str(primary.get('model', '')))
+    timeouts = item.get('timeouts')
+    request_ms = timeouts.get('request_ms') if isinstance(timeouts, Mapping) else None
+    rewritten = {key: value for key, value in item.items() if key != 'artifact_digest'}
+    rewritten['primary'] = {'provider': settings.provider, 'model': settings.model_for_tier(tier)}
+    rewritten['fallbacks'] = []
+    if isinstance(request_ms, int):
+        rewritten['timeouts'] = {**timeouts, 'request_ms': _private_request_ms(request_ms, private=True)}
+    return rewritten
+
+
 def _surface_for_feature(feature: str, provider: str) -> str:
     if feature == 'chat_agent' and provider == 'anthropic':
         return 'anthropic.messages'
@@ -562,7 +608,11 @@ def _capabilities_for_feature(feature: str, *, provider: str, surface: str) -> d
     anthropic_messages = surface == 'anthropic.messages'
     return {
         'text_input': True,
-        'streaming': anthropic_messages or provider in {'openai', 'openrouter', 'perplexity', 'gemini'},
+        'streaming': (
+            anthropic_messages
+            or provider in {'openai', 'openrouter', 'perplexity', 'gemini'}
+            or is_private_provider(provider)
+        ),
         'structured_output': structured_output,
         # conv_structure: agentic meeting notes call read-only tools before a terminal submit.
         'tools': anthropic_messages or feature in {'chat_agent', 'memory_l2', 'conv_structure'},

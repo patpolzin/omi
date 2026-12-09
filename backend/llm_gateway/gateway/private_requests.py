@@ -38,9 +38,11 @@ _WIRE_FIELDS = frozenset(
 # Gateway bookkeeping the provider adapter reads and removes before the wire.
 _GATEWAY_FIELDS = frozenset({INTERNAL_POLICY})
 
-# Maple documents reasoning_effort for the gpt-oss family only, as low / medium / high.
-_MAPLE_REASONING_MODEL_PREFIX = 'gpt-oss'
-_MAPLE_REASONING_EFFORT = {
+# Maple and Ollama both document named reasoning levels for the gpt-oss family only, as
+# low / medium / high. Other models get no level: Ollama answers 400 when one reaches a
+# model without thinking.
+_REASONING_LEVEL_MODEL_PREFIX = 'gpt-oss'
+_REASONING_LEVELS = {
     'none': 'low',
     'minimal': 'low',
     'low': 'low',
@@ -73,16 +75,18 @@ def sanitize_private_request(provider_request: dict[str, Any], *, provider: str,
 
 
 def _fit_reasoning_effort(provider_request: dict[str, Any], *, provider: str) -> None:
-    if provider != MAPLE or 'reasoning_effort' not in provider_request:
-        # Local servers define their own vocabulary (Ollama maps the OpenAI names itself).
+    if 'reasoning_effort' not in provider_request:
         return
     effort = provider_request['reasoning_effort']
+    if provider != MAPLE and effort == 'none':
+        # Safe on any local model: a thinking model stops thinking, any other ignores it.
+        return
     model = provider_request.get('model')
-    mapped = _MAPLE_REASONING_EFFORT.get(effort) if isinstance(effort, str) else None
-    if mapped is None or not isinstance(model, str) or not model.startswith(_MAPLE_REASONING_MODEL_PREFIX):
+    level = _REASONING_LEVELS.get(effort) if isinstance(effort, str) else None
+    if level is None or not isinstance(model, str) or not model.startswith(_REASONING_LEVEL_MODEL_PREFIX):
         del provider_request['reasoning_effort']
         return
-    provider_request['reasoning_effort'] = mapped
+    provider_request['reasoning_effort'] = level
 
 
 def _plain_message(message: Any) -> Any:

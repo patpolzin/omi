@@ -203,11 +203,14 @@ PRIVATE_VISION_FEATURES = frozenset({'file_chat_vision', 'openglass', 'screen_fr
 _LIGHT_TIER_MODEL = 'gpt-5-nano'
 
 
+def private_text_tier(model: str) -> str:
+    """The private text tier that replaces a hosted model: light for the nano model, else heavy."""
+    return 'light' if model == _LIGHT_TIER_MODEL else 'heavy'
+
+
 def private_tier(feature: str, model: str) -> str:
     """The private model tier that replaces a profile route."""
-    if feature in PRIVATE_VISION_FEATURES:
-        return 'vision'
-    return 'light' if model == _LIGHT_TIER_MODEL else 'heavy'
+    return 'vision' if feature in PRIVATE_VISION_FEATURES else private_text_tier(model)
 
 
 def apply_private_overlay(

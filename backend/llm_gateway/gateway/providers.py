@@ -117,8 +117,11 @@ class OpenAICompatibleChatCompletionProvider:
         base_url: str | None = None,
         default_headers: Mapping[str, str] | None = None,
         http_client: httpx.AsyncClient | None = None,
+        default_api_key: str | None = None,
     ) -> None:
         self._api_key_env = api_key_env
+        # Sent when the key variable is unset: a keyless local server still expects a Bearer value.
+        self._default_api_key = default_api_key
         self._base_url = (base_url or os.getenv(OPENAI_BASE_URL_ENV_VAR, DEFAULT_OPENAI_BASE_URL)).rstrip('/')
         self._default_headers = dict(default_headers or {})
         self._http_client = http_client or httpx.AsyncClient()
@@ -138,6 +141,7 @@ class OpenAICompatibleChatCompletionProvider:
             credentials=credentials,
             provider_ref=provider_ref,
             api_key_env=self._api_key_env,
+            default_api_key=self._default_api_key,
         )
 
         try:
@@ -202,6 +206,7 @@ class OpenAICompatibleChatCompletionProvider:
             credentials=credentials,
             provider_ref=provider_ref,
             api_key_env=self._api_key_env,
+            default_api_key=self._default_api_key,
         )
 
         try:
@@ -265,6 +270,7 @@ class OpenAICompatibleChatCompletionProvider:
             credentials=credentials,
             provider_ref=provider_ref,
             api_key_env=self._api_key_env,
+            default_api_key=self._default_api_key,
         )
         payload = {'model': provider_ref.model, 'input': list(request['input'])}
         try:
@@ -330,6 +336,7 @@ class OpenAICompatibleChatCompletionProvider:
             credentials=credentials,
             provider_ref=provider_ref,
             api_key_env=self._api_key_env,
+            default_api_key=self._default_api_key,
         )
         payload = {
             'model': provider_ref.model,
@@ -1194,13 +1201,14 @@ def _resolve_provider_api_key(
     credentials: CredentialContext,
     provider_ref: ProviderRef,
     api_key_env: str,
+    default_api_key: str | None = None,
 ) -> str:
     if credentials.mode == CredentialMode.BYOK:
         forwarded = credentials.forwarded_key_for(provider_ref.provider)
         if not forwarded:
             raise ProviderFailure(FailureClass.MISSING_BYOK_KEY)
         return forwarded
-    api_key = os.getenv(api_key_env, '').strip()
+    api_key = os.getenv(api_key_env, '').strip() or (default_api_key or '')
     if not api_key:
         raise ProviderFailure(FailureClass.INVALID_CONFIG)
     return api_key

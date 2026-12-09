@@ -11,6 +11,7 @@ import httpx
 import os
 from fastapi.responses import JSONResponse, StreamingResponse
 
+from config.private_llm import PRIVATE_PROVIDERS
 from llm_gateway.gateway.accounting import (
     AccountingContext,
     AttemptTrace,
@@ -770,7 +771,7 @@ def _accounting_context(
 
 def _request_stream_usage(request: dict[str, Any], provider: str) -> None:
     """Request terminal usage from OpenAI-compatible providers at the gateway boundary."""
-    if provider.strip().lower() not in {'openai', 'openrouter', 'perplexity'}:
+    if provider.strip().lower() not in {'openai', 'openrouter', 'perplexity', *PRIVATE_PROVIDERS}:
         return
     existing = request.get('stream_options')
     options = dict(existing) if isinstance(existing, dict) else {}

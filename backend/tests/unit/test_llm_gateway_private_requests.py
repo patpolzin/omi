@@ -116,8 +116,26 @@ def test_gateway_bookkeeping_survives_for_the_provider_adapter_to_remove():
     assert _sanitized(_request(_gateway_cache_policy=policy))['_gateway_cache_policy'] == policy
 
 
-def test_local_servers_receive_reasoning_effort_unchanged():
-    assert _sanitized(_request(reasoning_effort='none'), provider='local')['reasoning_effort'] == 'none'
+def test_local_servers_are_always_told_when_not_to_think():
+    request = _request(reasoning_effort='none')
+    request['model'] = 'gemma3:4b'
+
+    assert _sanitized(request, provider='local')['reasoning_effort'] == 'none'
+
+
+def test_local_models_without_documented_levels_get_no_reasoning_effort():
+    # Ollama answers 400 "does not support thinking" when a level reaches a model without thinking.
+    request = _request(reasoning_effort='medium')
+    request['model'] = 'gemma3:4b'
+
+    assert 'reasoning_effort' not in _sanitized(request, provider='local')
+
+
+def test_local_gpt_oss_gets_its_documented_levels():
+    request = _request(reasoning_effort='xhigh')
+    request['model'] = 'gpt-oss:20b'
+
+    assert _sanitized(request, provider='local')['reasoning_effort'] == 'high'
 
 
 def test_strips_cache_breakpoints_and_tool_call_extras_from_messages():
