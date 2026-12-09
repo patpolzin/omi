@@ -10,6 +10,7 @@ import os
 from dataclasses import dataclass
 from typing import Dict, Tuple, Union
 
+from config.private_llm import PrivateLLMSettings, private_llm_settings
 from utils.llm.gateway_client import is_auto_lane_id
 from utils.llm.model_constants import LUNA_MODEL
 from utils.llm.vertex_pt_routing import (
@@ -183,6 +184,53 @@ elif _active_profile_name not in MODEL_QOS_PROFILES:
     logger.warning('MODEL_QOS=%s is not a valid profile, falling back to premium', _active_profile_name)
     _active_profile_name = 'premium'
 _active_profile = MODEL_QOS_PROFILES[_active_profile_name]
+
+# ---------------------------------------------------------------------------
+# Private provider overlay
+#
+# With PRIVATE_LLM_PROVIDER set (config/private_llm.py), every text feature is
+# served by Maple Proxy or a local OpenAI-compatible server instead of the
+# profile's hosted model. The overlay rewrites the resolved map, so this module
+# stays the single source of truth and the gateway's generated lanes follow it.
+# Request-scoped BYOK routing is untouched.
+# ---------------------------------------------------------------------------
+
+# Surfaces a private provider does not offer: provider web search and the
+# Anthropic Messages API. These keep their provider and need its key.
+_PRIVATE_KEPT_PROVIDERS = frozenset({'perplexity', 'anthropic'})
+# Features whose prompt carries images and so need an image-capable model.
+PRIVATE_VISION_FEATURES = frozenset({'file_chat_vision', 'openglass', 'screen_frame_judge'})
+_LIGHT_TIER_MODEL = 'gpt-5-nano'
+
+
+def private_tier(feature: str, model: str) -> str:
+    """The private model tier that replaces a profile route."""
+    if feature in PRIVATE_VISION_FEATURES:
+        return 'vision'
+    return 'light' if model == _LIGHT_TIER_MODEL else 'heavy'
+
+
+def apply_private_overlay(
+    routes: Dict[str, Tuple[str, str]], settings: PrivateLLMSettings
+) -> Dict[str, Tuple[str, str]]:
+    """Return ``routes`` with every servable feature moved to the private provider."""
+    return {
+        feature: (
+            (model, provider)
+            if provider in _PRIVATE_KEPT_PROVIDERS
+            else (settings.model_for_tier(private_tier(feature, model)), settings.provider)
+        )
+        for feature, (model, provider) in routes.items()
+    }
+
+
+# Parsed once at startup. Unusable private configuration raises here and stops the
+# process, rather than letting requests fall through to a hosted provider.
+_private_settings = private_llm_settings()
+if _private_settings is not None:
+    _active_profile = apply_private_overlay(_active_profile, _private_settings)
+    _PINNED_FEATURES = apply_private_overlay(_PINNED_FEATURES, _private_settings)
+    logger.info('Private LLM provider active: %s', _private_settings.provider)
 
 
 def validate_no_prohibited_company_paid_models(
@@ -375,9 +423,12 @@ def feature_request_timeout(feature: str) -> float | None:
     deadline declare one (see _FOREGROUND_TIMEOUT_FEATURES). Callers may still pass an
     explicit request_timeout to get_llm; this is the default when they do not.
     """
-    if feature in _FOREGROUND_TIMEOUT_FEATURES:
-        return FOREGROUND_REQUEST_TIMEOUT_SECONDS
-    return None
+    base = FOREGROUND_REQUEST_TIMEOUT_SECONDS if feature in _FOREGROUND_TIMEOUT_FEATURES else None
+    if _private_settings is not None:
+        # A private model answers more slowly than the hosted one the background
+        # deadline was sized for; every feature gets at least the private deadline.
+        return max(base or 0.0, _private_settings.request_timeout_seconds)
+    return base
 
 
 def get_route_ref(feature: str) -> RouteRef:
