@@ -39,6 +39,7 @@ from llm_gateway.gateway.providers import (
     ProviderResponse,
 )
 from llm_gateway.gateway.output_budget import OutputBudgetDecision, apply_output_budget
+from llm_gateway.gateway.private_requests import sanitize_private_request
 from llm_gateway.gateway.resolver import (
     ResolvedEmbeddingRoute,
     ResolvedRoute,
@@ -56,6 +57,7 @@ from llm_gateway.gateway.schemas import (
 from llm_gateway.gateway.vertex_diagnostics import vertex_attempt_scope
 from llm_gateway.gateway.reserved_fallback import can_try_next_provider, record_reserved_rejection_fallback
 from llm_gateway.gateway.validator import ValidatedChatCompletionRequest
+from config.private_llm import STRUCTURED_OUTPUT_JSON_SCHEMA, is_private_provider, private_llm_settings
 from utils.llm.model_config import uses_explicit_cache_and_chat_sanitizer
 from utils.log_sanitizer import sanitize
 
@@ -899,6 +901,14 @@ def _provider_request(
     # Apply the provider contract last: desktop tool loops request Gemini
     # thinking, but Luna Chat Completions function tools require effort=none.
     _sanitize_openai_chat_completions_request(provider_request, provider_ref)
+    if is_private_provider(provider_ref.provider):
+        # Last of all: a private provider is sent only the fields it documents.
+        settings = private_llm_settings()
+        sanitize_private_request(
+            provider_request,
+            provider=provider_ref.provider,
+            structured_output=settings.structured_output if settings else STRUCTURED_OUTPUT_JSON_SCHEMA,
+        )
     return provider_request
 
 

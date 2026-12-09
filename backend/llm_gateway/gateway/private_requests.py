@@ -1,0 +1,146 @@
+"""Shape a chat-completions request for a private provider.
+
+Maple Proxy and local OpenAI-compatible servers implement the common core of the
+Chat Completions API and reject or ignore the rest. The gateway builds requests for
+OpenAI first, so a private route passes through this allowlist last: only fields the
+provider documents are sent. An allowlist fails safe; a new OpenAI-only field added
+upstream is dropped here by default instead of breaking every private call.
+"""
+
+from __future__ import annotations
+
+import json
+from collections.abc import Mapping
+from typing import Any
+
+from config.private_llm import MAPLE, STRUCTURED_OUTPUT_PROMPT
+from llm_gateway.gateway.cache_policy import INTERNAL_POLICY
+
+_WIRE_FIELDS = frozenset(
+    {
+        'model',
+        'messages',
+        'stream',
+        'stream_options',
+        'tools',
+        'tool_choice',
+        'temperature',
+        'top_p',
+        'stop',
+        'seed',
+        'frequency_penalty',
+        'presence_penalty',
+        'max_tokens',
+        'response_format',
+        'reasoning_effort',
+    }
+)
+# Gateway bookkeeping the provider adapter reads and removes before the wire.
+_GATEWAY_FIELDS = frozenset({INTERNAL_POLICY})
+
+# Maple documents reasoning_effort for the gpt-oss family only, as low / medium / high.
+_MAPLE_REASONING_MODEL_PREFIX = 'gpt-oss'
+_MAPLE_REASONING_EFFORT = {
+    'none': 'low',
+    'minimal': 'low',
+    'low': 'low',
+    'medium': 'medium',
+    'high': 'high',
+    'xhigh': 'high',
+    'max': 'high',
+}
+
+_JSON_ONLY_INSTRUCTION = 'Respond with a single JSON object and nothing else: no prose and no Markdown code fences.'
+
+
+def sanitize_private_request(provider_request: dict[str, Any], *, provider: str, structured_output: str) -> None:
+    """Reduce ``provider_request`` in place to what a private provider accepts."""
+    if 'max_completion_tokens' in provider_request:
+        limit = provider_request.pop('max_completion_tokens')
+        provider_request.setdefault('max_tokens', limit)
+
+    for key in [key for key in provider_request if key not in _WIRE_FIELDS and key not in _GATEWAY_FIELDS]:
+        del provider_request[key]
+
+    _fit_reasoning_effort(provider_request, provider=provider)
+
+    messages = provider_request.get('messages')
+    if isinstance(messages, list):
+        provider_request['messages'] = [_plain_message(message) for message in messages]
+
+    if structured_output == STRUCTURED_OUTPUT_PROMPT:
+        _move_response_format_into_prompt(provider_request)
+
+
+def _fit_reasoning_effort(provider_request: dict[str, Any], *, provider: str) -> None:
+    if provider != MAPLE or 'reasoning_effort' not in provider_request:
+        # Local servers define their own vocabulary (Ollama maps the OpenAI names itself).
+        return
+    effort = provider_request['reasoning_effort']
+    model = provider_request.get('model')
+    mapped = _MAPLE_REASONING_EFFORT.get(effort) if isinstance(effort, str) else None
+    if mapped is None or not isinstance(model, str) or not model.startswith(_MAPLE_REASONING_MODEL_PREFIX):
+        del provider_request['reasoning_effort']
+        return
+    provider_request['reasoning_effort'] = mapped
+
+
+def _plain_message(message: Any) -> Any:
+    """Copy a message without OpenAI cache markers or Gemini tool-call extras."""
+    if not isinstance(message, Mapping):
+        return message
+    plain = dict(message)
+    content = plain.get('content')
+    if isinstance(content, list):
+        plain['content'] = [
+            (
+                {key: value for key, value in part.items() if key != 'prompt_cache_breakpoint'}
+                if isinstance(part, Mapping)
+                else part
+            )
+            for part in content
+        ]
+    tool_calls = plain.get('tool_calls')
+    if isinstance(tool_calls, list):
+        plain['tool_calls'] = [
+            {key: value for key, value in call.items() if key != 'extra_content'} if isinstance(call, Mapping) else call
+            for call in tool_calls
+        ]
+    return plain
+
+
+def _move_response_format_into_prompt(provider_request: dict[str, Any]) -> None:
+    """Ask for JSON in the prompt, for servers without ``response_format`` support.
+
+    The caller still parses and validates the answer against its own schema; this
+    only replaces provider-side enforcement with an instruction.
+    """
+    response_format = provider_request.pop('response_format', None)
+    if not isinstance(response_format, Mapping):
+        return
+    kind = response_format.get('type')
+    if kind == 'json_schema':
+        json_schema = response_format.get('json_schema')
+        schema = json_schema.get('schema') if isinstance(json_schema, Mapping) else None
+        instruction = _JSON_ONLY_INSTRUCTION
+        if isinstance(schema, Mapping):
+            instruction += ' The object must validate against this JSON Schema:\n' + json.dumps(
+                schema, separators=(',', ':'), sort_keys=True
+            )
+    elif kind == 'json_object':
+        instruction = _JSON_ONLY_INSTRUCTION
+    else:
+        return
+
+    messages = provider_request.get('messages')
+    if not isinstance(messages, list):
+        return
+    # After the caller's own system prompt, so its instructions keep their position.
+    index = 0
+    while (
+        index < len(messages)
+        and isinstance(messages[index], Mapping)
+        and messages[index].get('role') in ('system', 'developer')
+    ):
+        index += 1
+    provider_request['messages'] = [*messages[:index], {'role': 'system', 'content': instruction}, *messages[index:]]
