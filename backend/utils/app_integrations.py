@@ -8,6 +8,7 @@ import os
 import time
 
 import httpx
+from config.private_llm import text_embedding_dimensions
 from utils.plugin_transport import plugin_transport
 
 from utils.http_client import (
@@ -444,7 +445,11 @@ def _retrieve_contextual_memories(uid: str, user_context):
     user_context = user_context if isinstance(user_context, Mapping) else {}
     question = user_context.get('question')
     with generated_compute_scope(uid):
-        vector = generate_embedding(question) if isinstance(question, str) and question else [0] * 3072
+        vector = (
+            generate_embedding(question)
+            if isinstance(question, str) and question
+            else [0] * text_embedding_dimensions()
+        )
     logger.info(f"query_vectors vector: {vector[:5]}")
 
     date_filters = {}  # not support yet

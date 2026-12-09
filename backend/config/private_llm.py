@@ -45,6 +45,8 @@ DEFAULT_MAPLE_LIGHT_MODEL = 'glm-5-3-flash'
 DEFAULT_MAPLE_VISION_MODEL = 'glm-5-3-flash'
 DEFAULT_MAPLE_EMBEDDING_MODEL = 'nomic-embed-text'
 DEFAULT_MAPLE_EMBEDDING_DIMENSIONS = 768
+# text-embedding-3-large, the model that serves text embeddings when no private model does.
+OPENAI_EMBEDDING_DIMENSIONS = 3072
 # Counted with the OpenAI tokenizer as an estimate; open embedding models use other
 # tokenizers and smaller default contexts, so this stays well under their limits.
 DEFAULT_EMBEDDING_MAX_INPUT_TOKENS = 2000
@@ -277,3 +279,17 @@ def _positive_float(raw: str, *, variable: str, default: float) -> float:
 def private_llm_settings() -> Optional[PrivateLLMSettings]:
     """The process's private LLM settings, parsed once from ``os.environ``."""
     return load_private_llm_settings()
+
+
+def private_embedding_settings() -> Optional[PrivateLLMSettings]:
+    """The private settings when the private provider serves text embeddings, else None."""
+    settings = private_llm_settings()
+    return settings if settings is not None and settings.private_embeddings else None
+
+
+def text_embedding_dimensions() -> int:
+    """Length of a text embedding vector: the private model's when it serves embeddings."""
+    private = private_embedding_settings()
+    if private is not None and private.embedding_dimensions is not None:
+        return private.embedding_dimensions
+    return OPENAI_EMBEDDING_DIMENSIONS

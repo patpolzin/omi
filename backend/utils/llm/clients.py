@@ -27,6 +27,7 @@ from models.structured_extraction import StructuredExtraction
 from utils.byok import get_byok_key
 from utils.llm.byok_errors import handle_llm_error, handle_llm_error_async
 from utils.observability.fallback import record_fallback
+from config.private_llm import PrivateLLMSettings, private_embedding_settings
 from utils.llm.model_config import (
     BYOK_GEMINI_MODEL,
     BYOK_OPENAI_MODEL,
@@ -80,6 +81,7 @@ try:
     from utils.llm.gateway_client import (
         BACKGROUND_CHAT_EXTRACTION_TIMEOUT_SECONDS,
         CHAT_STRUCTURED_AUTO_LANE_ID,
+        EMBEDDINGS_TIMEOUT_SECONDS,
         ainvoke_openai_embeddings_gateway,
         feature_auto_lane_id,
         invoke_gemini_embedding_gateway,
@@ -96,6 +98,7 @@ except ImportError as exc:
 
     BACKGROUND_CHAT_EXTRACTION_TIMEOUT_SECONDS = 35.0
     CHAT_STRUCTURED_AUTO_LANE_ID = 'omi:auto:chat-structured'
+    EMBEDDINGS_TIMEOUT_SECONDS = 30.0
 
     def feature_auto_lane_id(feature: str) -> str:
         return f"omi:auto:{feature.replace('_', '-')}"
@@ -283,8 +286,29 @@ def _warn_gateway_embeddings_route_absent(operation: str) -> None:
     )
 
 
+def _private_embed_texts(texts: List[str], private: PrivateLLMSettings) -> List[List[float]]:
+    """Embed through the gateway's private route. No user key and no direct OpenAI retry:
+    an OpenAI vector has a different length and would corrupt the private index."""
+    _require_client_budget('openai_embeddings', allow_byok=False)
+    return invoke_openai_embeddings_gateway(
+        texts, timeout_seconds=max(EMBEDDINGS_TIMEOUT_SECONDS, private.request_timeout_seconds)
+    )
+
+
+async def _aprivate_embed_texts(texts: List[str], private: PrivateLLMSettings) -> List[List[float]]:
+    if generated_compute_configured():
+        await run_blocking(db_executor, _require_client_budget, 'openai_embeddings', allow_byok=False)
+    return await ainvoke_openai_embeddings_gateway(
+        texts, timeout_seconds=max(EMBEDDINGS_TIMEOUT_SECONDS, private.request_timeout_seconds)
+    )
+
+
 class _OpenAIEmbeddingsProxy:
-    """Transparent proxy for OpenAIEmbeddings that uses BYOK OpenAI when set."""
+    """Transparent proxy for OpenAIEmbeddings that uses BYOK OpenAI when set.
+
+    When a private provider serves embeddings, every method goes to it through the gateway
+    instead (see ``_private_embed_texts``).
+    """
 
     __slots__ = ('_model', '_default', '_ctor_kwargs')
     _METHODS_TO_WRAP = {'embed_documents', 'aembed_documents', 'embed_query', 'aembed_query'}
@@ -407,6 +431,9 @@ class _OpenAIEmbeddingsProxy:
             raise
 
     def embed_query(self, text: str) -> List[float]:
+        private = private_embedding_settings()
+        if private is not None:
+            return _private_embed_texts([text], private)[0]
         _require_client_budget('openai_embeddings', provider='openai')
         if self._gateway_mode():
             try:
@@ -425,6 +452,9 @@ class _OpenAIEmbeddingsProxy:
             raise
 
     def embed_documents(self, texts: List[str]) -> List[List[float]]:
+        private = private_embedding_settings()
+        if private is not None:
+            return _private_embed_texts(texts, private)
         _require_client_budget('openai_embeddings', provider='openai')
         if self._gateway_mode():
             try:
@@ -443,6 +473,9 @@ class _OpenAIEmbeddingsProxy:
             raise
 
     async def aembed_query(self, text: str) -> List[float]:
+        private = private_embedding_settings()
+        if private is not None:
+            return (await _aprivate_embed_texts([text], private))[0]
         if generated_compute_configured():
             await run_blocking(db_executor, _require_client_budget, 'openai_embeddings', provider='openai')
         if self._gateway_mode():
@@ -469,6 +502,9 @@ class _OpenAIEmbeddingsProxy:
             raise
 
     async def aembed_documents(self, texts: List[str]) -> List[List[float]]:
+        private = private_embedding_settings()
+        if private is not None:
+            return await _aprivate_embed_texts(texts, private)
         if generated_compute_configured():
             await run_blocking(db_executor, _require_client_budget, 'openai_embeddings', provider='openai')
         if self._gateway_mode():
