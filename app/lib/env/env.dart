@@ -36,8 +36,20 @@ abstract class Env {
   static AppEnvironmentProfile get profile =>
       AppEnvironmentProfile.forFlavor(productionFlavor: F.env == Environment.prod);
 
+  static bool _initialized = false;
+
   static void init(EnvFields instance) {
     _instance = instance;
+    _initialized = true;
+  }
+
+  /// The `API_BASE_URL` compiled into this build from `.env`, or null when the
+  /// build carries none (or [init] has not run). Runtime overrides and
+  /// `OMI_API_BASE_URL` defines are deliberately not consulted.
+  static String? get _buildApiBaseUrl {
+    if (!_initialized) return null;
+    final value = _instance.apiBaseUrl?.trim();
+    return value == null || value.isEmpty ? null : value;
   }
 
   static void overrideApiBaseUrl(String url) {
@@ -175,15 +187,30 @@ abstract class Env {
 
   /// Production-family packages have one pinned backend authority. This runs
   /// during startup so a misconfigured signing group fails before networking.
+  ///
+  /// cutstone record: the production profile's pinned authority is the
+  /// `API_BASE_URL` compiled into the build (Codemagic writes the
+  /// `CUTSTONE_API_BASE_URL` of the `cutstone_record` group into `.env`), as long
+  /// as it is an `https://` address with a host. Without one it stays
+  /// [AppEnvironmentProfile.defaultApiBaseUrl]. Any other address, including a
+  /// runtime override, is still rejected. [buildApiBaseUrl] is a test seam.
   static void validateStartupRouting({
     required bool productionFamily,
     String? configuredApiBaseUrl,
     AppEnvironmentProfile? configuredProfile,
     bool releaseBuild = kReleaseMode,
+    String? buildApiBaseUrl,
   }) {
     final effectiveProfile = configuredProfile ?? (productionFamily ? AppEnvironmentProfile.production : profile);
     final normalized = (configuredApiBaseUrl ?? apiBaseUrl ?? '').trim().replaceFirst(RegExp(r'/+$'), '');
-    final expected = effectiveProfile.defaultApiBaseUrl.replaceFirst(RegExp(r'/+$'), '');
+    var expected = effectiveProfile.defaultApiBaseUrl.replaceFirst(RegExp(r'/+$'), '');
+
+    if (effectiveProfile == AppEnvironmentProfile.production) {
+      final pinned = pinnedProductionApiBaseUrl(buildApiBaseUrl ?? _buildApiBaseUrl);
+      if (pinned != null) {
+        expected = pinned;
+      }
+    }
 
     if (effectiveProfile == AppEnvironmentProfile.localDev) {
       if (!_isLocalDevelopmentApi(normalized)) {
@@ -207,8 +234,21 @@ abstract class Env {
     }
 
     if (normalized != expected) {
-      throw StateError('Profile ${effectiveProfile.name} requires API_BASE_URL=${effectiveProfile.defaultApiBaseUrl}');
+      throw StateError('Profile ${effectiveProfile.name} requires API_BASE_URL=$expected/');
     }
+  }
+
+  /// [buildApiBaseUrl] without trailing slashes when it is an `https://` address
+  /// with a host and no user info; otherwise null.
+  @visibleForTesting
+  static String? pinnedProductionApiBaseUrl(String? buildApiBaseUrl) {
+    final trimmed = buildApiBaseUrl?.trim().replaceFirst(RegExp(r'/+$'), '');
+    if (trimmed == null || trimmed.isEmpty) return null;
+    final uri = Uri.tryParse(trimmed);
+    if (uri == null || uri.scheme.toLowerCase() != 'https' || uri.host.isEmpty || uri.userInfo.isNotEmpty) {
+      return null;
+    }
+    return trimmed;
   }
 
   static void requireProductionRouting() => validateStartupRouting(productionFamily: true);
