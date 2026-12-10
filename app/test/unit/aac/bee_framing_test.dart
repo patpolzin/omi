@@ -62,4 +62,19 @@ void main() {
 
     expect(bee.processAudioPacket(_packet([...falseSync, ...frame])), frame);
   });
+
+  test('a packet that completes several frames yields them all, so no backlog builds', () {
+    final first = _frame(40), second = _frame(52), third = _frame(33);
+
+    expect(bee.audioFramesIn(_packet([...first, ...second, ...third.sublist(0, 10)])), [first, second]);
+    expect(bee.audioFramesIn(_packet(third.sublist(10))), [third]);
+  });
+
+  test('a sync word with a reserved layer is not a header', () {
+    final frame = _frame(40);
+    // ADTS always sets the two layer bits to zero; the clock and the decoder refuse anything else.
+    final reservedLayer = [0xFF, 0xF7, 0x60, 0x40, 0x05, 0x1F, 0xFC];
+
+    expect(bee.audioFramesIn(_packet([...reservedLayer, ...frame])), [frame]);
+  });
 }

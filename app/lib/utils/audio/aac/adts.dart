@@ -19,13 +19,19 @@ class AdtsFrame {
 
   double get seconds => samples / sampleRate;
 
+  /// The frame length the header at the start of [bytes] states, or null when no header starts there:
+  /// the sync word, the layer bits and the sampling index must hold, and no frame is shorter than its
+  /// own header.
+  static int? frameLength(List<int> bytes) {
+    if (bytes.length < 7 || bytes[0] != 0xFF || bytes[1] & 0xF6 != 0xF0) return null;
+    if ((bytes[2] >> 2) & 0x0F >= _sampleRates.length) return null;
+    final length = ((bytes[3] & 0x03) << 11) | (bytes[4] << 3) | (bytes[5] >> 5);
+    return length < 7 ? null : length;
+  }
+
   /// The header of [bytes], or null unless they are exactly one frame.
   static AdtsFrame? parse(Uint8List bytes) {
-    if (bytes.length < 7 || bytes[0] != 0xFF || bytes[1] & 0xF6 != 0xF0) return null;
-    final rateIndex = (bytes[2] >> 2) & 0x0F;
-    if (rateIndex >= _sampleRates.length) return null;
-    final length = ((bytes[3] & 0x03) << 11) | (bytes[4] << 3) | (bytes[5] >> 5);
-    if (length != bytes.length) return null;
-    return AdtsFrame._(_sampleRates[rateIndex], 1024 * ((bytes[6] & 0x03) + 1), length);
+    if (frameLength(bytes) != bytes.length) return null;
+    return AdtsFrame._(_sampleRates[(bytes[2] >> 2) & 0x0F], 1024 * ((bytes[6] & 0x03) + 1), bytes.length);
   }
 }

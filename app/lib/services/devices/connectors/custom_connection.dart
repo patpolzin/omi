@@ -20,6 +20,19 @@ abstract class CustomDeviceConnection extends DeviceConnection {
 
   Map<String, dynamic> parseResponse(List<int> data);
   List<int>? processAudioPacket(List<int> data);
+
+  /// The next whole frame already buffered by [processAudioPacket], for a device whose packets can
+  /// complete more than one frame.
+  List<int>? nextBufferedAudioFrame() => null;
+
+  /// Every whole frame [data] completes. Publishing only the first would leave the rest waiting for a
+  /// later packet, and the backlog would grow.
+  Iterable<List<int>> audioFramesIn(List<int> data) sync* {
+    for (var frame = processAudioPacket(data); frame != null && frame.isNotEmpty; frame = nextBufferedAudioFrame()) {
+      yield frame;
+    }
+  }
+
   Map<String, dynamic>? parseBatteryResponse(List<int> payload);
 
   final _audioController = StreamController<List<int>>.broadcast();
@@ -50,10 +63,7 @@ abstract class CustomDeviceConnection extends DeviceConnection {
     });
 
     _audioSub = transport.getCharacteristicStream(serviceUuid, audioCharacteristicUuid).listen((data) {
-      final payload = processAudioPacket(data);
-      if (payload != null && payload.isNotEmpty) {
-        _audioController.add(payload);
-      }
+      audioFramesIn(data).forEach(_audioController.add);
     });
   }
 
