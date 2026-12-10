@@ -246,6 +246,12 @@ def _embedding_settings(read, default: tuple[Optional[str], Optional[int]]) -> t
             raise PrivateLLMConfigError(f'{EMBEDDING_MODEL_ENV} is required when {EMBEDDINGS_ENV}=on')
         return None, None
     dimensions = _positive_int(raw_dimensions, variable=EMBEDDING_DIMENSIONS_ENV, default=default_dimensions)
+    if not model and dimensions != default_dimensions:
+        # The default model has one vector size; another size can only belong to a model not yet named.
+        raise PrivateLLMConfigError(
+            f'{EMBEDDING_MODEL_ENV} is required when {EMBEDDING_DIMENSIONS_ENV} is not '
+            f"{default_model}'s {default_dimensions}"
+        )
     return resolved_model, dimensions
 
 

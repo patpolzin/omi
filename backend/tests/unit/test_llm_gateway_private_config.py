@@ -310,6 +310,30 @@ def test_ready_reports_the_optional_providers_that_have_keys(gateway_client, mon
     assert body['managed_web_search_provider'] == 'perplexity'
 
 
+@pytest.mark.parametrize(
+    ('env', 'openai_key', 'expected'),
+    [
+        (MAPLE_ENV, None, 'maple'),
+        (LOCAL_WITH_EMBEDDINGS_ENV, None, 'local'),
+        # Embeddings left with OpenAI are reported only while OpenAI holds a key, like the other extras.
+        ({**MAPLE_ENV, 'PRIVATE_LLM_EMBEDDINGS': 'off'}, 'test-openai-key-not-real', 'openai'),
+        ({**MAPLE_ENV, 'PRIVATE_LLM_EMBEDDINGS': 'off'}, None, 'none'),
+        (LOCAL_ENV, None, 'none'),
+    ],
+)
+def test_ready_names_the_provider_that_embeds_text(gateway_client, monkeypatch, env, openai_key, expected):
+    if openai_key is None:
+        monkeypatch.delenv('OPENAI_API_KEY', raising=False)
+    else:
+        monkeypatch.setenv('OPENAI_API_KEY', openai_key)
+
+    with private_llm_mode(env):
+        dependencies.get_gateway_config.cache_clear()
+        body = gateway_client.get('/ready').json()
+
+    assert body['managed_embeddings_provider'] == expected
+
+
 def test_ready_fails_without_the_maple_key(gateway_client, monkeypatch):
     with private_llm_mode({'PRIVATE_LLM_PROVIDER': 'maple'}):
         monkeypatch.delenv('MAPLE_API_KEY', raising=False)

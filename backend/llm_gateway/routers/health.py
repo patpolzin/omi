@@ -11,6 +11,9 @@ from llm_gateway.routers.dependencies import get_gateway_config
 
 router = APIRouter()
 
+# The lane the backend embeds text through (utils.llm.gateway_client.OPENAI_EMBEDDINGS_AUTO_LANE_ID).
+_TEXT_EMBEDDINGS_LANE = 'omi:auto:openai-embeddings'
+
 
 @router.get('/health')
 def get_health() -> dict[str, str]:
@@ -67,10 +70,10 @@ def get_ready(caller: ServiceAuthDependency) -> dict[str, object]:
 def _private_ready(config: GatewayConfig, private: PrivateLLMSettings) -> dict[str, object]:
     """Readiness when a private provider serves generation.
 
-    Only the private provider is required. Web search and Anthropic Messages are optional
-    extras here: each is reported when its key is set, and its lane fails per request
-    with invalid_config when it is not. Requiring them would force an operator who wants
-    no hosted provider to configure one anyway.
+    Only the private provider is required. Web search, Anthropic Messages and OpenAI text
+    embeddings are optional extras here: each is reported when its key is set, and its lane
+    fails per request with invalid_config when it is not. Requiring them would force an
+    operator who wants no hosted provider to configure one anyway.
     """
     if not (os.getenv(private.api_key_env, '').strip() or private.default_api_key):
         raise HTTPException(
@@ -79,14 +82,24 @@ def _private_ready(config: GatewayConfig, private: PrivateLLMSettings) -> dict[s
         )
     messages = _managed_anthropic_messages_enabled(config) and os.getenv('ANTHROPIC_API_KEY', '').strip()
     web_search = _managed_perplexity_chat_enabled(config) and os.getenv('PERPLEXITY_API_KEY', '').strip()
+    embeddings = _text_embeddings_provider(config)
+    if embeddings == 'openai' and not os.getenv('OPENAI_API_KEY', '').strip():
+        embeddings = 'none'
     return {
         'status': 'ready',
         'lanes': sorted(config.lanes.keys()),
         'route_artifact_count': len(config.route_artifacts),
         'managed_messages_provider': 'anthropic' if messages else 'none',
         'managed_chat_provider': private.provider,
+        'managed_embeddings_provider': embeddings,
         'managed_web_search_provider': 'perplexity' if web_search else 'none',
     }
+
+
+def _text_embeddings_provider(config: GatewayConfig) -> str:
+    lane = config.lanes.get(_TEXT_EMBEDDINGS_LANE)
+    route = config.route_artifacts.get(lane.active_route) if lane is not None else None
+    return route.primary.provider if route is not None else 'none'
 
 
 def _managed_anthropic_messages_enabled(config: GatewayConfig) -> bool:

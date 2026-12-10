@@ -110,6 +110,26 @@ def test_local_embeddings_need_model_and_dimensions_together():
         load_private_llm_settings({**LOCAL_ENV, 'PRIVATE_LLM_EMBEDDING_DIMENSIONS': '768'})
 
 
+def test_a_vector_size_other_than_the_default_models_must_name_its_model():
+    # The default model has one vector size; another size can only belong to another model.
+    with pytest.raises(PrivateLLMConfigError, match='PRIVATE_LLM_EMBEDDING_MODEL'):
+        load_private_llm_settings({'PRIVATE_LLM_PROVIDER': 'maple', 'PRIVATE_LLM_EMBEDDING_DIMENSIONS': '1024'})
+
+    restated = load_private_llm_settings({'PRIVATE_LLM_PROVIDER': 'maple', 'PRIVATE_LLM_EMBEDDING_DIMENSIONS': '768'})
+    assert restated is not None
+    assert (restated.embedding_model, restated.embedding_dimensions) == ('nomic-embed-text', 768)
+
+    named = load_private_llm_settings(
+        {
+            'PRIVATE_LLM_PROVIDER': 'maple',
+            'PRIVATE_LLM_EMBEDDING_MODEL': 'qwen3-embedding',
+            'PRIVATE_LLM_EMBEDDING_DIMENSIONS': '1024',
+        }
+    )
+    assert named is not None
+    assert (named.embedding_model, named.embedding_dimensions) == ('qwen3-embedding', 1024)
+
+
 def test_embeddings_can_stay_on_the_existing_provider():
     settings = load_private_llm_settings({'PRIVATE_LLM_PROVIDER': 'maple', 'PRIVATE_LLM_EMBEDDINGS': 'off'})
 

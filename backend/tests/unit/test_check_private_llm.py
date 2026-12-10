@@ -20,6 +20,11 @@ LOCAL_ENV = {
     'PRIVATE_LLM_MODEL_HEAVY': 'gpt-oss:20b',
     'PRIVATE_LLM_MODEL_LIGHT': 'qwen3:4b',
 }
+GATEWAY_TOKEN = 'gateway-test-token-do-not-print'
+GATEWAY_ENV = {
+    'OMI_LLM_GATEWAY_URL': 'http://gateway.internal:9080/',
+    'OMI_LLM_GATEWAY_SERVICE_TOKEN': GATEWAY_TOKEN,
+}
 
 
 @pytest.fixture(scope='module')
@@ -46,7 +51,13 @@ class FakeServer:
         reject_response_format: bool = False,
         call_tools: bool = True,
         image_answer: str | None = 'Red.',
+        ready: dict | None = None,
+        ready_status: int = 200,
     ):
+        # The same stand-in plays the LLM gateway: what its /ready answers, and with which status.
+        self.ready = ready or {}
+        self.ready_status = ready_status
+        self.ready_requests: list[httpx.Request] = []
         self.dimensions = dimensions
         self.reject_response_format = reject_response_format
         self.call_tools = call_tools
@@ -56,6 +67,8 @@ class FakeServer:
         self.authorizations: set[str] = set()
 
     def __call__(self, request: httpx.Request) -> httpx.Response:
+        if request.url.path == '/ready':
+            return self._ready(request)
         self.authorizations.add(request.headers.get('authorization', ''))
         body = json.loads(request.content) if request.content else {}
         self.requests.append((request.method, request.url.path, body))
@@ -67,6 +80,14 @@ class FakeServer:
         if request.url.path == '/v1/chat/completions':
             return self._chat(request, body)
         return httpx.Response(404, json={'error': 'not found'})
+
+    def _ready(self, request: httpx.Request) -> httpx.Response:
+        self.ready_requests.append(request)
+        if self.ready_status != 200:
+            # A gateway that echoes the caller's token back in its error.
+            echoed = request.headers.get('authorization', '')
+            return httpx.Response(self.ready_status, json={'detail': f'invalid service authentication ({echoed})'})
+        return httpx.Response(200, json={'status': 'ready', **self.ready})
 
     def _chat(self, request: httpx.Request, body: dict) -> httpx.Response:
         if any(isinstance(message.get('content'), list) for message in body['messages']):
@@ -165,6 +186,23 @@ def test_wrong_vector_length_fails_with_the_length_the_server_returned(check):
     assert line.startswith('FAIL')
     assert '1024' in line and '768' in line
     assert 'PRIVATE_LLM_EMBEDDING_DIMENSIONS' in line
+
+
+def test_the_advice_for_a_wrong_vector_length_is_a_configuration_that_passes(check):
+    _, lines = _run(check, MAPLE_ENV, FakeServer(dimensions=1024))
+
+    line = _line(lines, 'embeddings')
+    # A size other than the default model's is refused unless the model is named beside it.
+    assert 'PRIVATE_LLM_EMBEDDING_MODEL=nomic-embed-text' in line
+    assert 'PRIVATE_LLM_EMBEDDING_DIMENSIONS=1024' in line
+
+    advised = {
+        **MAPLE_ENV,
+        'PRIVATE_LLM_EMBEDDING_MODEL': 'nomic-embed-text',
+        'PRIVATE_LLM_EMBEDDING_DIMENSIONS': '1024',
+    }
+    code, lines = _run(check, advised, FakeServer(dimensions=1024))
+    assert code == 0, lines
 
 
 @pytest.mark.parametrize('image_answer', [None, 'I cannot see any image.'])
@@ -268,7 +306,8 @@ def test_unreachable_server_fails_once_and_skips_the_rest(check):
     code, lines = _run(check, MAPLE_ENV, refuse)
 
     assert code == 1
-    assert _statuses(lines) == ['FAIL', 'SKIP']
+    # The provider's own checks stop at the first unanswered call; the gateway is a different server.
+    assert _statuses(lines) == ['FAIL', 'SKIP', 'SKIP']
     assert 'connection refused' in _line(lines, 'models')
     assert calls == ['/v1/models']
 
@@ -309,3 +348,115 @@ def test_other_keyed_providers_are_listed_so_remaining_egress_is_visible(check):
     assert any('PERPLEXITY_API_KEY' in line for line in notes)
     assert 'openai-test-key' not in '\n'.join(lines)
     assert not any('ANTHROPIC_API_KEY' in line for line in notes)
+
+
+def test_a_google_cloud_project_is_listed_because_vertex_needs_no_gemini_key(check):
+    _, lines = _run(check, {**MAPLE_ENV, 'GOOGLE_CLOUD_PROJECT': 'omi-self-hosted'}, FakeServer())
+
+    notes = [line for line in lines if line.startswith('NOTE')]
+    assert any('GOOGLE_CLOUD_PROJECT' in line and 'Vertex' in line for line in notes)
+    assert not any('GEMINI_API_KEY' in line for line in notes)
+
+
+# --- the gateway ---
+
+
+def test_a_gateway_on_the_same_provider_passes(check):
+    server = FakeServer(ready={'managed_chat_provider': 'maple', 'managed_embeddings_provider': 'maple'})
+    code, lines = _run(check, {**MAPLE_ENV, **GATEWAY_ENV}, server)
+
+    assert code == 0, lines
+    assert _line(lines, 'gateway').startswith('PASS')
+    (request,) = server.ready_requests
+    assert str(request.url) == 'http://gateway.internal:9080/ready'
+    assert request.headers['authorization'] == f'Bearer {GATEWAY_TOKEN}'
+    assert request.headers['x-omi-service-caller'] == 'backend'
+    # Each server is sent its own secret and never the other's.
+    assert server.authorizations == {f'Bearer {MAPLE_KEY}'}
+
+
+def test_a_gateway_started_without_private_mode_fails(check):
+    server = FakeServer(ready={'managed_chat_provider': 'openai'})
+    code, lines = _run(check, {**MAPLE_ENV, **GATEWAY_ENV}, server)
+
+    assert code == 1
+    line = _line(lines, 'gateway')
+    assert line.startswith('FAIL')
+    assert 'openai' in line and 'maple' in line and 'PRIVATE_LLM_PROVIDER' in line
+
+
+def test_a_gateway_that_embeds_text_elsewhere_fails(check):
+    server = FakeServer(ready={'managed_chat_provider': 'maple', 'managed_embeddings_provider': 'openai'})
+    code, lines = _run(check, {**MAPLE_ENV, **GATEWAY_ENV}, server)
+
+    assert code == 1
+    line = _line(lines, 'gateway')
+    assert line.startswith('FAIL')
+    assert 'embed' in line and 'openai' in line
+
+
+def test_gateway_embeddings_are_not_compared_while_private_embeddings_are_off(check):
+    server = FakeServer(ready={'managed_chat_provider': 'local', 'managed_embeddings_provider': 'openai'})
+    code, lines = _run(check, {**LOCAL_ENV, **GATEWAY_ENV}, server)
+
+    assert code == 0, lines
+    assert _line(lines, 'gateway').startswith('PASS')
+
+
+def test_a_gateway_that_refuses_the_token_fails_without_printing_it(check):
+    code, lines = _run(check, {**MAPLE_ENV, **GATEWAY_ENV}, FakeServer(ready_status=401))
+
+    assert code == 1
+    line = _line(lines, 'gateway')
+    assert line.startswith('FAIL')
+    assert '401' in line
+    assert GATEWAY_TOKEN not in '\n'.join(lines)
+
+
+def test_an_unreachable_gateway_fails_and_names_its_address(check):
+    server = FakeServer()
+
+    def no_gateway(request: httpx.Request) -> httpx.Response:
+        if request.url.path == '/ready':
+            raise httpx.ConnectError('connection refused', request=request)
+        return server(request)
+
+    code, lines = _run(check, {**MAPLE_ENV, **GATEWAY_ENV}, no_gateway)
+
+    assert code == 1
+    line = _line(lines, 'gateway')
+    assert line.startswith('FAIL')
+    assert 'gateway.internal:9080' in line
+
+
+def test_the_legacy_token_name_and_the_default_address_are_used_like_the_backend_uses_them(check):
+    server = FakeServer(ready={'managed_chat_provider': 'maple', 'managed_embeddings_provider': 'maple'})
+    code, lines = _run(check, {**MAPLE_ENV, 'LLM_GATEWAY_SERVICE_TOKEN': GATEWAY_TOKEN}, server)
+
+    assert code == 0, lines
+    (request,) = server.ready_requests
+    assert str(request.url) == 'http://127.0.0.1:9080/ready'
+    assert request.headers['authorization'] == f'Bearer {GATEWAY_TOKEN}'
+
+
+def test_without_a_gateway_token_the_gateway_is_not_asked(check):
+    server = FakeServer()
+    code, lines = _run(check, MAPLE_ENV, server)
+
+    assert code == 0, lines
+    line = _line(lines, 'gateway')
+    assert line.startswith('SKIP')
+    assert 'OMI_LLM_GATEWAY_SERVICE_TOKEN' in line
+    assert server.ready_requests == []
+
+
+def test_the_gateway_is_looked_for_where_the_backend_looks_for_it(check):
+    from utils.llm import gateway_client
+
+    assert check.GATEWAY_URL_ENV == gateway_client.LLM_GATEWAY_URL_ENV_VAR
+    assert check.DEFAULT_GATEWAY_URL == gateway_client.DEFAULT_LLM_GATEWAY_URL
+    assert check.GATEWAY_CALLER == gateway_client.LLM_GATEWAY_CALLER
+    assert check.SERVICE_TOKEN_ENV_VARS == (
+        gateway_client.LLM_GATEWAY_SERVICE_TOKEN_ENV_VAR,
+        gateway_client.LEGACY_LLM_GATEWAY_SERVICE_TOKEN_ENV_VAR,
+    )

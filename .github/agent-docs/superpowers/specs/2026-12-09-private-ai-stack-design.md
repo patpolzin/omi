@@ -112,7 +112,9 @@ existing `OpenAICompatibleChatCompletionProvider`. Private lanes:
 - declare streaming and stream-usage support;
 - send only fields the provider documents: `service_tier`, `prompt_cache_*`, `store`,
   and `user` are dropped, `max_completion_tokens` becomes `max_tokens`, and
-  `reasoning_effort` goes only to `gpt-oss` models, as `low`, `medium` or `high`;
+  `reasoning_effort` goes to `gpt-oss` models as `low`, `medium` or `high`; a local
+  server is also sent `none` unchanged, which Ollama and vLLM document as turning
+  thinking off;
 - send any request that carries images to the vision model, because a text feature can
   be handed images (conversation notes take screen frames) and a text-only model would
   refuse the request;
@@ -133,14 +135,19 @@ against OpenAI, whose vectors have another size.
 generation, speech synthesis, realtime voice, Anthropic Messages API, or file upload.
 Those features keep their present provider and work only if its key is set; with no key
 they fail as they do today on any deployment missing that key. The Jev decision lanes
-are off unless `CONVERSATION_RELEVANCE_JEV_PERCENT` is set and are left alone.
+are off unless `CONVERSATION_RELEVANCE_JEV_PERCENT` is set and are left alone. Two
+exits do not follow the key rule, and the guide says so: Gemini's Vertex AI lanes take
+no key and use the process's Google Cloud credentials whenever `GOOGLE_CLOUD_PROJECT`
+is set, and a chat attachment is stored at OpenAI whichever model answers about it.
 
 **Operator tooling.** `backend/scripts/check_private_llm.py` calls the configured
 provider's `/models`, then asks each model for a completion and for structured output,
 the vision model to read a picture, and the heavy model for a tool call; it requests one
 embedding, checks the Pinecone index dimension, and prints a pass or fail line for each.
 It builds its requests with the gateway's own sanitizer, so it sends what the gateway
-sends. `backend/docs/private-llm.md` documents setup for Maple, Ollama, and a tailnet
+sends. Last, it asks the running gateway's `/ready` which provider serves chat and text
+embeddings, because a gateway started without the settings still answers, with OpenAI.
+`backend/docs/private-llm.md` documents setup for Maple, Ollama, and a tailnet
 host, and the environment template gains the new variables.
 
 ### 2. Phone: on-device-first transcription

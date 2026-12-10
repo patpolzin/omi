@@ -12,7 +12,7 @@ One variable, `PRIVATE_LLM_PROVIDER`, turns this on. Unset, nothing changes.
 ## What moves and what stays
 
 Private mode moves the work that goes through the LLM gateway's OpenAI lanes. It leaves alone the features the private
-providers have no equivalent for; each of those still calls its own provider, and only if that provider's key is set.
+providers have no equivalent for; each of those still calls its own provider, and only while the last column holds.
 
 | Work | Goes to | In private mode |
 |---|---|---|
@@ -20,19 +20,26 @@ providers have no equivalent for; each of those still calls its own provider, an
 | Text embeddings | The private provider | When private embeddings are on (the default with Maple). Otherwise OpenAI |
 | A user's own provider key (BYOK) | That provider, with the user's key | Unchanged. Private embeddings ignore BYOK |
 | Web search in chat | Perplexity | Only with `PERPLEXITY_API_KEY` |
-| Files attached in chat | OpenAI stores every attachment and answers questions about documents. The private vision model answers questions about images | Only with `OPENAI_API_KEY`; without it attachments fail |
-| Speech synthesis | Gemini | Only with `GEMINI_API_KEY` |
-| Desktop app routes: `desktop-*` lanes, realtime, voice relay | Gemini and OpenAI | Only with their keys |
-| Dream lanes | Gemini | Only with `GEMINI_API_KEY` |
+| Files attached in chat | OpenAI stores every attachment, pictures included, and answers questions about them. With `OMI_LLM_GATEWAY_FEATURE_MODE=gateway` the private vision model answers questions about pictures instead; OpenAI still stores them | Only with `OPENAI_API_KEY`; without it attachments fail |
+| Icons drawn for generated apps | OpenAI | Only with `OPENAI_API_KEY` |
+| Speech synthesis | Gemini; ElevenLabs when `TTS_PROVIDER=legacy` | Only with `GEMINI_API_KEY`, or `ELEVENLABS_API_KEY` on the legacy path |
+| Desktop app routes: realtime, voice relay, the desktop proxy | Gemini and OpenAI | Only with their keys. With `USE_VERTEX_AI=true` the proxy reaches Gemini through Vertex AI instead |
+| Desktop `desktop-*` lanes, Dream lanes | Gemini through Vertex AI | Only when the gateway has Google Cloud credentials and `GOOGLE_CLOUD_PROJECT`. No Gemini key is involved |
+| Screen-activity search in chat | Gemini embeds the search text: directly with `GEMINI_API_KEY`, or through Vertex AI when `OMI_LLM_GATEWAY_FEATURE_MODE=gateway` | Only with the key or with Vertex credentials. Otherwise the search matches keywords and sends nothing. `SCREEN_ACTIVITY_VECTORS_DISABLED_UIDS=*` turns the embedding off outright |
 | Jev lanes (off unless enabled) | OpenRouter | Only with `OPENROUTER_API_KEY` |
 | Anthropic messages route | Anthropic | Only with `ANTHROPIC_API_KEY` |
+| Proactivity v2 (off unless its feature flag is on) | Nothing | Refused. Its spend accounting prices only the OpenAI and Jev models it was built for, so a private model is denied as `unsupported_model`. Leave the flag off |
 | Speech-to-text | Its own provider | Not part of private mode. The phone app transcribes on the device by default |
 
 A private lane has no fallback. If the private provider fails, the request fails; it is never retried on a cloud
 provider.
 
-To close one of the remaining exits, leave its key unset. `scripts/check_private_llm.py` ends with a `NOTE` for every
-other provider that still holds a key.
+To close one of the remaining exits, leave its key unset. Vertex AI is the exception: it takes no key. It uses the
+process's Google Cloud application default credentials whenever `GOOGLE_CLOUD_PROJECT` is set. The desktop app calls
+the `desktop-*` lanes and a scheduler job calls Dream, so a deployment that serves only phones and schedules no Dream
+job does not reach them; to rule them out, give the service account no Vertex AI role.
+
+`scripts/check_private_llm.py` ends with a `NOTE` for every one of these variables that is still set.
 
 ## Set up Maple
 
@@ -67,8 +74,14 @@ other provider that still holds a key.
    It asks the provider for what Omi needs: a model list, a completion from each model, a picture read by the vision
    model, JSON for a schema, a tool call and an embedding. Each prints `PASS`, `FAIL` or `SKIP`.
 
-4. Restart the backend and the gateway. The gateway's `/ready` then reports `managed_chat_provider: maple`, or answers
-   503 while the key is missing.
+   The last check, `gateway`, asks the running gateway which provider it routes to. The gateway is a separate process
+   with its own environment; started without these settings it still answers, and routes the same work to OpenAI.
+   The check fails until the gateway has been restarted with the settings, and is skipped when the environment holds
+   no `OMI_LLM_GATEWAY_SERVICE_TOKEN`.
+
+4. Restart the backend and the gateway, then run the check again; `gateway` should now pass. The gateway's `/ready`
+   reports `managed_chat_provider: maple` and `managed_embeddings_provider: maple`, or answers 503 while the key is
+   missing.
 
 ## Set up a local server
 
@@ -113,9 +126,10 @@ LOCAL_LLM_BASE_URL=http://gpu-box.your-tailnet.ts.net:11434/v1
 Ollama listens on `127.0.0.1` only. On the model machine, bind it to the Tailscale address
 (`OLLAMA_HOST=100.x.y.z:11434 ollama serve`) rather than to every interface.
 
-A plain `http://` URL is accepted for loopback, private networks (RFC 1918), the Tailscale range, `*.ts.net` names and
-single-label names such as a Compose service. Tailscale encrypts that traffic itself. Any other host must use
-`https://`, because the key and every prompt would otherwise cross the network in the clear.
+A plain `http://` URL is accepted for loopback, private networks (RFC 1918), the Tailscale range, names that end in
+`.ts.net`, `.local`, `.internal` or `.localhost`, and single-label names such as a Compose service. Tailscale encrypts
+its traffic itself. The other names are trusted to resolve inside your own network; nothing checks where they point.
+Any other host must use `https://`, because the key and every prompt would otherwise cross the network in the clear.
 
 ## The phone app
 
@@ -150,7 +164,7 @@ Set these for the backend and for the gateway alike. The backend uses them to ro
 | `PRIVATE_LLM_MODEL_VISION` | Model for image-reading features | Maple: `glm-5-3-flash`. Local: the heavy model |
 | `PRIVATE_LLM_EMBEDDINGS` | `on` or `off`: whether text embeddings use the private provider | On when an embedding model is known |
 | `PRIVATE_LLM_EMBEDDING_MODEL` | Embedding model | Maple: `nomic-embed-text`. Local: none |
-| `PRIVATE_LLM_EMBEDDING_DIMENSIONS` | Values in one vector. Required with a model other than the default | Maple: `768` |
+| `PRIVATE_LLM_EMBEDDING_DIMENSIONS` | Values in one vector. Required with a model other than the default, and refused without one unless it restates the default | Maple: `768` |
 | `PRIVATE_LLM_EMBEDDING_MAX_INPUT_TOKENS` | Longest text sent to the embedding model, in tokens | `2000` |
 | `PRIVATE_LLM_STRUCTURED_OUTPUT` | `json_schema` or `prompt`: how a JSON schema is asked for | `json_schema` |
 | `PRIVATE_LLM_REQUEST_TIMEOUT_SECONDS` | Time allowed for one request | `120` |
@@ -179,8 +193,10 @@ into the prompt and asks for JSON alone.
 ## What the gateway changes in a request
 
 Requests are built for OpenAI first. On a private lane the gateway then keeps only the fields these providers document:
-it drops `service_tier`, `store`, `user` and the prompt-cache fields, renames `max_completion_tokens` to `max_tokens`,
-and sends `reasoning_effort` only to `gpt-oss` models, as `low`, `medium` or `high`.
+it drops `service_tier`, `store`, `user` and the prompt-cache fields, and renames `max_completion_tokens` to
+`max_tokens`. It sends `reasoning_effort` to `gpt-oss` models as `low`, `medium` or `high`. A local server is also sent
+`reasoning_effort: none` as it stands, which Ollama and vLLM document as turning a model's thinking off. Every other
+value is dropped.
 
 A request that carries images goes to the vision model, whatever feature sent it. Features are routed by name, but a
 text feature can still be handed images, and a text-only model would refuse the whole request.

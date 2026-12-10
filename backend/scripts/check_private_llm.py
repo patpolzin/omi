@@ -13,8 +13,14 @@ the settings beside it), then sends the provider the kinds of request Omi depend
     embeddings         the vector has the configured length
     vector index       the Pinecone index was created at that length
 
+Then it asks the LLM gateway, a separate process with its own environment, which provider
+it routes to:
+
+    gateway            the gateway sends chat, and text embeddings when they are private,
+                       to the same provider
+
 It prints one PASS, FAIL or SKIP line per check, then a NOTE for every other provider
-that still holds a key, and exits non-zero if anything failed. It never prints a key.
+that is still configured, and exits non-zero if anything failed. It never prints a key.
 
 Usage, from backend/ with the environment of the deployment loaded:
     python scripts/check_private_llm.py
@@ -48,11 +54,19 @@ from config.private_llm import (  # noqa: E402
     PrivateLLMSettings,
     load_private_llm_settings,
 )
+from llm_gateway.gateway.auth import CALLER_HEADER, SERVICE_TOKEN_ENV_VARS  # noqa: E402
 from llm_gateway.gateway.private_requests import sanitize_private_request  # noqa: E402
 
 PASS, FAIL, SKIP = 'PASS', 'FAIL', 'SKIP'
 
 _MAX_DETAIL = 200
+
+# Where the backend looks for the gateway and the name it calls it by (utils/llm/gateway_client.py,
+# which is too heavy to import here; a test holds the two in step).
+GATEWAY_URL_ENV = 'OMI_LLM_GATEWAY_URL'
+DEFAULT_GATEWAY_URL = 'http://127.0.0.1:9080'
+GATEWAY_CALLER = 'backend'
+_GATEWAY_TIMEOUT_SECONDS = 10.0
 
 _ANSWER_SCHEMA = {
     'type': 'json_schema',
@@ -100,18 +114,37 @@ def _red_square_data_url(side: int = 64) -> str:
     return 'data:image/png;base64,' + base64.b64encode(png).decode('ascii')
 
 
-# Providers private mode leaves alone, and what still reaches them while they hold a key.
+# Providers private mode leaves alone, and what still reaches them while the variable is set.
 _OTHER_PROVIDERS = (
     (
         'OPENAI_API_KEY',
-        'OpenAI still stores chat attachments and answers questions about documents, and serves the desktop '
-        'realtime, voice and relay routes, memory import, and text embeddings unless private embeddings are on',
+        'OpenAI still stores every chat attachment and answers questions about them (about pictures the private '
+        'vision model answers instead when OMI_LLM_GATEWAY_FEATURE_MODE=gateway), draws app icons, and serves the '
+        'desktop realtime, voice and relay routes, memory import, and text embeddings unless private embeddings '
+        'are on',
     ),
     ('PERPLEXITY_API_KEY', 'Perplexity still serves web search in chat'),
     ('ANTHROPIC_API_KEY', 'Anthropic still serves the gateway messages route'),
-    ('GEMINI_API_KEY', 'Gemini still serves the desktop lanes, Dream, Gemini embeddings and speech synthesis'),
+    (
+        'GEMINI_API_KEY',
+        'Gemini still serves speech synthesis and the desktop realtime, relay and proxy routes, and embeds the '
+        'text of screen-activity searches in chat',
+    ),
+    (
+        'GOOGLE_CLOUD_PROJECT',
+        'with Google Cloud credentials, Vertex AI still serves the desktop lanes and Dream, and embeds the text of '
+        'screen-activity searches when OMI_LLM_GATEWAY_FEATURE_MODE=gateway; it needs no Gemini key',
+    ),
     ('OPENROUTER_API_KEY', 'OpenRouter still serves the Jev lanes'),
+    ('ELEVENLABS_API_KEY', 'ElevenLabs still serves speech synthesis when TTS_PROVIDER=legacy'),
 )
+
+
+def _tidy(text: str, secret: str) -> str:
+    """``text`` on one line of bounded length, with ``secret`` blanked."""
+    cleaned = text.replace(secret, '[key]') if secret else text
+    cleaned = ' '.join(cleaned.split())
+    return cleaned if len(cleaned) <= _MAX_DETAIL else cleaned[: _MAX_DETAIL - 3] + '...'
 
 
 @dataclass(frozen=True)
@@ -143,9 +176,7 @@ class _Checker:
     # --- transport -----------------------------------------------------------------
 
     def _redact(self, text: str) -> str:
-        cleaned = text.replace(self._api_key, '[key]') if self._api_key else text
-        cleaned = ' '.join(cleaned.split())
-        return cleaned if len(cleaned) <= _MAX_DETAIL else cleaned[: _MAX_DETAIL - 3] + '...'
+        return _tidy(text, self._api_key)
 
     def _call(self, method: str, path: str, body: dict[str, Any] | None = None) -> Any:
         try:
@@ -297,7 +328,8 @@ class _Checker:
                 FAIL,
                 'embeddings',
                 f'{settings.embedding_model} returned {len(vector)} values, not the configured '
-                f'{settings.embedding_dimensions}; set PRIVATE_LLM_EMBEDDING_DIMENSIONS={len(vector)}',
+                f'{settings.embedding_dimensions}; set PRIVATE_LLM_EMBEDDING_MODEL={settings.embedding_model} and '
+                f'PRIVATE_LLM_EMBEDDING_DIMENSIONS={len(vector)}',
             )
         return CheckResult(PASS, 'embeddings', f'{settings.embedding_model} returned {len(vector)} values')
 
@@ -334,6 +366,54 @@ class _Checker:
         results.append(self.embeddings())
         results.append(self.vector_index(index_dimension))
         return results
+
+
+def check_gateway(
+    settings: PrivateLLMSettings, env: Mapping[str, str], transport: httpx.BaseTransport | None = None
+) -> CheckResult:
+    """Ask the gateway which provider it routes to.
+
+    The backend and the gateway read the same settings in separate processes. A gateway started
+    without them still answers, and routes the same work to OpenAI.
+    """
+    name = 'gateway'
+    tokens = ((env.get(variable) or '').strip() for variable in SERVICE_TOKEN_ENV_VARS)
+    token = next((value for value in tokens if value), '')
+    if not token:
+        return CheckResult(
+            SKIP, name, f'{SERVICE_TOKEN_ENV_VARS[0]} is not set, so the gateway was not asked which provider it uses'
+        )
+    base_url = (env.get(GATEWAY_URL_ENV) or '').strip().rstrip('/') or DEFAULT_GATEWAY_URL
+
+    def fail(detail: str) -> CheckResult:
+        return CheckResult(FAIL, name, _tidy(detail, token))
+
+    try:
+        with httpx.Client(timeout=_GATEWAY_TIMEOUT_SECONDS, transport=transport) as client:
+            response = client.get(
+                f'{base_url}/ready', headers={'Authorization': f'Bearer {token}', CALLER_HEADER: GATEWAY_CALLER}
+            )
+    except (httpx.HTTPError, httpx.InvalidURL) as error:
+        return fail(f'{base_url} did not answer: {error}')
+    if response.status_code != 200:
+        return fail(f'{base_url}/ready answered {response.status_code}: {response.text}')
+    try:
+        body = response.json()
+    except ValueError:
+        body = None
+    if not isinstance(body, dict):
+        return fail(f'{base_url}/ready did not answer with a JSON object')
+
+    same_settings = 'start the gateway with the same PRIVATE_LLM_PROVIDER and PRIVATE_LLM_* settings as the backend'
+    chat = body.get('managed_chat_provider')
+    if chat != settings.provider:
+        return fail(f'it sends chat to {chat or "no provider"}, not {settings.provider}; {same_settings}')
+    if not settings.private_embeddings:
+        return CheckResult(PASS, name, f'it sends chat to {settings.provider}')
+    embeddings = body.get('managed_embeddings_provider')
+    if embeddings != settings.provider:
+        return fail(f'it embeds text with {embeddings or "no provider"}, not {settings.provider}; {same_settings}')
+    return CheckResult(PASS, name, f'it sends chat and text embeddings to {settings.provider}')
 
 
 def _pinecone_index_dimension(env: Mapping[str, str]) -> Callable[[], int] | None:
@@ -378,6 +458,7 @@ def main(
         transport=transport,
     ) as client:
         results = _Checker(settings, client, api_key).run(index_dimension)
+    results.append(check_gateway(settings, source, transport))
 
     for result in results:
         out(result.line())
