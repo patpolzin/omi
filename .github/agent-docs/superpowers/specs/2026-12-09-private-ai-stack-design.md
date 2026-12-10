@@ -188,21 +188,31 @@ already accepts that.
 ### 4. Phone: LC3 and AAC decoding
 
 Both decoders implement the existing `IAudioTranscoder` interface and produce 16 kHz
-mono WAV, the format the on-device engines take. `isCustomSttSupported` then admits
-`lc3FS1030` and `aac`.
+mono WAV, the format the on-device engines take. `isCodecSupportedForCustomStt` then
+admits `lc3FS1030` on every route and `aac` on the buffered ones.
 
 - **LC3 (Friend pendant): a pure-Dart decoder** for 16 kHz, 10 ms frames, ported from
   Google's Apache-2.0 `liblc3`. Pure Dart needs no native build changes and can be
   proven here: tests decode vectors produced by the reference encoder (`lc3py`, already
   a backend dependency) and compare against the reference decoder's output.
 - **AAC (Bee): the platform decoder**, through the `audio_decoder` package (MIT;
-  MediaCodec on Android, AVFoundation on iOS). Bee already delivers ADTS frames, so the
-  transcoder writes them to a temporary `.aac` file and converts it. A software AAC
-  decoder in Dart was rejected as far too large for the benefit.
+  MediaCodec on Android, AVFoundation on iOS). Bee already delivers whole ADTS frames, so
+  the transcoder joins a buffer of them into one stream and hands the bytes over. A
+  software AAC decoder in Dart was rejected as far too large for the benefit.
+  - The platform call is asynchronous and `IAudioTranscoder` is not. The buffered speech
+    socket and the background transcriber await `decodeFrames`; a streaming provider
+    cannot wait, so AAC stays unsupported there and the existing refusal applies.
+  - `BleAudioCodec.getFramesPerSecond()` answers 100 for AAC, which is wrong (a 16 kHz
+    frame lasts 64 ms). AAC time comes from the ADTS header instead.
+- **Live only.** Neither pendant stores audio, and the app keeps no phone copy of their
+  live audio (the safety WAL is Omi hardware only). So when the on-device controller
+  asks to keep audio local for the background transcriber, their frames stay on the
+  speech socket, which on an on-device-first build is the phone's own recognizer.
 
 ### 5. Connectivity
 
-- The backend-URL validator treats `*.ts.net` as private.
+- The debug-build backend-URL override treats `*.ts.net` as private, as `Env`'s local
+  routing already does.
 - Maple Proxy and a whisper.cpp server both default to port 8080. They collide only when
   run on one machine; the setup document says to move one of them.
 - Documentation recommends `tailscale serve` (HTTPS with a real certificate) for

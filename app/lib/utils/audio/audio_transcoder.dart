@@ -1,8 +1,10 @@
 import 'dart:typed_data';
 
+import 'package:audio_decoder/audio_decoder.dart';
 import 'package:opus_dart/opus_dart.dart';
 
 import 'package:omi/backend/schema/bt_device/bt_device.dart';
+import 'package:omi/utils/audio/aac/adts.dart';
 import 'package:omi/utils/audio/lc3/lc3_decoder.dart';
 import 'package:omi/utils/audio/lc3/lc3_tables.dart';
 import 'package:omi/utils/audio/wav_bytes.dart';
@@ -354,6 +356,48 @@ class Lc3ToRawPcmTranscoder extends Lc3Transcoder {
   String get fileExtension => 'pcm';
 }
 
+/// Decodes one ADTS stream to a WAV file.
+typedef AacDecoder = Future<Uint8List> Function(Uint8List adts);
+
+/// Decodes the AAC of the Bee pendant to WAV with the platform's decoder (MediaCodec, AVFoundation).
+///
+/// The platform decodes asynchronously, so [transcode] and [transcodeFrames] refuse: a caller that can wait
+/// uses [AudioFrameDecoding.decodeFrames]. Each chunk is one whole ADTS frame, as the pendant sends them; a
+/// chunk that is not one is dropped, as the Opus transcoders drop a packet they cannot decode.
+class AacToWavTranscoder implements IAudioTranscoder {
+  final int sampleRate;
+  final AacDecoder _decoder;
+
+  AacToWavTranscoder({this.sampleRate = 16000, AacDecoder? decoder})
+      : _decoder = decoder ??
+            ((adts) => AudioDecoder.convertToWavBytes(adts, formatHint: 'aac', sampleRate: sampleRate, channels: 1));
+
+  /// WAV of [frames], decoded as one stream.
+  Future<Uint8List> decodeAdts(List<Uint8List> frames) async {
+    final stream = BytesBuilder(copy: false);
+    for (final frame in frames) {
+      if (AdtsFrame.parse(frame) != null) stream.add(frame);
+    }
+    if (stream.isEmpty) throw const FormatException('No ADTS frame to decode');
+    return _decoder(stream.takeBytes());
+  }
+
+  @override
+  Uint8List transcode(Uint8List audioData) => throw UnsupportedError('AAC decodes on the platform: use decodeFrames');
+
+  @override
+  Uint8List transcodeFrames(List<Uint8List> frames) => transcode(Uint8List(0));
+
+  @override
+  String get outputFormat => 'wav';
+
+  @override
+  String get mimeType => 'audio/wav';
+
+  @override
+  String get fileExtension => 'wav';
+}
+
 class AudioTranscoderFactory {
   static IAudioTranscoder createToWav({required BleAudioCodec sourceCodec, required int sampleRate, int channels = 1}) {
     switch (sourceCodec) {
@@ -366,6 +410,8 @@ class AudioTranscoderFactory {
         return OpusToWavTranscoder(sampleRate: sampleRate, channels: channels);
       case BleAudioCodec.lc3FS1030:
         return Lc3ToWavTranscoder(sampleRate: sampleRate);
+      case BleAudioCodec.aac:
+        return AacToWavTranscoder(sampleRate: sampleRate);
       default:
         return PcmToWavTranscoder(sampleRate: sampleRate, channels: channels);
     }
@@ -393,6 +439,14 @@ class AudioTranscoderFactory {
   }
 }
 
+/// Decoding for a caller that can wait, which serves every codec: the platform decodes AAC, Dart the rest.
+extension AudioFrameDecoding on IAudioTranscoder {
+  Future<Uint8List> decodeFrames(List<Uint8List> frames) async {
+    final transcoder = this;
+    return transcoder is AacToWavTranscoder ? await transcoder.decodeAdts(frames) : transcodeFrames(frames);
+  }
+}
+
 /// Source time, without decoding (which would mutate the Opus decoder).
 /// Opus TOC duration follows RFC 6716 section 3.1; padding is not audio time.
 extension AudioSourceClock on IAudioTranscoder {
@@ -408,6 +462,7 @@ extension AudioSourceClock on IAudioTranscoder {
       return opusPacketSeconds(frame);
     }
     if (transcoder is Lc3Transcoder) return transcoder.framesIn(frame) * transcoder.frameDurationUs / 1e6;
+    if (transcoder is AacToWavTranscoder) return AdtsFrame.parse(frame)?.seconds ?? 0;
     // Pass-through WAV inputs include their own source clock.
     if (frame.length >= 44 && frame[0] == 82 && frame[8] == 87) {
       final bytes = ByteData.sublistView(frame);

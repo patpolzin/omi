@@ -46,6 +46,8 @@ final class BackendUrlOverride {
   static bool _isPrivateHost(String host) {
     final normalized = host.toLowerCase();
     if (normalized == 'localhost' || normalized == 'host.docker.internal' || normalized == '::1') return true;
+    // A Tailscale MagicDNS name resolves into 100.64.0.0/10, accepted below. Same rule as Env's local routing.
+    if (normalized.endsWith('.ts.net')) return true;
 
     final octets = normalized.split('.').map(int.tryParse).toList();
     if (octets.length != 4 || octets.any((octet) => octet == null || octet < 0 || octet > 255)) return false;

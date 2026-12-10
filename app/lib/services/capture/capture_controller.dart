@@ -1795,10 +1795,10 @@ class CaptureController extends ChangeNotifier
       return null;
     }
 
-    // Check codec compatibility for custom STT - fallback to default if incompatible.
-    // On-device allowance never falls back to a billed Omi socket (S17).
+    // Custom STT falls back to Omi on a codec it cannot decode, but never from an on-device allowance (S17).
     CustomSttConfig? effectiveConfig = decision.customSttConfig;
-    if (effectiveConfig != null && !TranscriptSocketServiceFactory.isCodecSupportedForCustomStt(codec)) {
+    if (effectiveConfig != null &&
+        !TranscriptSocketServiceFactory.isCodecSupportedForCustomStt(codec, live: effectiveConfig.isLive)) {
       if (TranscriptSocketServiceFactory.shouldBlockUnsupportedCodecFallback(
         codec,
         effectiveConfig,
@@ -2307,8 +2307,8 @@ class CaptureController extends ChangeNotifier
         }
 
         // Send WS. A local-preview socket may hold the frame until its verdict.
-        if (_socket?.state == SocketServiceState.connected &&
-            !OnDeviceTranscriptionController.instance.shouldKeepAudioLocal) {
+        final keepLocal = OnDeviceTranscriptionController.instance.shouldKeepAudioLocal;
+        if (_socket?.state == SocketServiceState.connected && !LocalSttCustody.holdsBack(keepLocal, source != null)) {
           _localPreview.routePendant(
             HeldPendantFrame(
                 blePayload ?? source?.getSocketPayload(snapshot) ?? snapshot, positionedFrame, walAccepted, _now()),

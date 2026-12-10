@@ -26,7 +26,7 @@ providers have no equivalent for; each of those still calls its own provider, an
 | Dream lanes | Gemini | Only with `GEMINI_API_KEY` |
 | Jev lanes (off unless enabled) | OpenRouter | Only with `OPENROUTER_API_KEY` |
 | Anthropic messages route | Anthropic | Only with `ANTHROPIC_API_KEY` |
-| Speech-to-text | Its own provider | Not part of private mode. The phone app can transcribe on the device |
+| Speech-to-text | Its own provider | Not part of private mode. The phone app transcribes on the device by default |
 
 A private lane has no fallback. If the private provider fails, the request fails; it is never retried on a cloud
 provider.
@@ -116,6 +116,23 @@ Ollama listens on `127.0.0.1` only. On the model machine, bind it to the Tailsca
 A plain `http://` URL is accepted for loopback, private networks (RFC 1918), the Tailscale range, `*.ts.net` names and
 single-label names such as a Compose service. Tailscale encrypts that traffic itself. Any other host must use
 `https://`, because the key and every prompt would otherwise cross the network in the clear.
+
+## The phone app
+
+Private mode covers the backend's language models. Speech is the phone's share of the same promise: the app
+transcribes on the device by default and sends the backend text, not audio. Build it with
+`--dart-define=OMI_ON_DEVICE_FIRST=false` to return to cloud transcription.
+
+To reach a backend at home, join the phone and the backend's machine to one tailnet. `tailscale serve` then puts HTTPS
+with a real certificate in front of the backend:
+
+```bash
+tailscale serve --bg 8000
+```
+
+It prints the address to give the app, `https://<machine>.<tailnet>.ts.net/`. Build the `dev` flavor with the
+`local_dev` profile, as `app/README.md` describes; that profile accepts a `*.ts.net` name, a Tailscale address and any
+loopback or private address.
 
 ## Settings
 

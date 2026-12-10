@@ -171,8 +171,8 @@ class _TranscriptionSettingsPageState extends State<TranscriptionSettingsPage> {
   }
 
   bool get _isCodecCompatible {
-    if (_connectedDeviceCodec == null) return true;
-    return TranscriptSocketServiceFactory.isCodecSupportedForCustomStt(_connectedDeviceCodec!);
+    final codec = _connectedDeviceCodec, live = _currentProviderConfig?.isLive ?? _currentConfig.isLive;
+    return codec == null || TranscriptSocketServiceFactory.isCodecSupportedForCustomStt(codec, live: live);
   }
 
   void _loadConfig() {

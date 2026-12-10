@@ -21,7 +21,7 @@ void main() {
       expect(BackendUrlOverride.parse(' https://omi.example.test/api ').url, 'https://omi.example.test/api/');
     });
 
-    test('allows cleartext only for local, private, and CGNAT hosts', () {
+    test('allows cleartext only for local, private, CGNAT and tailnet hosts', () {
       for (final url in [
         'http://127.0.0.1:8000',
         'http://localhost:8000',
@@ -29,6 +29,7 @@ void main() {
         'http://172.31.0.8:8000',
         'http://192.168.1.8:8000',
         'http://100.64.0.8:8000',
+        'http://omi-box.tailnet-abc123.ts.net:8000',
       ]) {
         expect(BackendUrlOverride.parse(url).url, endsWith('/'), reason: url);
       }
@@ -37,6 +38,8 @@ void main() {
     test('rejects public cleartext, credentials, fragments, and unsupported schemes', () {
       for (final url in [
         'http://8.8.8.8:8000',
+        'http://ts.net.example.com:8000',
+        'http://notts.net:8000',
         'http://user:pass@127.0.0.1:8000',
         'https://example.test/?token=secret',
         'https://example.test/#secret',

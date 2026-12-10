@@ -26,13 +26,20 @@ import 'package:omi/services/sockets/on_device_whisper_provider.dart';
 import 'package:omi/services/freemium_transcription_service.dart';
 import 'package:omi/services/wals/local_wal_sync.dart';
 import 'package:omi/services/wals/wal.dart';
+import 'package:omi/backend/schema/bt_device/bt_device.dart';
+import 'package:omi/utils/audio/aac/adts.dart';
 import 'package:omi/utils/audio/audio_transcoder.dart';
 
 /// Read only complete frames. Malformed custody is an error, never a partial success.
-Stream<List<Uint8List>> readOnDeviceChunks(File file, int framesPerSecond) async* {
+///
+/// A chunk holds [OnDeviceTuning.decodeChunkSeconds] of audio: counted in frames at [framesPerSecond], or, for a
+/// codec whose frames state their own length, measured with [frameSeconds].
+Stream<List<Uint8List>> readOnDeviceChunks(File file, int framesPerSecond,
+    {double Function(Uint8List frame)? frameSeconds}) async* {
   if (framesPerSecond <= 0) throw const FormatException('Invalid frame rate');
   final handle = await file.open();
   final frames = <Uint8List>[];
+  var seconds = 0.0;
   try {
     while (true) {
       final header = await handle.read(4);
@@ -42,8 +49,15 @@ Stream<List<Uint8List>> readOnDeviceChunks(File file, int framesPerSecond) async
       if (length == 0 || length > 1024 * 1024) throw const FormatException('Invalid WAL frame');
       final payload = await handle.read(length);
       if (payload.length != length) throw const FormatException('Truncated WAL payload');
+      final measured = frameSeconds?.call(payload);
+      if (measured != null && frames.isNotEmpty && seconds + measured > OnDeviceTuning.decodeChunkSeconds) {
+        yield List.of(frames);
+        frames.clear();
+        seconds = 0;
+      }
       frames.add(payload);
-      if (frames.length == framesPerSecond * OnDeviceTuning.decodeChunkSeconds) {
+      seconds += measured ?? 0;
+      if (measured == null && frames.length == framesPerSecond * OnDeviceTuning.decodeChunkSeconds) {
         yield List.of(frames);
         frames.clear();
       }
@@ -53,6 +67,9 @@ Stream<List<Uint8List>> readOnDeviceChunks(File file, int framesPerSecond) async
     await handle.close();
   }
 }
+
+double _aacSeconds(Uint8List frame) =>
+    AdtsFrame.parse(frame)?.seconds ?? (throw const FormatException('Invalid AAC frame'));
 
 class PreparedContinuationDisabled implements Exception {}
 
@@ -213,18 +230,23 @@ class OnDeviceRunner with WidgetsBindingObserver {
       if (model == null) throw StateError('Whisper model unavailable');
       whisper = OnDeviceWhisperProvider(modelPath: model, language: language, onDeviceOverflowEnabled: true);
     }
+    // AAC frames state their own length; every other codec here has a fixed frame rate.
+    final aac = wal.codec == BleAudioCodec.aac;
+    final fps = wal.codec.getFramesPerSecond();
     final transcoder = wal.codec.isOpusSupported()
         ? OpusToWavTranscoder(sampleRate: wal.sampleRate, channels: wal.channel)
-        : PcmToWavTranscoder(sampleRate: wal.sampleRate, channels: wal.channel);
+        : aac || wal.codec == BleAudioCodec.lc3FS1030
+            ? AudioTranscoderFactory.createToWav(sourceCodec: wal.codec, sampleRate: wal.sampleRate)
+            : PcmToWavTranscoder(sampleRate: wal.sampleRate, channels: wal.channel);
     final segments = prepared?.segments ?? <TranscriptSegment>[];
     var offset = prepared?.duration ?? 0.0;
     var engine = prepared?.engine ?? 'whisper_tiny';
     if (prepared == null) {
       try {
-        await for (final frames in readOnDeviceChunks(File(path), wal.codec.getFramesPerSecond())) {
+        await for (final frames in readOnDeviceChunks(File(path), fps, frameSeconds: aac ? _aacSeconds : null)) {
           if (_cancelled || generation != sync.sessionGeneration) return;
-          final wav = transcoder.transcodeFrames(frames);
-          final duration = frames.length / wal.codec.getFramesPerSecond();
+          final wav = await transcoder.decodeFrames(frames);
+          final duration = aac ? frames.fold(0.0, (sum, f) => sum + _aacSeconds(f)) : frames.length / fps;
           List<OnDeviceWord> words;
           if (Platform.isIOS || transcribeChunk != null) {
             final result = transcribeChunk != null

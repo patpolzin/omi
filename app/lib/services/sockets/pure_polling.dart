@@ -170,7 +170,7 @@ class PurePollingSocket implements IPureSocket {
 
     if (config.transcoder != null) {
       try {
-        audioData = config.transcoder!.transcodeFrames(frames);
+        audioData = await config.transcoder!.decodeFrames(frames);
       } catch (e, trace) {
         Logger.debug("[Polling] Transcoding error: $e");
         _isProcessing = false;

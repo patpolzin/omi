@@ -42,6 +42,11 @@ and retain audio for retry if stopped. Both OS schedulers are best effort. “As
 WAL/native batch files, so its latency includes the existing file rotation
 boundary (native pendant batches currently rotate at 15 minutes).
 
+Bee (AAC) and Friend (LC3) audio decodes on the phone: LC3 in Dart, AAC through the
+platform decoder, which only the buffered speech socket and this runner can await.
+Neither pendant leaves a recording on the phone, so their audio is transcribed live
+and is never held back for a later run.
+
 Foundation Models availability is checked at runtime. Fresh sessions summarize
 bounded UTF-8 chunks, then reduce notes to the projection limits. A local summary
 uses the existing hash-bound `client_processing` contract with `runtime=local`.

@@ -420,17 +420,19 @@ class TranscriptSegmentSocketService implements IPureSocketListener {
 class TranscriptSocketServiceFactory {
   TranscriptSocketServiceFactory._();
 
-  /// Codecs supported by custom STT providers
+  /// Codecs the phone decodes for every custom STT provider
   static const List<BleAudioCodec> _customSttSupportedCodecs = [
     BleAudioCodec.pcm8,
     BleAudioCodec.pcm16,
     BleAudioCodec.opus,
     BleAudioCodec.opusFS320,
+    BleAudioCodec.lc3FS1030,
   ];
 
-  /// Check if a codec is supported for custom STT
-  static bool isCodecSupportedForCustomStt(BleAudioCodec codec) {
-    return _customSttSupportedCodecs.contains(codec);
+  /// Whether the phone can decode [codec] for custom STT. The platform decodes AAC asynchronously, which the
+  /// buffered route can wait for and a streaming ([live]) provider cannot.
+  static bool isCodecSupportedForCustomStt(BleAudioCodec codec, {bool live = false}) {
+    return codec == BleAudioCodec.aac ? !live : _customSttSupportedCodecs.contains(codec);
   }
 
   static bool shouldBlockUnsupportedCodecFallback(
@@ -438,7 +440,7 @@ class TranscriptSocketServiceFactory {
     CustomSttConfig? config, {
     bool allowanceOnDevice = false,
   }) {
-    if (isCodecSupportedForCustomStt(codec)) return false;
+    if (isCodecSupportedForCustomStt(codec, live: config?.isLive ?? false)) return false;
     if (allowanceOnDevice) return true;
     if (config == null || !config.isEnabled) return false;
     return !config.sendRawAudioToOmi;

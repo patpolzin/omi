@@ -18,6 +18,12 @@ abstract final class LocalSttCustody {
     wal.capturedOnDeviceOnly = true;
   }
 
+  /// Whether a pendant's live frames are held back from the speech socket for the background transcriber,
+  /// as [keepLocal] asks. Only Omi hardware leaves that transcriber a copy on the phone ([phoneCopy]). On an
+  /// on-device-first build the socket is the phone's own recognizer, so audio with no copy stays on it
+  /// rather than being dropped.
+  static bool holdsBack(bool keepLocal, bool phoneCopy) => keepLocal && (phoneCopy || !OnDeviceFirst.enabled);
+
   /// Whether the background transcriber may take a pending phone-only recording now.
   ///
   /// On an on-device-first build a recording made during a live session belongs to that session's

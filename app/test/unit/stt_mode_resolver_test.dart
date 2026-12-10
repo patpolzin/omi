@@ -131,7 +131,7 @@ void main() {
     test('unsupported codec + on_device blocks instead of Omi fallback', () {
       final decision = _resolve(
         allowance: _allowance('on_device', reason: 'plan_allowance_exhausted'),
-        codec: BleAudioCodec.aac,
+        codec: BleAudioCodec.mulaw16,
       );
       expect(decision.path, SttResolvedPath.blocked);
       expect(decision.reason, 'unsupported_codec_on_device');
@@ -149,7 +149,7 @@ void main() {
     test('on_device allowance blocks an unsupported codec even without a custom config', () {
       expect(
         TranscriptSocketServiceFactory.shouldBlockUnsupportedCodecFallback(
-          BleAudioCodec.aac,
+          BleAudioCodec.mulaw16,
           null,
           allowanceOnDevice: true,
         ),

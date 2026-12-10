@@ -93,7 +93,7 @@ void main() {
           const CustomSttConfig(provider: SttProvider.onDeviceWhisper, identity: SttModeResolver.freemiumOnDeviceId),
     );
     final capture = _RecordingSocketCapture();
-    await start(capture, codec: BleAudioCodec.aac);
+    await start(capture, codec: BleAudioCodec.mulaw16);
 
     expect(capture.openCalls, 0);
   });

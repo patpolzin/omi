@@ -195,6 +195,14 @@ void main() {
   });
 
   group('raw audio custody', () {
+    test('live frames are held back for the background transcriber only when the phone keeps a copy', () {
+      expect(LocalSttCustody.holdsBack(true, true), isTrue);
+      expect(LocalSttCustody.holdsBack(true, false), isFalse, reason: 'a pendant with no phone copy keeps its socket');
+      expect(LocalSttCustody.holdsBack(false, true), isFalse);
+      OnDeviceFirst.debugOverride = false;
+      expect(LocalSttCustody.holdsBack(true, false), isTrue, reason: 'unchanged with the switch off');
+    });
+
     test('the managed speech service may receive raw audio only with the switch off', () {
       expect(LocalSttCustody.managedSpeechAllowed, isFalse);
       OnDeviceFirst.debugOverride = false;

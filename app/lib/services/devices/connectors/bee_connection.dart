@@ -72,6 +72,11 @@ class BeeDeviceConnection extends CustomDeviceConnection {
       }
 
       final frameLength = ((_audioBuffer[3] & 0x03) << 11) | (_audioBuffer[4] << 3) | ((_audioBuffer[5] & 0xE0) >> 5);
+      // No frame is shorter than its own header: this sync word is audio, and waiting on it would stall the stream.
+      if (frameLength < 7) {
+        _audioBuffer.removeAt(0);
+        continue;
+      }
 
       if (_audioBuffer.length >= frameLength) {
         final frame = _audioBuffer.sublist(0, frameLength);

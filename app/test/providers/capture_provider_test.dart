@@ -1809,7 +1809,7 @@ void main() {
         final timersBefore = async.pendingTimers.length;
         var completed = false;
 
-        provider.changeAudioRecordProfile(audioCodec: BleAudioCodec.lc3FS1030).then((_) => completed = true);
+        provider.changeAudioRecordProfile(audioCodec: BleAudioCodec.mulaw16).then((_) => completed = true);
         async.flushMicrotasks();
 
         expect(completed, isTrue);
@@ -1824,7 +1824,7 @@ void main() {
         final provider = CaptureProvider();
         final timersBefore = async.pendingTimers.length;
 
-        provider.changeAudioRecordProfile(audioCodec: BleAudioCodec.lc3FS1030);
+        provider.changeAudioRecordProfile(audioCodec: BleAudioCodec.mulaw16);
         async.flushMicrotasks();
 
         expect(async.pendingTimers.length, timersBefore);
