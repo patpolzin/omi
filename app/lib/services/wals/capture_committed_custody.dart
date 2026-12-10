@@ -95,14 +95,15 @@ extension CaptureCommittedCustody on LocalWalSyncImpl {
           !wal.isSyncing &&
           (wal.storage == WalStorage.disk || wal.storage == WalStorage.mem) &&
           (wal.status == WalStatus.miss || wal.status == WalStatus.synced && wal.syncedAt == 0);
-      if (!eligible || useCommits && wal.onDeviceOnly) continue;
+      final phoneJudged = LocalSttCustody.judgedByTranscript(wal);
+      if (!eligible || useCommits && wal.onDeviceOnly && !phoneJudged) continue;
       final legacyCovered =
           spans != null && walCoveredByTranscript(wal, spans, conversationStartSeconds ?? sessionStartSeconds);
       final committed = await captureCommits.covers(_currentWalOwnerUid(), wal);
       if (!_isCurrent(generation)) return (released: 0, kept: 0);
-      ClientRefactorFlags.compare('custody_release', legacyCovered == committed);
+      if (!phoneJudged) ClientRefactorFlags.compare('custody_release', legacyCovered == committed);
       // refactor: superseded by CaptureCommittedJournal when custody_capture_committed_release=true
-      if (useCommits ? committed : legacyCovered) {
+      if (useCommits && !phoneJudged ? committed : legacyCovered) {
         wal.status = WalStatus.synced;
         wal.syncedAt = nowSeconds;
         wal.keptForTranscriptRecovery = false;

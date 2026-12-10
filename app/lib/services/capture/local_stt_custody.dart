@@ -18,6 +18,11 @@ abstract final class LocalSttCustody {
     wal.capturedOnDeviceOnly = true;
   }
 
+  /// Whether the saved transcript alone judges [wal] when its live session ends. A phone-only recording
+  /// never reaches the server, so no server receipt can cover it. On an on-device-first build the live
+  /// route transcribed it, and without a verdict the background transcriber would transcribe it again.
+  static bool judgedByTranscript(Wal wal) => wal.onDeviceOnly && OnDeviceFirst.enabled;
+
   /// Whether the background transcriber may take a pending phone-only recording now.
   ///
   /// On an on-device-first build a recording made during a live session belongs to that session's

@@ -73,6 +73,13 @@ double _aacSeconds(Uint8List frame) =>
 
 class PreparedContinuationDisabled implements Exception {}
 
+/// A recording the transcriber cannot turn into a transcript: no speech, unreadable frames, or more
+/// text than one upload takes. Its audio stays on the phone, and the recordings behind it go on.
+class OnDeviceRecordingUnusable implements Exception {
+  const OnDeviceRecordingUnusable(this.reason);
+  final String reason;
+}
+
 /// Owns only finalized phone-only WALs. The WAL generation fences every asynchronous publish.
 class OnDeviceRunner with WidgetsBindingObserver {
   OnDeviceRunner(
@@ -81,13 +88,19 @@ class OnDeviceRunner with WidgetsBindingObserver {
       required this.publish,
       this.transcribeChunk,
       this.send,
-      this.cloudBaseUrl});
+      this.cloudBaseUrl,
+      DateTime Function()? now})
+      : _now = now ?? DateTime.now;
   final LocalWalSyncImpl sync;
   final OnDeviceTranscriptionController controller;
   final void Function(ServerConversation) publish;
   final Future<OnDeviceBatchResult> Function(Uint8List, String)? transcribeChunk;
   final ApiSend? send;
   final String? cloudBaseUrl;
+  final DateTime Function() _now;
+
+  /// When each unusable recording may next be tried. Kept in memory: a restart tries each once more.
+  final _retryAt = <String, DateTime>{};
   Timer? _timer;
   bool _busy = false;
   Completer<void>? _runDone;
@@ -175,17 +188,31 @@ class OnDeviceRunner with WidgetsBindingObserver {
       final hasModel = controller.model.status.isInstalled;
       final resumePrepared = !hasModel && await ClientRefactorFlags.chunkUploads();
       if (!hasModel && !(resumePrepared && pending.any((w) => w.onDevicePreparedUpload != null))) return;
+      final now = _now();
+      bool waits(Wal wal) => !transcribeNow && (_retryAt[wal.id]?.isAfter(now) ?? false);
+      if (pending.isNotEmpty && pending.every(waits)) return;
       final decision =
           await controller.evaluate(pendingAudio: Duration(seconds: pendingSeconds), transcribeNow: transcribeNow);
       if (!decision.shouldRun) return;
       controller.markRunFailure(false);
       controller.markRun(running: true);
+      var unusable = false;
       for (final wal in pending) {
         if (!hasModel && (!resumePrepared || wal.onDevicePreparedUpload == null)) continue;
         if (_cancelled || generation != sync.sessionGeneration) return;
-        await _process(wal, generation);
+        if (waits(wal)) continue;
+        try {
+          await _process(wal, generation);
+          _retryAt.remove(wal.id);
+        } on OnDeviceRecordingUnusable {
+          unusable = true;
+          _retryAt[wal.id] = now.add(OnDeviceTuning.unusableRecordingRetry);
+        }
       }
+      // An unusable recording is reported to the reader, not to the scheduler: running again at once
+      // would only repeat the same work.
       lastError = null;
+      if (unusable) controller.markRunFailure(true);
     } catch (error) {
       // Keep original bytes and retry from them. No transcript content in error logs.
       if (_cancelled || (error is PlatformException && error.code == 'CANCELLED')) {
@@ -205,7 +232,7 @@ class OnDeviceRunner with WidgetsBindingObserver {
 
   Future<void> _process(Wal wal, int generation) async {
     final path = await Wal.getFilePath(wal.filePath);
-    if (path == null) throw StateError('Missing WAL path');
+    if (path == null) throw const OnDeviceRecordingUnusable('missing_file');
     final chunked = await ClientRefactorFlags.chunkUploads();
     if (_cancelled || generation != sync.sessionGeneration) return;
     if (!chunked && wal.onDevicePreparedUpload != null) {
@@ -278,13 +305,17 @@ class OnDeviceRunner with WidgetsBindingObserver {
           offset += duration;
           controller.setProgress(wal.seconds > 0 ? (offset / wal.seconds).clamp(0, 1) : 0);
         }
+      } on FormatException {
+        throw const OnDeviceRecordingUnusable('unreadable_audio');
+      } on ArgumentError {
+        throw const OnDeviceRecordingUnusable('unreadable_audio');
       } finally {
         whisper?.dispose();
       }
     }
-    if (segments.isEmpty) throw StateError('No speech recognized; audio retained');
+    if (segments.isEmpty) throw const OnDeviceRecordingUnusable('no_speech');
     // refactor: superseded by on_device_segment_upload when clients_from_segments_chunks=serve
-    if (!chunked && segments.length > 500) throw StateError('Transcript exceeds ingestion limit; audio retained');
+    if (!chunked && segments.length > 500) throw const OnDeviceRecordingUnusable('transcript_too_long');
     if (_cancelled || generation != sync.sessionGeneration) return;
     final started = DateTime.fromMillisecondsSinceEpoch(wal.timerStart * 1000, isUtc: true);
     final finished = started.add(Duration(milliseconds: (offset * 1000).round()));

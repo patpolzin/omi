@@ -20,6 +20,10 @@ abstract final class OnDeviceTuning {
   /// takes the ones it left without a verdict.
   static const Duration liveSessionGrace = Duration(minutes: 15);
 
+  /// How long a recording the transcriber could not use waits before a scheduled run tries it again.
+  /// Its audio stays on the phone; Transcribe Now tries it at once.
+  static const Duration unusableRecordingRetry = Duration(hours: 6);
+
   /// Below this battery level even "Transcribe Now" waits for a charger.
   static const int criticalBatteryPercent = 10;
 }

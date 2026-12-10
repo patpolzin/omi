@@ -25,8 +25,10 @@ import 'package:omi/services/on_device/on_device_tuning.dart';
 import 'package:omi/services/wals/local_wal_sync.dart';
 import 'package:omi/services/wals/wal.dart';
 import 'package:omi/services/wals/wal_interfaces.dart';
+import 'package:omi/utils/analytics/analytics_manager.dart';
 
 import '../support/on_device_fakes.dart';
+import '../support/refactor_flag_adapter.dart';
 
 class _Listener implements IWalSyncListener {
   @override
@@ -351,6 +353,41 @@ void main() {
       expect(rows.map((row) => row.id), ['ondevice-${imported.id}', 'ondevice-${live.id}']);
       runner.dispose();
       controller.dispose();
+    });
+  });
+
+  group('session verdict', () {
+    tearDown(AnalyticsManager.resetForTesting);
+
+    Future<(Wal, Wal)> judge({required bool receipts}) async {
+      await setRefactorFlags({'custody_capture_committed_release': receipts});
+      final sync = LocalWalSyncImpl(_Listener(), persistWals: (_) async {});
+      final covered = _phoneOnly(recordingSessionId: 'rec-1', conversationId: 'c1');
+      final missed = _phoneOnly(recordingSessionId: 'rec-1', conversationId: 'c1', endedSecondsAgo: 600);
+      sync.testWals = [covered, missed];
+      await sync.confirmSessionTranscription(covered.timerStart, 'c1',
+          transcriptSpans: [(covered.timerStart, covered.timerStart + covered.seconds)]);
+      return (covered, missed);
+    }
+
+    for (final receipts in [false, true]) {
+      test('a recording the phone transcribed live is judged by its transcript (server receipts: $receipts)', () async {
+        final (covered, missed) = await judge(receipts: receipts);
+
+        expect(covered.status, WalStatus.synced, reason: 'no receipt can cover audio that never left the phone');
+        expect(missed.status, WalStatus.miss);
+        expect(missed.keptForTranscriptRecovery, isTrue, reason: 'the background transcriber takes it');
+      });
+    }
+
+    test('with the switch off and receipts in use a phone-only recording is left to the background transcriber',
+        () async {
+      OnDeviceFirst.debugOverride = false;
+      final (covered, missed) = await judge(receipts: true);
+
+      expect(covered.status, WalStatus.miss);
+      expect(covered.keptForTranscriptRecovery, isFalse);
+      expect(missed.keptForTranscriptRecovery, isFalse);
     });
   });
 }
