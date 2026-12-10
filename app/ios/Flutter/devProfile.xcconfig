@@ -4,8 +4,8 @@
 #include "Custom.xcconfig"
 
 ASSET_PREFIX=dev
-BUNDLE_NAME=Omi Dev
-BUNDLE_DISPLAY_NAME=Omi Dev
-APP_BUNDLE_IDENTIFIER=com.friend-app-with-wearable.ios12.development
+BUNDLE_NAME=Cutstone Record Dev
+BUNDLE_DISPLAY_NAME=Cutstone Record Dev
+APP_BUNDLE_IDENTIFIER=com.patrickpolzin.cutstone.record.dev
 AUTH_CALLBACK_SCHEME=omi-dev
 INFOPLIST_FILE=Runner/Info-Dev.plist

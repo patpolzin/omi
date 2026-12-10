@@ -75,12 +75,12 @@ void main() {
     final dark = buildOmiTheme(brightness: Brightness.dark);
     expect(light.brightness, Brightness.light);
     expect(light.scaffoldBackgroundColor, const Color(0xFFF2F2F7));
-    expect(light.colorScheme.primary, Colors.black);
+    expect(light.colorScheme.primary, OmiPalette.light.accent);
     expect(light.colorScheme.onPrimary, Colors.white);
     expect(light.appBarTheme.systemOverlayStyle, SystemUiOverlayStyle.dark);
     expect(dark.brightness, Brightness.dark);
     expect(dark.scaffoldBackgroundColor, Colors.black);
-    expect(dark.colorScheme.primary, Colors.white);
+    expect(dark.colorScheme.primary, OmiPalette.dark.accent);
     expect(dark.appBarTheme.systemOverlayStyle, SystemUiOverlayStyle.light);
   });
 
@@ -161,7 +161,7 @@ void main() {
     OmiColors.active = OmiPalette.dark;
   });
 
-  test('dark palette is identical to the original token values', () {
+  test('dark palette keeps the original token values, with the Cutstone accent', () {
     const dark = OmiPalette.dark;
     expect([
       dark.surface0,
@@ -190,7 +190,7 @@ void main() {
       Color(0xFFAEAEB2),
       Color(0xFF8E8E93),
       Color(0xFF636366),
-      Color(0xFFFFFFFF),
+      Color(0xFFD38B74),
       Color(0xFF000000),
       Color(0xFF30D158),
       Color(0x2630D158),

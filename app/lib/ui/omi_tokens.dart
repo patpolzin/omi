@@ -8,7 +8,7 @@ import 'package:flutter/services.dart';
 /// palette retains the original iOS dark greys exactly. The light palette uses the iOS grouped
 /// background (#F2F2F7), white cards, and neutral light greys.
 ///
-/// Accents and primary actions are neutral: white on black in dark mode, black on white in light mode.
+/// Accents and primary actions use Cutstone terracotta, shaded per appearance so primary actions keep 7:1 contrast.
 /// Status colours use the corresponding iOS light and dark system variants.
 ///
 /// `AppStyles` and `ResponsiveHelper` predate these tokens. Do not add new uses of them.
@@ -78,7 +78,7 @@ class OmiPalette {
     textSecondary: Color(0xFFAEAEB2),
     textTertiary: Color(0xFF8E8E93),
     textDisabled: Color(0xFF636366),
-    accent: Color(0xFFFFFFFF),
+    accent: Color(0xFFD38B74), // Cutstone terracotta, lightened to 7.7:1 on black
     onAccent: Color(0xFF000000),
     success: Color(0xFF30D158),
     successSurface: Color(0x2630D158),
@@ -102,7 +102,7 @@ class OmiPalette {
     textSecondary: Color(0x993C3C43),
     textTertiary: Color(0xFF636366),
     textDisabled: Color(0xFFAEAEB2),
-    accent: Color(0xFF000000),
+    accent: Color(0xFF743825), // Cutstone terracotta, deepened to 8.1:1 on the page
     onAccent: Color(0xFFFFFFFF),
     success: Color(0xFF34C759),
     successSurface: Color(0x2634C759),

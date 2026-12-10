@@ -1,5 +1,93 @@
 workflows:
   # ============================================
+  # CUTSTONE RECORD (this fork's own App Store app)
+  # ============================================
+  # Started by hand in Codemagic. Needs, in the Codemagic team that owns this fork:
+  #   - an App Store Connect API key integration named `cutstone_record`;
+  #   - an environment group `cutstone_record` with CUTSTONE_API_BASE_URL, the HTTPS address
+  #     of your own backend (for example https://<machine>.<tailnet>.ts.net/).
+  # Signing: Codemagic fetches the App Store distribution certificate and profiles in its
+  # code signing settings for the bundle ID below and its `.widget` and `.watchapp`
+  # extensions. See app/docs/cutstone-record.md.
+
+  ios-cutstone-record:
+    name: Cutstone Record to TestFlight
+    instance_type: mac_mini_m2
+    max_build_duration: 120
+    integrations:
+      app_store_connect: cutstone_record
+    environment:
+      ios_signing:
+        distribution_type: app_store
+        bundle_identifier: com.patrickpolzin.cutstone.record
+      groups:
+        - cutstone_record
+      vars:
+        APP_ID: 6830999633
+      flutter: 3.44.5
+      xcode: 27.0
+      cocoapods: 1.16.2
+    cache:
+      cache_paths:
+        - $HOME/.pub-cache
+        - $HOME/Library/Caches/CocoaPods
+    working_directory: app
+    scripts:
+      - name: Install Opus
+        script: |
+          brew install opus opus-tools
+
+      - name: Set up Firebase
+        script: |
+          # Committed client config in setup/release-firebase/ (no secrets). Until your own
+          # Firebase project's files replace Omi's there, sign-in will not work.
+          bash scripts/install_release_firebase_config.sh
+          cp ios/Config/Prod/GoogleService-Info.plist ios/Runner/GoogleService-Info.plist
+          sh scripts/generate_ios_custom_config.sh ios/Config/Prod/GoogleService-Info.plist ios/Flutter/
+
+      - name: Set up app .env
+        script: |
+          set -euo pipefail
+          : "${CUTSTONE_API_BASE_URL:?Set CUTSTONE_API_BASE_URL in the cutstone_record group}"
+          echo "API_BASE_URL=$CUTSTONE_API_BASE_URL" > .env
+
+      - name: Get packages and generate code
+        script: |
+          flutter pub get
+          dart run build_runner build --delete-conflicting-outputs
+
+      - name: Install pods
+        script: |
+          cd ios && pod install --repo-update
+
+      - name: Apply signing profiles
+        script: |
+          xcode-project use-profiles
+
+      - name: Build ipa
+        script: |
+          set -euo pipefail
+          LATEST="$(app-store-connect get-latest-testflight-build-number "$APP_ID" 2>/dev/null || echo 0)"
+          BUILD_NUMBER=$((LATEST + 1))
+          BUILD_NAME="$(grep '^version:' pubspec.yaml | sed 's/version: //' | cut -d+ -f1 | tr -d ' ')"
+          echo "Building Cutstone Record $BUILD_NAME ($BUILD_NUMBER)"
+          flutter build ipa \
+            --release \
+            --flavor prod \
+            --build-name="$BUILD_NAME" \
+            --build-number="$BUILD_NUMBER" \
+            --export-options-plist="$HOME/export_options.plist"
+
+    artifacts:
+      - build/ios/ipa/*.ipa
+      - /tmp/xcodebuild_logs/*.log
+    publishing:
+      app_store_connect:
+        auth: integration
+        submit_to_testflight: true
+        submit_to_app_store: false
+
+  # ============================================
   # AUTO-DEPLOY WORKFLOWS (Triggered on push to main)
   # ============================================
 
