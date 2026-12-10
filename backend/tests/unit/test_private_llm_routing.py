@@ -47,6 +47,16 @@ def test_overlay_keeps_surfaces_a_private_provider_cannot_serve():
     assert model_config.apply_private_overlay(routes, MAPLE) == routes
 
 
+def test_overlay_keeps_document_file_chat_where_the_document_is_stored():
+    # The request names a file by its OpenAI id; no other provider can read it.
+    routes = {'file_chat_documents': (LUNA_MODEL, 'openai'), 'file_chat_vision': (LUNA_MODEL, 'openai')}
+
+    assert model_config.apply_private_overlay(routes, MAPLE) == {
+        'file_chat_documents': (LUNA_MODEL, 'openai'),
+        'file_chat_vision': ('vision-model', 'maple'),
+    }
+
+
 def test_overlay_does_not_mutate_its_input():
     routes = {'memories': (LUNA_MODEL, 'openai')}
 
@@ -67,12 +77,13 @@ def test_maple_mode_routes_every_text_feature_privately():
         assert model_config.get_model_config('conv_discard') == ('glm-5-3-flash', 'maple')
         assert model_config.get_model_config('fair_use') == ('gpt-oss-120b', 'maple')
         assert model_config.get_model_config('web_search') == ('sonar-pro', 'perplexity')
-        leaked = {
+        elsewhere = {
             feature: model_config.get_model_config(feature)
             for feature in model_config.get_all_configured_features()
             if model_config.get_provider(feature) not in {'maple', 'perplexity'}
         }
-        assert leaked == {}
+        # The one feature a private provider cannot serve: its document is stored at OpenAI.
+        assert elsewhere == {'file_chat_documents': (LUNA_MODEL, 'openai')}
 
     assert model_config.get_model_config('chat_agent') == (LUNA_MODEL, 'openai')
 

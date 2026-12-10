@@ -198,6 +198,9 @@ _active_profile = MODEL_QOS_PROFILES[_active_profile_name]
 # Surfaces a private provider does not offer: provider web search and the
 # Anthropic Messages API. These keep their provider and need its key.
 _PRIVATE_KEPT_PROVIDERS = frozenset({'perplexity', 'anthropic'})
+# Features bound to their provider by the request itself. Document file chat names the
+# document by its OpenAI file id, which no other provider can read.
+_PRIVATE_KEPT_FEATURES = frozenset({'file_chat_documents'})
 # Features whose prompt carries images and so need an image-capable model.
 PRIVATE_VISION_FEATURES = frozenset({'file_chat_vision', 'openglass', 'screen_frame_judge'})
 _LIGHT_TIER_MODEL = 'gpt-5-nano'
@@ -220,7 +223,7 @@ def apply_private_overlay(
     return {
         feature: (
             (model, provider)
-            if provider in _PRIVATE_KEPT_PROVIDERS
+            if provider in _PRIVATE_KEPT_PROVIDERS or feature in _PRIVATE_KEPT_FEATURES
             else (settings.model_for_tier(private_tier(feature, model)), settings.provider)
         )
         for feature, (model, provider) in routes.items()

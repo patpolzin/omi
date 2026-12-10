@@ -20,6 +20,8 @@ KEPT_LANES = {
     'omi:auto:web-search',
     # Vertex embeddings for screen activity and the desktop proxy.
     'omi:auto:gemini-embeddings',
+    # The request names a document by its OpenAI file id, which only OpenAI can read.
+    'omi:auto:file-chat-documents',
 }
 KEPT_LANE_PREFIXES = (
     # Desktop app lanes; the desktop client is out of scope for private mode.
@@ -74,6 +76,16 @@ def test_every_lane_a_private_provider_can_serve_routes_to_it(env, provider, exp
     )
 
     assert strays == expected_strays
+
+
+@pytest.mark.parametrize('env', [MAPLE_ENV, LOCAL_ENV])
+def test_document_file_chat_stays_with_the_provider_that_stores_the_document(env):
+    with private_llm_mode(env):
+        config = load_gateway_config(prod_mode=True)
+
+    lane = config.lanes['omi:auto:file-chat-documents']
+
+    assert {route.primary.provider for route in _routes(config, lane)} == {'openai'}
 
 
 @pytest.mark.parametrize('env', [MAPLE_ENV, LOCAL_ENV])
