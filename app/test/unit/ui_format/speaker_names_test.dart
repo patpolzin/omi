@@ -101,7 +101,7 @@ void main() {
   test('Omi is "Omi", never "Speaker 100", and never takes a number', () {
     final segments = [seg(omiSpeakerId), seg(4)];
     final names = SpeakerNames.forSegments(segments, l10n: en);
-    expect(names.forSegment(segments[0]), 'Omi');
+    expect(names.forSegment(segments[0]), 'cutstone record');
     expect(names.forSegment(segments[1]), 'Speaker 1');
   });
 
@@ -123,7 +123,7 @@ void main() {
   test('unresolved keeps Omi and falls back on a missing or blank name', () {
     final segments = [seg(omiSpeakerId), seg(27, personId: 'gone'), seg(28, personId: 'blank')];
     final names = SpeakerNames.forSegments(segments, people: [person('blank', '  ')], unresolved: true, l10n: en);
-    expect(segments.map(names.forSegment), ['Omi', 'Speaker', 'Speaker']);
+    expect(segments.map(names.forSegment), ['cutstone record', 'Speaker', 'Speaker']);
   });
 
   test('owner name replaces "You" only when given', () {
@@ -186,7 +186,7 @@ void main() {
       final out = TranscriptSegment.segmentsAsString(segments, l10n: de, ownerName: 'Dana', people: const []);
       expect(out, contains('Dana: Hello'));
       expect(out, contains('${de.speakerWithId('1')}: Hi'));
-      expect(out, contains('Omi: Noted'));
+      expect(out, contains('cutstone record: Noted'));
       expect(out, isNot(contains('Speaker 100')));
       expect(out, isNot(contains('User:')));
     });

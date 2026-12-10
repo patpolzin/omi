@@ -217,8 +217,8 @@ void main() {
       await tester.pumpWidget(_app(const SizedBox(), monitor: monitor, observer: pushes));
       final baseline = pushes.count;
       expect(find.byKey(const Key('activity_attention_capture_link')), findsOneWidget);
-      expect(find.text("Omi isn't sending audio"), findsOneWidget);
-      expect(find.text('Still recording on your Omi'), findsOneWidget);
+      expect(find.text("cutstone record isn't sending audio"), findsOneWidget);
+      expect(find.text('Still recording on your cutstone record'), findsOneWidget);
       final retriesBefore = bleRetries;
 
       await tester.tap(find.text('Reconnect'));
@@ -266,7 +266,7 @@ void main() {
       await tester.pumpWidget(_app(const SizedBox(), monitor: monitor));
       expect(monitor.acuteEpisode?.trigger, CaptureWedgeMonitor.triggerConnectedNoBytes);
       expect(find.byKey(const Key('activity_attention_capture_link')), findsOneWidget);
-      expect(find.text('Still recording on your Omi'), findsNothing,
+      expect(find.text('Still recording on your cutstone record'), findsNothing,
           reason: 'nothing proves the pendant keeps live frames while it looks connected');
       // The open session's watchdog timer must not outlive the test.
       await tester.pumpWidget(const SizedBox());
@@ -292,7 +292,8 @@ void main() {
       await tester.pumpWidget(_app(const SizedBox(), monitor: monitor));
       expect(find.byKey(const Key('activity_attention_capture_link')), findsOneWidget);
       expect(find.text('Reconnect'), findsNothing, reason: 'a Dart-side retry would no-op');
-      expect(find.text('Still recording on your Omi'), findsNothing, reason: 'INV-CAP-1: no audio-saved claim');
+      expect(find.text('Still recording on your cutstone record'), findsNothing,
+          reason: 'INV-CAP-1: no audio-saved claim');
 
       await tester.tap(find.byKey(const Key('activity_attention_capture_link')));
       await tester.pumpAndSettle();
@@ -484,7 +485,7 @@ void main() {
 
       await tester.pumpWidget(_app(const SizedBox(), monitor: monitor));
       expect(find.byKey(const Key('activity_attention_sync_stalled')), findsOneWidget);
-      expect(find.text("Omi isn't syncing"), findsOneWidget);
+      expect(find.text("cutstone record isn't syncing"), findsOneWidget);
       expect(find.textContaining('No recordings synced for over'), findsOneWidget);
       expect(find.byType(OmiButton), findsNothing, reason: 'a settings-style row: no button');
       expect(find.byIcon(Icons.chevron_right), findsOneWidget, reason: 'the row opens Offline Sync');
@@ -508,7 +509,7 @@ void main() {
       await tester.pumpWidget(_app(const SizedBox(), monitor: monitor, observer: pushes));
       final baseline = pushes.count;
 
-      await tester.tap(find.text("Omi isn't syncing"));
+      await tester.tap(find.text("cutstone record isn't syncing"));
       expect(pushes.count - baseline, 1, reason: 'the row opens the Offline Sync entry exactly once');
     });
 

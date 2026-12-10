@@ -84,8 +84,8 @@ void main() {
     await _pumpBar(tester, provider, onAskOmi: () => asked++);
     final bar = find.byKey(const ValueKey('detail_ask_omi'));
     expect(bar, findsOneWidget);
-    expect(find.text('Ask Omi'), findsOneWidget);
-    expect(tester.getCenter(find.text('Ask Omi')).dx, moreOrLessEquals(tester.getCenter(bar).dx, epsilon: 1));
+    expect(find.text('Ask memo'), findsOneWidget);
+    expect(tester.getCenter(find.text('Ask memo')).dx, moreOrLessEquals(tester.getCenter(bar).dx, epsilon: 1));
     expect(find.descendant(of: bar, matching: find.byType(FaIcon)), findsNothing,
         reason: 'no mic, no glyph: just the words');
     // The summarizing app is picked from the ⋯ menu now, not the bar.
@@ -119,7 +119,7 @@ void main() {
     expect(asked, 1);
 
     await _pumpBar(tester, provider, onAskOmi: () => asked++);
-    expect(player, findsNothing, reason: 'Summary shows the Ask Omi bar alone');
+    expect(player, findsNothing, reason: 'Summary shows the Ask cutstone record bar alone');
     expect(find.byKey(const ValueKey('detail_ask_omi')), findsOneWidget);
   });
 

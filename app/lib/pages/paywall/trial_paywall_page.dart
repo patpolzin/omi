@@ -405,11 +405,13 @@ class _Header extends StatelessWidget {
       child: Stack(
         alignment: Alignment.center,
         children: [
-          Row(
-            mainAxisSize: MainAxisSize.min,
-            children: [
-              Text(brand, style: _Paper.label(size: 19, color: _Paper.textTertiary, weight: FontWeight.w600)),
-            ],
+          // Leave room for Restore and close; a long brand name scales down instead of overflowing.
+          Padding(
+            padding: const EdgeInsets.symmetric(horizontal: 72),
+            child: FittedBox(
+              fit: BoxFit.scaleDown,
+              child: Text(brand, style: _Paper.label(size: 19, color: _Paper.textTertiary, weight: FontWeight.w600)),
+            ),
           ),
           Positioned(
             left: 8,

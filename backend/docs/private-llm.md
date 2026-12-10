@@ -168,6 +168,7 @@ Set these for the backend and for the gateway alike. The backend uses them to ro
 | `PRIVATE_LLM_EMBEDDING_MAX_INPUT_TOKENS` | Longest text sent to the embedding model, in tokens | `2000` |
 | `PRIVATE_LLM_STRUCTURED_OUTPUT` | `json_schema` or `prompt`: how a JSON schema is asked for | `json_schema` |
 | `PRIVATE_LLM_REQUEST_TIMEOUT_SECONDS` | Time allowed for one request | `120` |
+| `OMI_NO_PAYWALL` | Backend only. `true` lifts every plan limit and hides subscription screens for all accounts; `false` restores plans | `true` |
 
 A setting that cannot be read stops the process with a message that names the variable.
 

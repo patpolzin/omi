@@ -108,7 +108,7 @@ void main() {
     await tester.pumpAndSettle();
 
     expect(find.text('Forget Device?'), findsOneWidget);
-    expect(find.text('Omi will stop connecting to this device.'), findsOneWidget);
+    expect(find.text('cutstone record will stop connecting to this device.'), findsOneWidget);
     expect(find.text("Don't ask again"), findsNothing);
 
     await tester.tap(find.text('Cancel'));

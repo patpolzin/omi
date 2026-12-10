@@ -131,8 +131,8 @@ void main() {
         ));
         await tester.pumpAndSettle();
         expect(find.byKey(const ValueKey('edit_speaker_label_omi')), findsNothing);
-        expect(find.text('Omi'), findsOneWidget);
-        await tester.tap(find.text('Omi'));
+        expect(find.text('cutstone record'), findsOneWidget);
+        await tester.tap(find.text('cutstone record'));
         await tester.pump();
         expect(edits, 0);
       });
@@ -1314,7 +1314,7 @@ void main() {
         ]);
         await tester.pumpAndSettle();
 
-        expect(find.text('Omi'), findsNWidgets(2));
+        expect(find.text('cutstone record'), findsNWidgets(2));
         expect(find.text('0:00'), findsOneWidget);
         expect(find.text('0:10'), findsOneWidget);
       });

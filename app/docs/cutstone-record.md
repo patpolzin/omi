@@ -61,3 +61,13 @@ The app is always written **cutstone record**, in lowercase: the home-screen nam
 notifications, permission prompts and every screen in all 49 languages. The words "Omi" remain
 only where the app talks to the backend or to Omi hardware (network headers, device model names
 and internal identifiers), which users do not see. The typeface is still the system font.
+
+The assistant in chat, notifications and voice replies is called **memo**, also lowercase.
+
+## No paywall
+
+cutstone record has no paywall, trial or upgrade prompt. The app hides every plan and upgrade
+screen when it is built with `OMI_NO_PAYWALL` on, which is the default; build with
+`--dart-define=OMI_NO_PAYWALL=false` to bring them back. The backend lifts every plan limit
+(transcription minutes, chat questions, memories) for all accounts while its `OMI_NO_PAYWALL`
+environment variable is unset or `true`. Set it to `false` there to restore plan limits.

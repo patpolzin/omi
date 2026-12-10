@@ -1,4 +1,5 @@
 import 'package:flutter/material.dart';
+import 'package:omi/env/no_paywall.dart';
 import 'package:provider/provider.dart';
 
 import 'package:omi/pages/paywall/outline_paywall_page.dart';
@@ -27,6 +28,8 @@ abstract final class PaywallRouter {
     bool Function(String key, String variant)? record,
     void Function(Object? result)? onResult,
   }) async {
+    // A no-paywall build shows nothing at all; true tells the opener not to fall back to a sheet.
+    if (NoPaywall.enabled) return true;
     final usage = context.read<UsageProvider>();
     if (!usage.showSubscriptionUI) return false;
     if (usage.subscription?.subscription.plan.isPaid == true) return false;

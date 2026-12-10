@@ -93,11 +93,11 @@ void main() {
       await tester.tap(find.byKey(const Key('delete_pause_omi')));
       await tester.pump();
       expect(calls, 1);
-      expect(find.text('Pause Omi Instead?'), findsOneWidget);
+      expect(find.text('Pause cutstone record Instead?'), findsOneWidget);
       paused.complete();
       await tester.pumpAndSettle();
       expect(find.text('Open'), findsOneWidget);
-      expect(find.text('Pause Omi Instead?'), findsNothing);
+      expect(find.text('Pause cutstone record Instead?'), findsNothing);
     });
   }
 
@@ -109,7 +109,7 @@ void main() {
     await tester.pumpAndSettle();
     await tester.tap(find.byKey(const Key('delete_pause_omi')));
     await tester.pumpAndSettle();
-    expect(find.text('Pause Omi Instead?'), findsOneWidget);
+    expect(find.text('Pause cutstone record Instead?'), findsOneWidget);
     await tester.pump(const Duration(seconds: 9));
     await tester.pumpAndSettle();
     await tester.tap(find.byKey(const Key('delete_continue_deleting')));

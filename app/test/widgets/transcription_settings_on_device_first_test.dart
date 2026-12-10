@@ -32,7 +32,8 @@ void main() {
   TestWidgetsFlutterBinding.ensureInitialized();
 
   const processedOnPhone = 'Audio is processed locally. Works offline, more private, but uses more battery.';
-  const cloudPitch = "Omi's live transcription is built for real-time conversations and labels who said what.";
+  const cloudPitch =
+      "cutstone record's live transcription is built for real-time conversations and labels who said what.";
   final premiumMinutes = find.textContaining('300 premium minutes', findRichText: true);
 
   Future<void> pumpPage(WidgetTester tester, {required bool onDeviceFirst, String model = 'soniox'}) async {

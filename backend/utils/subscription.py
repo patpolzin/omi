@@ -18,6 +18,7 @@ import database.user_usage as user_usage_db
 from database import redis_db
 from database._client import get_customer_firestore_client
 from database.announcements import compare_versions
+from config.no_paywall import no_paywall
 from config.plan_catalog import (
     configured_ladder_prices,
     DESKTOP_ENTITLED_PLAN_TYPES,
@@ -1039,6 +1040,8 @@ RELEASE_PROBE_UID = 'omi-release-probe'
 
 def _effective_plan_limit(plan: PlanType, allocation: str) -> Optional[int]:
     """Resolve a typed allocation from the catalog plus temporary legacy overlays."""
+    if no_paywall():
+        return None
     catalog_value = allocation_limit(plan, allocation)
     if plan == PlanType.basic:
         if allocation == 'transcription':
@@ -1067,6 +1070,8 @@ def _effective_chat_limit(plan: PlanType) -> Optional[int]:
     plan quota values from service configuration. Reporting and admission both
     call this helper, so an overlay cannot recreate the old B3 disagreement.
     """
+    if no_paywall():
+        return None
     allocation = get_plan_allocation(plan, 'chat')
     unit = allocation['unit']
     catalog_value = allocation_limit(plan, 'chat')

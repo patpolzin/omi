@@ -125,16 +125,16 @@ void main() {
     final l10n = AppLocalizations.of(tester.element(find.byType(PlansSheet)));
     final upgradeButton = find.byKey(const ValueKey('plans_sheet_upgrade_button'));
 
-    await _tapVisible(tester, find.widgetWithText(PlanOptionCard, 'Omi Pro'));
-    expect(_selected(tester, 'Omi Pro'), isTrue);
+    await _tapVisible(tester, find.widgetWithText(PlanOptionCard, 'cutstone record Pro'));
+    expect(_selected(tester, 'cutstone record Pro'), isTrue);
 
     await _tapVisible(tester, find.text(l10n.billingMonthly));
-    expect(_selected(tester, 'Omi Pro'), isTrue);
+    expect(_selected(tester, 'cutstone record Pro'), isTrue);
     expect(upgradeButton, findsOneWidget);
 
     await _tapVisible(tester, find.widgetWithText(PlanOptionCard, 'Plus'));
     expect(_selected(tester, 'Plus'), isTrue);
-    expect(_selected(tester, 'Omi Pro'), isFalse);
+    expect(_selected(tester, 'cutstone record Pro'), isFalse);
     expect(upgradeButton, findsNothing, reason: 'nothing to switch to on the price already paid');
 
     await _tapVisible(tester, find.text(l10n.billingYearly));
@@ -154,12 +154,12 @@ void main() {
     );
     final l10n = AppLocalizations.of(tester.element(find.byType(PlansSheet)));
 
-    await _tapVisible(tester, find.widgetWithText(PlanOptionCard, 'Omi Pro'));
-    expect(_selected(tester, 'Omi Pro'), isTrue);
+    await _tapVisible(tester, find.widgetWithText(PlanOptionCard, 'cutstone record Pro'));
+    expect(_selected(tester, 'cutstone record Pro'), isTrue);
 
     await _tapVisible(tester, find.text(l10n.billingMonthly));
-    expect(find.widgetWithText(PlanOptionCard, 'Omi Pro'), findsNothing);
-    expect(_selected(tester, 'Plus'), isTrue, reason: 'the hidden Omi Pro card must not stay selected');
+    expect(find.widgetWithText(PlanOptionCard, 'cutstone record Pro'), findsNothing);
+    expect(_selected(tester, 'Plus'), isTrue, reason: 'the hidden cutstone record Pro card must not stay selected');
   });
 
   testWidgets('an Operator subscriber sees Omi Pro first, on Desktop, and may switch to it', (tester) async {
@@ -182,10 +182,10 @@ void main() {
     await _tapVisible(tester, find.text(l10n.billingMonthly));
 
     final cards = tester.widgetList<PlanOptionCard>(find.byType(PlanOptionCard)).toList();
-    expect(cards.map((card) => card.title), ['Omi Pro', 'Operator']);
+    expect(cards.map((card) => card.title), ['cutstone record Pro', 'Operator']);
     expect(cards.map((card) => card.desktopAccess), [true, true]);
 
-    await _tapVisible(tester, find.widgetWithText(PlanOptionCard, 'Omi Pro'));
+    await _tapVisible(tester, find.widgetWithText(PlanOptionCard, 'cutstone record Pro'));
     expect(find.byKey(const ValueKey('plans_sheet_upgrade_button')), findsOneWidget);
   });
 
@@ -207,12 +207,12 @@ void main() {
       findsNWidgets(2),
       reason: 'one card per billing interval of the single tier, no empty tier slots',
     );
-    expect(_selected(tester, 'Omi Pro · Yearly'), isTrue, reason: 'yearly stays the default selection');
-    expect(find.text('Works on Desktop'), findsNWidgets(2), reason: 'Omi Pro includes the desktop app');
+    expect(_selected(tester, 'cutstone record Pro · Yearly'), isTrue, reason: 'yearly stays the default selection');
+    expect(find.text('Works on Desktop'), findsNWidgets(2), reason: 'cutstone record Pro includes the desktop app');
 
-    await _tapVisible(tester, find.widgetWithText(PlanOptionCard, 'Omi Pro · Monthly'));
-    expect(_selected(tester, 'Omi Pro · Monthly'), isTrue);
-    expect(_selected(tester, 'Omi Pro · Yearly'), isFalse);
+    await _tapVisible(tester, find.widgetWithText(PlanOptionCard, 'cutstone record Pro · Monthly'));
+    expect(_selected(tester, 'cutstone record Pro · Monthly'), isTrue);
+    expect(_selected(tester, 'cutstone record Pro · Yearly'), isFalse);
     expect(find.byKey(const ValueKey('plans_sheet_upgrade_button')), findsOneWidget);
   });
   testWidgets('JPY annual card uses whole-yen billing total and keeps the selected target', (tester) async {
@@ -226,9 +226,9 @@ void main() {
         plans: [yearly, monthly]);
     expect(find.textContaining('¥43,200'), findsWidgets);
     expect(find.textContaining('\$432'), findsNothing);
-    expect(_selected(tester, 'Omi Pro · Yearly'), isTrue);
-    await _tapVisible(tester, find.widgetWithText(PlanOptionCard, 'Omi Pro · Monthly'));
-    expect(_selected(tester, 'Omi Pro · Monthly'), isTrue);
+    expect(_selected(tester, 'cutstone record Pro · Yearly'), isTrue);
+    await _tapVisible(tester, find.widgetWithText(PlanOptionCard, 'cutstone record Pro · Monthly'));
+    expect(_selected(tester, 'cutstone record Pro · Monthly'), isTrue);
     await _tapVisible(tester, find.byKey(const ValueKey('plans_sheet_upgrade_button')));
     // Continue stays busy while its confirmation is open, so its spinner
     // intentionally keeps scheduling frames. Pump the dialog transition only.

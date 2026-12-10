@@ -179,7 +179,7 @@ void main() {
 
       analytics.expectSingle('Subscription Yearly Switch Opened', {'surface': 'plans'});
       expect(backend.loads, [false, true]);
-      expect(find.text(l10n.yearlySwitchPlanValue('Omi Pro', 'US\$269.91')), findsOneWidget);
+      expect(find.text(l10n.yearlySwitchPlanValue('cutstone record Pro', 'US\$269.91')), findsOneWidget);
       expect(find.text('US\$244.92'), findsOneWidget);
       expect(find.text(_renewsLabel(tester)), findsOneWidget);
       expect(find.text(l10n.yearlySwitchCreditNote), findsOneWidget);

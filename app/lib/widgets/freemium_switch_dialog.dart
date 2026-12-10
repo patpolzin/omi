@@ -22,6 +22,7 @@ import 'package:omi/services/experiments/on_device_overflow_gate.dart';
 import 'package:omi/services/freemium_transcription_service.dart';
 import 'package:omi/services/on_device/on_device_transcription_controller.dart';
 import 'package:omi/ui/ui.dart';
+import 'package:omi/env/no_paywall.dart';
 
 /// Prompt id of the plans sheet offered when the Plus meter runs low.
 const String kFreemiumPlansPromptId = 'freemium-plans';
@@ -170,6 +171,7 @@ class FreemiumSwitchHandler {
 /// The shipped plans sheet for an opener outside Settings, once [PaywallRouter] has declined (the
 /// control arm, or a reader the trial page can't serve). Emits `Paywall Opened` with [source].
 Future<void> showPlansSheetPrompt(BuildContext context, {required String source}) async {
+  if (NoPaywall.enabled) return;
   final plan = context.read<UsageProvider>().subscription?.subscription.plan.wireName ?? 'unknown';
   PlatformManager.instance.analytics.paywallOpened(source, currentPlan: plan);
   final title = await plansSheetTitle(context);

@@ -39,13 +39,13 @@ List<String> _zkrReceiveSteps(String agentLink, String envVar, String file) => [
 /// The prompt for an agent that runs on its own computer: an Omi MCP key arrives through [agentLink].
 String buildMcpKeyPrompt(String apiBase, String agentLink) {
   final url = hostedMcpUrl(apiBase);
-  return '''Connect yourself to my Omi account over MCP using an API key.
+  return '''Connect yourself to my cutstone record account over MCP using an API key.
 
 $_aboutOmi
 
 Server: $url
 Transport: remote MCP over Streamable HTTP
-Auth: header `Authorization: Bearer <key>`, where <key> is an Omi MCP key (starts with omi_mcp_). Omi Developer API keys (omi_dev_) do not work here.
+Auth: header `Authorization: Bearer <key>`, where <key> is a cutstone record MCP key (starts with omi_mcp_). Developer API keys (omi_dev_) do not work here.
 
 Get the key safely:
 ${_numbered(_zkrReceiveSteps(agentLink, 'OMI_MCP_API_KEY', 'omi-mcp-key.txt'))}

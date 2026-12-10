@@ -1,5 +1,6 @@
 import 'dart:async';
 
+import 'package:omi/env/no_paywall.dart';
 import 'package:omi/utils/platform/platform_manager.dart';
 import 'package:flutter/material.dart';
 import 'package:uuid/uuid.dart';
@@ -107,7 +108,8 @@ class UsageProvider with ChangeNotifier {
 
   /// Defaults to true when the subscription response hasn't loaded yet, so a
   /// network blip doesn't silently hide paid surfaces from real users.
-  bool get showSubscriptionUI => _subscription?.showSubscriptionUi ?? true;
+  /// Always false in a no-paywall build ([NoPaywall]).
+  bool get showSubscriptionUI => !NoPaywall.enabled && (_subscription?.showSubscriptionUi ?? true);
   UsageStats? _todayUsage;
   int? _todayCacheKey;
   UsageStats? get todayUsage => _todayUsage;

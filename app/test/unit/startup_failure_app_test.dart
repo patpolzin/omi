@@ -16,7 +16,7 @@ void main() {
 
       await tester.pumpWidget(StartupFailureApp(error: error, stack: StackTrace.current));
 
-      expect(find.text('Omi couldn’t start'), findsOneWidget);
+      expect(find.text('cutstone record couldn’t start'), findsOneWidget);
       await tester.tap(find.byKey(const Key('startup_failure_details')));
       await tester.pump();
       expect(
