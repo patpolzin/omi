@@ -645,7 +645,7 @@ class MemoryGraphPageState extends State<MemoryGraphPage> with SingleTickerProvi
         key: const ValueKey('memories_mind_map_error'),
         padding: const EdgeInsets.fromLTRB(OmiSpacing.md, OmiSpacing.xs, OmiSpacing.xs, OmiSpacing.xs),
         constraints: const BoxConstraints(minHeight: 52),
-        decoration: BoxDecoration(color: OmiColors.surface1, borderRadius: OmiRadius.lgAll),
+        decoration: OmiGlass.decoration(radius: 16),
         child: Row(
           children: [
             ExcludeSemantics(child: Icon(Icons.hub_outlined, size: 20, color: OmiColors.textTertiary)),
@@ -677,31 +677,34 @@ class MemoryGraphPageState extends State<MemoryGraphPage> with SingleTickerProvi
         key: const ValueKey('memories_mind_map_preview'),
         behavior: HitTestBehavior.opaque,
         onTap: widget.onOpen,
-        child: ClipRRect(
-          borderRadius: OmiRadius.xlAll,
-          child: SizedBox(
-            height: _previewHeight,
-            child: ColoredBox(
-              color: OmiColors.surface1,
-              child: Stack(
-                children: [
-                  Positioned.fill(
-                    child: IgnorePointer(
-                      child: ExcludeSemantics(
-                        child: _isLoading
-                            ? const MemoryGraphSkeleton(key: ValueKey('memories_mind_map_loading'))
-                            : _buildBody(),
+        // The graph floats in a glass card over the stone.
+        child: OmiGlass(
+          child: ClipRRect(
+            borderRadius: BorderRadius.circular(OmiStone.cardRadius),
+            child: SizedBox(
+              height: _previewHeight,
+              child: ColoredBox(
+                color: Colors.transparent,
+                child: Stack(
+                  children: [
+                    Positioned.fill(
+                      child: IgnorePointer(
+                        child: ExcludeSemantics(
+                          child: _isLoading
+                              ? const MemoryGraphSkeleton(key: ValueKey('memories_mind_map_loading'))
+                              : _buildBody(),
+                        ),
                       ),
                     ),
-                  ),
-                  Positioned(
-                    right: 10,
-                    bottom: 10,
-                    child: ExcludeSemantics(
-                      child: Icon(Icons.open_in_full_rounded, size: 18, color: OmiColors.textTertiary),
+                    Positioned(
+                      right: 10,
+                      bottom: 10,
+                      child: ExcludeSemantics(
+                        child: Icon(Icons.open_in_full_rounded, size: 18, color: OmiColors.textTertiary),
+                      ),
                     ),
-                  ),
-                ],
+                  ],
+                ),
               ),
             ),
           ),

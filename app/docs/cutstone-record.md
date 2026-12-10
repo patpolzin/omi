@@ -64,6 +64,24 @@ and internal identifiers), which users do not see. The typeface is still the sys
 
 The assistant in chat, notifications and voice replies is called **memo**, also lowercase.
 
+### Look
+
+Pages sit on a stone backdrop: cleft slate in dark mode, limestone in light mode, crossed by
+black metal rails (`assets/images/stone_slate.jpg`, `stone_limestone.jpg`). Cards, settings
+groups, chat replies and transcript lines are frosted glass with a lit top edge. Primary buttons,
+the Review count and the Memories add button are cut from turquoise and lapis marble
+(`cutstone_gem.jpg`); the selected tab carries a turquoise-to-lapis underline. The record button is
+a dark stone orb in a turquoise ring that glows brighter while recording. Chat shows the cutstone
+mark (`cutstone_mark.png`, from the app icon) in its header and beside memo's name. The pieces live
+in `lib/ui/components/omi_stone.dart`; the colours in `lib/ui/omi_tokens.dart`. Dialogs and sheets
+keep solid surfaces.
+
+### Data & Privacy
+
+The consent screen says that conversations are stored on the user's cutstone record server, that
+recordings are transcribed on the phone unless cloud transcription is turned on, and that memo
+reads transcripts through Maple AI to write summaries, find tasks and answer questions.
+
 ## No paywall
 
 cutstone record has no paywall, trial or upgrade prompt. The app hides every plan and upgrade

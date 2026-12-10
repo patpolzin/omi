@@ -669,7 +669,8 @@ class _ConversationListItemState extends State<ConversationListItem> {
       width: double.infinity,
       height: double.infinity,
       alignment: Alignment.center,
-      decoration: BoxDecoration(color: Colors.black.withValues(alpha: 0.6), borderRadius: BorderRadius.circular(OmiStone.cardRadius)),
+      decoration: BoxDecoration(
+          color: Colors.black.withValues(alpha: 0.6), borderRadius: BorderRadius.circular(OmiStone.cardRadius)),
       child: const MergingIndicator(),
     );
   }

@@ -12,7 +12,7 @@ import 'package:omi/ui/ui.dart';
 import 'package:omi/utils/l10n_extensions.dart';
 
 /// Summary and Transcript under the title and its chips (Omi v8 `.ctabs`): 15/600 labels 22 pt
-/// apart at the leading edge, the open one in the primary ink with a 2 pt underline sitting on a hairline,
+/// apart at the leading edge, the open one in the primary ink with the gem underline sitting on a hairline,
 /// the other in the tertiary ink. Swiping the pages below moves the underline with them. A shared
 /// conversation says so at the trailing end, which opens [ConversationVisibilitySheet]; a private one
 /// (the default) shows nothing there, and Visibility stays in the ⋯ menu.
@@ -56,7 +56,7 @@ class ConversationDetailTabs extends StatelessWidget {
                     padding: EdgeInsets.zero,
                     labelPadding: const EdgeInsetsDirectional.only(end: 22),
                     indicatorSize: TabBarIndicatorSize.label,
-                    indicator: UnderlineTabIndicator(borderSide: BorderSide(color: OmiColors.textPrimary, width: 2)),
+                    indicator: const OmiAccentUnderline(),
                     dividerHeight: 0,
                     labelColor: OmiColors.textPrimary,
                     unselectedLabelColor: ConversationDetailInk.label,

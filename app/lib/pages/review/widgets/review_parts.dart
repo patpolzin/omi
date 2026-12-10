@@ -71,16 +71,29 @@ class ReviewPlayButton extends StatelessWidget {
     return Semantics(
       button: true,
       label: playing ? l10n.reviewStopClip : l10n.reviewPlayClip,
-      child: Material(
-        color: OmiColors.accent,
-        shape: const CircleBorder(),
-        child: InkWell(
-          customBorder: const CircleBorder(),
-          onTap: onPressed,
-          child: SizedBox(
-            width: size,
-            height: size,
-            child: Icon(playing ? Icons.stop_rounded : Icons.play_arrow_rounded, color: OmiColors.onAccent, size: 26),
+      // A round gem.
+      child: DecoratedBox(
+        decoration: OmiGem.decoration(borderRadius: BorderRadius.circular(size / 2)),
+        child: Material(
+          type: MaterialType.transparency,
+          shape: const CircleBorder(),
+          child: InkWell(
+            customBorder: const CircleBorder(),
+            onTap: onPressed,
+            child: DecoratedBox(
+              position: DecorationPosition.foreground,
+              decoration: OmiGem.gloss(borderRadius: BorderRadius.circular(size / 2)),
+              child: SizedBox(
+                width: size,
+                height: size,
+                child: Icon(
+                  playing ? Icons.stop_rounded : Icons.play_arrow_rounded,
+                  color: OmiGem.foreground,
+                  size: 26,
+                  shadows: OmiGem.textShadow,
+                ),
+              ),
+            ),
           ),
         ),
       ),
@@ -98,10 +111,10 @@ class ReviewAnswerPill extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) {
-    final background = primary ? OmiColors.accent : OmiColors.surface2;
-    final foreground = primary ? OmiColors.onAccent : OmiColors.textPrimary;
-    return Material(
-      color: background,
+    // The primary answer is a gem capsule; the others are plain stone.
+    final foreground = primary ? OmiGem.foreground : OmiColors.textPrimary;
+    final pill = Material(
+      color: primary ? Colors.transparent : OmiColors.surface2,
       shape: const StadiumBorder(),
       child: InkWell(
         customBorder: const StadiumBorder(),
@@ -119,12 +132,18 @@ class ReviewAnswerPill extends StatelessWidget {
                 style: OmiType.subhead.copyWith(
                   color: foreground,
                   fontWeight: primary ? FontWeight.w600 : FontWeight.w500,
+                  shadows: primary ? OmiGem.textShadow : null,
                 ),
               ),
             ),
           ),
         ),
       ),
+    );
+    if (!primary) return pill;
+    return DecoratedBox(
+      decoration: OmiGem.decoration(),
+      child: DecoratedBox(position: DecorationPosition.foreground, decoration: OmiGem.gloss(), child: pill),
     );
   }
 }

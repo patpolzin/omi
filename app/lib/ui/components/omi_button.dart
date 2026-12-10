@@ -321,7 +321,8 @@ class _OmiButtonState extends State<OmiButton> {
         backgroundBuilder: gem
             ? (context, states, child) => DecoratedBox(
                   decoration: OmiGem.decoration(),
-                  child: DecoratedBox(position: DecorationPosition.foreground, decoration: OmiGem.gloss(), child: child),
+                  child:
+                      DecoratedBox(position: DecorationPosition.foreground, decoration: OmiGem.gloss(), child: child),
                 )
             : null,
       ),

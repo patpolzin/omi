@@ -273,9 +273,17 @@ class MemoriesPageState extends State<MemoriesPage> with AutomaticKeepAliveClien
                         _createMemory(provider);
                         PlatformManager.instance.analytics.memoriesPageCreateMemoryBtn();
                       },
-                      backgroundColor: OmiColors.accent,
-                      foregroundColor: OmiColors.onAccent,
-                      child: const Icon(Icons.add),
+                      backgroundColor: Colors.transparent,
+                      foregroundColor: OmiGem.foreground,
+                      elevation: 0,
+                      shape: const CircleBorder(),
+                      // A round gem.
+                      child: Ink(
+                        width: 56,
+                        height: 56,
+                        decoration: OmiGem.decoration(borderRadius: BorderRadius.circular(28)),
+                        child: const Icon(Icons.add, shadows: OmiGem.textShadow),
+                      ),
                     ),
                   ),
                 ),

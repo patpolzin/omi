@@ -183,6 +183,37 @@ abstract final class OmiGem {
   static const List<Shadow> textShadow = [Shadow(color: Color(0x99000000), blurRadius: 4, offset: Offset(0, 1))];
 }
 
+/// [OmiAccentBar] as a [TabBar] indicator: a rounded gem gradient bar along the tab's bottom edge.
+class OmiAccentUnderline extends Decoration {
+  const OmiAccentUnderline({this.height = 3});
+
+  final double height;
+
+  @override
+  BoxPainter createBoxPainter([VoidCallback? onChanged]) => _OmiAccentUnderlinePainter(height);
+}
+
+class _OmiAccentUnderlinePainter extends BoxPainter {
+  _OmiAccentUnderlinePainter(this.height);
+
+  final double height;
+
+  @override
+  void paint(Canvas canvas, Offset offset, ImageConfiguration configuration) {
+    final size = configuration.size;
+    if (size == null) return;
+    final rect = Rect.fromLTWH(offset.dx, offset.dy + size.height - height, size.width, height);
+    final rrect = RRect.fromRectAndRadius(rect, Radius.circular(height / 2));
+    canvas.drawRRect(
+      rrect.inflate(1),
+      Paint()
+        ..color = OmiPalette.dark.accent.withValues(alpha: 0.35)
+        ..maskFilter = const MaskFilter.blur(BlurStyle.normal, 4),
+    );
+    canvas.drawRRect(rrect, Paint()..shader = OmiGem.gradient.createShader(rect));
+  }
+}
+
 /// A thin turquoise-to-lapis bar with a glow: the selected tab's underline.
 class OmiAccentBar extends StatelessWidget {
   const OmiAccentBar({super.key, this.width, this.height = 4});
@@ -252,7 +283,8 @@ class OmiMark extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     return ExcludeSemantics(
-      child: Image.asset('assets/images/cutstone_mark.png', width: size, height: size, filterQuality: FilterQuality.medium),
+      child: Image.asset('assets/images/cutstone_mark.png',
+          width: size, height: size, filterQuality: FilterQuality.medium),
     );
   }
 }

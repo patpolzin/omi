@@ -19,7 +19,7 @@ import 'package:omi/env/env.dart';
 import 'package:omi/l10n/app_localizations.dart';
 import 'package:omi/pages/conversation_detail/conversation_detail_provider.dart';
 import 'package:omi/providers/conversation_provider.dart' show conversationLocalDayKey;
-import 'package:omi/ui/ui.dart' show OmiColors, OmiPalette, OmiRadius;
+import 'package:omi/ui/ui.dart' show OmiColors, OmiGlass, OmiPalette, OmiRadius;
 import 'package:omi/utils/audio/audio_timeline_mapper.dart';
 import 'package:omi/utils/audio/conversation_playback_controller.dart';
 import 'package:omi/utils/platform/platform_manager.dart';
@@ -321,15 +321,10 @@ Future<void> _removeDetail(WidgetTester tester) async {
   await tester.pump(const Duration(milliseconds: 200));
 }
 
-Finder _currentFill(Finder scope) => find.ancestor(
+/// The playing line's glass card glows turquoise.
+Finder _currentFill(Finder scope) => find.descendant(
       of: scope,
-      matching: find.byWidgetPredicate(
-        (widget) =>
-            widget is DecoratedBox &&
-            widget.decoration is BoxDecoration &&
-            (widget.decoration as BoxDecoration).color == OmiColors.surface2 &&
-            (widget.decoration as BoxDecoration).borderRadius == OmiRadius.smAll,
-      ),
+      matching: find.byWidgetPredicate((widget) => widget is OmiGlass && widget.glow == OmiColors.accent),
     );
 
 ServerConversation _snapshotConversation({required double audioSeconds, required double transcriptEnd}) =>

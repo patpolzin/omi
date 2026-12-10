@@ -74,12 +74,12 @@ void main() {
     final light = buildOmiTheme(brightness: Brightness.light);
     final dark = buildOmiTheme(brightness: Brightness.dark);
     expect(light.brightness, Brightness.light);
-    expect(light.scaffoldBackgroundColor, const Color(0xFFF2F2F7));
+    expect(light.scaffoldBackgroundColor, const Color(0xFFEDE9E2));
     expect(light.colorScheme.primary, OmiPalette.light.accent);
     expect(light.colorScheme.onPrimary, Colors.white);
     expect(light.appBarTheme.systemOverlayStyle, SystemUiOverlayStyle.dark);
     expect(dark.brightness, Brightness.dark);
-    expect(dark.scaffoldBackgroundColor, Colors.black);
+    expect(dark.scaffoldBackgroundColor, const Color(0xFF0B0C0E));
     expect(dark.colorScheme.primary, OmiPalette.dark.accent);
     expect(dark.appBarTheme.systemOverlayStyle, SystemUiOverlayStyle.light);
   });
@@ -161,7 +161,7 @@ void main() {
     OmiColors.active = OmiPalette.dark;
   });
 
-  test('dark palette keeps the original token values, with the Cutstone accent', () {
+  test('dark palette is cleft slate with the turquoise gem accent', () {
     const dark = OmiPalette.dark;
     expect([
       dark.surface0,
@@ -175,23 +175,25 @@ void main() {
       dark.textDisabled,
       dark.accent,
       dark.onAccent,
+      dark.lapis,
       dark.success,
       dark.successSurface,
       dark.warning,
       dark.danger,
       dark.dangerSurface,
     ], const [
-      Color(0xFF000000),
-      Color(0xFF1C1C1E),
-      Color(0xFF2C2C2E),
-      Color(0xFF3A3A3C),
-      Color(0xFF3C3C43),
+      Color(0xFF0B0C0E),
+      Color(0xFF17191C),
+      Color(0xFF23262A),
+      Color(0xFF31353A),
+      Color(0xFF34383E),
       Color(0xFFFFFFFF),
-      Color(0xFFAEAEB2),
-      Color(0xFF8E8E93),
-      Color(0xFF636366),
-      Color(0xFFD38B74),
-      Color(0xFF000000),
+      Color(0xFFB4B7BC),
+      Color(0xFF8E9298),
+      Color(0xFF62666C),
+      Color(0xFF3EDBD0),
+      Color(0xFF03201E),
+      Color(0xFF4A66F0),
       Color(0xFF30D158),
       Color(0x2630D158),
       Color(0xFFFF9F0A),
@@ -200,12 +202,12 @@ void main() {
     ]);
   });
 
-  test('light controls contrast their parent surfaces while dark fills stay unchanged', () {
-    expect(OmiPalette.dark.chipSurface, const Color(0xFF2C2C2E));
-    expect(OmiPalette.dark.messageSurface, const Color(0xFF1C1C1E));
-    expect(OmiPalette.dark.categorySurface, const Color(0xFF35343B));
-    expect(OmiPalette.dark.conversationCard, const Color(0xFF1F1F25));
-    expect(OmiPalette.dark.sourceBadgeSurface, const Color(0xFF2A2A31));
+  test('light controls contrast their parent surfaces and dark fills are slate', () {
+    expect(OmiPalette.dark.chipSurface, const Color(0xFF23262A));
+    expect(OmiPalette.dark.messageSurface, const Color(0xFF17191C));
+    expect(OmiPalette.dark.categorySurface, const Color(0xFF2A2E33));
+    expect(OmiPalette.dark.conversationCard, const Color(0xFF15171A));
+    expect(OmiPalette.dark.sourceBadgeSurface, const Color(0xFF22262B));
     expect(OmiPalette.light.chipSurface, isNot(OmiPalette.light.surface0));
     expect(OmiPalette.light.messageSurface, isNot(OmiPalette.light.surface1));
     expect(OmiPalette.light.categorySurface, isNot(OmiPalette.light.surface1));

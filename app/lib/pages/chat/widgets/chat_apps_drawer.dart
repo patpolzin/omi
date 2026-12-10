@@ -6,7 +6,6 @@ import 'package:font_awesome_flutter/font_awesome_flutter.dart';
 import 'package:provider/provider.dart';
 
 import 'package:omi/backend/schema/app.dart';
-import 'package:omi/gen/assets.gen.dart';
 import 'package:omi/providers/app_provider.dart';
 import 'package:omi/providers/message_provider.dart';
 import 'package:omi/ui/ui.dart';
@@ -201,15 +200,7 @@ class ChatOmiAvatar extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) {
-    return Container(
-      decoration: BoxDecoration(
-        image: DecorationImage(image: AssetImage(Assets.images.background.path), fit: BoxFit.cover),
-        borderRadius: OmiRadius.lgAll,
-      ),
-      height: 24,
-      width: 24,
-      alignment: Alignment.center,
-      child: Image.asset(Assets.images.herologo.path, height: 16, width: 16),
-    );
+    // memo wears the cutstone mark.
+    return const OmiMark(size: 24);
   }
 }

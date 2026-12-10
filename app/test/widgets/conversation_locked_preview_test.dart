@@ -156,7 +156,7 @@ void main() {
     await tester.tap(find.byKey(const Key('locked_preview_action')));
     expect(routes.pushed, hasLength(2));
     final route = routes.pushed.last as MaterialPageRoute;
-    final destination = route.builder(tester.element(find.byType(ConversationListItem)));
+    final destination = (route.builder(tester.element(find.byType(ConversationListItem))) as OmiStonePage).child;
     expect(destination, isA<UsagePage>());
     expect((destination as UsagePage).showUpgradeDialog, isFalse);
     // Check navigation without building the network-backed usage screen.
@@ -203,7 +203,9 @@ void main() {
     await tester.tap(find.byKey(const Key('locked_preview_action')));
     expect(routes.pushed, hasLength(2));
     expect(
-      (routes.pushed.last as MaterialPageRoute).builder(tester.element(find.byType(LockedConversationRun))),
+      ((routes.pushed.last as MaterialPageRoute).builder(tester.element(find.byType(LockedConversationRun)))
+              as OmiStonePage)
+          .child,
       isA<UsagePage>(),
     );
     await tester.pumpWidget(const SizedBox.shrink());
@@ -264,7 +266,10 @@ void main() {
         await tester.tapAt(Offset(rect.left + 16, rect.center.dy));
         expect(routes.pushed, hasLength(visible ? 2 : 1));
         if (visible) {
-          expect((routes.pushed.last as MaterialPageRoute).builder(tester.element(find.byType(OmiLockedPreview))),
+          expect(
+              ((routes.pushed.last as MaterialPageRoute).builder(tester.element(find.byType(OmiLockedPreview)))
+                      as OmiStonePage)
+                  .child,
               isA<UsagePage>());
           await tester.pumpWidget(const SizedBox.shrink());
         } else {
@@ -289,7 +294,10 @@ void main() {
       await tester.tapAt(Offset(first.left + 16, (first.bottom + second.top) / 2));
       expect(routes.pushed, hasLength(visible ? 2 : 1));
       if (visible) {
-        expect((routes.pushed.last as MaterialPageRoute).builder(tester.element(find.byType(LockedConversationRun))),
+        expect(
+            ((routes.pushed.last as MaterialPageRoute).builder(tester.element(find.byType(LockedConversationRun)))
+                    as OmiStonePage)
+                .child,
             isA<UsagePage>());
         await tester.pumpWidget(const SizedBox.shrink());
       } else {

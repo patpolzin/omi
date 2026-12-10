@@ -532,10 +532,8 @@ class ChatPageState extends State<ChatPage> with AutomaticKeepAliveClientMixin, 
               child: Container(
                 margin: EdgeInsets.fromLTRB(10, provider.selectedFiles.isNotEmpty ? 0 : 8, 10, 10),
                 padding: const EdgeInsets.fromLTRB(16, 8, 6, 4),
-                decoration: BoxDecoration(
-                  color: OmiColors.surface1,
-                  borderRadius: const BorderRadius.all(Radius.circular(24)),
-                  border: Border.all(color: OmiColors.border),
+                decoration: OmiGlass.decoration(radius: 24).copyWith(
+                  border: Border.all(color: OmiColors.glassEdgeLow),
                   boxShadow: kChatComposerShadow,
                 ),
                 child: Column(

@@ -110,8 +110,9 @@ void main() {
         expect(editCalls, 0);
         expect(routes.pushed, hasLength(2));
         if (visible) {
-          final destination =
-              (routes.pushed.last as MaterialPageRoute).builder(tester.element(find.byType(MemoryItem)));
+          final destination = ((routes.pushed.last as MaterialPageRoute)
+                  .builder(tester.element(find.byType(MemoryItem))) as OmiStonePage)
+              .child;
           expect(destination, isA<UsagePage>());
           expect((destination as UsagePage).showUpgradeDialog, isFalse);
           expect(find.byType(MemoryEditSheet), findsNothing);

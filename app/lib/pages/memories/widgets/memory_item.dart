@@ -168,11 +168,8 @@ class MemoryItem extends StatelessWidget {
         duration: OmiMotion.of(context).standard,
         margin: const EdgeInsets.only(bottom: 12),
         padding: const EdgeInsets.fromLTRB(18, 18, 16, 18),
-        decoration: BoxDecoration(
-          color: highlighted ? OmiColors.surface3 : OmiColors.surface1,
-          borderRadius: OmiRadius.xlAll,
-          boxShadow: [BoxShadow(color: Colors.black.withValues(alpha: 0.1), blurRadius: 4, offset: const Offset(0, 2))],
-        ),
+        decoration: OmiGlass.decoration(fill: highlighted ? OmiColors.surface3 : null)
+            .copyWith(border: Border.all(color: OmiColors.glassEdgeLow)),
         child: memory.isLocked
             ? OmiLockedPreview(
                 status: context.l10n.statusPending,
