@@ -1510,6 +1510,7 @@
     "clearChatAction": "Borrar chat",
     "enableApps": "Habilitar apps",
     "omiAppName": "cutstone record",
+    "assistantName": "memo",
     "showMore": "mostrar más ↓",
     "showLess": "mostrar menos ↑",
     "loadingYourRecording": "Cargando tu grabación…",

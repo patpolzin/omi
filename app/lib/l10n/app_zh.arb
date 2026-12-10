@@ -1513,6 +1513,7 @@
     "clearChatAction": "清除聊天",
     "enableApps": "启用应用",
     "omiAppName": "cutstone record",
+    "assistantName": "memo",
     "showMore": "显示更多 ↓",
     "showLess": "收起 ↑",
     "loadingYourRecording": "正在加载您的录音…",

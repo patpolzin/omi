@@ -1510,6 +1510,7 @@
     "clearChatAction": "Esborrar el xat",
     "enableApps": "Activar aplicacions",
     "omiAppName": "cutstone record",
+    "assistantName": "memo",
     "showMore": "mostra més ↓",
     "showLess": "mostra menys ↑",
     "loadingYourRecording": "Carregant la gravació…",

@@ -4957,6 +4957,9 @@ class AppLocalizationsTe extends AppLocalizations {
   String get omiAppName => 'cutstone record';
 
   @override
+  String get assistantName => 'memo';
+
+  @override
   String get showMore => 'మరిన్ని చూపించు ↓';
 
   @override

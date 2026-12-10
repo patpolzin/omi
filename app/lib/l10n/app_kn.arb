@@ -5800,6 +5800,7 @@
         "description": "Menu item text to navigate to apps page and enable more chat apps"
     },
     "omiAppName": "cutstone record",
+    "assistantName": "memo",
     "@omiAppName": {
         "description": "The Omi app/assistant name shown in chat app selection"
     },

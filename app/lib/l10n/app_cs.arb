@@ -1510,6 +1510,7 @@
     "clearChatAction": "Vymazat chat",
     "enableApps": "Povolit aplikace",
     "omiAppName": "cutstone record",
+    "assistantName": "memo",
     "showMore": "zobrazit více ↓",
     "showLess": "zobrazit méně ↑",
     "loadingYourRecording": "Načítání nahrávky…",

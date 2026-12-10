@@ -754,7 +754,7 @@ class ChatPageState extends State<ChatPage> with AutomaticKeepAliveClientMixin, 
       builder: (context, appProvider, _) {
         final selectedApp = provider.chatApps.firstWhereOrNull((app) => app.id == appProvider.selectedChatAppId);
         return ChatAppChip(
-          name: selectedApp != null ? selectedApp.getName() : context.l10n.omiAppName,
+          name: selectedApp != null ? selectedApp.getName() : context.l10n.assistantName,
           avatar: selectedApp != null ? ChatAppAvatar(app: selectedApp) : const ChatOmiAvatar(),
           onPressed: () {
             OmiHaptics.selection();

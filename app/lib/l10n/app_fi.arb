@@ -1510,6 +1510,7 @@
     "clearChatAction": "Tyhjennä keskustelu",
     "enableApps": "Ota sovellukset käyttöön",
     "omiAppName": "cutstone record",
+    "assistantName": "memo",
     "showMore": "näytä lisää ↓",
     "showLess": "näytä vähemmän ↑",
     "loadingYourRecording": "Ladataan tallennetta…",

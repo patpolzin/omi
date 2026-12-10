@@ -1354,6 +1354,7 @@
     "olderDeviceDetected": "Aptiktas senesnis įrenginys",
     "omiApiKeys": "cutstone record API raktai",
     "omiAppName": "cutstone record",
+    "assistantName": "memo",
     "omiDebugLog": "cutstone record derinimo žurnalas",
     "omiHas": "cutstone record turi:",
     "omiSays": "memo says",

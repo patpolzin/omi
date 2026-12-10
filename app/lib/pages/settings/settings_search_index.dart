@@ -1,3 +1,4 @@
+import 'package:omi/env/no_paywall.dart';
 import 'package:omi/pages/phone_calls/phone_calls_feature.dart';
 import 'package:omi/l10n/app_localizations.dart';
 
@@ -100,6 +101,9 @@ class SettingsSearchEntry {
 }
 
 const _drawer = 'lib/pages/settings/settings_drawer.dart';
+
+/// Plan, upgrade and referral rows exist only when the paywall is on.
+bool _whenPlansShown(SettingsSearchScope _) => !NoPaywall.enabled;
 const _account = 'lib/pages/settings/profile.dart';
 const _groups = 'lib/pages/settings/settings_groups.dart';
 const _notifications = 'lib/pages/settings/notifications_settings_page.dart';
@@ -128,9 +132,11 @@ final List<SettingsSearchEntry> settingsSearchEntries = [
   SettingsSearchEntry('deleteAccountTitle', (l) => l.deleteAccountTitle, SettingsDestination.deleteAccount, _account),
 
   // Plan, referrals (on the sheet)
-  SettingsSearchEntry('planAndUsage', (l) => l.planAndUsage, SettingsDestination.planAndUsage, _drawer),
-  SettingsSearchEntry('upgrade', (l) => l.upgrade, SettingsDestination.upgrade, _drawer),
-  SettingsSearchEntry('referralProgram', (l) => l.referralProgram, SettingsDestination.referral, _drawer),
+  SettingsSearchEntry('planAndUsage', (l) => l.planAndUsage, SettingsDestination.planAndUsage, _drawer,
+      visible: _whenPlansShown),
+  SettingsSearchEntry('upgrade', (l) => l.upgrade, SettingsDestination.upgrade, _drawer, visible: _whenPlansShown),
+  SettingsSearchEntry('referralProgram', (l) => l.referralProgram, SettingsDestination.referral, _drawer,
+      visible: _whenPlansShown),
 
   // Device group
   SettingsSearchEntry(

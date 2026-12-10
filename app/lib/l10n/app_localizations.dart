@@ -9345,6 +9345,12 @@ abstract class AppLocalizations {
   /// **'cutstone record'**
   String get omiAppName;
 
+  /// The AI assistant's name in chat, always lowercase
+  ///
+  /// In en, this message translates to:
+  /// **'memo'**
+  String get assistantName;
+
   /// Text shown to expand collapsed content, with down arrow
   ///
   /// In en, this message translates to:

@@ -1510,6 +1510,7 @@
     "clearChatAction": "Tühjenda vestlus",
     "enableApps": "Luba rakendused",
     "omiAppName": "cutstone record",
+    "assistantName": "memo",
     "showMore": "näita rohkem ↓",
     "showLess": "näita vähem ↑",
     "loadingYourRecording": "Salvestuse laadimine…",

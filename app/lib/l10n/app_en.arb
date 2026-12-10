@@ -5883,6 +5883,10 @@
     "@omiAppName": {
         "description": "The Omi app/assistant name shown in chat app selection"
     },
+    "assistantName": "memo",
+    "@assistantName": {
+        "description": "The AI assistant's name in chat, always lowercase"
+    },
     "showMore": "show more ↓",
     "@showMore": {
         "description": "Text shown to expand collapsed content, with down arrow"

@@ -1511,6 +1511,7 @@
     "clearChatAction": "チャットを消去",
     "enableApps": "アプリを有効化",
     "omiAppName": "cutstone record",
+    "assistantName": "memo",
     "showMore": "もっと見る ↓",
     "showLess": "閉じる ↑",
     "loadingYourRecording": "録音を読み込み中…",

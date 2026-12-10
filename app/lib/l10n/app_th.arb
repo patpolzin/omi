@@ -1510,6 +1510,7 @@
     "clearChatAction": "ล้างแชท",
     "enableApps": "เปิดใช้งานแอป",
     "omiAppName": "cutstone record",
+    "assistantName": "memo",
     "showMore": "แสดงเพิ่มเติม ↓",
     "showLess": "แสดงน้อยลง ↑",
     "loadingYourRecording": "กำลังโหลดการบันทึกของคุณ…",

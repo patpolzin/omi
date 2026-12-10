@@ -228,7 +228,7 @@ void main() {
 
       key.currentState!.openEndDrawer();
       await tester.pumpAndSettle();
-      await tester.tap(find.text('cutstone record'));
+      await tester.tap(find.text('memo'));
       await tester.pumpAndSettle();
       expect(selected, 'no_selected');
 
@@ -267,7 +267,7 @@ void main() {
       expect(find.byType(OmiSpinner), findsNothing);
       expect(find.byType(OmiErrorState), findsNothing);
       expect(find.textContaining('No chat apps enabled'), findsNothing);
-      expect(find.text('cutstone record'), findsOneWidget);
+      expect(find.text('memo'), findsOneWidget);
       expect(find.text('Enable Apps'), findsOneWidget);
     });
   });

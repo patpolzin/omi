@@ -4946,6 +4946,9 @@ class AppLocalizationsKn extends AppLocalizations {
   String get omiAppName => 'cutstone record';
 
   @override
+  String get assistantName => 'memo';
+
+  @override
   String get showMore => 'ಹೆಚ್ಚಾಗಿ ತೋರಿಸಿ ↓';
 
   @override

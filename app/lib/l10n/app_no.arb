@@ -1510,6 +1510,7 @@
     "clearChatAction": "Tøm chat",
     "enableApps": "Aktiver apper",
     "omiAppName": "cutstone record",
+    "assistantName": "memo",
     "showMore": "vis mer ↓",
     "showLess": "vis mindre ↑",
     "loadingYourRecording": "Laster inn opptaket…",

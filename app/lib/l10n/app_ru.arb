@@ -1510,6 +1510,7 @@
     "clearChatAction": "Очистить чат",
     "enableApps": "Включить приложения",
     "omiAppName": "cutstone record",
+    "assistantName": "memo",
     "showMore": "показать больше ↓",
     "showLess": "показать меньше ↑",
     "loadingYourRecording": "Загрузка записи…",

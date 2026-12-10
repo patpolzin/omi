@@ -1510,6 +1510,7 @@
     "clearChatAction": "Chat wissen",
     "enableApps": "Apps inschakelen",
     "omiAppName": "cutstone record",
+    "assistantName": "memo",
     "showMore": "toon meer ↓",
     "showLess": "toon minder ↑",
     "loadingYourRecording": "Uw opname laden…",

@@ -73,7 +73,7 @@ class ChatAppsDrawer extends StatelessWidget {
                     children: [
                       _AppRow(
                         avatar: const ChatOmiAvatar(),
-                        name: l10n.omiAppName,
+                        name: l10n.assistantName,
                         isSelected: isOmiSelected,
                         onTap: () => choose('no_selected'),
                       ),

@@ -4933,6 +4933,9 @@ class AppLocalizationsBs extends AppLocalizations {
   String get omiAppName => 'cutstone record';
 
   @override
+  String get assistantName => 'memo';
+
+  @override
   String get showMore => 'prikaži više ↓';
 
   @override

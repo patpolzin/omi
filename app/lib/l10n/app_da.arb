@@ -1510,6 +1510,7 @@
     "clearChatAction": "Ryd chat",
     "enableApps": "Aktivér apps",
     "omiAppName": "cutstone record",
+    "assistantName": "memo",
     "showMore": "vis mere ↓",
     "showLess": "vis mindre ↑",
     "loadingYourRecording": "Indlæser din optagelse…",
