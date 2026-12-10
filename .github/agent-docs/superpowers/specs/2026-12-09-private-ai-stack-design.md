@@ -83,10 +83,15 @@ the two cannot disagree.
 | `MAPLE_BASE_URL`, `MAPLE_API_KEY` | Maple Proxy endpoint and key | `http://127.0.0.1:8080/v1`; key required |
 | `LOCAL_LLM_BASE_URL`, `LOCAL_LLM_API_KEY` | Any OpenAI-compatible server | `http://127.0.0.1:11434/v1`; key optional |
 | `PRIVATE_LLM_MODEL_HEAVY` / `_LIGHT` / `_VISION` | Model per tier | Maple: `gpt-oss-120b` / `glm-5-3-flash` / `glm-5-3-flash`. Local: heavy and light required, vision falls back to heavy |
+| `PRIVATE_LLM_EMBEDDINGS` | `on` or `off`: whether text embeddings use the private provider | On when an embedding model is known |
 | `PRIVATE_LLM_EMBEDDING_MODEL`, `PRIVATE_LLM_EMBEDDING_DIMENSIONS` | Embedding model and vector size | Maple: `nomic-embed-text`, 768. Local: unset keeps OpenAI embeddings |
-| `PRIVATE_LLM_STRUCTURED_OUTPUT` | `json_schema` or `tool_call` | `json_schema` |
+| `PRIVATE_LLM_EMBEDDING_MAX_INPUT_TOKENS` | Longest text sent to the embedding model | 2000 |
+| `PRIVATE_LLM_STRUCTURED_OUTPUT` | `json_schema` or `prompt` | `json_schema` |
+| `PRIVATE_LLM_REQUEST_TIMEOUT_SECONDS` | Time allowed for one request | 120 |
 
-Invalid configuration stops the process at startup with a message naming the variable.
+A value that cannot be parsed stops the backend at startup with a message naming the
+variable. A missing key does not: the gateway starts, answers `/ready` with 503, and
+fails each private request with a configuration error.
 A plain `http://` URL is accepted only for loopback, RFC 1918 addresses, the Tailscale
 range, `*.ts.net`, and single-label names such as a Compose service. Any other host
 must use `https://`; Maple's documentation requires the same.
@@ -95,9 +100,10 @@ must use `https://`; Maple's documentation requires the same.
 provider). When a private provider is set, an overlay rewrites every text feature of the
 active profile to the private provider at its tier: features that use the Luna model
 become heavy, `gpt-5-nano` features become light, and image-reading features
-(`file_chat_vision`, `openglass`, `smart_glasses`, `screen_frame_judge`) become vision.
+(`file_chat_vision`, `openglass`, `screen_frame_judge`) become vision.
 The pinned `fair_use` classifier follows. Per-user BYOK keys keep their present
-precedence.
+precedence. One feature stays on OpenAI: `file_chat_documents`, whose request names a
+document by its OpenAI file id, which no other provider can read.
 
 **Gateway.** `ProviderRegistry` gains `maple` and `local`, both instances of the
 existing `OpenAICompatibleChatCompletionProvider`. Private lanes:
@@ -106,7 +112,12 @@ existing `OpenAICompatibleChatCompletionProvider`. Private lanes:
 - declare streaming and stream-usage support;
 - send only fields the provider documents: `service_tier`, `prompt_cache_*`, `store`,
   and `user` are dropped, `max_completion_tokens` becomes `max_tokens`, and
-  `reasoning_effort` is clamped to the provider's vocabulary;
+  `reasoning_effort` goes only to `gpt-oss` models, as `low`, `medium` or `high`;
+- send any request that carries images to the vision model, because a text feature can
+  be handed images (conversation notes take screen frames) and a text-only model would
+  refuse the request;
+- ask for structured output as `response_format`, or, in `prompt` mode, by writing the
+  schema into the prompt for providers that reject that field;
 - have **no cross-provider fallback**. A private lane that fails returns its error; it
   never retries on a cloud provider. This is a fail-closed choice, so no fallback
   telemetry is added.
@@ -115,7 +126,8 @@ existing `OpenAICompatibleChatCompletionProvider`. Private lanes:
 at the private provider and one accessor supplies the vector dimension, replacing the
 hard-coded `3072`. The Pinecone index must be created at that dimension. A deployment
 that already holds 3072-dimension vectors must re-embed or keep OpenAI embeddings; this
-change does not migrate vectors.
+change does not migrate vectors. Private embeddings ignore BYOK and are never retried
+against OpenAI, whose vectors have another size.
 
 **Surfaces that stay on existing providers.** Maple has no web search, image
 generation, speech synthesis, realtime voice, Anthropic Messages API, or file upload.
@@ -124,10 +136,12 @@ they fail as they do today on any deployment missing that key. The Jev decision 
 are off unless `CONVERSATION_RELEVANCE_JEV_PERCENT` is set and are left alone.
 
 **Operator tooling.** `backend/scripts/check_private_llm.py` calls the configured
-provider's `/models`, one chat completion, one structured-output completion, one
-tool call, and one embedding, checks the Pinecone index dimension, and prints a pass or
-fail line for each. `backend/docs/private-llm.md` documents setup for Maple, Ollama, and
-a tailnet host, and the environment templates gain the new variables.
+provider's `/models`, then asks each model for a completion and for structured output,
+the vision model to read a picture, and the heavy model for a tool call; it requests one
+embedding, checks the Pinecone index dimension, and prints a pass or fail line for each.
+It builds its requests with the gateway's own sanitizer, so it sends what the gateway
+sends. `backend/docs/private-llm.md` documents setup for Maple, Ollama, and a tailnet
+host, and the environment template gains the new variables.
 
 ### 2. Phone: on-device-first transcription
 
@@ -215,7 +229,7 @@ and `bash app/test.sh`, `scripts/l10n.py` for new strings, and `make preflight`.
 ## Risks
 
 - **Model quality.** Prompts were tuned for OpenAI models. Open-weight models may
-  produce weaker structure or miss tool calls; `PRIVATE_LLM_STRUCTURED_OUTPUT=tool_call`
+  produce weaker structure or miss tool calls; `PRIVATE_LLM_STRUCTURED_OUTPUT=prompt`
   and the per-tier model variables are the levers.
 - **Maple's limits.** Maple enforces plan usage limits (403 `usage_limit_reached`) and
   bounds context per model; heavy background features can exhaust a plan.
