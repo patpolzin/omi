@@ -17,6 +17,7 @@ from jsonschema import validate as validate_json_schema
 from langchain_openai import ChatOpenAI
 from pydantic import BaseModel, PrivateAttr, ValidationError
 
+from config.private_llm import private_embedding_settings
 from utils.http_client import get_llm_gateway_client, get_llm_gateway_semaphore
 from utils.llm.gateway_observability import record_direct_exception_surface, record_gateway_request_result
 from utils.llm.gateway_resilience import gateway_circuit, gateway_transport_timeout, observe_gateway_first_byte
@@ -650,6 +651,9 @@ EMBEDDINGS_TIMEOUT_SECONDS = 30.0
 _OPENAI_EMBEDDING_MAX_INPUT_TOKENS = 8191
 _OPENAI_EMBEDDING_MAX_BATCH_TOKENS = 300_000
 _OPENAI_EMBEDDING_MAX_BATCH_ITEMS = 2048
+# A private embedding server works through a batch one input at a time, so a batch sized
+# for OpenAI would outlive the request deadline.
+_PRIVATE_EMBEDDING_MAX_BATCH_ITEMS = 32
 _FILE_CHAT_GATEWAY_TIMEOUT_SECONDS = 120.0
 
 _file_chat_gateway_async_client: AsyncOpenAI | None = None
@@ -723,7 +727,24 @@ def _openai_embedding_encoding() -> Any:
     return tiktoken.encoding_for_model('text-embedding-3-large')
 
 
-def _fit_openai_embedding_text(text: str) -> tuple[str, int]:
+def _embedding_limits() -> tuple[int, int, int]:
+    """Return (tokens per input, tokens per request, inputs per request) for the embedding model.
+
+    Token counts use the OpenAI tokenizer either way. For a private model that is an
+    estimate, which is why its per-input limit is configured well under the model's context.
+    """
+    private = private_embedding_settings()
+    if private is None:
+        return (
+            _OPENAI_EMBEDDING_MAX_INPUT_TOKENS,
+            _OPENAI_EMBEDDING_MAX_BATCH_TOKENS,
+            _OPENAI_EMBEDDING_MAX_BATCH_ITEMS,
+        )
+    per_input = private.embedding_max_input_tokens
+    return per_input, per_input * _PRIVATE_EMBEDDING_MAX_BATCH_ITEMS, _PRIVATE_EMBEDDING_MAX_BATCH_ITEMS
+
+
+def _fit_openai_embedding_text(text: str, max_input_tokens: int | None = None) -> tuple[str, int]:
     """Return a provider-accepted string and its token count.
 
     Empty strings and NUL bytes are rejected by the embeddings gateway / OpenAI
@@ -734,14 +755,16 @@ def _fit_openai_embedding_text(text: str) -> tuple[str, int]:
     cleaned = text.replace('\x00', '')
     if not cleaned:
         return ' ', 1
+    if max_input_tokens is None:
+        max_input_tokens = _embedding_limits()[0]
     encoding = _openai_embedding_encoding()
     token_count = len(encoding.encode_ordinary(cleaned))
-    if token_count <= _OPENAI_EMBEDDING_MAX_INPUT_TOKENS:
+    if token_count <= max_input_tokens:
         return cleaned, token_count
     lo, hi = 1, len(cleaned)
     while lo < hi:
         mid = (lo + hi + 1) // 2
-        if len(encoding.encode_ordinary(cleaned[:mid])) <= _OPENAI_EMBEDDING_MAX_INPUT_TOKENS:
+        if len(encoding.encode_ordinary(cleaned[:mid])) <= max_input_tokens:
             lo = mid
         else:
             hi = mid - 1
@@ -753,18 +776,16 @@ def _fit_openai_embedding_text(text: str) -> tuple[str, int]:
 
 def _openai_embedding_batches(texts: list[str]) -> list[list[str]]:
     """Split embedding inputs into requests the gateway and OpenAI will accept."""
+    max_input_tokens, max_batch_tokens, max_batch_items = _embedding_limits()
     batches: list[list[str]] = []
     current: list[str] = []
     current_tokens = 0
     changed = 0
     for text in texts:
-        fitted, token_count = _fit_openai_embedding_text(text)
+        fitted, token_count = _fit_openai_embedding_text(text, max_input_tokens)
         if fitted != text:
             changed += 1
-        if current and (
-            len(current) >= _OPENAI_EMBEDDING_MAX_BATCH_ITEMS
-            or current_tokens + token_count > _OPENAI_EMBEDDING_MAX_BATCH_TOKENS
-        ):
+        if current and (len(current) >= max_batch_items or current_tokens + token_count > max_batch_tokens):
             batches.append(current)
             current = []
             current_tokens = 0

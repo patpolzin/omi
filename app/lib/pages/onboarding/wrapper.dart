@@ -705,7 +705,7 @@ class _OnboardingWrapperState extends State<OnboardingWrapper> with TickerProvid
       child: GestureDetector(
         onTap: () => FocusScope.of(context).unfocus(),
         child: Scaffold(
-          backgroundColor: OmiColors.surface0,
+          backgroundColor: Colors.transparent,
           body: Stack(
             children: [
               if (index == kAuthPage || showBackground) _background(),

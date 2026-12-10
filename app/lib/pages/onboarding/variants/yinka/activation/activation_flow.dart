@@ -575,7 +575,7 @@ class _DictationStepState extends State<_DictationStep> {
   @override
   Widget build(BuildContext context) {
     final l10n = context.l10n;
-    final source = widget.capture.usesDevice ? 'Omi' : l10n.onboardingActPhoneMic;
+    final source = widget.capture.usesDevice ? 'cutstone record' : l10n.onboardingActPhoneMic;
     return ValueListenableBuilder<String>(
       valueListenable: widget.capture.liveText,
       builder: (context, text, _) {
@@ -639,11 +639,16 @@ class _WayOn extends StatelessWidget {
     return Column(
       mainAxisSize: MainAxisSize.min,
       children: [
-        Text(
-          status,
-          key: const Key('activation_dictation_status'),
-          textAlign: TextAlign.center,
-          style: OmiType.footnote.copyWith(color: OmiColors.textSecondary),
+        // One line, scaled down if needed, so a long device name cannot push Continue off.
+        FittedBox(
+          fit: BoxFit.scaleDown,
+          child: Text(
+            status,
+            key: const Key('activation_dictation_status'),
+            textAlign: TextAlign.center,
+            maxLines: 1,
+            style: OmiType.footnote.copyWith(color: OmiColors.textSecondary),
+          ),
         ),
         const SizedBox(height: OmiSpacing.md),
         _ContinueButton(stage: 'dictation', onPressed: onContinue),
@@ -741,11 +746,15 @@ class _ListeningControl extends StatelessWidget {
             Flexible(
               child: AnimatedSwitcher(
                 duration: const Duration(milliseconds: 250),
-                child: Text(
-                  status,
+                child: FittedBox(
                   key: ValueKey(status),
-                  textAlign: TextAlign.center,
-                  style: OmiType.footnote.copyWith(color: OmiColors.textSecondary),
+                  fit: BoxFit.scaleDown,
+                  child: Text(
+                    status,
+                    textAlign: TextAlign.center,
+                    maxLines: 1,
+                    style: OmiType.footnote.copyWith(color: OmiColors.textSecondary),
+                  ),
                 ),
               ),
             ),

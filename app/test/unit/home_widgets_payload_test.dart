@@ -39,7 +39,7 @@ void main() {
       });
       expect(devices[1]['connected'], false);
       expect(devices[1]['battery'], -1, reason: 'a device that is not connected has no live battery');
-      expect(devices[2]['image'], 'device-omi', reason: 'an Omi pendant shows the photo the app shows');
+      expect(devices[2]['image'], 'device-omi', reason: 'an cutstone record pendant shows the photo the app shows');
     });
 
     test('nothing connected: every paired device, none live; the phone is never listed', () {
@@ -53,20 +53,20 @@ void main() {
       );
       final devices = (doc['devices'] as List).cast<Map<String, Object?>>();
       expect(devices, hasLength(1));
-      expect(devices.single['name'], 'Omi', reason: 'an unnamed pendant still has a name');
+      expect(devices.single['name'], 'cutstone record', reason: 'an unnamed pendant still has a name');
       expect(devices.single['connected'], false);
       expect(devices.single['battery'], -1);
     });
 
     test('each product has its own picture', () {
-      expect(HomeWidgetsPayload.image(device('o', 'Omi', DeviceType.omi)), 'device-omi');
-      expect(HomeWidgetsPayload.image(device('k', 'Omi DevKit 2', DeviceType.omi)), 'device-devkit');
+      expect(HomeWidgetsPayload.image(device('o', 'cutstone record', DeviceType.omi)), 'device-omi');
+      expect(HomeWidgetsPayload.image(device('k', 'cutstone record DevKit 2', DeviceType.omi)), 'device-devkit');
       expect(HomeWidgetsPayload.image(device('a', 'Watch', DeviceType.appleWatch)), 'device-apple-watch');
       expect(HomeWidgetsPayload.image(device('b', 'Limitless', DeviceType.limitless)), 'device-limitless');
       expect(HomeWidgetsPayload.image(device('c', 'Fieldy', DeviceType.fieldy)), 'device-fieldy');
       expect(HomeWidgetsPayload.image(device('d', 'Friend', DeviceType.friendPendant)), 'device-friend');
       expect(HomeWidgetsPayload.image(device('e', 'Ray-Ban', DeviceType.raybanMeta)), 'device-rayban');
-      expect(HomeWidgetsPayload.image(device('f', 'Omi Glass', DeviceType.openglass)), 'device-glass');
+      expect(HomeWidgetsPayload.image(device('f', 'cutstone record Glass', DeviceType.openglass)), 'device-glass');
     });
   });
 

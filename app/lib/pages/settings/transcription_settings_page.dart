@@ -20,6 +20,7 @@ import 'package:url_launcher/url_launcher.dart';
 
 import 'package:omi/backend/preferences.dart';
 import 'package:omi/backend/schema/bt_device/bt_device.dart';
+import 'package:omi/env/on_device_first.dart';
 import 'package:omi/models/custom_stt_config.dart';
 import 'package:omi/models/stt_provider.dart';
 import 'package:omi/models/stt_request_credentials.dart';
@@ -171,8 +172,8 @@ class _TranscriptionSettingsPageState extends State<TranscriptionSettingsPage> {
   }
 
   bool get _isCodecCompatible {
-    if (_connectedDeviceCodec == null) return true;
-    return TranscriptSocketServiceFactory.isCodecSupportedForCustomStt(_connectedDeviceCodec!);
+    final codec = _connectedDeviceCodec, live = _currentProviderConfig?.isLive ?? _currentConfig.isLive;
+    return codec == null || TranscriptSocketServiceFactory.isCodecSupportedForCustomStt(codec, live: live);
   }
 
   void _loadConfig() {
@@ -706,7 +707,7 @@ class _TranscriptionSettingsPageState extends State<TranscriptionSettingsPage> {
               child: Column(
                 crossAxisAlignment: CrossAxisAlignment.start,
                 children: [
-                  // On-device transcription after the usage limit is reached; nothing while its flag is off.
+                  // Settings for transcription on the phone; nothing while the feature is off.
                   const OnDeviceSettingsEntry(),
                   _buildSourceSelector(),
                   const SizedBox(height: OmiSpacing.xl),
@@ -732,7 +733,7 @@ class _TranscriptionSettingsPageState extends State<TranscriptionSettingsPage> {
                     const SizedBox(height: OmiSpacing.xs),
                     _buildAdvancedSection(),
                     const CustomSttLogsSection(),
-                  ] else
+                  ] else if (!OnDeviceFirst.enabled)
                     Text(
                       context.l10n.omiTranscriptionOptimized,
                       style: OmiType.subhead.copyWith(color: OmiColors.textSecondary, height: 1.5),
@@ -823,18 +824,12 @@ class _TranscriptionSettingsPageState extends State<TranscriptionSettingsPage> {
     return TranscriptionMode.cloudProvider;
   }
 
-  String _modeLabel(TranscriptionMode mode) {
-    switch (mode) {
-      case TranscriptionMode.omi:
-        return context.l10n.transcriptionSourceOmi;
-      case TranscriptionMode.onDevice:
-        return context.l10n.onDevice;
-      case TranscriptionMode.cloudProvider:
-        return context.l10n.cloudProvider;
-      case TranscriptionMode.omiParakeet:
-        return SttProviderConfig.get(SttProvider.omiParakeet).displayName;
-    }
-  }
+  String _modeLabel(TranscriptionMode mode) => switch (mode) {
+        TranscriptionMode.omi => context.l10n.transcriptionSourceOmi,
+        TranscriptionMode.onDevice => context.l10n.onDevice,
+        TranscriptionMode.cloudProvider => context.l10n.cloudProvider,
+        TranscriptionMode.omiParakeet => SttProviderConfig.get(SttProvider.omiParakeet).displayName,
+      };
 
   Future<void> _selectMode(TranscriptionMode mode) async {
     switch (mode) {
@@ -880,9 +875,11 @@ class _TranscriptionSettingsPageState extends State<TranscriptionSettingsPage> {
     final mode = _currentMode;
     final l10n = context.l10n;
     final secondary = OmiType.footnote.copyWith(color: OmiColors.textTertiary);
+    // An on-device-first build transcribes on the phone whichever Omi-hosted source is saved.
+    final onPhone = OnDeviceFirst.enabled && !_useCustomStt;
 
     Widget? description;
-    if (mode == TranscriptionMode.omi && context.watch<UsageProvider>().showSubscriptionUI) {
+    if (mode == TranscriptionMode.omi && !onPhone && context.watch<UsageProvider>().showSubscriptionUI) {
       description = Semantics(
         link: true,
         child: InkWell(
@@ -917,7 +914,7 @@ class _TranscriptionSettingsPageState extends State<TranscriptionSettingsPage> {
           ),
         ),
       );
-    } else if (mode == TranscriptionMode.onDevice) {
+    } else if (mode == TranscriptionMode.onDevice || onPhone) {
       description = TranscriptionHelpText(l10n.audioProcessedLocally);
     } else if (mode == TranscriptionMode.omiParakeet) {
       description = TranscriptionHelpText(SttProviderConfig.get(SttProvider.omiParakeet).description);
@@ -933,7 +930,9 @@ class _TranscriptionSettingsPageState extends State<TranscriptionSettingsPage> {
           value: mode,
           items: [
             for (final m in TranscriptionMode.values)
-              DropdownMenuItem<TranscriptionMode>(value: m, child: Text(_modeLabel(m))),
+              // The hosted engine choice changes nothing when live speech never reaches Omi.
+              if (m == mode || m != TranscriptionMode.omiParakeet || !OnDeviceFirst.enabled)
+                DropdownMenuItem<TranscriptionMode>(value: m, child: Text(_modeLabel(m))),
           ],
           onChanged: (m) async {
             if (m != null && m != mode) await _selectMode(m);

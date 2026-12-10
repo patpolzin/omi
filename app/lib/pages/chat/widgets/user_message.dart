@@ -58,8 +58,10 @@ class HumanMessage extends StatelessWidget {
           Wrap(
             alignment: WrapAlignment.end,
             children: [
-              Container(
-                decoration: BoxDecoration(color: OmiColors.messageSurface, borderRadius: OmiRadius.lgAll),
+              // Glass bubble lit by a turquoise rim: the user's side of the conversation.
+              OmiGlass(
+                radius: 20,
+                glow: OmiColors.accent,
                 padding: const EdgeInsets.symmetric(horizontal: 16, vertical: 14),
                 child: SelectableText(
                   messageText.trimRight(),

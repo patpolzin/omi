@@ -6,7 +6,7 @@ import AppIntents
 
 @available(iOS 17.0, *)
 struct OmiCaptureIntent: LiveActivityIntent {
-    static var title: LocalizedStringResource = "Control Omi recording"
+    static var title: LocalizedStringResource = "Control cutstone record recording"
     static var isDiscoverable: Bool = false
 
     @Parameter(title: "Recording") var recordingId: String
@@ -31,7 +31,7 @@ struct OmiCaptureIntent: LiveActivityIntent {
 /// recording while Omi is in the background, which iOS allows only from an audio recording intent.
 @available(iOS 18.0, *)
 struct OmiCaptureRecordingIntent: AudioRecordingIntent, LiveActivityIntent {
-    static var title: LocalizedStringResource = "Start Omi recording"
+    static var title: LocalizedStringResource = "Start cutstone record recording"
     static var isDiscoverable: Bool = false
 
     @Parameter(title: "Recording") var recordingId: String

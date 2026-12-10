@@ -33,7 +33,9 @@ class _OnboardingIntroScreenState extends State<OnboardingIntroScreen> with Sing
   @override
   Widget build(BuildContext context) {
     final pixelRatio = MediaQuery.of(context).devicePixelRatio;
-    const imageSize = 190.0;
+    // Short screens get a smaller picture so the title and buttons always fit.
+    final artSize = MediaQuery.sizeOf(context).height < 700 ? 220.0 : 280.0;
+    final imageSize = artSize * 190 / 280;
 
     return Stack(
       children: [
@@ -55,14 +57,14 @@ class _OnboardingIntroScreenState extends State<OnboardingIntroScreen> with Sing
               ),
               const Spacer(flex: 2),
               SizedBox(
-                width: 280,
-                height: 280,
+                width: artSize,
+                height: artSize,
                 child: Stack(
                   alignment: Alignment.center,
                   children: [
                     Container(
-                      width: 240,
-                      height: 240,
+                      width: artSize * 240 / 280,
+                      height: artSize * 240 / 280,
                       decoration: BoxDecoration(
                         shape: BoxShape.circle,
                         gradient: RadialGradient(colors: [Colors.white.withValues(alpha: 0.10), Colors.transparent]),

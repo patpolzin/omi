@@ -4,6 +4,7 @@ import 'package:omi/backend/schema/bt_device/bt_device.dart';
 import 'package:omi/services/devices.dart';
 import 'package:omi/services/devices/connectors/custom_connection.dart';
 import 'package:omi/services/devices/models.dart';
+import 'package:omi/utils/audio/aac/adts.dart';
 
 const int beeCmdGetFirmwareVersion = 0xC005;
 
@@ -64,21 +65,23 @@ class BeeDeviceConnection extends CustomDeviceConnection {
   List<int>? processAudioPacket(List<int> data) {
     if (data.length < 2) return null;
     _audioBuffer.addAll(data.sublist(2));
+    return nextBufferedAudioFrame();
+  }
 
+  @override
+  List<int>? nextBufferedAudioFrame() {
     while (_audioBuffer.length >= 7) {
-      if (_audioBuffer[0] != 0xFF || (_audioBuffer[1] & 0xF0) != 0xF0) {
+      final frameLength = AdtsFrame.frameLength(_audioBuffer);
+      // Bytes that start no frame are audio that happens to hold the sync word: waiting on them would
+      // stall the stream.
+      if (frameLength == null) {
         _audioBuffer.removeAt(0);
         continue;
       }
-
-      final frameLength = ((_audioBuffer[3] & 0x03) << 11) | (_audioBuffer[4] << 3) | ((_audioBuffer[5] & 0xE0) >> 5);
-
-      if (_audioBuffer.length >= frameLength) {
-        final frame = _audioBuffer.sublist(0, frameLength);
-        _audioBuffer.removeRange(0, frameLength);
-        return frame;
-      }
-      break;
+      if (_audioBuffer.length < frameLength) break;
+      final frame = _audioBuffer.sublist(0, frameLength);
+      _audioBuffer.removeRange(0, frameLength);
+      return frame;
     }
     return null;
   }

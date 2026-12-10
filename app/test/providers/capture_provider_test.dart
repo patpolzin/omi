@@ -16,6 +16,7 @@ import 'package:omi/backend/schema/geolocation.dart';
 import 'package:omi/backend/schema/message_event.dart';
 import 'package:omi/backend/schema/transcript_segment.dart';
 import 'package:omi/env/env.dart';
+import 'package:omi/env/on_device_first.dart';
 import 'package:omi/l10n/app_localizations.dart';
 import 'package:omi/app_globals.dart';
 import 'package:omi/models/custom_stt_config.dart';
@@ -1687,6 +1688,19 @@ void main() {
       provider.dispose();
     });
 
+    test('keeps native Omi background audio disabled on an on-device-first build', () async {
+      OnDeviceFirst.debugOverride = true;
+      addTearDown(() => OnDeviceFirst.debugOverride = false);
+      final provider = CaptureProvider();
+      provider.updateRecordingDevice(_device(id: 'AA:BB:CC:DD:EE:FF', type: DeviceType.omi));
+
+      final result = await provider.setBackgroundModeEnabled(true);
+
+      expect(result, isTrue);
+      expect(SharedPreferencesUtil().getBool('nativeBleStreamingEnabled'), isFalse);
+      provider.dispose();
+    });
+
     test('enable preserves foreground-ready when foreground streaming is already active', () async {
       final provider = CaptureProvider();
       provider.updateRecordingDevice(_device(id: 'AA:BB:CC:DD:EE:FF', type: DeviceType.omi));
@@ -1795,7 +1809,7 @@ void main() {
         final timersBefore = async.pendingTimers.length;
         var completed = false;
 
-        provider.changeAudioRecordProfile(audioCodec: BleAudioCodec.lc3FS1030).then((_) => completed = true);
+        provider.changeAudioRecordProfile(audioCodec: BleAudioCodec.mulaw16).then((_) => completed = true);
         async.flushMicrotasks();
 
         expect(completed, isTrue);
@@ -1810,7 +1824,7 @@ void main() {
         final provider = CaptureProvider();
         final timersBefore = async.pendingTimers.length;
 
-        provider.changeAudioRecordProfile(audioCodec: BleAudioCodec.lc3FS1030);
+        provider.changeAudioRecordProfile(audioCodec: BleAudioCodec.mulaw16);
         async.flushMicrotasks();
 
         expect(async.pendingTimers.length, timersBefore);

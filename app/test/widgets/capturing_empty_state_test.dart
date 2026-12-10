@@ -227,7 +227,7 @@ void main() {
           await _pumpCapturingPage(tester, capture: capture, connectivity: _StubConnectivityProvider(true));
           expect(find.byKey(const ValueKey('edit_speaker_label_protected')), findsNothing);
           expect(find.text('Keep this line.', findRichText: true), findsOneWidget);
-          if (withPhotos || !isUser) expect(find.text(isUser ? 'You' : 'Omi'), findsOneWidget);
+          if (withPhotos || !isUser) expect(find.text(isUser ? 'You' : 'memo'), findsOneWidget);
           expect(find.byKey(const Key('speaker_label_likely')), findsNothing);
           expect(find.byKey(const Key('speaker_label_confirmed')), findsNothing);
           await tester.pumpWidget(const SizedBox.shrink());

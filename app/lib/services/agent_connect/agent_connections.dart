@@ -41,7 +41,7 @@ enum ComputerAgent {
 
   /// The MCP key's name, which is also how the row finds its active key again. The suffix keeps a
   /// key someone named "Muse" or "Agent" on the web from being mistaken for one this screen made.
-  String get keyName => '${brandName ?? 'Agent'} (Omi app)';
+  String get keyName => '${brandName ?? 'Agent'} (cutstone record app)';
 }
 
 /// Mirrors the backend token check (`database/mcp_oauth.py`): only an `active`, unrevoked grant

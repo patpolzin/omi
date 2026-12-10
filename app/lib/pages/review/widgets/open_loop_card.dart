@@ -24,7 +24,7 @@ class OpenLoopQuestionCard extends StatelessWidget {
     return Container(
       key: ValueKey('open_loop_card_${card.cardId}'),
       margin: margin,
-      decoration: BoxDecoration(color: OmiColors.surface1, borderRadius: OmiRadius.xlAll),
+      decoration: OmiGlass.decoration().copyWith(border: Border.all(color: OmiColors.glassEdgeLow)),
       child: Column(
         crossAxisAlignment: CrossAxisAlignment.stretch,
         children: [

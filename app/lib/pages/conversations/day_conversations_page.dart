@@ -187,9 +187,9 @@ class _DayConversationsPageState extends State<DayConversationsPage> {
     return ChangeNotifierProvider<ConversationProvider>.value(
       value: _provider,
       child: Scaffold(
-        backgroundColor: OmiColors.surface0,
+        backgroundColor: Colors.transparent,
         appBar: AppBar(
-          backgroundColor: OmiColors.surface0,
+          backgroundColor: Colors.transparent,
           elevation: 0,
           leading: Center(child: OmiBackButton.circled(fillColor: OmiColors.surface3)),
           title: Text(dates.dayHeader(_day), style: OmiType.headline),

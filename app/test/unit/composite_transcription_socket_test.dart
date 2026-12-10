@@ -182,7 +182,7 @@ void main() {
       );
 
       expect(
-        TranscriptSocketServiceFactory.shouldBlockUnsupportedCodecFallback(BleAudioCodec.lc3FS1030, config),
+        TranscriptSocketServiceFactory.shouldBlockUnsupportedCodecFallback(BleAudioCodec.aac, config),
         isTrue,
       );
     });
@@ -195,7 +195,7 @@ void main() {
       );
 
       expect(
-        TranscriptSocketServiceFactory.shouldBlockUnsupportedCodecFallback(BleAudioCodec.lc3FS1030, config),
+        TranscriptSocketServiceFactory.shouldBlockUnsupportedCodecFallback(BleAudioCodec.aac, config),
         isFalse,
       );
     });

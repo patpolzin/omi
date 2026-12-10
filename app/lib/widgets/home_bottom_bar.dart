@@ -1,7 +1,10 @@
+import 'dart:ui' show ImageFilter;
+
 import 'package:flutter/material.dart';
 
 import 'package:font_awesome_flutter/font_awesome_flutter.dart';
 
+import 'package:omi/ui/components/omi_stone.dart';
 import 'package:omi/ui/omi_tokens.dart';
 import 'package:omi/utils/l10n_extensions.dart';
 
@@ -42,14 +45,9 @@ double homeChatBarOffset(BuildContext context) => homeBottomInset(context) + kHo
 /// floating chat bar, with a little air above it.
 double homeChatBarClearance(BuildContext context) => homeChatBarOffset(context) + kHomeChatBarHeight + 20;
 
-/// Interpolate the light fade through transparent page-coloured pixels. A zero-alpha black stop
-/// darkens intermediate gradient colours and shows up as a grey band against the light page.
-Color get _fadeStart =>
-    OmiColors.active == OmiPalette.light ? OmiColors.surface0.withValues(alpha: 0) : Colors.transparent;
-
-/// The backdrop behind Home's floating [Ask Omi | record] row: solid page colour from the screen
-/// edge up through the row, fading out above it, so list content never shows between the chat bar
-/// and the record button or around them. Paint only; a [Stack] child placed before the row.
+/// The backdrop behind Home's floating [Ask memo | record] row: frosted, tinted glass from the
+/// screen edge up through the row, fading out above it, so list content blurs away behind the chat
+/// bar and the record button while the stone still shows. Paint only; a [Stack] child placed before the row.
 class HomeChatBarBackdrop extends StatelessWidget {
   const HomeChatBarBackdrop({super.key});
 
@@ -62,14 +60,20 @@ class HomeChatBarBackdrop extends StatelessWidget {
       right: 0,
       bottom: 0,
       height: height,
+      // A frosted dock: list content blurs out under it, and the stone still shows through.
       child: IgnorePointer(
-        child: DecoratedBox(
-          decoration: BoxDecoration(
-            gradient: LinearGradient(
-              begin: Alignment.topCenter,
-              end: Alignment.bottomCenter,
-              stops: [0.0, kHomeBottomFadeHeight / height, 1.0],
-              colors: [_fadeStart, OmiColors.surface0, OmiColors.surface0],
+        child: ShaderMask(
+          blendMode: BlendMode.dstIn,
+          shaderCallback: (rect) => LinearGradient(
+            begin: Alignment.topCenter,
+            end: Alignment.bottomCenter,
+            stops: [0.0, kHomeBottomFadeHeight / height],
+            colors: const [Color(0x00000000), Color(0xFF000000)],
+          ).createShader(rect),
+          child: ClipRect(
+            child: BackdropFilter(
+              filter: ImageFilter.blur(sigmaX: 16, sigmaY: 16),
+              child: ColoredBox(color: OmiColors.surface0.withValues(alpha: 0.72)),
             ),
           ),
         ),
@@ -98,11 +102,7 @@ class HomeAskAnythingButton extends StatelessWidget {
         child: Container(
           height: kHomeChatBarHeight,
           alignment: Alignment.center,
-          decoration: BoxDecoration(
-            color: OmiColors.surface1,
-            borderRadius: OmiRadius.pillAll,
-            border: Border.all(color: OmiColors.border, width: 1),
-          ),
+          decoration: OmiGlass.decoration(radius: kHomeChatBarHeight / 2),
           child: Text(
             label,
             style: OmiType.subhead.copyWith(

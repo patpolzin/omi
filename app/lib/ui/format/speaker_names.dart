@@ -71,7 +71,7 @@ class SpeakerNames {
   String forSegment(TranscriptSegment segment, {Person? person}) {
     if (segment.sttProvider?.startsWith('on_device:') == true) return '';
     if (segment.isUser) return _ownerName ?? _l10n.you;
-    if (segment.speakerId == omiSpeakerId) return _l10n.omiAppName;
+    if (segment.speakerId == omiSpeakerId) return _l10n.assistantName;
     final assigned = person ?? (segment.personId == null ? null : _peopleById[segment.personId]);
     if (assigned != null && assigned.name.trim().isNotEmpty) return assigned.name;
     return anonymousName(segment.speakerId);
@@ -100,7 +100,7 @@ class SpeakerNames {
 
   /// "Speaker N" for a diarized [speakerId], with N from [ordinalFor].
   String anonymousName(int speakerId) {
-    if (speakerId == omiSpeakerId) return _l10n.omiAppName;
+    if (speakerId == omiSpeakerId) return _l10n.assistantName;
     if (_unresolved || (_deferShortVoices && !_ordinals.containsKey(DiarizationLabel.fromRaw(speakerId)))) {
       return _l10n.unnamedSpeakerLabel;
     }

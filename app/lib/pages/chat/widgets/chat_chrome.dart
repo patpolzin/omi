@@ -32,10 +32,8 @@ class ChatHeader extends StatelessWidget implements PreferredSizeWidget {
               ? Semantics(
                   label: context.l10n.askOmi,
                   header: true,
-                  child: Container(
-                      width: 36,
-                      height: 4,
-                      decoration: BoxDecoration(color: OmiColors.border, borderRadius: OmiRadius.pillAll)))
+                  // The cutstone mark heads the chat; dragging the header still dismisses it.
+                  child: const OmiMark(size: 32))
               : Row(mainAxisSize: MainAxisSize.min, children: [
                   ChatAppAvatar(app: app),
                   const SizedBox(width: OmiSpacing.xs),

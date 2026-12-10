@@ -9,7 +9,7 @@ final class SceneDelegate: UIResponder, UIWindowSceneDelegate {
         let controller = UIViewController()
         controller.view.backgroundColor = .systemBackground
         let label = UILabel(frame: UIScreen.main.bounds.insetBy(dx: 25, dy: 100))
-        label.text = "Omi phone test session\nKeeping this screen awake between automated steps.\nClose this app when finished."
+        label.text = "cutstone record phone test session\nKeeping this screen awake between automated steps.\nClose this app when finished."
         label.numberOfLines = 0
         label.textAlignment = .center
         label.autoresizingMask = [.flexibleWidth, .flexibleHeight]

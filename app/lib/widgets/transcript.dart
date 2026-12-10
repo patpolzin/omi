@@ -251,19 +251,14 @@ class _TranscriptWidgetState extends State<TranscriptWidget> {
   final List<GlobalKey> _matchKeys = [];
   int _previousSearchResultIndex = -1;
 
+  /// Transcript bubbles are glass on the stone: the user's tinted turquoise, other speakers tinted
+  /// with their speaker colour (faintly on limestone, where anonymous speakers stay plain glass).
   Color _getSpeakerBubbleColor(bool isUser, int speakerId, Person? person) {
-    if (OmiColors.active == OmiPalette.light) {
-      if (isUser) return OmiColors.surface2;
-      // Keep anonymous speaker bubbles quiet on the light canvas. Known
-      // speakers use a pale tint of their speaker colour so their bubbles remain
-      // distinct without carrying the dark, saturated fill from dark mode.
-      if (person == null) return OmiColors.surface2;
-      final colorIndex = (person.colorIdx ?? speakerId) % _speakerColors.length;
-      return Color.alphaBlend(_speakerColors[colorIndex].withValues(alpha: 0.15), OmiColors.surface1);
-    }
-    if (isUser) return OmiColors.surface3;
+    final light = OmiColors.active == OmiPalette.light;
+    if (isUser) return Color.alphaBlend(OmiColors.accent.withValues(alpha: light ? 0.10 : 0.20), OmiColors.glassFill);
+    if (light && person == null) return OmiColors.glassFill;
     final colorIndex = (person?.colorIdx ?? speakerId) % _speakerColors.length;
-    return _speakerColors[colorIndex].withValues(alpha: 0.8);
+    return Color.alphaBlend(_speakerColors[colorIndex].withValues(alpha: light ? 0.15 : 0.30), OmiColors.glassFill);
   }
 
   Color _getSpeakerAvatarColor(bool isUser, int speakerId, Person? person) {
@@ -1149,12 +1144,12 @@ class _TranscriptWidgetState extends State<TranscriptWidget> {
                               bottomLeft: const Radius.circular(18),
                               bottomRight: Radius.circular(isUser ? 6 : 18),
                             ),
+                            border: Border.all(
+                              color: isUser ? OmiColors.accent.withValues(alpha: 0.55) : OmiColors.glassEdgeLow,
+                            ),
                             boxShadow: [
-                              BoxShadow(
-                                color: Colors.black.withValues(alpha: 0.15),
-                                blurRadius: 4,
-                                offset: const Offset(0, 1),
-                              ),
+                              BoxShadow(color: OmiColors.glassShadow, blurRadius: 12, offset: const Offset(0, 4)),
+                              if (isUser) BoxShadow(color: OmiColors.accent.withValues(alpha: 0.25), blurRadius: 12),
                             ],
                           ),
                           child: SelectionArea(
@@ -1238,9 +1233,9 @@ class _TranscriptWidgetState extends State<TranscriptWidget> {
     );
   }
 
-  /// One line of a saved conversation (Omi v8 `.tt`): who spoke and when, then what they said, with
-  /// no bubble or avatar. The name and time are 13/600 in the tertiary ink (the owner's in the
-  /// primary ink, a voice nobody has named underlined with dots); the words are 17 pt at a 1.5 line
+  /// One line of a saved conversation on a glass card: who spoke (a turquoise or lapis name pill)
+  /// and when, then what they said, with no avatar. The name and time are 13/600 (a voice nobody
+  /// has named underlined with dots); the words are 17 pt at a 1.5 line
   /// in 80 % ink (the owner's in the primary ink). Tapping the name names the speaker; tapping the
   /// line plays the recording from there; double-tapping the words edits them.
   Widget _buildDetailLine(int segmentIdx, List<Person> people, SpeakerNames names, Set<String> askSegmentIds) {
@@ -1285,6 +1280,8 @@ class _TranscriptWidgetState extends State<TranscriptWidget> {
     final unnamed = !data.isUser && !isOmi && (person == null || person.name.trim().isEmpty);
     final labelColor = data.isUser ? OmiColors.textPrimary : OmiColors.textTertiary;
     final label = OmiType.footnote.copyWith(color: labelColor, fontWeight: FontWeight.w600, height: 1.3);
+    final lapisInk = OmiColors.isDark ? const Color(0xFF8FA3FF) : OmiColors.lapis;
+    final pillInk = data.isUser || isOmi || data.speakerId.isEven ? OmiColors.accent : lapisInk;
     final seek = widget.onSegmentTap;
     void play() {
       HapticFeedback.lightImpact();
@@ -1309,14 +1306,25 @@ class _TranscriptWidgetState extends State<TranscriptWidget> {
               Flexible(
                 child: _speakerTarget(
                   data,
-                  Text(
-                    names.forSegment(data, person: person),
-                    maxLines: 1,
-                    overflow: TextOverflow.ellipsis,
-                    style: label.copyWith(
-                      decoration: unnamed ? TextDecoration.underline : null,
-                      decorationStyle: TextDecorationStyle.dotted,
-                      decorationColor: labelColor,
+                  // The speaker's name on a small pill: turquoise for the owner and odd speakers,
+                  // lapis for even ones, so two voices read apart at a glance.
+                  Container(
+                    padding: const EdgeInsets.symmetric(horizontal: 10, vertical: 2),
+                    decoration: BoxDecoration(
+                      color: pillInk.withValues(alpha: OmiColors.isDark ? 0.18 : 0.12),
+                      borderRadius: OmiRadius.pillAll,
+                      border: Border.all(color: pillInk.withValues(alpha: 0.5)),
+                    ),
+                    child: Text(
+                      names.forSegment(data, person: person),
+                      maxLines: 1,
+                      overflow: TextOverflow.ellipsis,
+                      style: label.copyWith(
+                        color: pillInk,
+                        decoration: unnamed ? TextDecoration.underline : null,
+                        decorationStyle: TextDecorationStyle.dotted,
+                        decorationColor: pillInk,
+                      ),
                     ),
                   ),
                 ),
@@ -1386,20 +1394,25 @@ class _TranscriptWidgetState extends State<TranscriptWidget> {
             ),
           );
 
-    // 8 above and below, plus the list's 4 between segments: the design's 20 between lines.
+    // Each line is a glass card on the stone, 6 above and below plus the list's 4 between segments.
     Widget line = Padding(
-      padding: const EdgeInsets.symmetric(vertical: 8),
-      child: Column(
-        crossAxisAlignment: CrossAxisAlignment.start,
-        children: [
-          if (startsTurn || isTagging) ...[who, const SizedBox(height: 3)],
-          words,
-          if (asksToConfirm)
-            Padding(
-              padding: const EdgeInsets.only(top: OmiSpacing.xxs),
-              child: SpeakerLikelyConfirm(name: person.name, onYes: () => confirm(data), onNot: () => reject(data)),
-            ),
-        ],
+      padding: const EdgeInsets.symmetric(vertical: 6),
+      child: OmiGlass(
+        radius: 18,
+        glow: isCurrent ? OmiColors.accent : null,
+        padding: const EdgeInsets.fromLTRB(14, 10, 14, 12),
+        child: Column(
+          crossAxisAlignment: CrossAxisAlignment.start,
+          children: [
+            if (startsTurn || isTagging) ...[who, const SizedBox(height: 3)],
+            words,
+            if (asksToConfirm)
+              Padding(
+                padding: const EdgeInsets.only(top: OmiSpacing.xxs),
+                child: SpeakerLikelyConfirm(name: person.name, onYes: () => confirm(data), onNot: () => reject(data)),
+              ),
+          ],
+        ),
       ),
     );
     if (selected != null && toggle != null) {
@@ -1445,10 +1458,8 @@ class _TranscriptWidgetState extends State<TranscriptWidget> {
     if (isCurrent) {
       line = Semantics(
         selected: true,
-        child: DecoratedBox(
-          decoration: BoxDecoration(color: OmiColors.surface2, borderRadius: OmiRadius.smAll),
-          child: KeyedSubtree(key: ValueKey('transcript_current_${data.id}'), child: line),
-        ),
+        // The playing line's card glows (see [OmiGlass.glow] above).
+        child: KeyedSubtree(key: ValueKey('transcript_current_${data.id}'), child: line),
       );
     }
     return Container(

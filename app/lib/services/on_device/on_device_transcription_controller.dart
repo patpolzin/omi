@@ -3,6 +3,7 @@ import 'dart:io';
 
 import 'package:flutter/foundation.dart';
 import 'package:omi/backend/preferences.dart';
+import 'package:omi/env/on_device_first.dart';
 import 'package:omi/services/on_device/on_device_engine.dart';
 import 'package:omi/services/on_device/on_device_projection.dart';
 import 'package:omi/backend/schema/conversation.dart';
@@ -118,7 +119,10 @@ class OnDeviceTranscriptionController extends ChangeNotifier {
     }
   }
 
-  bool get shouldKeepAudioLocal => _active && _settings.enabled && (_atCap || (_paid && _settings.saveLiveHours));
+  /// Whether live audio is kept off the speech route and left for the runner. Never on an on-device-first
+  /// build: its live route is already the phone, so a second copy would only be transcribed twice.
+  bool get shouldKeepAudioLocal =>
+      !OnDeviceFirst.enabled && _active && _settings.enabled && (_atCap || (_paid && _settings.saveLiveHours));
   ServerConversation displayConversation(ServerConversation row) => applyOnDeviceProjection(row, enabled: _active);
   bool get isActive => _active;
   OnDeviceSettings get settings => _settings;

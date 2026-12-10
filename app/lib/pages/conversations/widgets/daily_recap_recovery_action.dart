@@ -64,7 +64,7 @@ class _DailyRecapRecoveryActionState extends State<DailyRecapRecoveryAction> {
           if (widget.onCreated != null) {
             await widget.onCreated!(data);
           } else {
-            await Navigator.of(context).push(MaterialPageRoute<void>(
+            await Navigator.of(context).push(omiPageRoute<void>(
               builder: (_) => DailySummaryDetailPage(summaryId: data.id, summary: data),
             ));
           }

@@ -2,7 +2,7 @@
     "@@locale": "he",
     "sessionExpiredSignInAgain": "ההפעלה פגה — יש להתחבר שוב.",
     "@@last_modified": "2024-12-26",
-    "appTitle": "Omi",
+    "appTitle": "cutstone record",
     "@appTitle": {
         "description": "The app title displayed in various places"
     },
@@ -158,7 +158,7 @@
     "@editPerson": {
         "description": "Title for edit person dialog"
     },
-    "createPersonHint": "צור אדם חדש והדרך את Omi להכיר את קולם!",
+    "createPersonHint": "צור אדם חדש והדרך את cutstone record להכיר את קולם!",
     "@createPersonHint": {
         "description": "Hint text for creating a person"
     },
@@ -212,7 +212,7 @@
     "@couldNotAccessFile": {
         "description": "Error when file access fails"
     },
-    "askOmi": "שאל את Omi",
+    "askOmi": "שאל את memo",
     "@askOmi": {
         "description": "Shortcut to ask Omi a question"
     },
@@ -350,7 +350,7 @@
     "@noMessagesYet": {
         "description": "Empty chat state message"
     },
-    "deletingMessages": "מוחק את ההודעות שלך מהזיכרון של Omi…",
+    "deletingMessages": "מוחק את ההודעות שלך מהזיכרון של cutstone record…",
     "@deletingMessages": {
         "description": "Loading text when clearing chat"
     },
@@ -390,7 +390,7 @@
     "@maxFilesLimit": {
         "description": "Max files upload warning"
     },
-    "chatWithOmi": "צ'ט עם Omi",
+    "chatWithOmi": "צ'ט עם memo",
     "@chatWithOmi": {
         "description": "Chat share subject"
     },
@@ -426,7 +426,7 @@
     "@unableToFetchApps": {
         "description": "Error when apps fail to load"
     },
-    "aboutOmi": "על Omi",
+    "aboutOmi": "על cutstone record",
     "@aboutOmi": {
         "description": "About page title"
     },
@@ -549,7 +549,7 @@
     "offlineSync": "סינכרון במצב לא מחובר",
     "autoSync": "סנכרון אוטומטי",
     "autoSyncDescription": "סנכרן אוטומטית הקלטות לא מקוונות כשהמכשיר שלך מתחבר",
-    "omiButtonActions": "פעולות כפתור Omi",
+    "omiButtonActions": "פעולות כפתור cutstone record",
     "@offlineSync": {
         "description": "Page title for offline sync"
     },
@@ -573,7 +573,7 @@
     "@developerSettings": {
         "description": "Title for developer settings page"
     },
-    "getOmiForMac": "קבל Omi ל-Mac",
+    "getOmiForMac": "קבל cutstone record ל-Mac",
     "@getOmiForMac": {
         "description": "Mac app download link"
     },
@@ -681,7 +681,7 @@
     "@unpairAndForget": {
         "description": "Unpair and forget device button"
     },
-    "deviceDisconnectedMessage": "ה-Omi שלך נותק 😔",
+    "deviceDisconnectedMessage": "ה-cutstone record שלך נותק 😔",
     "@deviceDisconnectedMessage": {
         "description": "Message shown when device is disconnected"
     },
@@ -701,7 +701,7 @@
     "@deviceNotConnected": {
         "description": "Device not connected header"
     },
-    "connectDeviceMessage": "התחבר לעצמך Omi כדי לגשת\nלהגדרות מכשיר וקילוף",
+    "connectDeviceMessage": "התחבר לעצמך cutstone record כדי לגשת\nלהגדרות מכשיר וקילוף",
     "@connectDeviceMessage": {
         "description": "Message encouraging user to connect device"
     },
@@ -833,7 +833,7 @@
     "@conversationTimeout": {
         "description": "Conversation timeout feature name"
     },
-    "conversationTimeoutConfig": "כמה זמן Omi ממתין בשקט לפני שהוא מסיים שיחה",
+    "conversationTimeoutConfig": "כמה זמן cutstone record ממתין בשקט לפני שהוא מסיים שיחה",
     "@conversationTimeoutConfig": {
         "description": "Conversation timeout configuration subtitle"
     },
@@ -865,7 +865,7 @@
     "@docs": {
         "description": "Documentation button text"
     },
-    "yourOmiInsights": "ההשקפות שלך של Omi",
+    "yourOmiInsights": "ההשקפות שלך של cutstone record",
     "@yourOmiInsights": {
         "description": "Usage page title"
     },
@@ -889,7 +889,7 @@
     "@noActivityYet": {
         "description": "Empty state title"
     },
-    "startConversationToSeeInsights": "התחל שיחה עם Omi\nכדי לראות את תובנות השימוש שלך כאן.",
+    "startConversationToSeeInsights": "התחל שיחה עם cutstone record\nכדי לראות את תובנות השימוש שלך כאן.",
     "@startConversationToSeeInsights": {
         "description": "Empty state description"
     },
@@ -897,7 +897,7 @@
     "@listening": {
         "description": "Listening stat title"
     },
-    "listeningSubtitle": "סך הזמן ש-Omi האזין בפעילות.",
+    "listeningSubtitle": "סך הזמן ש-cutstone record האזין בפעילות.",
     "@listeningSubtitle": {
         "description": "Listening stat subtitle"
     },
@@ -917,7 +917,7 @@
     "@remembering": {
         "description": "Remembering stat title"
     },
-    "unlimitedPlan": "Omi Pro",
+    "unlimitedPlan": "cutstone record Pro",
     "@unlimitedPlan": {
         "description": "Unlimited plan name"
     },
@@ -957,7 +957,7 @@
     "@upgrade": {
         "description": "Upgrade button"
     },
-    "upgradeToUnlimited": "שדרג ל-Omi Pro",
+    "upgradeToUnlimited": "שדרג ל-cutstone record Pro",
     "@upgradeToUnlimited": {
         "description": "Message shown on locked memory items"
     },
@@ -971,23 +971,23 @@
             }
         }
     },
-    "shareStatsMessage": "שיתוף הסטטיסטיקה שלי של Omi! (omi.me - העוזר AI שלך שתמיד פועל)",
+    "shareStatsMessage": "שיתוף הסטטיסטיקה שלי של cutstone record!",
     "@shareStatsMessage": {
         "description": "Share stats base message"
     },
-    "sharePeriodToday": "היום, Omi עשה:",
+    "sharePeriodToday": "היום, cutstone record עשה:",
     "@sharePeriodToday": {
         "description": "Share stats period: Today"
     },
-    "sharePeriodMonth": "חודש זה, Omi עשה:",
+    "sharePeriodMonth": "חודש זה, cutstone record עשה:",
     "@sharePeriodMonth": {
         "description": "Share stats period: Month"
     },
-    "sharePeriodYear": "השנה, Omi עשה:",
+    "sharePeriodYear": "השנה, cutstone record עשה:",
     "@sharePeriodYear": {
         "description": "Share stats period: Year"
     },
-    "sharePeriodAllTime": "עד כה, Omi עשה:",
+    "sharePeriodAllTime": "עד כה, cutstone record עשה:",
     "@sharePeriodAllTime": {
         "description": "Share stats period: All Time"
     },
@@ -1034,7 +1034,7 @@
     "debugLogs": "יומני ניפוי באגים",
     "debugLogsAutoDelete": "מוחק באופן אוטומטי לאחר 3 ימים.",
     "noLogFilesFound": "לא נמצאו קבצי יומן.",
-    "omiDebugLog": "יומן ניפוי באגים של Omi",
+    "omiDebugLog": "יומן ניפוי באגים של cutstone record",
     "logShared": "יומן שותף",
     "selectLogFile": "בחר קובץ יומן",
     "shareLogs": "שתף יומנים",
@@ -1042,7 +1042,7 @@
     "exportStarted": "ייצוא התחיל. זה אולי ייקח כמה שניות…",
     "exportAllData": "ייצא את כל הנתונים",
     "exportDataDesc": "ייצא שיחות לקובץ JSON",
-    "exportedConversations": "שיחות מיוצאות מ-Omi",
+    "exportedConversations": "שיחות מיוצאות מ-cutstone record",
     "exportShared": "ייצוא שותף",
     "deleteKnowledgeGraphTitle": "מחיקת גרף ידע?",
     "knowledgeGraphDeleted": "גרף ידע נמחק",
@@ -1139,7 +1139,7 @@
     "customVocabularyTitle": "אוצר מילים מותאם",
     "addWords": "הוסף מילים",
     "addWordsDesc": "שמות, מונחים, או מילים נדירות",
-    "vocabularyHint": "Omi, Callie, OpenAI",
+    "vocabularyHint": "cutstone record, Callie, OpenAI",
     "connect": "התחבר",
     "comingSoon": "בקרוב",
     "integrationsFooter": "חבר את האפליקציות שלך כדי לצפות בנתונים ובמדדים בצ'ט.",
@@ -1185,7 +1185,7 @@
             }
         }
     },
-    "authAccessMessage": "תצטרך להרשות ל-Omi לגשת לנתונים {appName} שלך. זה יפתח את הדפדפן שלך לאימות.",
+    "authAccessMessage": "תצטרך להרשות ל-cutstone record לגשת לנתונים {appName} שלך. זה יפתח את הדפדפן שלך לאימות.",
     "@authAccessMessage": {
         "placeholders": {
             "appName": {
@@ -1221,7 +1221,7 @@
     "permissionRevokedMessage": "האם אתה רוצה שנמחוק גם את כל ההקלטות הקיימות שלך?",
     "yes": "כן",
     "editName": "עריכת שם",
-    "howShouldOmiCallYou": "איך Omiצריך לקרוא לך?",
+    "howShouldOmiCallYou": "איך cutstone recordצריך לקרוא לך?",
     "enterYourName": "הזן את שמך",
     "nameCannotBeEmpty": "השם לא יכול להיות ריק",
     "nameUpdatedSuccessfully": "השם עודכן בהצלחה!",
@@ -1275,7 +1275,7 @@
         }
     },
     "tellUsPrimaryLanguage": "ספר לנו מהי שפתך העיקרית",
-    "languageForTranscription": "Omi משתמש בשפה הזו לתמלולים, לסיכומים ולזיכרונות.",
+    "languageForTranscription": "cutstone record משתמש בשפה הזו לתמלולים, לסיכומים ולזיכרונות.",
     "singleLanguageModeInfo": "מצב שפה יחידה מופעל. תרגום מבוטל לדיוק גבוה יותר.",
     "searchLanguageHint": "חפש שפה לפי שם או קוד",
     "noLanguagesFound": "לא נמצאו שפות",
@@ -1405,7 +1405,7 @@
             }
         }
     },
-    "authorizeOmiForTasks": "יהיה עליך להרשות ל-Omi ליצור משימות בחשבון {appName} שלך. זה יפתח את הדפדפן שלך לאימות.",
+    "authorizeOmiForTasks": "יהיה עליך להרשות ל-cutstone record ליצור משימות בחשבון {appName} שלך. זה יפתח את הדפדפן שלך לאימות.",
     "@authorizeOmiForTasks": {
         "placeholders": {
             "appName": {
@@ -1436,9 +1436,9 @@
     "importConfiguration": "ייבא תצורה",
     "exportConfiguration": "ייצא תצורה",
     "bringYourOwn": "הביא שלך",
-    "payYourSttProvider": "חינם ב-Omi. אתה משלם ישירות לספק התמלול שלך.",
+    "payYourSttProvider": "חינם ב-cutstone record. אתה משלם ישירות לספק התמלול שלך.",
     "freeMinutesMonth": "300 דקות חינם לחודש כלולות. בלתי מוגבל עם ",
-    "omiUnlimited": "Omi Unlimited",
+    "omiUnlimited": "cutstone record Unlimited",
     "hostRequired": "דרוש Host",
     "validPortRequired": "דרוש Port תקף",
     "validWebsocketUrlRequired": "דרוש WebSocket URL תקף (wss://)",
@@ -1496,7 +1496,7 @@
     "logs": "יומנים",
     "logsCopied": "יומנים הועתקו",
     "noLogsYet": "אין עדיין יומנים. הקלט משהו כדי לראות בקשות לספק התמלול שלך.",
-    "deviceUsesCodec": "{device} מקליט בפורמט שהספק הזה לא יכול לקרוא ({reason}), לכן תיעשה במקום זאת תמלול של Omi.",
+    "deviceUsesCodec": "{device} מקליט בפורמט שהספק הזה לא יכול לקרוא ({reason}), לכן תיעשה במקום זאת תמלול של cutstone record.",
     "@deviceUsesCodec": {
         "description": "Warning about device codec compatibility",
         "placeholders": {
@@ -1508,7 +1508,7 @@
             }
         }
     },
-    "omiTranscription": "תמלול Omi",
+    "omiTranscription": "תמלול cutstone record",
     "instantSpeakerLabels": "תוויות דובר מיידיות",
     "languageTranslation": "תרגום 100+ שפות",
     "autoLanguageDetection": "זיהוי שפה אוטומטי",
@@ -1586,7 +1586,7 @@
     "@enableBluetooth": {
         "description": "Title for dialog prompting user to enable Bluetooth"
     },
-    "bluetoothNeeded": "Omi זקוק ל-Bluetooth כדי להתחבר לציוד הלביש שלך. בבקשה הפעל Bluetooth ונסה שנית.",
+    "bluetoothNeeded": "cutstone record זקוק ל-Bluetooth כדי להתחבר לציוד הלביש שלך. בבקשה הפעל Bluetooth ונסה שנית.",
     "@bluetoothNeeded": {
         "description": "Explanation text for why Bluetooth is required"
     },
@@ -1606,7 +1606,7 @@
     "@backgroundActivity": {
         "description": "Title for background activity permission"
     },
-    "backgroundActivityDesc": "כדי ש-Omi ימשיך להקליט כשהמסך כבוי או כשעוברים לאפליקציה אחרת.",
+    "backgroundActivityDesc": "כדי ש-cutstone record ימשיך להקליט כשהמסך כבוי או כשעוברים לאפליקציה אחרת.",
     "@backgroundActivityDesc": {
         "description": "Description for background activity permission"
     },
@@ -1614,7 +1614,7 @@
     "@locationAccess": {
         "description": "Title for location access permission"
     },
-    "locationAccessDesc": "כדי ש-Omi יוכל לציין איפה התקיימו השיחות שלך.",
+    "locationAccessDesc": "כדי ש-cutstone record יוכל לציין איפה התקיימו השיחות שלך.",
     "@locationAccessDesc": {
         "description": "Description for location access permission"
     },
@@ -1622,7 +1622,7 @@
     "@notifications": {
         "description": "AppBar title for notifications settings page"
     },
-    "notificationsDesc": "כדי ש-Omi יוכל לשלוח לך סיכומי שיחות, תזכורות למשימות ותשובות מהאפליקציות שלך.",
+    "notificationsDesc": "כדי ש-cutstone record יוכל לשלוח לך סיכומי שיחות, תזכורות למשימות ותשובות מהאפליקציות שלך.",
     "@notificationsDesc": {
         "description": "Description for notifications permission"
     },
@@ -1645,7 +1645,7 @@
     "@backgroundLocationDeniedDesc": {
         "description": "Instructions to grant background location permission"
     },
-    "lovingOmi": "אוהב את Omi?",
+    "lovingOmi": "אוהב את cutstone record?",
     "@lovingOmi": {
         "description": "Title for the app review prompt"
     },
@@ -1653,7 +1653,7 @@
     "@maybeLater": {
         "description": "Button text to defer action"
     },
-    "speechProfileIntro": "Omi צריך ללמוד את המטרות שלך ואת הקול שלך. תוכל לשנות את זה מאוחר יותר.",
+    "speechProfileIntro": "cutstone record צריך ללמוד את המטרות שלך ואת הקול שלך. תוכל לשנות את זה מאוחר יותר.",
     "@speechProfileIntro": {
         "description": "Introduction text for speech profile setup"
     },
@@ -1718,7 +1718,7 @@
     "@tryAgain": {
         "description": "Button text to retry an action"
     },
-    "connectOmiOmiGlass": "התחבר ל-Omi / OmiGlass",
+    "connectOmiOmiGlass": "התחבר ל-cutstone record / cutstone record glass",
     "@connectOmiOmiGlass": {
         "description": "Button text to connect specific device models"
     },
@@ -1765,11 +1765,11 @@
     "@termsOfUse": {
         "description": "Link text for Terms of Use"
     },
-    "omiYourAiCompanion": "Omi – בן הלוויה בינה מלאכותית שלך",
+    "omiYourAiCompanion": "cutstone record – בן הלוויה בינה מלאכותית שלך",
     "@omiYourAiCompanion": {
         "description": "App title or branding on onboarding screen"
     },
-    "captureEveryMoment": "Omi מקליט את השיחות שלך וכותב\nעבורך את הסיכום והמשימות.",
+    "captureEveryMoment": "cutstone record מקליט את השיחות שלך וכותב\nעבורך את הסיכום והמשימות.",
     "@captureEveryMoment": {
         "description": "App value proposition or description"
     },
@@ -1785,7 +1785,7 @@
     "@microphonePermission": {
         "description": "Title for microphone permission section"
     },
-    "permissionGrantedNow": "הרשאה ניתנה! עכשיו:\n\nפתח את אפליקציית Omi בשעון שלך וטפוק \"המשך\" למטה",
+    "permissionGrantedNow": "הרשאה ניתנה! עכשיו:\n\nפתח את אפליקציית cutstone record בשעון שלך וטפוק \"המשך\" למטה",
     "@permissionGrantedNow": {
         "description": "Instructions after permission is granted"
     },
@@ -1801,7 +1801,7 @@
     "@needHelp": {
         "description": "Link to help dialog"
     },
-    "troubleshootingSteps": "פתרון בעיות:\n\n1. ודא שOmi מותקן בשעון שלך\n2. פתח את אפליקציית Omi בשעון שלך\n3. חפש את חלון ההרשאה\n4. טפוק \"אפשר\" כשתתבקש\n5. אפליקציה בשעון שלך תיסגר - פתח מחדש\n6. חזור וטפוק \"המשך\" באייפון שלך",
+    "troubleshootingSteps": "פתרון בעיות:\n\n1. ודא שcutstone record מותקן בשעון שלך\n2. פתח את אפליקציית cutstone record בשעון שלך\n3. חפש את חלון ההרשאה\n4. טפוק \"אפשר\" כשתתבקש\n5. אפליקציה בשעון שלך תיסגר - פתח מחדש\n6. חזור וטפוק \"המשך\" באייפון שלך",
     "@troubleshootingSteps": {
         "description": "Troubleshooting instructions for watch setup"
     },
@@ -1838,7 +1838,7 @@
     "@selectPrimaryLanguage": {
         "description": "Title for language selection dialog"
     },
-    "languageBenefits": "Omi משתמש בשפה הזו לתמלולים, לסיכומים ולזיכרונות.",
+    "languageBenefits": "cutstone record משתמש בשפה הזו לתמלולים, לסיכומים ולזיכרונות.",
     "@languageBenefits": {
         "description": "Explanation of why language selection matters"
     },
@@ -2027,7 +2027,7 @@
     "@addFirstMemory": {
         "description": "Button to add first memory"
     },
-    "clearMemoryTitle": "נקה את הזיכרון של Omi",
+    "clearMemoryTitle": "נקה את הזיכרון של cutstone record",
     "@clearMemoryTitle": {
         "description": "Dialog title for clearing memory"
     },
@@ -2039,7 +2039,7 @@
     "@clearMemoryButton": {
         "description": "Button text to confirm clearing all memories"
     },
-    "memoryClearedSuccess": "הזיכרון של Omi עליך נוקה",
+    "memoryClearedSuccess": "הזיכרון של cutstone record עליך נוקה",
     "@memoryClearedSuccess": {
         "description": "Snackbar success message"
     },
@@ -2236,7 +2236,7 @@
     "@translationNotice": {
         "description": "Title for dialog explaining that conversations are translated"
     },
-    "translationNoticeMessage": "Omi תורגם שיחות לשפתך העיקרית. עדכן זאת בכל עת בהגדרות → פרופילים.",
+    "translationNoticeMessage": "cutstone record תורגם שיחות לשפתך העיקרית. עדכן זאת בכל עת בהגדרות → פרופילים.",
     "@translationNoticeMessage": {
         "description": "Message explaining how translation works and where to change language settings"
     },
@@ -2485,7 +2485,7 @@
     "@privacyPolicyTitle": {
         "description": "Title for privacy policy page"
     },
-    "omiSttProvider": "Omi",
+    "omiSttProvider": "cutstone record",
     "@omiSttProvider": {
         "description": "Label for default Omi STT provider"
     },
@@ -2506,7 +2506,7 @@
     "@createKeyToGetStarted": {
         "description": "Hint to create first API key"
     },
-    "setWhenConversationsAutoEnd": "כמה זמן Omi ממתין בשקט לפני שהוא מסיים שיחה",
+    "setWhenConversationsAutoEnd": "כמה זמן cutstone record ממתין בשקט לפני שהוא מסיים שיחה",
     "@setWhenConversationsAutoEnd": {
         "description": "Description for conversation timeout setting"
     },
@@ -2752,7 +2752,7 @@
     "@checksForAudioFiles": {
         "description": "Step 1: Checking for audio files"
     },
-    "omiSyncsAudioFiles": "לאחר מכן Omi מסנכרן את קבצי השמע עם השרת",
+    "omiSyncsAudioFiles": "לאחר מכן cutstone record מסנכרן את קבצי השמע עם השרת",
     "@omiSyncsAudioFiles": {
         "description": "Step 2: Syncing audio files"
     },
@@ -2764,7 +2764,7 @@
     "@youreAllSet": {
         "description": "Completion message when onboarding is finished"
     },
-    "startUsingOmi": "התחל להשתמש ב-Omi",
+    "startUsingOmi": "התחל להשתמש ב-cutstone record",
     "@startUsingOmi": {
         "description": "Button to complete onboarding and start using the app"
     },
@@ -2881,7 +2881,7 @@
     "@showAll": {
         "description": "Button text to show all items"
     },
-    "noTasksForToday": "אין משימות להיום.\nבקש מ-Omi משימות נוספות או צור באופן ידני.",
+    "noTasksForToday": "אין משימות להיום.\nבקש מ-memo משימות נוספות או צור באופן ידני.",
     "@noTasksForToday": {
         "description": "Message shown when there are no tasks due today"
     },
@@ -3076,7 +3076,7 @@
     "@createNewApp": {
         "description": "Title for the create new app page"
     },
-    "buildSubmitCustomOmiApp": "בנה והגש את אפליקציית Omi המותאמת שלך",
+    "buildSubmitCustomOmiApp": "בנה והגש את אפליקציית cutstone record המותאמת שלך",
     "@buildSubmitCustomOmiApp": {
         "description": "Subtitle describing the purpose of the create app page"
     },
@@ -3136,7 +3136,7 @@
     "@makeMyAppPublic": {
         "description": "Checkbox label for making app publicly available"
     },
-    "submitAppTermsAgreement": "בהגשת אפליקציה זו, אני מסכים לתנאי השירות ולמדיניות הפרטיות של Omi AI",
+    "submitAppTermsAgreement": "בהגשת אפליקציה זו, אני מסכים לתנאי השירות ולמדיניות הפרטיות של cutstone record AI",
     "@submitAppTermsAgreement": {
         "description": "Terms and conditions agreement checkbox text"
     },
@@ -3192,7 +3192,7 @@
     "@dataAccessNotice": {
         "description": "Dialog title warning about app data access"
     },
-    "dataAccessWarning": "אפליקציה זו תוכל לגשת לנתונים שלך. Omi AI אינה אחראית לאופן שבו הנתונים שלך משמשים, משתנים או נמחקים על ידי אפליקציה זו",
+    "dataAccessWarning": "אפליקציה זו תוכל לגשת לנתונים שלך. cutstone record AI אינה אחראית לאופן שבו הנתונים שלך משמשים, משתנים או נמחקים על ידי אפליקציה זו",
     "@dataAccessWarning": {
         "description": "Warning message about app data access in confirmation dialog"
     },
@@ -3652,11 +3652,11 @@
     "@pro": {
         "description": "Badge label for pro/unlimited users"
     },
-    "upgradeToPro": "שדרג ל-Omi Pro",
+    "upgradeToPro": "שדרג ל-cutstone record Pro",
     "@upgradeToPro": {
         "description": "Subscription banner button text"
     },
-    "getOmiDevice": "קנה מכשיר Omi",
+    "getOmiDevice": "קנה מכשיר cutstone record",
     "@getOmiDevice": {
         "description": "Widget title for device promotion"
     },
@@ -3743,7 +3743,7 @@
     "@makeAllMemoriesPublic": {
         "description": "Action to make all memories public"
     },
-    "permanentlyRemoveAllMemories": "הסר באופן קבוע את כל הזיכרונות מ-Omi",
+    "permanentlyRemoveAllMemories": "הסר באופן קבוע את כל הזיכרונות מ-cutstone record",
     "@permanentlyRemoveAllMemories": {
         "description": "Description for deleting all memories"
     },
@@ -3755,7 +3755,7 @@
     "@allMemoriesAreNowPublic": {
         "description": "Success message after making all memories public"
     },
-    "clearOmisMemory": "נקה את הזיכרון של Omi",
+    "clearOmisMemory": "נקה את הזיכרון של cutstone record",
     "@clearOmisMemory": {
         "description": "Confirmation dialog title for clearing all memories"
     },
@@ -3768,11 +3768,11 @@
             }
         }
     },
-    "omisMemoryCleared": "הזיכרון של Omi עליך נוקה",
+    "omisMemoryCleared": "הזיכרון של cutstone record עליך נוקה",
     "@omisMemoryCleared": {
         "description": "Success message after clearing all memories"
     },
-    "welcomeToOmi": "ברוכים הבאים ל-Omi",
+    "welcomeToOmi": "ברוכים הבאים ל-cutstone record",
     "@welcomeToOmi": {
         "description": "Welcome message on auth screen"
     },
@@ -3831,7 +3831,7 @@
     "tryDifferentSearchTerm": "נסה מונח חיפוש אחר",
     "pleaseEnterYourName": "אנא הזן את שמך",
     "nameMustBeAtLeast2Characters": "השם חייב להיות לפחות 2 תווים",
-    "tellUsHowYouWouldLikeToBeAddressed": "ספר לנו איך היית רוצה להיקרא. זה עוזר להתאים אישית את חוויית Omi שלך.",
+    "tellUsHowYouWouldLikeToBeAddressed": "ספר לנו איך היית רוצה להיקרא. זה עוזר להתאים אישית את חוויית cutstone record שלך.",
     "charactersCount": "{count} תווים",
     "@charactersCount": {
         "placeholders": {
@@ -3842,13 +3842,13 @@
     },
     "microphoneAccess": "גישה למיקרופון",
     "recordAudioConversations": "הקלט שיחות אודיו",
-    "microphoneAccessDescription": "Omi צריכה גישה למיקרופון כדי להקליט את השיחות שלך ולספק עתודות.",
+    "microphoneAccessDescription": "cutstone record צריכה גישה למיקרופון כדי להקליט את השיחות שלך ולספק עתודות.",
     "screenRecording": "הקלטת מסך",
     "captureSystemAudioFromMeetings": "תפוס אודיו מערכת מפגישות",
-    "screenRecordingDescription": "Omi זקוקה להרשאת הקלטת מסך כדי לתפוס אודיו מערכת מהפגישות בדפדפן שלך.",
+    "screenRecordingDescription": "cutstone record זקוקה להרשאת הקלטת מסך כדי לתפוס אודיו מערכת מהפגישות בדפדפן שלך.",
     "accessibility": "נגישות",
     "detectBrowserBasedMeetings": "זהה פגישות מבוססות דפדפן",
-    "accessibilityDescription": "Omi זקוקה להרשאת נגישות כדי לזהות כאשר אתה משתתף בפגישות Zoom, Meet או Teams בדפדפן שלך.",
+    "accessibilityDescription": "cutstone record זקוקה להרשאת נגישות כדי לזהות כאשר אתה משתתף בפגישות Zoom, Meet או Teams בדפדפן שלך.",
     "pleaseWait": "אנא המתן…",
     "joinTheCommunity": "הצטרף לקהילה!",
     "loadingProfile": "טוען פרופיל…",
@@ -3859,12 +3859,12 @@
     "setYourName": "קבע את שמך",
     "changeYourName": "שנה את שמך",
     "voiceAndPeople": "קול ואנשים",
-    "teachOmiYourVoice": "לימד את Omi את קולך",
-    "tellOmiWhoSaidIt": "ספר ל-Omi מי אמר זאת 🗣️",
+    "teachOmiYourVoice": "לימד את cutstone record את קולך",
+    "tellOmiWhoSaidIt": "ספר ל-cutstone record מי אמר זאת 🗣️",
     "payment": "תשלום",
     "addOrChangeYourPaymentMethod": "הוסף או שנה את שיטת התשלום שלך",
     "preferences": "העדפות",
-    "helpImproveOmiBySharing": "עזור לשפר את Omi בשיתוף נתוני ניתוח מאומתות",
+    "helpImproveOmiBySharing": "עזור לשפר את cutstone record בשיתוף נתוני ניתוח מאומתות",
     "deleteAccount": "מחק חשבון",
     "deleteYourAccountAndAllData": "מחק את חשבונך וכל הנתונים שלך",
     "clearLogs": "נקה יומנים",
@@ -3872,7 +3872,7 @@
     "exportConversations": "ייצא שיחות",
     "exportAllConversationsToJson": "ייצא את כל השיחות שלך לקובץ JSON.",
     "conversationsExportStarted": "ייצוא שיחות החל. זה עשוי לקחת כמה שניות, אנא המתן.",
-    "mcpDescription": "כדי לחבר את Omi עם יישומים אחרים כדי לקרוא, לחפוש ולנהל את הזיכרונות והשיחות שלך. צור מפתח כדי להתחיל.",
+    "mcpDescription": "כדי לחבר את cutstone record עם יישומים אחרים כדי לקרוא, לחפוש ולנהל את הזיכרונות והשיחות שלך. צור מפתח כדי להתחיל.",
     "apiKeys": "מפתחות API",
     "errorLabel": "שגיאה: {error}",
     "@errorLabel": {
@@ -3890,7 +3890,7 @@
     "triggersWhenAudioBytesReceived": "מופעל כאשר מתקבלים בתים אודיו.",
     "everyXSeconds": "כל x שניות",
     "triggersWhenDaySummaryGenerated": "מופעל כאשר מתבצע סיכום יום.",
-    "tryLatestExperimentalFeatures": "נסה את התכונות הניסיוניות העדכניות מקבוצת Omi.",
+    "tryLatestExperimentalFeatures": "נסה את התכונות הניסיוניות העדכניות מקבוצת cutstone record.",
     "transcriptionServiceDiagnosticStatus": "מצב אבחון של שירות תמלול",
     "enableDetailedDiagnosticMessages": "הפעל הודעות אבחון מפורטות משירות התמלול",
     "autoCreateAndTagNewSpeakers": "צור וציין בעלי קול חדשים באופן אוטומטי",
@@ -3926,7 +3926,7 @@
             }
         }
     },
-    "letOmiChooseAutomatically": "תן לOmi לבחור את האפליקציה הטובה ביותר באופן אוטומטי",
+    "letOmiChooseAutomatically": "תן לcutstone record לבחור את האפליקציה הטובה ביותר באופן אוטומטי",
     "deleteConversationConfirmation": "למחוק את השיחה הזו? לא ניתן לבטל זאת.",
     "conversationDeleted": "השיחה נמחקה",
     "generatingLink": "הוצר קישור…",
@@ -4065,7 +4065,7 @@
             }
         }
     },
-    "translatedByOmi": "תורגם על ידי Omi",
+    "translatedByOmi": "תורגם על ידי cutstone record",
     "@translatedByOmi": {
         "description": "Credit line for translations"
     },
@@ -4181,7 +4181,7 @@
     "@customVocabularyHeader": {
         "description": "Custom vocabulary section header"
     },
-    "addWordsDescription": "הוסף מילים שOmi צריכה להכיר בזמן התמלול.",
+    "addWordsDescription": "הוסף מילים שcutstone record צריכה להכיר בזמן התמלול.",
     "@addWordsDescription": {
         "description": "Custom vocabulary description"
     },
@@ -4234,7 +4234,7 @@
     "exportConversationsDescription": "ייצא שיחות ל-JSON",
     "exportingConversations": "ייצוא שיחות…",
     "deleteKnowledgeGraphQuestion": "מחק גרף ידע?",
-    "connectOmiWithAI": "חבר את Omi עם עוזרים AI",
+    "connectOmiWithAI": "חבר את cutstone record עם עוזרים AI",
     "noAPIKeys": "אין מפתחות API. צור אחד כדי להתחיל.",
     "autoCreateWhenDetected": "צור באופן אוטומטי כאשר שם מזוהה",
     "trackPersonalGoals": "עקוב אחר יעדים אישיים בדף הבית",
@@ -4254,7 +4254,7 @@
     "@holdOnPreparingForm": {
         "description": "Loading message while preparing form"
     },
-    "bySubmittingYouAgreeToOmi": "בהגשה, אתה מסכים ל-Omi",
+    "bySubmittingYouAgreeToOmi": "בהגשה, אתה מסכים ל-cutstone record",
     "@bySubmittingYouAgreeToOmi": {
         "description": "Text before Terms & Privacy Policy link"
     },
@@ -4462,7 +4462,7 @@
     "@issueActivatingApp": {
         "description": "Dialog description for activation error"
     },
-    "dataAccessNoticeDescription": "אפליקציה זו תגיע לגישה לנתונים שלך. Omi AI אינה אחראית לאופן השימוש, השינוי או המחיקה של הנתונים שלך על ידי אפליקציה זו.",
+    "dataAccessNoticeDescription": "אפליקציה זו תגיע לגישה לנתונים שלך. cutstone record AI אינה אחראית לאופן השימוש, השינוי או המחיקה של הנתונים שלך על ידי אפליקציה זו.",
     "@dataAccessNoticeDescription": {
         "description": "Description for data access notice dialog"
     },
@@ -4594,15 +4594,15 @@
             }
         }
     },
-    "omiApiKeys": "מפתחות API של Omi",
+    "omiApiKeys": "מפתחות API של cutstone record",
     "@omiApiKeys": {
         "description": "Dialog title for API keys info"
     },
-    "apiKeysDescription": "מפתחות API משמשים לאימות כאשר האפליקציה שלך תקשרת עם שרת Omi. הם מאפשרים לאפליקציה שלך ליצור זיכרונות ולגשת לשירותי Omi אחרים בצורה מאובטחת.",
+    "apiKeysDescription": "מפתחות API משמשים לאימות כאשר האפליקציה שלך תקשרת עם שרת cutstone record. הם מאפשרים לאפליקציה שלך ליצור זיכרונות ולגשת לשירותי cutstone record אחרים בצורה מאובטחת.",
     "@apiKeysDescription": {
         "description": "Description of what API keys are used for"
     },
-    "aboutOmiApiKeys": "אודות מפתחות API של Omi",
+    "aboutOmiApiKeys": "אודות מפתחות API של cutstone record",
     "@aboutOmiApiKeys": {
         "description": "Tooltip for API keys info button"
     },
@@ -4933,7 +4933,7 @@
             }
         }
     },
-    "omiTraining": "הדרכה של Omi",
+    "omiTraining": "הדרכה של cutstone record",
     "@omiTraining": {
         "description": "Title for the Omi Training page/section"
     },
@@ -4941,7 +4941,7 @@
     "@trainingDataProgram": {
         "description": "Label for training data program"
     },
-    "getOmiUnlimitedFree": "קבל Omi Pro בחינם על ידי תרומת הנתונים שלך לאימון מודלי AI.",
+    "getOmiUnlimitedFree": "קבל cutstone record Pro בחינם על ידי תרומת הנתונים שלך לאימון מודלי AI.",
     "@getOmiUnlimitedFree": {
         "description": "Description for getting Omi Unlimited free by contributing data"
     },
@@ -4949,7 +4949,7 @@
     "@trainingDataBullets": {
         "description": "Bullet points explaining training data program benefits"
     },
-    "learnMoreAtOmiTraining": "למד עוד בכתובת omi.me/training",
+    "learnMoreAtOmiTraining": "למד עוד…",
     "@learnMoreAtOmiTraining": {
         "description": "Link text to learn more about training"
     },
@@ -5096,7 +5096,7 @@
     "@unlimitedConversations": {
         "description": "Feature: unlimited conversations"
     },
-    "askOmiAnything": "שאל את Omi כל דבר על חייך",
+    "askOmiAnything": "שאל את memo כל דבר על חייך",
     "@askOmiAnything": {
         "description": "Feature: ask Omi anything"
     },
@@ -5309,7 +5309,7 @@
     "@minutes": {
         "description": "Unit label for minutes"
     },
-    "omiHas": "ל-Omi יש:",
+    "omiHas": "ל-cutstone record יש:",
     "@omiHas": {
         "description": "Fallback text for share stats when period is unknown"
     },
@@ -5783,7 +5783,7 @@
     "@additionalSpeechSampleRemoved": {
         "description": "Confirmation message when an additional speech sample is deleted"
     },
-    "consentDataMessage": "בהמשך, השיחות, ההקלטות והמידע האישי שלך יאוחסנו בצורה מאובטחת בשרתים שלנו. הקלטות האודיו והתמלולים שלך מעובדים על ידי שירותי AI של צד שלישי (כולל Deepgram לתמלול ו-OpenAI לניתוח) כדי לספק לך תובנות מבוססות AI ולאפשר את כל תכונות האפליקציה.",
+    "consentDataMessage": "בהמשך, אתם מסכימים שהשיחות, ההקלטות והמידע האישי שלכם יישמרו בבטחה בשרת cutstone record שלכם. ההקלטות מתומללות בטלפון שלכם, כך שהשמע נשאר במכשיר אלא אם תפעילו תמלול בענן בהגדרות. memo קורא את התמלולים שלכם דרך Maple AI, שירות בינה מלאכותית פרטי ומוצפן, כדי לכתוב סיכומים, למצוא משימות ולענות על השאלות שלכם.",
     "@consentDataMessage": {
         "description": "Consent message explaining how user data will be stored and used"
     },
@@ -5799,7 +5799,8 @@
     "@enableApps": {
         "description": "Menu item text to navigate to apps page and enable more chat apps"
     },
-    "omiAppName": "Omi",
+    "omiAppName": "cutstone record",
+    "assistantName": "memo",
     "@omiAppName": {
         "description": "The Omi app/assistant name shown in chat app selection"
     },
@@ -5831,19 +5832,19 @@
     "@checkingAppleWatch": {
         "description": "Loading text while checking Apple Watch status"
     },
-    "installOmiOnAppleWatch": "התקן Omi ב-\nApple Watch",
+    "installOmiOnAppleWatch": "התקן cutstone record ב-\nApple Watch",
     "@installOmiOnAppleWatch": {
         "description": "Title prompting user to install Omi on Apple Watch"
     },
-    "installOmiOnAppleWatchDescription": "כדי להשתמש ב-Apple Watch שלך עם Omi, תחילה עליך להתקין את אפליקציית Omi בשעון שלך.",
+    "installOmiOnAppleWatchDescription": "כדי להשתמש ב-Apple Watch שלך עם cutstone record, תחילה עליך להתקין את אפליקציית cutstone record בשעון שלך.",
     "@installOmiOnAppleWatchDescription": {
         "description": "Description explaining need to install Omi app on watch"
     },
-    "openOmiOnAppleWatch": "פתח Omi ב-\nApple Watch",
+    "openOmiOnAppleWatch": "פתח cutstone record ב-\nApple Watch",
     "@openOmiOnAppleWatch": {
         "description": "Title prompting user to open Omi on Apple Watch"
     },
-    "openOmiOnAppleWatchDescription": "אפליקציית Omi מותקנת ב-Apple Watch שלך. פתח אותה והקש Start כדי להתחיל.",
+    "openOmiOnAppleWatchDescription": "אפליקציית cutstone record מותקנת ב-Apple Watch שלך. פתח אותה והקש Start כדי להתחיל.",
     "@openOmiOnAppleWatchDescription": {
         "description": "Description explaining Omi is installed and user should open it"
     },
@@ -5855,7 +5856,7 @@
     "@iveInstalledAndOpenedTheApp": {
         "description": "Button text confirming user has installed and opened the app"
     },
-    "unableToOpenWatchApp": "לא ניתן לפתוח אפליקציית Apple Watch. אנא פתח ידנית את אפליקציית Watch בשעון Apple Watch שלך והתקן את Omi מסעיף \"Available Apps\".",
+    "unableToOpenWatchApp": "לא ניתן לפתוח אפליקציית Apple Watch. אנא פתח ידנית את אפליקציית Watch בשעון Apple Watch שלך והתקן את cutstone record מסעיף \"Available Apps\".",
     "@unableToOpenWatchApp": {
         "description": "Error message when Watch app cannot be opened automatically"
     },
@@ -5863,7 +5864,7 @@
     "@appleWatchConnectedSuccessfully": {
         "description": "Success message when Apple Watch connects"
     },
-    "appleWatchNotReachable": "Apple Watch עדיין לא זמין. אנא ודא שאפליקציית Omi פתוחה בשעון שלך.",
+    "appleWatchNotReachable": "Apple Watch עדיין לא זמין. אנא ודא שאפליקציית cutstone record פתוחה בשעון שלך.",
     "@appleWatchNotReachable": {
         "description": "Error message when Apple Watch is not reachable"
     },
@@ -5977,7 +5978,7 @@
     "@noSummary": {
         "description": "Message when no summary is available"
     },
-    "updateOmiFirmware": "עדכן firmware של Omi",
+    "updateOmiFirmware": "עדכן firmware של cutstone record",
     "@updateOmiFirmware": {
         "description": "Button text to update Omi device firmware"
     },
@@ -5989,7 +5990,7 @@
     "@welcomeBackSimple": {
         "description": "Simple welcome message without user name"
     },
-    "addVocabularyDescription": "הוסף מילים שOmi צריך לזהות במהלך תמלול.",
+    "addVocabularyDescription": "הוסף מילים שcutstone record צריך לזהות במהלך תמלול.",
     "@addVocabularyDescription": {
         "description": "Description for custom vocabulary section"
     },
@@ -6222,7 +6223,7 @@
     "@wrappedNoDataAvailable": {
         "description": "Shown when wrapped result is null"
     },
-    "wrappedOmiLifeRecap": "סיכום החיים של Omi",
+    "wrappedOmiLifeRecap": "סיכום החיים של cutstone record",
     "@wrappedOmiLifeRecap": {
         "description": "Subtitle on the intro card"
     },
@@ -6230,7 +6231,7 @@
     "@wrappedSwipeUpToBegin": {
         "description": "Instruction text on intro card"
     },
-    "wrappedShareText": "ה-2025 שלי, זכור על ידי Omi ✨ omi.me/wrapped",
+    "wrappedShareText": "ה-2025 שלי, זכור על ידי cutstone record ✨",
     "@wrappedShareText": {
         "description": "Text shared when sharing wrapped images"
     },
@@ -6258,7 +6259,7 @@
     "@wrappedMy2025": {
         "description": "Title text for shareable image"
     },
-    "wrappedRememberedByOmi": "זכור על ידי Omi",
+    "wrappedRememberedByOmi": "זכור על ידי cutstone record",
     "@wrappedRememberedByOmi": {
         "description": "Subtitle text for shareable image"
     },
@@ -6542,7 +6543,7 @@
     "@notificationFrequency": {
         "description": "Section header for notification frequency settings"
     },
-    "controlNotificationFrequency": "שלוט בתדירות של הודעות Omi פרואקטיביות שלך.",
+    "controlNotificationFrequency": "שלוט בתדירות של הודעות cutstone record פרואקטיביות שלך.",
     "@controlNotificationFrequency": {
         "description": "Description for notification frequency control"
     },
@@ -6574,7 +6575,7 @@
     "@dailyScoreExplanation": {
         "description": "Explanation of how daily score is calculated"
     },
-    "notificationFrequencyDescription": "שלוט בתדירות של הודעות ותזכורות פרואקטיביות של Omi.",
+    "notificationFrequencyDescription": "שלוט בתדירות של הודעות ותזכורות פרואקטיביות של cutstone record.",
     "@notificationFrequencyDescription": {
         "description": "Description text for notification frequency section"
     },
@@ -6844,7 +6845,7 @@
     "@noRecordings": {
         "description": "Empty state title when there are no recordings"
     },
-    "audioFromOmiWillAppearHere": "אודיו מהמכשיר Omi שלך יופיע כאן",
+    "audioFromOmiWillAppearHere": "אודיו מהמכשיר cutstone record שלך יופיע כאן",
     "@audioFromOmiWillAppearHere": {
         "description": "Empty state description for recordings"
     },
@@ -7024,7 +7025,7 @@
     "@batteryUsageHigher": {
         "description": "Warning about battery usage"
     },
-    "considerOmiCloud": "שקול להשתמש ב-Omi Cloud לביצועים טובים יותר.",
+    "considerOmiCloud": "שקול להשתמש ב-cutstone record Cloud לביצועים טובים יותר.",
     "@considerOmiCloud": {
         "description": "Suggestion to use cloud transcription"
     },
@@ -7251,7 +7252,7 @@
             }
         }
     },
-    "omiTranscriptionOptimized": "התמלול החי של Omi בנוי לשיחות בזמן אמת ומציין מי אמר מה.",
+    "omiTranscriptionOptimized": "התמלול החי של cutstone record בנוי לשיחות בזמן אמת ומציין מי אמר מה.",
     "@omiTranscriptionOptimized": {
         "description": "Description of Omi transcription features"
     },
@@ -7373,7 +7374,7 @@
     "@writeReviewOptional": {
         "description": "Hint text for review input field"
     },
-    "setupQuestionsIntro": "עזור לנו לשפר את Omi על ידי מענה לכמה שאלות. 🫶 💜",
+    "setupQuestionsIntro": "עזור לנו לשפר את cutstone record על ידי מענה לכמה שאלות. 🫶 💜",
     "@setupQuestionsIntro": {
         "description": "Intro text for setup questions page"
     },
@@ -7381,7 +7382,7 @@
     "@setupQuestionProfession": {
         "description": "Question about profession"
     },
-    "setupQuestionUsage": "2. איפה אתה מתכנן להשתמש ב-Omi שלך?",
+    "setupQuestionUsage": "2. איפה אתה מתכנן להשתמש ב-cutstone record שלך?",
     "@setupQuestionUsage": {
         "description": "Question about Omi usage location"
     },
@@ -8027,8 +8028,8 @@
         "description": "Title for low battery notification"
     },
     "lowBatteryAlertBody": "הסוללה שלך ב-{level}%. הגיע הזמן לטעון! 🔋",
-    "batteryFullyChargedTitle": "Omi טעון לגמרי",
-    "batteryFullyChargedBody": "מכשיר Omi שלך טעון לגמרי. אפשר לנתק אותו!",
+    "batteryFullyChargedTitle": "cutstone record טעון לגמרי",
+    "batteryFullyChargedBody": "מכשיר cutstone record שלך טעון לגמרי. אפשר לנתק אותו!",
     "@lowBatteryAlertBody": {
         "description": "Body text for low battery notification",
         "placeholders": {
@@ -8037,11 +8038,11 @@
             }
         }
     },
-    "deviceDisconnectedNotificationTitle": "התקן Omi שלך התנתק",
+    "deviceDisconnectedNotificationTitle": "התקן cutstone record שלך התנתק",
     "@deviceDisconnectedNotificationTitle": {
         "description": "Title for device disconnected notification"
     },
-    "deviceDisconnectedNotificationBody": "אנא התחבר מחדש כדי להמשיך להשתמש ב-Omi שלך.",
+    "deviceDisconnectedNotificationBody": "אנא התחבר מחדש כדי להמשיך להשתמש ב-cutstone record שלך.",
     "@deviceDisconnectedNotificationBody": {
         "description": "Body text for device disconnected notification"
     },
@@ -8049,7 +8050,7 @@
     "@firmwareUpdateAvailable": {
         "description": "Title for firmware update available dialog"
     },
-    "firmwareUpdateAvailableDescription": "עדכון קושחה חדש ({version}) זמין להתקן Omi שלך. האם תרצה לעדכן כעת?",
+    "firmwareUpdateAvailableDescription": "עדכון קושחה חדש ({version}) זמין להתקן cutstone record שלך. האם תרצה לעדכן כעת?",
     "@firmwareUpdateAvailableDescription": {
         "description": "Description for firmware update dialog with version parameter",
         "placeholders": {
@@ -8104,7 +8105,7 @@
     "@almostDone": {
         "description": "Migration is almost complete"
     },
-    "omiSays": "Omi אומר",
+    "omiSays": "memo אומר",
     "@omiSays": {
         "description": "Notification title for omi app messages"
     },
@@ -8443,7 +8444,7 @@
     "@nextButton": {
         "description": "Button text to proceed to next step"
     },
-    "connectOmiDevice": "חבר התקן Omi",
+    "connectOmiDevice": "חבר התקן cutstone record",
     "@connectOmiDevice": {
         "description": "Button text to connect Omi device"
     },
@@ -8484,7 +8485,7 @@
     "@transcriptionJsonPlaceholder": {
         "description": "JSON configuration placeholder hint text in transcription settings"
     },
-    "transcriptionSourceOmi": "Omi",
+    "transcriptionSourceOmi": "cutstone record",
     "@transcriptionSourceOmi": {
         "description": "Tab title for Omi transcription source option"
     },
@@ -8526,7 +8527,7 @@
             }
         }
     },
-    "actionItemReminderTitle": "תזכורת Omi",
+    "actionItemReminderTitle": "תזכורת cutstone record",
     "@actionItemReminderTitle": {
         "description": "Title for action item reminder notifications"
     },
@@ -8570,7 +8571,7 @@
     "@onboardingComplete": {
         "description": "Onboarding step title for completion"
     },
-    "onboardingWelcomeToOmi": "ברוכים הבאים ל-Omi",
+    "onboardingWelcomeToOmi": "ברוכים הבאים ל-cutstone record",
     "@onboardingWelcomeToOmi": {
         "description": "Onboarding step description for sign in"
     },
@@ -9322,7 +9323,7 @@
     },
     "mcpConnectionFailed": "חיבור לשרת MCP נכשל",
     "authorizingMcpServer": "מאשר…",
-    "whereDidYouHearAboutOmi": "איך גילית את Omi?",
+    "whereDidYouHearAboutOmi": "איך גילית את cutstone record?",
     "tiktok": "TikTok",
     "youtube": "YouTube",
     "instagram": "Instagram",
@@ -9343,7 +9344,7 @@
     "pairNewDevice": "חבר התקן חדש",
     "dontSeeYourDevice": "לא רואה את ההתקן שלך?",
     "reportAnIssue": "דווח על בעיה",
-    "pairingTitleOmi": "הפעל את Omi",
+    "pairingTitleOmi": "הפעל את cutstone record",
     "@pairingTitleOmi": {
         "description": "Pairing title for Omi device"
     },
@@ -9351,7 +9352,7 @@
     "@pairingDescOmi": {
         "description": "Pairing description for Omi device"
     },
-    "pairingTitleOmiDevkit": "הכנס את Omi DevKit למצב זיווג",
+    "pairingTitleOmiDevkit": "הכנס את cutstone record DevKit למצב זיווג",
     "@pairingTitleOmiDevkit": {
         "description": "Pairing title for Omi DevKit"
     },
@@ -9359,7 +9360,7 @@
     "@pairingDescOmiDevkit": {
         "description": "Pairing description for Omi DevKit"
     },
-    "pairingTitleOmiGlass": "הפעל את Omi Glass",
+    "pairingTitleOmiGlass": "הפעל את cutstone record Glass",
     "@pairingTitleOmiGlass": {
         "description": "Pairing title for Omi Glass"
     },
@@ -9411,7 +9412,7 @@
     "@pairingTitleAppleWatch": {
         "description": "Pairing title for Apple Watch"
     },
-    "pairingDescAppleWatch": "התקן ופתח את אפליקציית Omi ב-Apple Watch שלך, לאחר מכן הקש על חיבור באפליקציה.",
+    "pairingDescAppleWatch": "התקן ופתח את אפליקציית cutstone record ב-Apple Watch שלך, לאחר מכן הקש על חיבור באפליקציה.",
     "@pairingDescAppleWatch": {
         "description": "Pairing description for Apple Watch"
     },
@@ -9505,7 +9506,7 @@
     "@onboardingWhatIKnowAboutYouTitle": {
         "description": "Title for onboarding step that previews the memory graph"
     },
-    "onboardingWhatIKnowAboutYouDescription": "מפה זו מתעדכנת כש-Omi לומד מהשיחות שלך.",
+    "onboardingWhatIKnowAboutYouDescription": "מפה זו מתעדכנת כש-cutstone record לומד מהשיחות שלך.",
     "@onboardingWhatIKnowAboutYouDescription": {
         "description": "Description for onboarding memory graph preview step"
     },
@@ -9559,7 +9560,7 @@
         "description": "Confirmation dialog message for cleaning today task deadlines"
     },
     "tasksOverdue": "逾期",
-    "phoneCallsWithOmi": "שיחות טלפון עם Omi",
+    "phoneCallsWithOmi": "שיחות טלפון עם cutstone record",
     "phoneCallsSubtitle": "השתמש בשיחות עם תמלול בזמן אמת",
     "phoneSetupStep1Title": "אמת את מספר הטלפון שלך",
     "phoneSetupStep1Subtitle": "נתקשר אליך כדי לאשר שזה שלך",
@@ -9664,11 +9665,11 @@
     "@showTasksOnHomepage": {
         "description": "Description for show tasks toggle in developer settings"
     },
-    "phoneCallsUnlimitedOnly": "שיחות טלפון דרך Omi",
+    "phoneCallsUnlimitedOnly": "שיחות טלפון דרך cutstone record",
     "@phoneCallsUnlimitedOnly": {
         "description": "Title for the phone calls upsell sheet shown to non-unlimited users"
     },
-    "phoneCallsUpsellSubtitle": "בצע שיחות דרך Omi וקבל תמלול בזמן אמת, סיכומים אוטומטיים ועוד. זמין אך ורק למנויי תוכנית Unlimited.",
+    "phoneCallsUpsellSubtitle": "בצע שיחות דרך cutstone record וקבל תמלול בזמן אמת, סיכומים אוטומטיים ועוד. זמין אך ורק למנויי תוכנית Unlimited.",
     "@phoneCallsUpsellSubtitle": {
         "description": "Subtitle explaining phone calls feature on upsell sheet"
     },
@@ -9785,7 +9786,7 @@
     "fairUse3Day": "3 ימים מתגלגל",
     "fairUseWeekly": "שבוע מתגלגל",
     "fairUseAboutTitle": "אודות שימוש הוגן",
-    "fairUseAboutBody": "Omi נבנה לשיחות אישיות, פגישות ואינטראקציות חיות. השימוש נמדד לפי זמן הדיבור, לא לפי זמן החיבור. אם השימוש שלך גבוה בהרבה משימוש אישי רגיל, תקבל קודם אזהרה. שימוש כבד ומתמשך עלול להאט או להגביל את התמלול.",
+    "fairUseAboutBody": "cutstone record נבנה לשיחות אישיות, פגישות ואינטראקציות חיות. השימוש נמדד לפי זמן הדיבור, לא לפי זמן החיבור. אם השימוש שלך גבוה בהרבה משימוש אישי רגיל, תקבל קודם אזהרה. שימוש כבד ומתמשך עלול להאט או להגביל את התמלול.",
     "fairUseCaseRefCopied": "{caseRef} הועתק",
     "@fairUseCaseRefCopied": {
         "description": "Snackbar message when case reference is copied to clipboard",
@@ -9827,7 +9828,7 @@
         }
     },
     "improveConnectionTitle": "שפר חיבור",
-    "improveConnectionContent": "שיפרנו את אופן החיבור של Omi להתקן שלך. כדי להפעיל זאת, אנא עבור לעמוד פרטי ההתקן, הקש על \"ניתוק התקן\", ואז חבר את ההתקן שלך שוב.",
+    "improveConnectionContent": "שיפרנו את אופן החיבור של cutstone record להתקן שלך. כדי להפעיל זאת, אנא עבור לעמוד פרטי ההתקן, הקש על \"ניתוק התקן\", ואז חבר את ההתקן שלך שוב.",
     "improveConnectionAction": "הבנתי",
     "clockSkewWarning": "שעון ההתקן שלך מופקע ב-~{minutes} דקות. בדוק את הגדרות התאריך והשעה שלך.",
     "@clockSkewWarning": {
@@ -9837,7 +9838,7 @@
             }
         }
     },
-    "omisStorage": "אחסון של Omi",
+    "omisStorage": "אחסון של cutstone record",
     "@omisStorage": {
         "description": "Label for device storage tier in sync pipeline"
     },
@@ -9890,7 +9891,7 @@
     "@cancelSyncQuestion": {
         "description": "Title for cancel sync confirmation dialog"
     },
-    "phoneStorageDesc": "כאשר Omi מתחבר מחדש, הקלטות מועברות באופן אוטומטי לטלפון שלך כאזור החזקה זמני לפני העלאה.",
+    "phoneStorageDesc": "כאשר cutstone record מתחבר מחדש, הקלטות מועברות באופן אוטומטי לטלפון שלך כאזור החזקה זמני לפני העלאה.",
     "@phoneStorageDesc": {
         "description": "Description of phone storage in sync info sheet"
     },
@@ -9926,11 +9927,11 @@
     "@permissionEnable": {
         "description": "Action text to enable a permission"
     },
-    "permissionsPageDescription": "Omi משתמש בהרשאות אלה כדי להתחבר למכשיר שלך, להקליט שמע, להמשיך לפעול ברקע, לשלוח תזכורות ולרשום איפה התקיימו השיחות.",
+    "permissionsPageDescription": "cutstone record משתמש בהרשאות אלה כדי להתחבר למכשיר שלך, להקליט שמע, להמשיך לפעול ברקע, לשלוח תזכורות ולרשום איפה התקיימו השיחות.",
     "@permissionsPageDescription": {
         "description": "Description text shown at the bottom of the permissions page"
     },
-    "permissionsRequiredDescription": "Omi זקוק לכמה הרשאות כדי לפעול כראוי. אנא הענק אותן כדי להמשיך.",
+    "permissionsRequiredDescription": "cutstone record זקוק לכמה הרשאות כדי לפעול כראוי. אנא הענק אותן כדי להמשיך.",
     "@permissionsRequiredDescription": {
         "description": "Description for the permissions interstitial screen"
     },
@@ -10063,7 +10064,7 @@
     "@feedbackTitleFoundAlternative": {
         "description": "Feedback title when cancel reason is found alternative"
     },
-    "feedbackTitleNotUsing": "מה יגרום לך להשתמש ב-Omi יותר?",
+    "feedbackTitleNotUsing": "מה יגרום לך להשתמש ב-cutstone record יותר?",
     "@feedbackTitleNotUsing": {
         "description": "Feedback title when cancel reason is not using enough"
     },
@@ -10087,7 +10088,7 @@
     "@feedbackSubtitleFoundAlternative": {
         "description": "Feedback subtitle for found alternative"
     },
-    "feedbackSubtitleNotUsing": "אנחנו רוצים להפוך את Omi לשימושי יותר עבורך.",
+    "feedbackSubtitleNotUsing": "אנחנו רוצים להפוך את cutstone record לשימושי יותר עבורך.",
     "@feedbackSubtitleNotUsing": {
         "description": "Feedback subtitle for not using enough"
     },
@@ -10204,20 +10205,20 @@
     "tasksSelectAll": "בחר הכל",
     "tasksDeleteSelected": "מחק {count} משימה(ות)",
     "tasksMarkComplete": "סומן כהושלם",
-    "appleHealthManageNote": "Omi ניגש ל-Apple Health דרך מסגרת העבודה HealthKit של Apple. ניתן לבטל את הגישה בכל עת בהגדרות iOS.",
+    "appleHealthManageNote": "cutstone record ניגש ל-Apple Health דרך מסגרת העבודה HealthKit של Apple. ניתן לבטל את הגישה בכל עת בהגדרות iOS.",
     "appleHealthConnectCta": "התחבר ל-Apple Health",
     "appleHealthDisconnectCta": "נתק את Apple Health",
     "appleHealthConnectedBadge": "מחובר",
     "appleHealthFeatureChatTitle": "צ'אט על הבריאות שלך",
-    "appleHealthFeatureChatDesc": "שאל את Omi על הצעדים, השינה, הדופק והאימונים שלך.",
+    "appleHealthFeatureChatDesc": "שאל את memo על הצעדים, השינה, הדופק והאימונים שלך.",
     "appleHealthFeatureReadOnlyTitle": "גישת קריאה בלבד",
-    "appleHealthFeatureReadOnlyDesc": "Omi לעולם לא כותב ל-Apple Health ולא משנה את הנתונים שלך.",
+    "appleHealthFeatureReadOnlyDesc": "cutstone record לעולם לא כותב ל-Apple Health ולא משנה את הנתונים שלך.",
     "appleHealthFeatureSecureTitle": "סנכרון מאובטח",
-    "appleHealthFeatureSecureDesc": "נתוני Apple Health שלך מסונכרנים באופן פרטי לחשבון Omi.",
+    "appleHealthFeatureSecureDesc": "נתוני Apple Health שלך מסונכרנים באופן פרטי לחשבון cutstone record.",
     "appleHealthDeniedTitle": "הגישה ל-Apple Health נדחתה",
-    "appleHealthDeniedBody": "ל-Omi אין הרשאה לקרוא את נתוני Apple Health שלך. הפעל אותה בהגדרות iOS ← פרטיות ואבטחה ← Health ← Omi.",
+    "appleHealthDeniedBody": "ל-cutstone record אין הרשאה לקרוא את נתוני Apple Health שלך. הפעל אותה בהגדרות iOS ← פרטיות ואבטחה ← Health ← cutstone record.",
     "deleteFlowReasonTitle": "למה אתה עוזב?",
-    "deleteFlowReasonSubtitle": "המשוב שלך עוזר לנו לשפר את Omi עבור כולם.",
+    "deleteFlowReasonSubtitle": "המשוב שלך עוזר לנו לשפר את cutstone record עבור כולם.",
     "deleteReasonPrivacy": "חששות פרטיות",
     "deleteReasonNotUsing": "לא משתמש בו מספיק",
     "deleteReasonMissingFeatures": "חסרות תכונות שאני צריך",
@@ -10225,15 +10226,15 @@
     "deleteReasonFoundAlternative": "משתמש במשהו אחר",
     "deleteReasonTakingBreak": "סתם לוקח הפסקה",
     "deleteReasonOther": "אחר",
-    "deletePauseInsteadTitle": "להשהות את Omi במקום למחוק?",
+    "deletePauseInsteadTitle": "להשהות את cutstone record במקום למחוק?",
     "deletePauseInsteadSubtitle": "הפסיקו את ההקלטה ושמרו הכול. אפשר לחזור בכל עת.",
     "deletePauseRecordingLine": "ההקלטה תיפסק. בזמן היעדרכם לא יוקלט דבר חדש.",
     "deletePauseKeepLine": "הזיכרונות, השיחות והאפליקציות שלכם יישארו בדיוק כפי שהם.",
     "deletePauseReturnLine": "תישארו מחוברים. תוכלו לחדש את ההקלטה בכל עת. המינוי שלכם ימשיך ללא שינוי.",
-    "pauseOmiButton": "השהיית Omi",
+    "pauseOmiButton": "השהיית cutstone record",
     "continueDeletingButton": "המשך המחיקה",
     "deleteFlowFeedbackTitle": "ספר לנו עוד",
-    "deleteFlowFeedbackSubtitle": "מה היה גורם ל-Omi לעבוד עבורך?",
+    "deleteFlowFeedbackSubtitle": "מה היה גורם ל-cutstone record לעבוד עבורך?",
     "deleteFlowFeedbackHint": "אופציונלי — המחשבות שלך עוזרות לנו לבנות מוצר טוב יותר.",
     "deleteFlowConfirmTitle": "למחוק את החשבון שלך?",
     "deleteFlowConfirmSubtitle": "לא ניתן לבטל פעולה זו, גם לא על ידי התמיכה.",
@@ -10282,13 +10283,13 @@
     "chatUsageCostNoLimit": "צ'אט: {used} נוצל החודש",
     "chatUsageMessages": "צ'אט: {used} / {limit} הודעות החודש",
     "chatUsageMessagesNoLimit": "צ'אט: {used} הודעות החודש",
-    "chatQuotaSubtitle": "AI chat messages used with Omi this month.",
-    "chatQuotaExceededReply": "הגעת למגבלה החודשית שלך. שדרג כדי להמשיך לשוחח עם Omi ללא הגבלות.",
+    "chatQuotaSubtitle": "AI chat messages used with memo this month.",
+    "chatQuotaExceededReply": "הגעת למגבלה החודשית שלך. שדרג כדי להמשיך לשוחח עם memo ללא הגבלות.",
     "batteryHistory": "סוללה",
     "day": "יום",
     "noBatteryDataYet": "אין עדיין נתוני סוללה",
     "week": "שבוע",
-    "voiceResponseAudio": "קרא את תגובת Omi בקול",
+    "voiceResponseAudio": "קרא את תגובת cutstone record בקול",
     "voiceResponseMode": "תגובה קולית",
     "voiceResponseModeTitle": "מתי לקרוא תשובות",
     "voiceResponseOff": "כבוי",
@@ -10300,7 +10301,7 @@
         "description": "Section header for memory knowledge graph on home page"
     },
     "voiceMode": "מצב קולי",
-    "quickActionAskOmi": "שאל את Omi כל דבר",
+    "quickActionAskOmi": "שאל את memo כל דבר",
     "record": "הקלט",
     "stop": "עצור",
     "recordWithPhoneMic": "הקלט עם מיקרופון הטלפון",
@@ -10334,28 +10335,28 @@
     "syncStatusWaiting": "ממתין לסנכרון",
     "syncStatusRetrying": "העיבוד נכשל — מנסה שוב",
     "syncStatusFailed": "נכשל — הקש על נסה שוב",
-    "syncStatusTooOld": "ישן מדי לסנכרון — Omi לא יכול לקבל אותו",
+    "syncStatusTooOld": "ישן מדי לסנכרון — cutstone record לא יכול לקבל אותו",
     "syncStatusFileUnavailable": "הקובץ אינו זמין",
-    "syncStatusUploaded": "הועלה · בעיבוד ב-Omi",
+    "syncStatusUploaded": "הועלה · בעיבוד ב-cutstone record",
     "noRecordingsYet": "אין הקלטות עדיין",
     "syncInProgress": "מתבצע סנכרון",
     "deleteWhileProcessingTitle": "עדיין בעיבוד",
-    "deleteWhileProcessingMessage": "ההקלטה הזו הועלתה אך Omi עדיין יוצר את השיחה. אם תמחק אותה עכשיו והעיבוד ייכשל, לא יהיה ניתן לשחזר אותה. למחוק בכל זאת?",
+    "deleteWhileProcessingMessage": "ההקלטה הזו הועלתה אך cutstone record עדיין יוצר את השיחה. אם תמחק אותה עכשיו והעיבוד ייכשל, לא יהיה ניתן לשחזר אותה. למחוק בכל זאת?",
     "syncCardAllBackedUp": "כל ההקלטות סונכרנו",
     "syncCardReadyCount": "{count, plural, one{הקלטה אחת מוכנה לסנכרון} two{2 הקלטות מוכנות לסנכרון} many{{count} הקלטות מוכנות לסנכרון} other{{count} הקלטות מוכנות לסנכרון}}",
-    "syncCardProcessing": "בעיבוד ב-Omi…",
+    "syncCardProcessing": "בעיבוד ב-cutstone record…",
     "syncCardWaitingInternet": "ממתין לאינטרנט",
     "syncCardNeedsAttention": "{count, plural, one{הקלטה אחת דורשת תשומת לב} two{2 הקלטות דורשות תשומת לב} many{{count} הקלטות דורשות תשומת לב} other{{count} הקלטות דורשות תשומת לב}}",
-    "syncFlowIntro": "ההקלטות מועברות מהמכשיר שלך לטלפון הזה ונשמרות מקומית, ולאחר מכן מועלות לשרת של Omi, שם הן מתומללות והופכות לשיחות.",
+    "syncFlowIntro": "ההקלטות מועברות מהמכשיר שלך לטלפון הזה ונשמרות מקומית, ולאחר מכן מועלות לשרת של cutstone record, שם הן מתומללות והופכות לשיחות.",
     "syncStepUpload": "סנכרון",
-    "syncStepUploadDesc": "ההקלטה שלך נשלחת לשרת של Omi",
+    "syncStepUploadDesc": "ההקלטה שלך נשלחת לשרת של cutstone record",
     "syncStepProcess": "תמלול",
-    "syncStepProcessDesc": "Omi הופך את האודיו לשיחה",
+    "syncStepProcessDesc": "cutstone record הופך את האודיו לשיחה",
     "syncStepBackedUp": "השיחה מוכנה",
     "syncStepBackedUpDesc": "תמצא אותה תחת שיחות",
     "syncFailureFootnote": "אם העיבוד נכשל, ההקלטה תנוסה שוב באופן אוטומטי בסנכרון הבא.",
     "syncStatusConversationCreated": "השיחה נוצרה",
-    "syncCardUploadingTitle": "מעלה ל-Omi",
+    "syncCardUploadingTitle": "מעלה ל-cutstone record",
     "syncCardDownloadingTitle": "מוריד מהמכשיר שלך",
     "syncStatusOnDevice": "במכשיר שלך",
     "syncStatusDownloadingFromDevice": "מוריד מהמכשיר שלך",
@@ -10367,23 +10368,23 @@
     "syncProcessingBackgroundHint": "התהליך נמשך ברקע — אפשר לצאת מהמסך הזה.",
     "syncCardRateLimited": "הגעת למגבלת השימוש ההוגן — הסנכרון יתחדש באופן אוטומטי",
     "syncCardThrottlePaused": "הסנכרון הושהה לזמן קצר — הוא יתחדש אוטומטית",
-    "syncCardBackendBusy": "השרתים של Omi עמוסים — ההקלטות שלך יסונכרנו ברגע שתתפנה תפוסה",
+    "syncCardBackendBusy": "השרתים של cutstone record עמוסים — ההקלטות שלך יסונכרנו ברגע שתתפנה תפוסה",
     "unableToDetermineFirmwareVersion": "לא ניתן לקבוע את גרסת הקושחה הנוכחית",
     "promoCode": "קוד קידום",
     "enterPromoCode": "הזינו קוד קידום",
     "invalidPromotionCode": "קוד קידום לא תקין.",
     "backgroundModeTitle": "מצב רקע",
-    "backgroundModeDescription": "השאירו את ה-Omi מקליט גם כשהאפליקציה סגורה לחלוטין.",
+    "backgroundModeDescription": "השאירו את ה-cutstone record מקליט גם כשהאפליקציה סגורה לחלוטין.",
     "regenerateRecap": "צור סיכום מחדש",
     "recapRegeneratedSnackbar": "הסיכום נוצר מחדש",
     "recapRegenerateFailed": "לא ניתן ליצור מחדש את הסיכום. נסה שוב מאוחר יותר.",
     "recapRegenerateCooldown": "אנא המתן מספר שניות לפני יצירה מחודשת.",
     "recapRegenerateNoConversations": "אין שיחות לסיכום עבור היום הזה.",
-    "syncCustomSttWarningTitle": "הסנכרון משתמש בתמלול של Omi",
-    "syncCustomSttWarningMessage": "אתה משתמש בספק תמלול משלך. סנכרון ההקלטות האלה יתמלל אותן בשרתי Omi והן ייכללו במגבלת התמלול של התוכנית שלך.",
+    "syncCustomSttWarningTitle": "הסנכרון משתמש בתמלול של cutstone record",
+    "syncCustomSttWarningMessage": "אתה משתמש בספק תמלול משלך. סנכרון ההקלטות האלה יתמלל אותן בשרתי cutstone record והן ייכללו במגבלת התמלול של התוכנית שלך.",
     "transcribeLaterTitle": "תמלול מאוחר יותר",
     "transcribeLaterDescription": "הקליטו עכשיו ותמללו מתי שתרצו. עד אז האודיו נשאר בטלפון שלכם.",
-    "transcribeLaterNote": "פועל עם מיקרופון הטלפון ועם מכשירי Omi ו-Limitless. האודיו נשאר בטלפון שלך עד שתבחר להעלות אותו.",
+    "transcribeLaterNote": "פועל עם מיקרופון הטלפון ועם מכשירי cutstone record ו-Limitless. האודיו נשאר בטלפון שלך עד שתבחר להעלות אותו.",
     "transcribeLaterStorageFull": "האחסון בטלפון שלך כמעט מלא, ולכן ההקלטה הושהתה. פנה מקום או העלה את ההקלטות, וההקלטה תתחדש אוטומטית.",
     "unmute": "בטל השתקה",
     "newRecording": "הקלטה חדשה",
@@ -10392,19 +10393,19 @@
     "captureModeLater": "מאוחר יותר",
     "captureModeLiveDescription": "תמלול בזמן אמת תוך כדי דיבור.",
     "captureModeLaterDescription": "שמרו את האודיו עכשיו ותמללו מתי שתרצו.",
-    "backgroundModeUnavailable": "מצב רקע אינו זמין כי לא מחובר מכשיר תואם. חבר מכשיר Omi, OpenGlass או Friend Pendant כדי להשתמש בתכונה הזו.",
+    "backgroundModeUnavailable": "מצב רקע אינו זמין כי לא מחובר מכשיר תואם. חבר מכשיר cutstone record, OpenGlass או Friend Pendant כדי להשתמש בתכונה הזו.",
     "memoryThisDevice": "המכשיר הזה",
     "memoryThisIphone": "ה-iPhone הזה",
     "memoryThisPhone": "הטלפון הזה",
     "memoryProvenanceMac": "Mac",
     "memoryProvenanceIphone": "iPhone",
     "memoryProvenanceAndroid": "Android",
-    "deviceTutorial": "איך להשתמש ב-Omi",
-    "deviceOnboardingTranscriptionTitle": "דברו אל ה-Omi שלכם",
+    "deviceTutorial": "איך להשתמש ב-cutstone record",
+    "deviceOnboardingTranscriptionTitle": "דברו אל ה-cutstone record שלכם",
     "deviceOnboardingTranscriptionSubtitle": "אמרו כמה מילים וצפו בהן מופיעות בזמן אמת",
     "deviceOnboardingGoodJob": "כל הכבוד!",
     "deviceOnboardingStartSpeaking": "התחילו לדבר…",
-    "deviceOnboardingAskQuestionTitle": "שאלו את Omi שאלה",
+    "deviceOnboardingAskQuestionTitle": "שאלו את memo שאלה",
     "deviceOnboardingAskQuestionSubtitle": "לחצו על הכפתור פעם אחת, אמרו את השאלה, ואז לחצו שוב כשתסיימו",
     "deviceOnboardingProcessingQuestion": "מעבד את השאלה שלכם…",
     "deviceOnboardingListening": "מאזין…",
@@ -10425,10 +10426,10 @@
     "deviceOnboardingStarConversation": "סימון שיחה פעילה בכוכב",
     "deviceOnboardingStarConversationDesc": "סימון השיחה כחשובה",
     "deviceOnboardingSingleTapHint": "זו הייתה הקשה אחת — נסו להקיש פעמיים במהירות!",
-    "deviceOnboardingTryDoubleTap": "נסו עכשיו! הקישו פעמיים על ה-Omi שלכם",
+    "deviceOnboardingTryDoubleTap": "נסו עכשיו! הקישו פעמיים על ה-cutstone record שלכם",
     "deviceOnboardingContinue": "המשך",
     "deviceOnboardingFinish": "סיום",
-    "deviceOnboardingIntroTitle": "הכירו את ה-Omi שלכם",
+    "deviceOnboardingIntroTitle": "הכירו את ה-cutstone record שלכם",
     "deviceOnboardingIntroSubtitle": "נסו תמלול חי, שאלה אחת וקיצור הדרך של הקשה כפולה.",
     "deviceOnboardingIntroDuration": "כדקה אחת",
     "quoteJumpToTime": "מעבר אל {duration}",
@@ -10449,15 +10450,15 @@
     },
     "pendantStorageAlmostFull": "אחסון התליון כמעט מלא — השאר את האפליקציה פתוחה כדי לסנכרן.",
     "connectRayBanMeta": "חבר את Ray-Ban Meta",
-    "raybanMetaSetupDescription": "השתמש במשקפי Ray-Ban Meta שלך כמכשיר הלכידה של Omi עבור שיחות והקשר חזותי. Omi יפתח את אפליקציית Meta AI כדי לקשר את המשקפיים שלך.",
+    "raybanMetaSetupDescription": "השתמש במשקפי Ray-Ban Meta שלך כמכשיר הלכידה של cutstone record עבור שיחות והקשר חזותי. cutstone record יפתח את אפליקציית Meta AI כדי לקשר את המשקפיים שלך.",
     "raybanMetaOpenMetaAI": "התחבר דרך Meta AI",
     "raybanMetaWaitingForMetaAI": "סיים את ההתחברות באפליקציית Meta AI, ואז חזור לכאן.",
     "raybanMetaCheckAgain": "בדוק שוב",
     "raybanMetaAllowCamera": "אפשר מצלמה במשקפיים",
-    "raybanMetaCameraExplanation": "Omi משתמש במצלמת המשקפיים שלך כדי להוסיף תמונות לשיחות שלך. אפשר לדלג על כך ולהשתמש בשמע בלבד.",
+    "raybanMetaCameraExplanation": "cutstone record משתמש במצלמת המשקפיים שלך כדי להוסיף תמונות לשיחות שלך. אפשר לדלג על כך ולהשתמש בשמע בלבד.",
     "raybanMetaSkipForNow": "דלג לעת עתה",
     "raybanMetaAudioOnlyTitle": "מצב שמע בלבד של Ray-Ban Meta",
-    "raybanMetaAudioOnlyExplanation": "גרסה זו של Omi יכולה להשתמש במיקרופון המשקפיים שלך באמצעות Bluetooth. לכידת תמונות דורשת את גרסת המפתחים של Meta עבור Omi.",
+    "raybanMetaAudioOnlyExplanation": "גרסה זו של cutstone record יכולה להשתמש במיקרופון המשקפיים שלך באמצעות Bluetooth. לכידת תמונות דורשת את גרסת המפתחים של Meta עבור cutstone record.",
     "raybanMetaMusicPauseNote": "המוזיקה בטלפון שלך מושהית בזמן השימוש במיקרופון המשקפיים.",
     "raybanMetaContinue": "המשך",
     "raybanMetaCapturePhoto": "צלם תמונה",
@@ -10482,7 +10483,7 @@
     "phoneMicOfflineFallbackMessage": "אין חיבור — מקליטים מקומית. התמלול יתבצע כשתחזור לרשת.",
     "dataEncryptedBanner": "הנתונים שלך מאובטחים כברירת מחדל בהצפנה חזקה, ואתה שולט באופן שבו הם נשמרים ומשמשים.",
     "rayBanMetaMicPickerTitle": "בחירת המיקרופון של Ray-Ban Meta",
-    "rayBanMetaMicPickerDescription": "בחרו את מיקרופון ה-Bluetooth של המשקפיים. המוזיקה מושהית בזמן ש-Omi משתמש בו.",
+    "rayBanMetaMicPickerDescription": "בחרו את מיקרופון ה-Bluetooth של המשקפיים. המוזיקה מושהית בזמן ש-cutstone record משתמש בו.",
     "rayBanMetaMicPickerEmpty": "לא נמצאו מיקרופוני Bluetooth. חברו את המשקפיים בהגדרות ה-iPhone ונסו שוב.",
     "rayBanMetaMicPickerLoadError": "לא ניתן היה לטעון את מיקרופוני ה-Bluetooth. ודאו ש-Bluetooth מופעל ונסו שוב.",
     "rayBanMetaMicPickerConnectError": "לא ניתן היה להתחבר למיקרופון הזה. ודאו שהוא מחובר בהגדרות ה-iPhone.",
@@ -10542,30 +10543,30 @@
     "noDesktopAccess": "לא עובד במחשב",
     "annualBillingSummary": "{months} חודשים / {price}",
     "monthsFreeBadge": "{count, plural, =1{חודש אחד חינם} other{{count} חודשים חינם}}",
-    "freemiumLimitsIntro": "Omi בחינם, אבל לגרסה החינמית יש מגבלות שמשפיעות על החוויה שלכם:",
+    "freemiumLimitsIntro": "cutstone record בחינם, אבל לגרסה החינמית יש מגבלות שמשפיעות על החוויה שלכם:",
     "downgradeLimitDelayNotRealTime": "עיכוב של 5-7 שניות (לא בזמן אמת)",
     "downgradeToFreemiumAction": "מעבר לגרסה החינמית",
-    "getFreeUnlimitedAccess": "קבלו את Omi Pro בחינם",
+    "getFreeUnlimitedAccess": "קבלו את cutstone record Pro בחינם",
     "shareDataForTraining": "שיתוף נתונים לאימון",
     "yourRequestUnderReview": "הבקשה שלכם בבדיקה",
     "pinAsBaseline": "הצמדה כבסיס",
     "unpinAsBaseline": "ביטול הצמדה מהבסיס",
     "baselineMemory": "זיכרון בסיס",
     "accountCutoverUpdateRequiredTitle": "נדרש עדכון",
-    "accountCutoverUpdateRequiredMessage": "התקינו את אפליקציית Omi העדכנית כדי להמשיך לאחר העברת החשבון.",
+    "accountCutoverUpdateRequiredMessage": "התקינו את אפליקציית cutstone record העדכנית כדי להמשיך לאחר העברת החשבון.",
     "accountCutoverMigrationInProgressTitle": "העברה בתהליך",
     "accountCutoverMigrationInProgressMessage": "החשבון שלכם בהעברה. תכונות המוצר מושהות עד לסיום ההעברה.",
     "accountCutoverMigrationRollbackMessage": "החשבון שלכם בתחזוקה לאחר ביטול העברה. ייתכן שנתונים חדשים יותר נותרו מבודדים.",
     "accountCutoverOpenStore": "פתחו חנות",
     "chatScopeAbout": "אודות: {title}",
     "askAboutThisConversation": "שאל על זה",
-    "sendRawAudioToOmi": "שליחת שמע גולמי ל-Omi",
-    "sendRawAudioToOmiDescription": "כבו כדי למנוע שליחת שמע גולמי ל-Omi. תמלילים ונתונים הדרושים לתכונות הענן עדיין עשויים להישלח ל-Omi.",
+    "sendRawAudioToOmi": "שליחת שמע גולמי ל-cutstone record",
+    "sendRawAudioToOmiDescription": "כבו כדי למנוע שליחת שמע גולמי ל-cutstone record. תמלילים ונתונים הדרושים לתכונות הענן עדיין עשויים להישלח ל-cutstone record.",
     "findDevice": "איתור",
     "diagnosticsShareFailed": "לא ניתן היה לשתף את האבחון. נסה שוב.",
     "appDisabledTitle": "האפליקציה הזו מושבתת ולא ניתן להתקין אותה.",
     "appDisabledWebhookFailures": "נקודת הקצה שלה נכשלה 72 שעות ברציפות, ולכן המשלוחים הופסקו.",
-    "appDisabledGeneric": "היא הושבתה על ידי Omi.",
+    "appDisabledGeneric": "היא הושבתה על ידי cutstone record.",
     "appDisabledOwnerHint": "תקן קודם את נקודת הקצה — הפעלה מחדש בודקת שוב כל כתובת URL מוגדרת.",
     "appReEnable": "הפעל מחדש",
     "appReEnableFailedTitle": "ההפעלה מחדש נכשלה",
@@ -10605,7 +10606,7 @@
         "description": "Filter option for retained memory history"
     },
     "tapPlusToStartRecording": "הקישו על כפתור ההקלטה כדי להתחיל להקליט",
-    "speechProfileEnrollmentPrompt": "כדי ש-Omi יידע איזה קול הוא שלך — יש לדבר על כל נושא במשך כ-5 שניות.",
+    "speechProfileEnrollmentPrompt": "כדי ש-cutstone record יידע איזה קול הוא שלך — יש לדבר על כל נושא במשך כ-5 שניות.",
     "home": "בית",
     "failedToUpdateBaselineStatus": "לא ניתן לעדכן את הזיכרון הזה. נסה שוב.",
     "unstarConversation": "הסרת כוכב מהשיחה",
@@ -10613,7 +10614,7 @@
     "filterByDate": "סינון לפי תאריך",
     "memoryGraph": "גרף זיכרונות",
     "guidedVoiceExperience": "{part, select, unavailable{Voice transcription is unavailable right now. Type your answer instead.} type{Type Your Answer Instead} typing{Your answer} heard{Here's what I heard} transcribing{Got it, transcribing…} confirm{Use This Answer} answer{Save Answer} retry{Try Speaking Again} title{Here's what I'll remember} question{What should I focus on this week?} fallback{I’ll use these to help you.} thinking{Thinking about your answers…} failed{We couldn't transcribe that answer. You can type it instead or try speaking again.} engine{The microphone couldn't start. Try again or type your answer instead.} retryTranscription{Retry transcription} namePrompt{My name is ___, and I usually ___.} other{}}",
-    "voiceIntroduction": "{part, select, title{Let Omi get to know you} intro{Finish four short sentences out loud. This helps Omi recognize your voice and remember what matters to you. Share only what you want.} hint{Say the whole sentence and finish it in your own words.} name{My name is ___, and I spend most of my time ___.} work{Right now, I am working on ___.} enjoy{Outside of that, I really enjoy ___.} food{My favorite food is ___.} remember{Something I would like help remembering is ___.} day{A good day for me includes ___.} another{Try Another Prompt} start{Start Speaking} skipPrompt{Skip Question} captured{Voice sample captured} silence{Take your time. Speak toward your phone microphone.} audio{Audio detected} review{Here is what I heard} reviewHint{Uncheck anything you don't want saved.} saveVoice{Save Voice Profile} savingVoice{Saving your voice profile…} savedVoice{Voice profile saved} voiceLater{Set Up My Voice Later} keep{Save Selected Answers} without{Continue Without Saving Answers} savedMemories{Your memories are saved} short{We need a little more audio. Add one more sentence; your earlier answers are safe.} addSample{Add Another Sentence} uploadError{Your voice profile could not be saved. Retry with the same recording, or set it up later.} memoryError{Some answers could not be saved. Saved items are safe; retry to save the rest.} transcriptionError{We could not transcribe that answer. Try again, keep speaking, or skip this question.} noMemories{You can tell Omi more about yourself whenever you like.} voiceOnlyHint{You can skip any personal prompt and talk about something else.} goalPrompt{Right now my number one goal is to ___.} savedGoal{Your goal is saved} goalError{Your goal could not be saved. Retry to save the same goal without duplicating it. Any memories already saved are safe.} goalLong{Shorten your goal to 500 characters or fewer, then try again.} voiceUnavailable{Voice setup is temporarily unavailable. Saved answers are safe. Retry, or continue and set up your voice later.} saveFinish{Save and Finish} retryRemaining{Retry Remaining} saveHint{Saves your voice profile and checked answers.} savedAll{Your introduction is saved.} continueSaved{Continue With What Is Saved} reviewAnswers{Review Answers} originalGoal{Use Original Wording} savingAnswers{Saving your answers…} other{}}",
+    "voiceIntroduction": "{part, select, title{Let cutstone record get to know you} intro{Finish four short sentences out loud. This helps cutstone record recognize your voice and remember what matters to you. Share only what you want.} hint{Say the whole sentence and finish it in your own words.} name{My name is ___, and I spend most of my time ___.} work{Right now, I am working on ___.} enjoy{Outside of that, I really enjoy ___.} food{My favorite food is ___.} remember{Something I would like help remembering is ___.} day{A good day for me includes ___.} another{Try Another Prompt} start{Start Speaking} skipPrompt{Skip Question} captured{Voice sample captured} silence{Take your time. Speak toward your phone microphone.} audio{Audio detected} review{Here is what I heard} reviewHint{Uncheck anything you don't want saved.} saveVoice{Save Voice Profile} savingVoice{Saving your voice profile…} savedVoice{Voice profile saved} voiceLater{Set Up My Voice Later} keep{Save Selected Answers} without{Continue Without Saving Answers} savedMemories{Your memories are saved} short{We need a little more audio. Add one more sentence; your earlier answers are safe.} addSample{Add Another Sentence} uploadError{Your voice profile could not be saved. Retry with the same recording, or set it up later.} memoryError{Some answers could not be saved. Saved items are safe; retry to save the rest.} transcriptionError{We could not transcribe that answer. Try again, keep speaking, or skip this question.} noMemories{You can tell cutstone record more about yourself whenever you like.} voiceOnlyHint{You can skip any personal prompt and talk about something else.} goalPrompt{Right now my number one goal is to ___.} savedGoal{Your goal is saved} goalError{Your goal could not be saved. Retry to save the same goal without duplicating it. Any memories already saved are safe.} goalLong{Shorten your goal to 500 characters or fewer, then try again.} voiceUnavailable{Voice setup is temporarily unavailable. Saved answers are safe. Retry, or continue and set up your voice later.} saveFinish{Save and Finish} retryRemaining{Retry Remaining} saveHint{Saves your voice profile and checked answers.} savedAll{Your introduction is saved.} continueSaved{Continue With What Is Saved} reviewAnswers{Review Answers} originalGoal{Use Original Wording} savingAnswers{Saving your answers…} other{}}",
     "voiceRecognitionStatus": "{status, select, ready{הקול מוכן לזיהוי} saved_sample_awaiting_embedding{הדגימה נשמרה; עדיין נדרש עיבוד קול} not_learned{הקול לא נלמד} other{מצב הקול אינו ידוע}}",
     "tagSpeakerIncludingLaterSpeech": "תייג גם דיבור מאוחר יותר של הדובר הזה",
     "updateSummaryWithNewNames": "עדכן את הסיכום עם השמות החדשים",
@@ -10706,15 +10707,15 @@
     "phoneContactsAccessTitle": "אפשר גישה לאנשי קשר",
     "phoneSelectCountryTitle": "בחירת מדינה",
     "phoneNoVerifiedNumbersTitle": "אין מספרים מאומתים",
-    "phoneNoVerifiedNumbersMessage": "אמת את המספר שלך כדי להתקשר דרך Omi.",
+    "phoneNoVerifiedNumbersMessage": "אמת את המספר שלך כדי להתקשר דרך cutstone record.",
     "phoneDeleteNumberFailed": "לא ניתן למחוק את המספר",
     "forgetDeviceConfirmTitle": "לשכוח את המכשיר?",
-    "forgetDeviceConfirmMessage": "Omi יפסיק להתחבר למכשיר הזה.",
+    "forgetDeviceConfirmMessage": "cutstone record יפסיק להתחבר למכשיר הזה.",
     "deviceForgottenMessage": "המכשיר נשכח",
     "unpairDeviceConfirmTitle": "לבטל את צימוד המכשיר?",
     "rollBack": "שחזור לגרסה קודמת",
     "dataRateKbps": "{rate} קילוביט/ש׳",
-    "diagnosticsExportTitle": "אבחון התקן Omi",
+    "diagnosticsExportTitle": "אבחון התקן cutstone record",
     "diagnosticsFailBadge": "נכשל",
     "diagnosticsReconnectedIn": "חובר מחדש תוך {duration}",
     "timeCompactDays": "{count}d",
@@ -10743,7 +10744,7 @@
     "flashCustomFirmware": "צריבת קושחה מותאמת",
     "flashCustomFirmwareDescription": "צריבת גרסאות קושחה מותאמות",
     "selectFirmwareZip": "בחר קובץ ZIP של קושחה",
-    "customFirmwareWarning": "צריבת קושחה מותאמת עלולה להשבית את המכשיר. ודא שזו גרסת קושחה תקינה של Omi ואל תנתק במהלך העדכון.",
+    "customFirmwareWarning": "צריבת קושחה מותאמת עלולה להשבית את המכשיר. ודא שזו גרסת קושחה תקינה של cutstone record ואל תנתק במהלך העדכון.",
     "firmwareFlashed": "הקושחה נצרבה",
     "deviceWillRestart": "המכשיר יופעל מחדש.",
     "exportFailedTryAgain": "הייצוא נכשל. נסה שוב.",
@@ -10758,14 +10759,14 @@
     "permissionBlockedHint": "כבוי בהגדרות. יש לאפשר זאת שם כדי להשתמש בזה.",
     "useDifferentAccount": "שימוש בחשבון אחר",
     "onboardingStepOf": "שלב {current} מתוך {total}",
-    "onboardingCompleteMessage": "השאר את Omi פועל כמה ימים. השיחות, הזיכרונות והמשימות שלך יתחילו להתמלא.",
+    "onboardingCompleteMessage": "השאר את cutstone record פועל כמה ימים. השיחות, הזיכרונות והמשימות שלך יתחילו להתמלא.",
     "cantFindDeviceHint": "לא מוצאים את המכשיר? ודאו שהוא דלוק וקרוב לטלפון, ואז חפשו שוב.",
     "scanAgain": "חיפוש מחדש",
     "howToPair": "איך לבצע צימוד",
     "contactSupportAction": "פנייה לתמיכה",
     "deviceOfflineWakeHint": "{deviceName} לא מחובר. לחצו על הכפתור שלו כדי להעיר אותו ונסו שוב.",
     "batteryLevelSemantics": "סוללה {level}%",
-    "updateOmiGlassFirmware": "עדכון קושחת OmiGlass",
+    "updateOmiGlassFirmware": "עדכון קושחת cutstone record glass",
     "deviceConnecting": "מתחבר…",
     "recordOptionsTip": "טיפ: הקישו על החץ בכפתור ההקלטה כדי להקליט שיחת טלפון.",
     "firmwareUpdateFailedTitle": "העדכון נכשל",
@@ -10791,15 +10792,15 @@
     "showPassword": "הצגת הסיסמה",
     "hidePassword": "הסתרת הסיסמה",
     "appNotFoundOrRemoved": "האפליקציה הזו כבר לא זמינה",
-    "startupFailedTitle": "לא ניתן היה להפעיל את Omi",
-    "startupFailedMessage": "משהו השתבש בזמן הפעלת Omi. בדוק את החיבור שלך ונסה שוב.",
-    "startupFailedConfigMessage": "לגרסת ה-Omi הזו יש בעיית תצורה. זו לא בעיה במכשיר שלך. פנה לתמיכה וצרף את הפרטים שלמטה.",
+    "startupFailedTitle": "לא ניתן היה להפעיל את cutstone record",
+    "startupFailedMessage": "משהו השתבש בזמן הפעלת cutstone record. בדוק את החיבור שלך ונסה שוב.",
+    "startupFailedConfigMessage": "לגרסת ה-cutstone record הזו יש בעיית תצורה. זו לא בעיה במכשיר שלך. פנה לתמיכה וצרף את הפרטים שלמטה.",
     "discardRecordingTitle": "לבטל את ההקלטה?",
     "discardRecordingMessage": "דגימת הקול שלך עדיין לא נשמרה. אם תצא עכשיו, היא תימחק.",
     "keepRecording": "המשך הקלטה",
     "view": "הצג",
     "appDataAccessTitle": "לאפשר גישה ל-{appName}?",
-    "appDataAccessMessage": "{appName} יקבל את השיחות, הזיכרונות וההקלטות שלך בשרת של המפתח שלו. Omi אינה אחראית לאופן השימוש בנתונים האלה שם.",
+    "appDataAccessMessage": "{appName} יקבל את השיחות, הזיכרונות וההקלטות שלך בשרת של המפתח שלו. cutstone record אינה אחראית לאופן השימוש בנתונים האלה שם.",
     "appDisabledNamed": "{appName} הושבתה",
     "appRatingCount": "{count, plural, =1{דירוג אחד} other{{count} דירוגים}}",
     "previewImageLabel": "צילום מסך {index} מתוך {total}",
@@ -10812,7 +10813,7 @@
     "removeAttachment": "הסרת הקובץ המצורף",
     "chatRemoveSelectedText": "הסרת הטקסט המצוטט",
     "chatOfflineHint": "אין חיבור. התחבר מחדש כדי לשלוח הודעות.",
-    "chatReplyFailed": "Omi לא הצליחה להשיב. בדוק את החיבור ונסה שוב.",
+    "chatReplyFailed": "memo לא הצליחה להשיב. בדוק את החיבור ונסה שוב.",
     "disableAppNamed": "השבתת {appName}",
     "whatWentWrong": "מה השתבש?",
     "selectAReason": "בחר סיבה",
@@ -10878,7 +10879,7 @@
     "recordingAndTranscription": "הקלטה ותמלול",
     "notificationsAndDisplay": "התראות ותצוגה",
     "helpAndAbout": "עזרה ואודות",
-    "speakerTagPromptTitle": "עזרו ל-Omi לזהות קולות",
+    "speakerTagPromptTitle": "עזרו ל-cutstone record לזהות קולות",
     "speakerTagPromptIsThisYou": "זה היה הקול שלך?",
     "speakerTagPromptIsThisPerson": "זה {name}?",
     "speakerTagPromptWhoIsThis": "מי זה?",
@@ -10890,14 +10891,14 @@
     "speakerTagPromptPlayClip": "הפעלת הקטע",
     "speakerTagPromptProgress": "{current} מתוך {total}",
     "speakerTagPromptSaveVoicesTitle": "לזכור את הקולות של אנשים שתתנו להם שם",
-    "speakerTagPromptSaveVoicesBody": "Omi שומר דגימת קול קצרה כדי לזהות אותם בפעם הבאה. אפשר לשנות זאת בכל עת בהגדרות.",
-    "speakerTagPromptThanks": "תודה! Omi ישתפר בזיהוי קולות.",
+    "speakerTagPromptSaveVoicesBody": "cutstone record שומר דגימת קול קצרה כדי לזהות אותם בפעם הבאה. אפשר לשנות זאת בכל עת בהגדרות.",
+    "speakerTagPromptThanks": "תודה! cutstone record ישתפר בזיהוי קולות.",
     "speakerTagPromptNameHint": "השם שלו/שלה",
     "speakerTagPromptClipUnavailable": "לא ניתן להפעיל את הקטע",
     "speakerTagPromptAnswerFailed": "לא ניתן לשמור. נסו שוב.",
     "voiceSettingsAskToTag": "בקשו ממני לתייג קולות",
-    "voiceSettingsAskToTagSubtitle": "מדי פעם Omi ישאל מי דיבר בשיחות האחרונות שלכם",
-    "voiceSettingsSaveOthersSubtitle": "כשאתם נותנים שם למישהו, Omi שומר דגימת קול קצרה כדי לזהות אותו בפעם הבאה",
+    "voiceSettingsAskToTagSubtitle": "מדי פעם cutstone record ישאל מי דיבר בשיחות האחרונות שלכם",
+    "voiceSettingsSaveOthersSubtitle": "כשאתם נותנים שם למישהו, cutstone record שומר דגימת קול קצרה כדי לזהות אותו בפעם הבאה",
     "leaveBlank": "השאר ריק",
     "mcpOAuthSetup": "ב-claude.ai הוסף מחבר מותאם אישית והדבק את כתובת השרת. אם Claude מבקש Client ID מתקדם של OAuth, השתמש בערך שלמטה והשאיר את הסוד ריק — לעולם אל תשתמש במפתח ה-API של MCP שלך כסוד OAuth.",
     "claudeCode": "Claude Code",
@@ -10912,7 +10913,7 @@
     "finish": "סיום",
     "pendantPausedResumesWhenYouFinish": "התליון מושהה · ימשיך כשתסיימו",
     "pendantIsListeningTitle": "התליון שלכם מאזין",
-    "oneSourceAtATime": "Omi מקליט ממקור אחד בכל פעם.",
+    "oneSourceAtATime": "cutstone record מקליט ממקור אחד בכל פעם.",
     "recordWithPhoneInstead": "הקלטה בטלפון במקום",
     "pendantPausesUntilYouFinish": "התליון מושהה עד שתסיימו",
     "pendantPausesDuringCall": "התליון מושהה במהלך השיחה",
@@ -10920,32 +10921,32 @@
     "recordWith": "הקלטה באמצעות",
     "moreWaysToRecord": "דרכים נוספות להקליט",
     "openCall": "פתיחת השיחה",
-    "captureRecoveryBannerTitle": "Omi לא שולח שמע",
+    "captureRecoveryBannerTitle": "cutstone record לא שולח שמע",
     "phoneRecordingBlockedByPendantBatch": "עצרו את Transcribe Later בקולייה לפני ההקלטה בטלפון.",
     "captureNotTranscribing": "אין תמלול",
     "captureAudioSavedTranscribesLater": "השמע נשמר, יתומלל מאוחר יותר",
     "captureBannerTryReconnect": "נסה להתחבר מחדש",
     "captureBannerRetrySync": "נסה שוב לסנכרן",
-    "captureWedgeBleExplanation": "חיבור ה-Bluetooth ל-Omi שלך נקטע, לכן השמע לא מגיע לאפליקציה. Omi ממשיך להקליט במכשיר ויסתנכרן ברגע שהחיבור יחזור. ניסיון חוזר מחבר מחדש את הקישור; אם זה ממשיך להיכשל, בדוק את המכשיר בהגדרות > מכשיר.",
+    "captureWedgeBleExplanation": "חיבור ה-Bluetooth ל-cutstone record שלך נקטע, לכן השמע לא מגיע לאפליקציה. cutstone record ממשיך להקליט במכשיר ויסתנכרן ברגע שהחיבור יחזור. ניסיון חוזר מחבר מחדש את הקישור; אם זה ממשיך להיכשל, בדוק את המכשיר בהגדרות > מכשיר.",
     "captureConnecting": "מתחבר…",
     "captureNoAudioDetail": "התליון מחובר, אבל שמע לא מגיע לטלפון שלך",
-    "captureIngressNeedsReconnect": "האודיו לא מגיע לאפליקציה — חבר מחדש את ה-Omi",
-    "captureIngressNeedsReconnectExplanation": "האפליקציה כבר לא מצליחה לקבל אודיו ממכשיר ה-Omi ולא הצליחה לשחזר את החיבור אוטומטית. נתק וחבר מחדש את המכשיר — מהגדרות המכשיר או על ידי כיבוי והדלקה. אודיו שנשמר במכשיר יסונכרן מאוחר יותר.",
+    "captureIngressNeedsReconnect": "האודיו לא מגיע לאפליקציה — חבר מחדש את ה-cutstone record",
+    "captureIngressNeedsReconnectExplanation": "האפליקציה כבר לא מצליחה לקבל אודיו ממכשיר ה-cutstone record ולא הצליחה לשחזר את החיבור אוטומטית. נתק וחבר מחדש את המכשיר — מהגדרות המכשיר או על ידי כיבוי והדלקה. אודיו שנשמר במכשיר יסונכרן מאוחר יותר.",
     "captureStillRecording": "עדיין מקליט",
     "captureMicInUseElsewhere": "המיקרופון בשימוש של אפליקציה אחרת",
-    "captureMicInterruptedDetail": "שיחה או אפליקציה אחרת תפסו את המיקרופון, ולכן Omi לא שומע כרגע. Omi ימשיך מעצמו כשהמיקרופון יתפנה. כל מה שהוקלט עד עכשיו שמור.",
-    "captureCustomSttUnreachableDetail": "אין גישה לשירות המרת הדיבור לטקסט המותאם שלך. Omi שומר את השמע בטלפון הזה וישלח אותו כשהשירות יחזור. שום דבר לא הולך לאיבוד.",
+    "captureMicInterruptedDetail": "שיחה או אפליקציה אחרת תפסו את המיקרופון, ולכן cutstone record לא שומע כרגע. cutstone record ימשיך מעצמו כשהמיקרופון יתפנה. כל מה שהוקלט עד עכשיו שמור.",
+    "captureCustomSttUnreachableDetail": "אין גישה לשירות המרת הדיבור לטקסט המותאם שלך. cutstone record שומר את השמע בטלפון הזה וישלח אותו כשהשירות יחזור. שום דבר לא הולך לאיבוד.",
     "captureStarting": "מתחיל…",
     "capturePhoneStorageFull": "אחסון הטלפון מלא",
     "captureStorageAlmostFull": "האחסון כמעט מלא",
     "participantsSummaryUncounted": "{name} ואחרים",
-    "deviceOnboardingVoiceReplyTitle": "האזינו לתשובות של Omi",
+    "deviceOnboardingVoiceReplyTitle": "האזינו לתשובות של memo",
     "deviceOnboardingVoiceReplySample": "הבנתי. הפגישה הבאה שלך מתחילה בעוד עשרים דקות.",
     "deviceOnboardingAllSetTitle": "הכול מוכן",
     "deviceOnboardingAllSetSubtitle": "יש להקיש על שורה כדי לבדוק או לשנות אותה.",
     "deviceOnboardingAllSetSinglePressBadge": "1×",
     "deviceOnboardingAllSetDoublePressBadge": "2×",
-    "deviceOnboardingVoiceReplySubtitle": "כאשר אתה שואל באמצעות הכפתור, Omi יכול לקרוא את התשובה שלו בקול רם.",
+    "deviceOnboardingVoiceReplySubtitle": "כאשר אתה שואל באמצעות הכפתור, memo יכול לקרוא את התשובה שלו בקול רם.",
     "deviceOnboardingVoiceReplyPreviewIdle": "שמע את תשובתך האחרונה",
     "deviceOnboardingVoiceReplyPreviewPlaying": "מנגן את התשובה האחרונה שלך...",
     "deviceOnboardingVoiceReplyPreviewThroughDevice": "דרך {device}",
@@ -10954,9 +10955,9 @@
     "deviceOnboardingVoiceReplyOffDescription": "התשובות נשארות על המסך. שום דבר לא נאמר.",
     "deviceOnboardingVoiceReplyHeadphonesDescription": "פרטי. מדבר רק דרך AirPods, Bluetooth או אוזניות קוויות.",
     "deviceOnboardingVoiceReplyAlwaysDescription": "משתמש ברמקול הטלפון כאשר אין אוזניות מחוברות.",
-    "deviceOnboardingVoiceReplyStatusOff": "Omi ישתוק. התשובות עדיין מופיעות באפליקציה.",
-    "deviceOnboardingVoiceReplyStatusHeadphonesConnected": "{device} מחובר. Omi ידבר כאן.",
-    "deviceOnboardingVoiceReplyStatusHeadphonesDisconnected": "לא מחוברות אוזניות. Omi נשאר שקט עד שתחבר כמה.",
+    "deviceOnboardingVoiceReplyStatusOff": "memo ישתוק. התשובות עדיין מופיעות באפליקציה.",
+    "deviceOnboardingVoiceReplyStatusHeadphonesConnected": "{device} מחובר. memo ידבר כאן.",
+    "deviceOnboardingVoiceReplyStatusHeadphonesDisconnected": "לא מחוברות אוזניות. memo נשאר שקט עד שתחבר כמה.",
     "deviceOnboardingVoiceReplyStatusAlwaysHeadphones": "מנגן דרך {device}.",
     "deviceOnboardingVoiceReplyStatusAlwaysSpeaker": "מתנגן בקול רם דרך רמקול הטלפון.",
     "deviceOnboardingVoiceReplySettingsHint": "אתה יכול לשנות זאת בכל עת בטלפון {settings} › {voiceResponse}",
@@ -10983,7 +10984,7 @@
     "appearanceDark": "כהה",
     "chatDiscardRecording": "מחיקה",
     "voiceQuestionNoSpeech": "לא הבנתי — נסה שוב",
-    "siriIndexSetting": "Use Omi with Siri & Apple Intelligence",
+    "siriIndexSetting": "Use cutstone record with Siri & Apple Intelligence",
     "siriIndexSettingDescription": "Allow Siri to find your conversations, memories, and tasks on this device. Turning this off removes them from Apple search.",
     "sendToSupport": "Send to support",
     "deviceDiagnosticsUploadDescription": "Review the diagnostics JSON below. It includes your device identifier, connection history, battery readings, firmware diagnostics, and BLE events. No audio or transcripts are included.",
@@ -11031,15 +11032,15 @@
     "whatDoYouWantToKnow": "מה תרצה לדעת?",
     "askSuggestDecide": "מה החלטתי היום?",
     "askSuggestOwe": "מה אני עדיין חייב לאנשים?",
-    "askSuggestNotice": "מה Omi שם לב?",
+    "askSuggestNotice": "מה cutstone record שם לב?",
     "pastChats": "צ'אטים קודמים",
     "newChat": "צ'אט חדש",
     "startFresh": "להתחיל מחדש",
-    "noPastChats": "הצ'אטים שלכם עם Omi יופיעו כאן.",
+    "noPastChats": "הצ'אטים שלכם עם memo יופיעו כאן.",
     "deleteChatQuestion": "למחוק את הצ'אט הזה?",
     "deleteChatMessage": "הוא ייעלם מהצ'אטים הקודמים לתמיד.",
     "deleteChat": "מחיקת הצ'אט",
-    "appsAskWith": "לשאול את Omi עם",
+    "appsAskWith": "לשאול את memo עם",
     "conversationsTodayCount": "{count, plural, =0{אין שיחות היום.} =1{שיחה אחת היום.} other{{count} שיחות היום.}}",
     "meetingScreenshotsTitle": "מה היה על המסך",
     "meetingScreenshotFallbackCaption": "צילום מסך מהפגישה הזו",
@@ -11067,9 +11068,9 @@
     "confidenceReasonNeedsVoice": "עדיין אין דגימת קול",
     "confidenceReasonNotHeard": "עוד לא נשמע",
     "confidenceSheetTitle": "רמת ביטחון",
-    "confidenceSummaryConfirmed": "Omi מזהה את הקול של {name}, ואישרת אותו.",
-    "confidenceSummaryLikely": "Omi בדרך כלל מזהה את הקול של {name}, אבל אישרת אותו רק כמה פעמים.",
-    "confidenceSummaryUnverified": "עדיין לא תייגת או אישרת את {name}, לכן Omi לא בטוח שהוא מכיר את הקול שלו.",
+    "confidenceSummaryConfirmed": "cutstone record מזהה את הקול של {name}, ואישרת אותו.",
+    "confidenceSummaryLikely": "cutstone record בדרך כלל מזהה את הקול של {name}, אבל אישרת אותו רק כמה פעמים.",
+    "confidenceSummaryUnverified": "עדיין לא תייגת או אישרת את {name}, לכן cutstone record לא בטוח שהוא מכיר את הקול שלו.",
     "confidenceEvidenceHeader": "ראיות",
     "evidenceManualLabels": "{count, plural, =1{תויג על ידך בשיחה אחת} other{תויג על ידך ב-{count} שיחות}}",
     "evidenceCardConfirms": "{count, plural, =1{כן בהצעה אחת} other{כן ב-{count} הצעות}}",
@@ -11088,7 +11089,7 @@
     "effectCountsAgainst": "מזיק",
     "effectNeeded": "נדרש כדי להיות מאושר",
     "confidenceToReachConfirmed": "כדי להגיע למאושר",
-    "confidenceNextVoice": "Omi צריך גם דגימת קול של {name}. תייג אותו כשהאפשרות \"זכירת קולות\" פעילה.",
+    "confidenceNextVoice": "cutstone record צריך גם דגימת קול של {name}. תייג אותו כשהאפשרות \"זכירת קולות\" פעילה.",
     "confidenceIsConfirmed": "{name}: מאושר. אין צורך לעשות שום דבר נוסף.",
     "confidenceFootnote": "התיוגים והאישורים שלך הם החשובים ביותר. תיוגים אוטומטיים לא נחשבים הרבה עד שתאשר אותם.",
     "personWhyConfidence": "למה?",
@@ -11099,27 +11100,27 @@
     "personUnpinnedToast": "הצמדה הוסרה: {name}",
     "whyConfidenceMenu": "למה {level}?",
     "deletePersonNamedTitle": "למחוק את {name}?",
-    "deletePinnedPersonMessage": "{name} מוצמד. דגימות הקול שלו יימחקו, Omi יפסיק לזהות אותו, ובתמלולים קודמים הוא יופיע כדובר ללא שם. אי אפשר לבטל פעולה זו.",
+    "deletePinnedPersonMessage": "{name} מוצמד. דגימות הקול שלו יימחקו, cutstone record יפסיק לזהות אותו, ובתמלולים קודמים הוא יופיע כדובר ללא שם. אי אפשר לבטל פעולה זו.",
     "deleteNamedPerson": "מחק את {name}",
     "selectPeople": "בחירת אנשים",
     "cleanUpEllipsis": "ניקוי…",
-    "cleanUpUnsureCount": "{count, plural, =1{אדם אחד ש-Omi לא בטוח לגביו} other{{count} אנשים ש-Omi לא בטוח לגביהם}}",
+    "cleanUpUnsureCount": "{count, plural, =1{אדם אחד ש-cutstone record לא בטוח לגביו} other{{count} אנשים ש-cutstone record לא בטוח לגביהם}}",
     "cleanUpBannerBody": "ברובם שמות ששמעו לא נכון. עבור עליהם ומחק את אלה שאינם אמיתיים.",
     "reviewAction": "סקירה",
     "cleanUpTitle": "ניקוי",
-    "cleanUpLead": "{count, plural, =1{Omi לא בטוח לגבי האדם הזה. בטל את הסימון כדי לשמור אותו.} other{Omi לא בטוח לגבי {count} האנשים האלה. רובם שמות ששמעו לא נכון בתמלולים. בטל את הסימון של מי שאתה רוצה לשמור.}}",
+    "cleanUpLead": "{count, plural, =1{cutstone record לא בטוח לגבי האדם הזה. בטל את הסימון כדי לשמור אותו.} other{cutstone record לא בטוח לגבי {count} האנשים האלה. רובם שמות ששמעו לא נכון בתמלולים. בטל את הסימון של מי שאתה רוצה לשמור.}}",
     "cleanUpPinnedNote": "אנשים מוצמדים לעולם לא נכללים בניקוי.",
     "deletePeopleCountAction": "{count, plural, =1{מחק אדם אחד} other{מחק {count} אנשים}}",
     "peopleDeletedToast": "{count, plural, =1{אדם אחד נמחק} other{{count} אנשים נמחקו}}",
     "cleanUpNothingTitle": "אין מה לנקות",
-    "cleanUpNothingMessage": "כרגע Omi בטוח לגבי כולם.",
+    "cleanUpNothingMessage": "כרגע cutstone record בטוח לגבי כולם.",
     "selectAllSkipsPinned": "\"בחר הכול\" מדלג על אנשים מוצמדים. מחק אותם אחד־אחד מהדף שלהם.",
     "pinnedNotSelectable": "מוצמד, לא ניתן לבחירה",
     "ignoredVoicesTitle": "קולות שהתעלמו מהם",
     "ignoredVoicesSubtitle": "טלוויזיה, פודקאסטים וקולות אחרים שסימנת \"לא אדם\"",
     "ignoredVoicesEmpty": "אין קולות שהתעלמו מהם",
     "restoreAction": "שחזור",
-    "voiceRestoredToast": "ייתכן ש-Omi ישאל שוב על הקול הזה",
+    "voiceRestoredToast": "ייתכן ש-cutstone record ישאל שוב על הקול הזה",
     "speakerTagPromptSomeoneElse": "מישהו אחר…",
     "speakerTagPromptNotAPerson": "לא אדם",
     "speakerTagPromptNotSureAction": "לא בטוח",
@@ -11130,11 +11131,11 @@
     "voiceMatchPossible": "התאמה אפשרית",
     "voiceMatchWeak": "התאמה חלשה",
     "voiceMatchMeterLabel": "התאמת קול: {level}",
-    "speakerTagPromptHintIdentify": "התשובה שלך עוזרת ל-Omi לזהות את הקול הזה בפעם הבאה.",
+    "speakerTagPromptHintIdentify": "התשובה שלך עוזרת ל-cutstone record לזהות את הקול הזה בפעם הבאה.",
     "speakerTagPromptHintOwner": "התשובה שלך מתייגת רק את הקטע שהושמע.",
     "speakerTagPromptSavedAs": "נשמר בשם {name}",
     "speakerTagPromptSavedAsYou": "נשמר כקול שלך",
-    "speakerTagPromptIgnoredNote": "Omi לא ישאל שוב על הקול הזה",
+    "speakerTagPromptIgnoredNote": "cutstone record לא ישאל שוב על הקול הזה",
     "speakerTagPromptLabeledToast": "תויג כ-{name}",
     "speakerTagPromptLabeledYouToast": "תויג כקול שלך",
     "speakerTagPromptNotAPersonToast": "סומן כ\"לא אדם\"",
@@ -11148,24 +11149,24 @@
     "collapseAction": "כווץ",
     "speakerTagPromptNotMeAction": "לא אני",
     "confidenceNextLabels": "{count, plural, =1{תייגו אותם בעוד שיחה 1.} other{תייגו אותם בעוד {count} שיחות.}}",
-    "siriShortcutsSetupHint": "הפעילו את Omi בקיצורי דרך ← Siri. אמרו “{askPhrase}” או “{questionPhrase}” ואז שאלו את השאלה.",
+    "siriShortcutsSetupHint": "הפעילו את cutstone record בקיצורי דרך ← Siri. אמרו “{askPhrase}” או “{questionPhrase}” ואז שאלו את השאלה.",
     "siriShortcutsSearchHint": " ואפשר גם לומר “{searchPhrase} for what I did today”.",
     "updateAvailableTitle": "יש עדכון זמין",
-    "updateAvailableMessage": "גרסה חדשה של Omi מוכנה, עם תיקונים ושיפורים.",
+    "updateAvailableMessage": "גרסה חדשה של cutstone record מוכנה, עם תיקונים ושיפורים.",
     "updateRequiredTitle": "נדרש עדכון",
-    "updateRequiredMessage": "הגרסה הזו של Omi כבר לא נתמכת. יש לעדכן כדי להמשיך להקליט ולסנכרן.",
-    "exportingAllData": "מייצא את הנתונים שלך… השאירו את Omi פתוח; חשבונות גדולים עשויים לקחת מספר דקות.",
+    "updateRequiredMessage": "הגרסה הזו של cutstone record כבר לא נתמכת. יש לעדכן כדי להמשיך להקליט ולסנכרן.",
+    "exportingAllData": "מייצא את הנתונים שלך… השאירו את cutstone record פתוח; חשבונות גדולים עשויים לקחת מספר דקות.",
     "transcriptSpeakerCount": "{count, plural, =1{דובר אחד} other{{count} דוברים}}",
     "autoRemoveSyncedCopiesTitle": "הסרה אוטומטית של עותקים מסונכרנים",
     "autoRemoveSyncedCopiesDays": "עותקים מסונכרנים נמחקים לאחר {days} ימים",
     "autoRemoveSyncedCopiesDescription": "מוחק עותקים מקומיים {days} ימים לאחר הסנכרון. עותקי הענן נשמרים.",
     "speakerLabelLinesLabeled": "{count, plural, =1{סומנה שורה אחת} other{סומנו {count} שורות}}",
     "speakerLabelVoiceStatus": "{state, select, learned{הקול נלמד} pending{לומד את הקול…} disabled{שמירת קול כבויה} other{הקול עדיין לא נלמד}}",
-    "speakerLabelVoiceDetail": "{state, select, learned{Omi יזהה את {name} בפעם הבאה.} pending{זה לוקח כמה שניות.} disabled{הפעילו שמירת קולות בהגדרות כדי ש-Omi יוכל לזהות את {name}.} other{Omi צריך עוד דיבור ברור של {name} וימשיך לנסות.}}",
+    "speakerLabelVoiceDetail": "{state, select, learned{cutstone record יזהה את {name} בפעם הבאה.} pending{זה לוקח כמה שניות.} disabled{הפעילו שמירת קולות בהגדרות כדי ש-cutstone record יוכל לזהות את {name}.} other{cutstone record צריך עוד דיבור ברור של {name} וימשיך לנסות.}}",
     "speakerLabelEarlierMatches": "{count, plural, =1{נמצא בשיחה קודמת אחת} other{נמצא ב-{count} שיחות קודמות}}",
-    "speakerLabelText": "{part, select, likely{סביר} soundsLike{נשמע כמו {name}} notPerson{לא {name}} alsoTitle{האם זה גם {name}?} alsoBody{Omi מצא את אותו קול בשיחות קודמות.} confirmed{אישרת את התווית הזו} other{סקירה}}",
+    "speakerLabelText": "{part, select, likely{סביר} soundsLike{נשמע כמו {name}} notPerson{לא {name}} alsoTitle{האם זה גם {name}?} alsoBody{cutstone record מצא את אותו קול בשיחות קודמות.} confirmed{אישרת את התווית הזו} other{סקירה}}",
     "speakerLabelTalkTime": "{duration} מהקול הזה",
-    "findDeviceNoneTitle": "לא נמצא Omi",
+    "findDeviceNoneTitle": "לא נמצא cutstone record",
     "findDeviceNoneMessage": "הפעילו אותו והחזיקו אותו ליד הטלפון.",
     "startupFailedDetails": "פרטים",
     "couldNotLoadApiKeys": "לא ניתן לטעון את מפתחות ה-API.",
@@ -11193,7 +11194,7 @@
     "voiceSharedAcrossDevices": "בחירת הקול שלך משותפת בין הנייד לשולחן העבודה.",
     "readChatRepliesAloud": "קריאת תשובות צ'אט בקול",
     "readChatRepliesAloudDescription": "מדבר רק כאשר \"תגובה קולית\" מאפשרת זאת.",
-    "voicePreviewSample": "היי, אני Omi. זה הקול שלי.",
+    "voicePreviewSample": "היי, אני cutstone record. זה הקול שלי.",
     "peopleStatsIncomplete": "הספירות עשויות להיות חלקיות.",
     "previousDay": "היום הקודם",
     "nextDay": "היום הבא",
@@ -11208,7 +11209,7 @@
     "unnamedSpeakerLabel": "דובר",
     "unresolvedSpeakersNotice": "תוויות הדוברים עשויות לא להתאים בין ההקלטות בשיחה הזו.",
     "unresolvedSpeakersTitle": "על תוויות הדוברים",
-    "unresolvedSpeakersMessage": "Omi לא הצליח להבדיל בין הקולות האחרים בין ההקלטות. הקשו על תווית דובר כדי לתת שם למי שמדבר.",
+    "unresolvedSpeakersMessage": "cutstone record לא הצליח להבדיל בין הקולות האחרים בין ההקלטות. הקשו על תווית דובר כדי לתת שם למי שמדבר.",
     "nameSpeakerTitle": "תן שם לדובר",
     "playbackPreparingAudio": "מכין אודיו…",
     "playbackBackToCurrent": "חזרה לנוכחי",
@@ -11220,14 +11221,14 @@
     "syncCardDownloadPercentSpeed": "{percent}% · {speed} KB/s",
     "showOnLockScreen": "הצגה במסך הנעילה",
     "accountDeletionInProgressSignInAgain": "החשבון הזה נמחק כעת. היכנסו עם חשבון אחר, או המתינו כמה דקות ונסו שוב.",
-    "onboardingSetupTitle": "מגדירים את ה-Omi שלך",
-    "onboardingSetupSubtitle": "תנו ל-Omi רגע להתאים את עצמו אליכם",
+    "onboardingSetupTitle": "מגדירים את ה-cutstone record שלך",
+    "onboardingSetupSubtitle": "תנו ל-cutstone record רגע להתאים את עצמו אליכם",
     "onboardingSetupStepWorkspace": "מכינים את סביבת העבודה שלך",
     "onboardingSetupStepLanguage": "מכוונים את התמלול לשפה שלך",
     "onboardingSetupStepMemory": "מגדירים את הזיכרון שלך",
     "onboardingSetupStepDevices": "מחברים את המכשירים שלך",
     "onboardingSetupStepPersonalize": "מתאימים אישית את החוויה שלך",
-    "onboardingRatingPromptTitle": "נהנים מ-Omi?",
+    "onboardingRatingPromptTitle": "נהנים מ-cutstone record?",
     "onboardingRatingPromptYes": "כן",
     "onboardingRatingPromptNo": "לא",
     "partialRecording": "הקלטה חלקית",
@@ -11270,17 +11271,17 @@
     "reviewSpellingCustom": "הקלד",
     "reviewLoadFailed": "לא ניתן היה לטעון את השאלות שלך.",
     "reviewCaughtUpTitle": "אין מה לענות",
-    "reviewCaughtUpBody": "Omi ישאל כאן רק כשהוא צריך אותך.",
+    "reviewCaughtUpBody": "cutstone record ישאל כאן רק כשהוא צריך אותך.",
     "reviewRecentChanges": "שינויים אחרונים",
     "reviewChangeAfter": "אחרי",
     "reviewChangeBefore": "לפני",
     "reviewChangeRemoved": "הוסר מהרשימה הפעילה",
-    "reviewChangesIntro": "מה ש-Omi שינה בעצמו ב-30 הימים האחרונים. בטל כל דבר שנראה שגוי.",
-    "reviewChangeUndone": "בוטל. Omi לא יחזור על זה בעצמו.",
+    "reviewChangesIntro": "מה ש-cutstone record שינה בעצמו ב-30 הימים האחרונים. בטל כל דבר שנראה שגוי.",
+    "reviewChangeUndone": "בוטל. cutstone record לא יחזור על זה בעצמו.",
     "reviewChangeFailed": "לא ניתן היה לעדכן שינוי זה. נסה שוב.",
     "reviewChangesLoadFailed": "לא ניתן היה לטעון את השינויים האחרונים.",
     "reviewNoChangesTitle": "עדיין אין שינויים",
-    "reviewNoChangesBody": "כש-Omi מסדר את ההערות שלך, השינויים יופיעו כאן.",
+    "reviewNoChangesBody": "כש-cutstone record מסדר את ההערות שלך, השינויים יופיעו כאן.",
     "reviewChangesSectionTerms": "שמות ומונחים",
     "reviewChangesSectionTitles": "כותרות וסיכומים",
     "reviewChangesSectionOther": "שינויים אחרים",
@@ -11293,11 +11294,11 @@
     "reviewChangeViewTask": "הצג משימה",
     "reviewChangesUndoPartial": "לא ניתן לבטל {failed} מתוך {total}. נסו שוב.",
     "reviewShowMore": "הצג עוד",
-    "entityKeptCurrent": "מעודכן על ידי Omi",
+    "entityKeptCurrent": "מעודכן על ידי cutstone record",
     "entityNotRight": "לא נכון?",
     "entityCorrectionTitle": "מה לא נכון?",
-    "entityCorrectionHint": "ספר ל-Omi מה לתקן",
-    "entityCorrectionSaved": "תודה. Omi יתקן את זה.",
+    "entityCorrectionHint": "ספר ל-cutstone record מה לתקן",
+    "entityCorrectionSaved": "תודה. cutstone record יתקן את זה.",
     "entityCorrectionFailed": "לא ניתן היה לשלוח את התיקון. נסה שוב.",
     "entityLoadFailed": "לא ניתן היה לטעון את הדף הזה.",
     "entityProject": "פרויקט",
@@ -11307,7 +11308,7 @@
     "entityOpenThreads": "נושאים פתוחים",
     "entityWaitingOn": "ממתין ל-{name}",
     "entityDue": "יעד: {date}",
-    "entityWhatOmiKnows": "מה ש-Omi יודע",
+    "entityWhatOmiKnows": "מה ש-cutstone record יודע",
     "entityRecentConversations": "שיחות אחרונות",
     "tasksNoProject": "ללא פרויקט",
     "tasksGroupByProject": "קבץ לפי פרויקט",
@@ -11334,7 +11335,7 @@
     "dreamReportWouldAsk": "היה שואל אותך",
     "dreamReportWouldSuggestTasks": "היה מציע משימות",
     "dreamReportLearnedWords": "מילים שנלמדו",
-    "dreamReportFeedback": "דווח לצוות Omi",
+    "dreamReportFeedback": "דווח לצוות cutstone record",
     "dreamReportDeletedItem": "פריט שנמחק",
     "dreamReportPasses": "{count} מתוך {limit} הרצות היום",
     "dreamReportQueued": "{count, plural, =0{אין שינויים ממתינים} =1{שינוי אחד ממתין} other{{count} שינויים ממתינים}}",
@@ -11347,7 +11348,7 @@
     "chatAppsProblemFailed": "משהו השתבש. נסו שוב.",
     "chatAppsIsConnected": "{app} מחובר",
     "chatAppsRefreshFailed": "לא ניתן לרענן. מוצג המידע האחרון שנשמר.",
-    "chatAppsReadOnlyBanner": "לקריאה בלבד. השיבו ל-Omi ב-{app}.",
+    "chatAppsReadOnlyBanner": "לקריאה בלבד. השיבו ל-memo ב-{app}.",
     "chatAppsWaitlistConfirmed": "תודה. WhatsApp יופיע כאן כשיהיה מוכן.",
     "chatAppsUseTelegramForNow": "השתמש ב-Telegram בינתיים",
     "chatAppsCouldNotOpen": "לא ניתן לפתוח את {app}. ודאו שהיא מותקנת ונסו שוב.",
@@ -11356,18 +11357,18 @@
     "chatAppsOnTheList": "ברשימה",
     "chatAppsNoChatsTitle": "עדיין אין צ'אטים",
     "chatAppsInChannel": "ב-{app}",
-    "chatAppsConnectTelegramMessage": "Omi יפתח את Telegram עם קישור פרטי שמיועד רק לכם.",
+    "chatAppsConnectTelegramMessage": "memo יפתח את Telegram עם קישור פרטי שמיועד רק לכם.",
     "chatAppsOpenMessages": "פתח את הודעות",
     "chatAppsDisconnectTitle": "לנתק את {app}?",
     "chatAppsPrivateMemoriesSubtitle": "בריאות, כסף וכל דבר שסימנתם כפרטי נשארים מחוץ לאפליקציות הצ'אט.",
-    "chatAppsConnectIMessageMessage": "שלחו ל-Omi הודעה אחת מהמספר שבו אתם רוצים להשתמש. הקוד שבה מקשר את המספר לחשבון שלכם.",
-    "chatAppsWhatsAppMessage": "אנחנו עובדים על הבאת Omi ל-WhatsApp. הוא יופיע כאן כשיהיה מוכן.",
-    "chatAppsNoChatsMessage": "צ'אטים שלכם עם Omi ב-{app} מופיעים כאן.",
+    "chatAppsConnectIMessageMessage": "שלחו ל-memo הודעה אחת מהמספר שבו אתם רוצים להשתמש. הקוד שבה מקשר את המספר לחשבון שלכם.",
+    "chatAppsWhatsAppMessage": "אנחנו עובדים על הבאת memo ל-WhatsApp. הוא יופיע כאן כשיהיה מוכן.",
+    "chatAppsNoChatsMessage": "צ'אטים שלכם עם memo ב-{app} מופיעים כאן.",
     "chatAppsViewChats": "הצג צ'אטים",
-    "chatAppsDisconnectMessage": "Omi יפסיק לענות ב-{app} וימחק את היסטוריית הצ'אט ששמר עבורה. הודעות שכבר נמצאות ב-{app} יישארו שם.",
+    "chatAppsDisconnectMessage": "memo יפסיק לענות ב-{app} וימחק את היסטוריית הצ'אט ששמר עבורה. הודעות שכבר נמצאות ב-{app} יישארו שם.",
     "chatAppsReadOnlyFooter": "הצ'אטים האלה הם לקריאה בלבד כאן. השיבו ב-{app}.",
-    "chatAppsAddToContacts": "הוסף את Omi לאנשי קשר",
-    "chatAppsProPerkContext": "Omi זוכר הקשר בכל אפליקציה",
+    "chatAppsAddToContacts": "הוסף את memo לאנשי קשר",
+    "chatAppsProPerkContext": "memo זוכר הקשר בכל אפליקציה",
     "chatAppsWhatsAppMeantime": "Telegram ו-iMessage עובדים כבר היום, עם אותם זכרונות ומשימות.",
     "chatAppsComingLater": "יגיע בהמשך",
     "chatAppsProblemRateLimited": "יותר מדי ניסיונות. המתינו דקה ונסו שוב.",
@@ -11375,65 +11376,65 @@
     "chatAppsOpenApp": "פתח את {app}",
     "chatAppsTelegramSubtitle": "הגדרה בשתי הקשות",
     "chatAppsLoadFailedTitle": "לא ניתן לטעון את אפליקציות הצ'אט",
-    "chatAppsInsights": "תובנות מ-Omi",
+    "chatAppsInsights": "תובנות מ-memo",
     "chatAppsShowInAppOff": "כבוי: תראו אותם רק ב-{app}.",
-    "chatAppsProPerkText": "שלחו הודעות ל-Omi מ-Telegram ומ-iMessage",
-    "chatAppsVoiceNotesSubtitle": "שלחו הודעה קולית ו-Omi יענה עליה.",
-    "chatAppsPartOfPro": "אפליקציות צ'אט הן חלק מ-Omi Pro",
+    "chatAppsProPerkText": "שלחו הודעות ל-memo מ-Telegram ומ-iMessage",
+    "chatAppsVoiceNotesSubtitle": "שלחו הודעה קולית ו-memo יענה עליה.",
+    "chatAppsPartOfPro": "אפליקציות צ'אט הן חלק מ-cutstone record Pro",
     "chatAppsMessagesApp": "הודעות",
     "chatAppsTelegramOtherDevice": "Telegram במכשיר אחר?",
-    "chatAppsHeroMessage": "שאלו על היום שלכם, שמרו זכרונות ונהלו משימות מ-Telegram או מ-iMessage. הצ'אטים שלכם נשארים באפליקציה שבה אתם משתמשים, ו-Omi זוכר על מה דיברתם בכל מקום.",
+    "chatAppsHeroMessage": "שאלו על היום שלכם, שמרו זכרונות ונהלו משימות מ-Telegram או מ-iMessage. הצ'אטים שלכם נשארים באפליקציה שבה אתם משתמשים, ו-cutstone record זוכר על מה דיברתם בכל מקום.",
     "chatAppsTryRemind": "תזכיר לי להתקשר לאמא ביום ראשון",
     "chatAppsChannelsTitle": "אפליקציות צ'אט",
     "chatAppsDoesAnswer": "עונה על שאלות לגבי השיחות והזכרונות שלכם",
     "chatAppsChannelChats": "צ'אטים ב-{app}",
-    "chatAppsIncludedWithPro": "כלול ב-OMI PRO",
+    "chatAppsIncludedWithPro": "כלול ב-cutstone record PRO",
     "chatAppsLink": "קישור",
     "chatAppsNeverMessagesOthers": "אף פעם לא שולח הודעות לאנשים אחרים בשמכם",
     "chatAppsNotConnectedTitle": "לא מחובר",
-    "chatAppsTelegramPrivacyNote": "הצ'אטים שלכם עם Omi נשמרים גם ב-Telegram. Omi עונה רק לכם, אף פעם לא לאנשים אחרים, ואפשר לנתק בכל זמן.",
+    "chatAppsTelegramPrivacyNote": "הצ'אטים שלכם עם memo נשמרים גם ב-Telegram. memo עונה רק לכם, אף פעם לא לאנשים אחרים, ואפשר לנתק בכל זמן.",
     "chatAppsProblemOffline": "אתם במצב לא מקוון. בדקו את החיבור ונסו שוב.",
-    "chatAppsIMessageSubtitle": "שלחו הודעה ל-Omi ממספר הטלפון שלכם",
+    "chatAppsIMessageSubtitle": "שלחו הודעה ל-memo ממספר הטלפון שלכם",
     "chatAppsPrivateMemories": "שמור זכרונות פרטיים באפליקציה",
     "chatAppsConnectTelegramTitle": "חיבור Telegram",
-    "chatAppsInsightsSubtitle": "אפשרו ל-Omi לשלוח לכם כאן סיכום או תובנה.",
+    "chatAppsInsightsSubtitle": "אפשרו ל-memo לשלוח לכם כאן סיכום או תובנה.",
     "chatAppsTelegramWaiting": "ממתין שתקישו על התחל ב-Telegram…",
-    "chatAppsEntrySubtitle": "דברו עם Omi מהאפליקציות שאתם משתמשים בהן כל יום.",
+    "chatAppsEntrySubtitle": "דברו עם memo מהאפליקציות שאתם משתמשים בהן כל יום.",
     "chatAppsConnectedAs": "מחובר בתור {handle}",
     "chatAppsProPerkSave": "שמרו זכרונות ונהלו משימות ישירות מהצ'אט",
-    "chatAppsConnectIMessageTitle": "שלחו הודעה ל-Omi כדי להתחבר",
-    "chatAppsWaitingMessage": "שלחו את ההודעה באפליקציית הודעות. המסך הזה יתעדכן ברגע ש-Omi יקבל אותה.",
-    "chatAppsShowInApp": "הצג את הצ'אטים האלה באפליקציית Omi",
+    "chatAppsConnectIMessageTitle": "שלחו הודעה ל-memo כדי להתחבר",
+    "chatAppsWaitingMessage": "שלחו את ההודעה באפליקציית הודעות. המסך הזה יתעדכן ברגע ש-memo יקבל אותה.",
+    "chatAppsShowInApp": "הצג את הצ'אטים האלה באפליקציית cutstone record",
     "chatAppsCodeExpiredMessage": "קבלו קוד חדש ושלחו אותו מהודעות.",
     "chatAppsNoMessages": "אין הודעות",
-    "chatAppsHeroTitle": "שוחחו עם Omi איפה שאתם כבר משוחחים",
+    "chatAppsHeroTitle": "שוחחו עם memo איפה שאתם כבר משוחחים",
     "chatAppsEntryRowSubtitle": "Telegram, iMessage ועוד",
     "chatAppsCodeExpiresIn": "הקוד יפוג בעוד {time}",
     "chatAppsNotConnectedMessage": "אפליקציית הצ'אט הזו נותקה.",
-    "chatAppsRepliesOnlyNote": "Omi עונה רק לכם. הוא אף פעם לא כותב ראשון.",
-    "chatAppsDisconnectFooter": "ניתוק מוחק את ההיסטוריה ש-Omi שומר עבור {app}.",
-    "chatAppsReplyThereAnytime": "שלחו הודעה ל-Omi ב-{app} בכל זמן.",
+    "chatAppsRepliesOnlyNote": "memo עונה רק לכם. הוא אף פעם לא כותב ראשון.",
+    "chatAppsDisconnectFooter": "ניתוק מוחק את ההיסטוריה ש-memo שומר עבור {app}.",
+    "chatAppsReplyThereAnytime": "שלחו הודעה ל-memo ב-{app} בכל זמן.",
     "chatAppsTryAsking": "נסו לשאול",
     "chatAppsTelegramStepReturn": "חזרו לכאן. נאשר שהכול עבד.",
     "chatAppsDoesFiles": "שולח ומקבל קבצים, תמונות והודעות קוליות",
     "chatAppsTryWeek": "סכם את השבוע שלי בשלוש שורות",
-    "chatAppsChannelFooter": "הצ'אטים שלכם ב-{app} נשארים ב-{app}. Omi עדיין יודע על מה דיברתם באפליקציה ובאפליקציות הצ'אט האחרות שלכם.",
+    "chatAppsChannelFooter": "הצ'אטים שלכם ב-{app} נשארים ב-{app}. memo עדיין יודע על מה דיברתם באפליקציה ובאפליקציות הצ'אט האחרות שלכם.",
     "chatAppsWhatsAppTitle": "WhatsApp בדרך",
     "chatAppsCodeExpiredTitle": "פג תוקף הקוד",
     "chatAppsProblemUnavailable": "אפליקציות צ'אט עדיין לא זמינות בחשבון שלכם.",
-    "chatAppsWhatOmiDoes": "מה Omi עושה באפליקציות צ'אט",
+    "chatAppsWhatOmiDoes": "מה memo עושה באפליקציות צ'אט",
     "chatAppsVoiceNotes": "הודעות קוליות",
     "chatAppsNotAvailableYet": "עדיין לא זמין",
     "chatAppsOpenMessagesAgain": "פתח שוב את הודעות",
     "chatAppsConnectedOn": "מחובר מאז {date}",
     "chatAppsWaitingTitle": "ממתין להודעה שלכם",
-    "chatAppsEntryTitle": "צ'אט עם Omi",
+    "chatAppsEntryTitle": "צ'אט עם memo",
     "chatAppsTelegramStepOpen": "הקישו למטה על פתח את Telegram",
-    "chatAppsShowInAppOn": "פועל: הם יופיעו באפליקציית Omi כצ'אטים לקריאה בלבד.",
+    "chatAppsShowInAppOn": "פועל: הם יופיעו באפליקציית cutstone record כצ'אטים לקריאה בלבד.",
     "chatAppsDisconnectChannel": "נתק את {app}",
-    "chatAppsTelegramStepStart": "הקישו על התחל בצ'אט שלכם עם Omi",
-    "chatAppsLocked": "דורש Omi Pro",
-    "chatAppsIMessageBody": "היי Omi, קוד קישור {code}",
+    "chatAppsTelegramStepStart": "הקישו על התחל בצ'אט שלכם עם memo",
+    "chatAppsLocked": "דורש cutstone record Pro",
+    "chatAppsIMessageBody": "היי memo, קוד קישור {code}",
     "chatAppsChatIn": "צ'אט ב-{app}",
     "chatAppsContactsApp": "אנשי קשר",
     "chatAppsCodeNote": "הקוד תקף לשימוש חד-פעמי ופג תוקף בעוד 10 דקות.",
@@ -11444,8 +11445,8 @@
     "chatAppsPrefilled": "מולא מראש",
     "chatAppsTextThisTo": "לא נפתח? שלחו את זה אל {address}",
     "chatAppsLinkExpired": "הקישור פג תוקף. הקישו על פתח את Telegram כדי לקבל קישור חדש.",
-    "chatAppsIMessageTo": "אל: Omi · {address}",
-    "chatAppsOmiPro": "OMI PRO",
+    "chatAppsIMessageTo": "אל: memo · {address}",
+    "chatAppsOmiPro": "cutstone record PRO",
     "reviewProposalCloseTask": "לסמן את “{task}” כבוצעה?",
     "reviewProposalRetireTask": "להסיר את המשימה “{task}”?",
     "reviewProposalMergePeople": "האם “{name}” הוא אותו אדם כמו “{other}”?",
@@ -11470,15 +11471,15 @@
     "paywallPlans": "Plans",
     "firstCaptureTitle": "How will you capture?",
     "firstCaptureDescription": "Choose how you want to capture your first conversation.",
-    "firstCaptureOmi": "I Have an Omi",
+    "firstCaptureOmi": "I Have an cutstone record",
     "firstCapturePhone": "This Phone",
     "firstCaptureWatch": "Apple Watch",
-    "firstCaptureConnectTitle": "חבר את Omi שלך",
-    "firstCaptureConnectDescription": "חבר את Omi כדי לתעד שיחות ללא ידיים, כל היום.",
-    "firstCaptureConnect": "חבר את Omi שלי",
-    "firstCaptureNoDevice": "אין לי Omi עדיין",
+    "firstCaptureConnectTitle": "חבר את cutstone record שלך",
+    "firstCaptureConnectDescription": "חבר את cutstone record כדי לתעד שיחות ללא ידיים, כל היום.",
+    "firstCaptureConnect": "חבר את cutstone record שלי",
+    "firstCaptureNoDevice": "אין לי cutstone record עדיין",
     "firstCaptureSkip": "Skip for Now",
-    "firstCapturePrompt": "Tell Omi what you're working on today, or what's on your mind. Talk for about 30 seconds.",
+    "firstCapturePrompt": "Tell cutstone record what you're working on today, or what's on your mind. Talk for about 30 seconds.",
     "firstCaptureKeepGoing": "Keep going… 30 seconds is ideal.",
     "firstCaptureReady": "You can finish now, or keep talking.",
     "firstCaptureStart": "Start Recording",
@@ -11488,31 +11489,31 @@
     "firstCaptureResult": "Your first conversation",
     "firstCaptureEmpty": "I didn't catch enough speech, try again with a few sentences",
     "watchCaptureTitle": "Record from your Apple Watch",
-    "watchCaptureOpen": "Open Omi on your Apple Watch.",
+    "watchCaptureOpen": "Open cutstone record on your Apple Watch.",
     "watchCaptureRecord": "Tap Record. Allow microphone access if asked.",
-    "watchCaptureSync": "Your recording syncs to Omi on this phone.",
+    "watchCaptureSync": "Your recording syncs to cutstone record on this phone.",
     "pairingBluetoothOff": "Turn on Bluetooth on your phone, then try again.",
-    "pairingBluetoothPermission": "Allow Bluetooth access for Omi in Settings, then try again.",
-    "pairingNearbyPermission": "Allow Nearby devices access for Omi in Settings, then try again.",
-    "pairingLocationPermission": "Allow location access for Omi in Settings so this phone can find your device, then try again.",
-    "pairingNotFoundOrDropped": "Couldn't reach your Omi. Make sure it's charged, close to your phone, and its light is blinking, then try again.",
-    "pairingBondRecovery": "Forget Omi in your phone’s Bluetooth settings, then try pairing again.",
+    "pairingBluetoothPermission": "Allow Bluetooth access for cutstone record in Settings, then try again.",
+    "pairingNearbyPermission": "Allow Nearby devices access for cutstone record in Settings, then try again.",
+    "pairingLocationPermission": "Allow location access for cutstone record in Settings so this phone can find your device, then try again.",
+    "pairingNotFoundOrDropped": "Couldn't reach your cutstone record. Make sure it's charged, close to your phone, and its light is blinking, then try again.",
+    "pairingBondRecovery": "Forget cutstone record in your phone’s Bluetooth settings, then try pairing again.",
     "pairingHowTo": "How to pair",
-    "firstCaptureWatchInstructions": "Open Omi on your Apple Watch and tap Record. Allow microphone access if asked. Your capture will sync to Omi on this phone.",
-    "firstCaptureWatchInstall": "In the Watch app on your iPhone, install Omi on your Apple Watch. Then open Omi on your watch and tap Record.",
-    "firstCaptureWatchPair": "Pair your Apple Watch with this iPhone using the Watch app, then install and open Omi on your watch.",
+    "firstCaptureWatchInstructions": "Open cutstone record on your Apple Watch and tap Record. Allow microphone access if asked. Your capture will sync to cutstone record on this phone.",
+    "firstCaptureWatchInstall": "In the Watch app on your iPhone, install cutstone record on your Apple Watch. Then open cutstone record on your watch and tap Record.",
+    "firstCaptureWatchPair": "Pair your Apple Watch with this iPhone using the Watch app, then install and open cutstone record on your watch.",
     "firstCaptureUnavailable": "Recording could not start. Check microphone access and your connection, then try again.",
     "firstCaptureDelayed": "Your recording is taking longer to process. You can check your conversations on Home or try again.",
     "firstCaptureEmptyTitle": "Let's try that again",
     "firstCaptureShortTitle": "Finish This Recording?",
-    "firstCaptureShortWarning": "A few more sentences help Omi understand you. About 30 seconds is ideal.",
+    "firstCaptureShortWarning": "A few more sentences help cutstone record understand you. About 30 seconds is ideal.",
     "firstCaptureCancelTitle": "Leave This Recording?",
-    "firstCaptureCancelWarning": "Going back stops this recording. Keep talking to give Omi a few more sentences.",
-    "firstCaptureSiriTip": "Tip: Enable Omi in Shortcuts → Siri.",
+    "firstCaptureCancelWarning": "Going back stops this recording. Keep talking to give cutstone record a few more sentences.",
+    "firstCaptureSiriTip": "Tip: Enable cutstone record in Shortcuts → Siri.",
     "paywallOutlineHeadline": "אל תפספסו אף מילה יותר.",
     "billingRecurringPrice": "{price}{interval, select, year{/שנה} other{/חודש}}",
     "billingTrialPrice": "{days} ימים בחינם, לאחר מכן {price}{interval, select, year{/שנה} other{/חודש}}",
-    "paywallTrialBrand": "Omi Pro",
+    "paywallTrialBrand": "cutstone record Pro",
     "paywallTrialHeadline": "כך עובד הניסיון החינמי שלך.",
     "paywallTrialSlideSummariesTitle": "סיכומים ללא הגבלה, נשמרים לנצח",
     "paywallTrialSlideSummariesBody": "כל שיחה הופכת לסיכום ברור עם צעדים הבאים, כך ששום דבר לא יתפספס.",
@@ -11531,42 +11532,42 @@
     "paywallTrialTodayTitle": "היום",
     "paywallTrialTodayBody": "הכל ב-Pro פתוח.",
     "paywallTrialFreeDaysTitle": "+ {days} ימים חינם",
-    "paywallTrialFreeDaysBody": "{days} ימים של Omi Pro, עלינו.",
+    "paywallTrialFreeDaysBody": "{days} ימים של cutstone record Pro, עלינו.",
     "paywallTrialInDaysTitle": "בעוד {days} ימים",
     "paywallTrialEndsBody": "הניסיון מסתיים. תחויב אלא אם תבטל.",
     "paywallTrialFeatureModels": "מודלי ה-AI העדכניים ביותר",
-    "paywallTrialFeatureAsk": "Unlimited Ask Omi",
+    "paywallTrialFeatureAsk": "Unlimited Ask memo",
     "paywallTrialBilledMonthly": "חיוב חודשי",
     "paywallTrialBilledYearly": "חיוב שנתי",
     "paywallTrialSaveAmount": "חסוך {amount}",
     "paywallTrialCta": "התחל ב-{price}",
     "paywallTrialCancelNote": "בטל בכל עת. ללא עמלות, ללא קנסות.",
-    "paywallTrialStarted": "התחילה תקופת הניסיון החינמית שלך בת {days} ימים של Omi Pro.",
+    "paywallTrialStarted": "התחילה תקופת הניסיון החינמית שלך בת {days} ימים של cutstone record Pro.",
     "paywallCancelAnytime": "ניתן לבטל בכל עת.",
     "connectAnAgent": "חיבור סוכן",
     "connectAnAgentSubtitle": "קבלו הנחיית הגדרה עבור Claude, ‏ChatGPT, ‏Codex או כל סוכן",
     "syncCardSyncingAmount": "מסנכרן {amount} של אודיו",
     "syncCardSyncingTitle": "מסנכרן את ההקלטות שלך",
-    "syncStepDownloadingAmount": "מוריד מה-Omi שלך · {done} מתוך {total}",
+    "syncStepDownloadingAmount": "מוריד מה-cutstone record שלך · {done} מתוך {total}",
     "syncStepUploadingAmount": "מעלה · {done} מתוך {total}",
     "syncCardTranscribingAmount": "הופך {amount} לשיחות",
     "syncCardTranscribedOf": "{done} מתוך {total} הושלמו · אפשר לצאת ממסך זה",
     "syncCardReadyAmount": "{amount} מוכנים לסנכרון",
-    "syncStepLabelDownload": "Omi → טלפון",
+    "syncStepLabelDownload": "cutstone record → טלפון",
     "syncStepLabelUpload": "העלאה",
     "syncStepLabelTranscribe": "תמלול",
     "syncDetailsTitle": "פרטי הסנכרון",
     "syncDetailsRightNow": "כרגע",
-    "syncDetailsYourOmi": "ה-Omi שלך",
+    "syncDetailsYourOmi": "ה-cutstone record שלך",
     "syncDetailsTransferSpeed": "מהירות העברה",
-    "syncDetailsWaitingOnOmi": "ממתין ל-Omi שלך",
+    "syncDetailsWaitingOnOmi": "ממתין ל-cutstone record שלך",
     "syncDetailsWaitingOnPhone": "ממתין בטלפון זה",
-    "syncDetailsTranscribing": "מתמלל ב-Omi",
+    "syncDetailsTranscribing": "מתמלל ב-cutstone record",
     "syncDetailsForSupport": "לתמיכה",
     "syncDetailsAudioFiles": "קובצי אודיו",
     "syncDetailsServerJobs": "משימות שרת (הושלמו / סך הכול)",
     "syncDetailsCopy": "העתקת פרטים לתמיכה",
-    "chatAppsChannelPlanRequired": "זמין ב-Omi Pro",
+    "chatAppsChannelPlanRequired": "זמין ב-cutstone record Pro",
     "chatAppsAtCapacity": "{app} מלא כרגע",
     "chatAppsJoinWaitlist": "הצטרפות לרשימת ההמתנה",
     "chatAppsOnWaitlist": "את/ה ברשימת ההמתנה",
@@ -11576,30 +11577,30 @@
     "onboardingActDemoTask1": "לשלוח את המצגת לצוות עד שישי",
     "onboardingActDemoTask2": "לקנות חלב בדרך הביתה",
     "onboardingActDemoTitle": "צהריים עם סאם",
-    "onboardingActDictateBody": "תגידו את זה בדרך שלכם. Omi ידאג לשאר.",
-    "onboardingActDictateBodyOmi": "פשוט דבר. ה-Omi שלך מקשיב.",
+    "onboardingActDictateBody": "תגידו את זה בדרך שלכם. cutstone record ידאג לשאר.",
+    "onboardingActDictateBodyOmi": "פשוט דבר. ה-cutstone record שלך מקשיב.",
     "onboardingActDictateExample": "הרגע אכלתי צהריים עם סאם, היא עוברת לליסבון ביוני! תזכיר לי לשלוח את המצגת לצוות עד שישי, ולקנות חלב בדרך הביתה.",
     "onboardingActDictateHint": "הקישו על ה-V כשתסיימו",
-    "onboardingActDictateTitle": "ספרו ל-Omi על היום שלכם",
-    "onboardingActIntro": "בואו ננסה את Omi.",
+    "onboardingActDictateTitle": "ספרו ל-cutstone record על היום שלכם",
+    "onboardingActIntro": "בואו ננסה את cutstone record.",
     "onboardingActJustNow": "עכשיו",
     "onboardingActMicAllow": "אפשר מיקרופון",
-    "onboardingActMicBody": "כדי ש-Omi ישמע אתכם כשאתם מדברים אליו.",
-    "onboardingActMicFallbackBody": "ה-Omi עדיין לא שולח שמע. בינתיים השתמש בטלפון.",
-    "onboardingActMicTitle": "Omi צריך את המיקרופון",
-    "onboardingActNoAudioOmi": "לא שומעים את ה-Omi. ודא שהוא דולק וקרוב.",
+    "onboardingActMicBody": "כדי ש-cutstone record ישמע אתכם כשאתם מדברים אליו.",
+    "onboardingActMicFallbackBody": "ה-cutstone record עדיין לא שולח שמע. בינתיים השתמש בטלפון.",
+    "onboardingActMicTitle": "cutstone record צריך את המיקרופון",
+    "onboardingActNoAudioOmi": "לא שומעים את ה-cutstone record. ודא שהוא דולק וקרוב.",
     "onboardingActNoAudioPhone": "עדיין לא שומעים אותך. נסה לדבר קצת יותר חזק.",
     "onboardingActNotesLabel": "היום שלך, בתמצית",
     "onboardingActPhoneMic": "מיקרופון הטלפון",
-    "onboardingActRateTitle": "נהנים מ-Omi עד עכשיו?",
-    "onboardingActRemembers": "Omi זוכר, כדי שאתם לא תצטרכו",
+    "onboardingActRateTitle": "נהנים מ-cutstone record עד עכשיו?",
+    "onboardingActRemembers": "cutstone record זוכר, כדי שאתם לא תצטרכו",
     "onboardingActSavedToTasks": "נשמר במשימות שלך",
-    "onboardingActTasksLabel": "Omi תפס את המשימות שלך",
+    "onboardingActTasksLabel": "cutstone record תפס את המשימות שלך",
     "onboardingActWriting": "מסכם…",
     "onboardingActYourWords": "זה מה שאמרת",
-    "onboardingConnectOmi": "חיבור Omi",
-    "onboardingConnectTapToConnect": "הקש על ה-Omi שלך כדי להתחבר.",
-    "onboardingNoOmiYet": "עדיין אין לכם Omi?",
+    "onboardingConnectOmi": "חיבור cutstone record",
+    "onboardingConnectTapToConnect": "הקש על ה-cutstone record שלך כדי להתחבר.",
+    "onboardingNoOmiYet": "עדיין אין לכם cutstone record?",
     "onboardingOmiNotOrdered": "עוד לא הזמנתי",
     "onboardingOmiOrdered": "הזמנתי",
     "onboardingPermissionTapToFix": "הקישו לתיקון",
@@ -11620,11 +11621,11 @@
     "activityAttentionUploadRecordings": "{count, plural, =1{הקלטה אחת ממתינה} other{{count} הקלטות ממתינות}}",
     "attentionSummaryFailed": "לא ניתן היה לסכם את השיחה הזו",
     "activityAttentionSemantics": "פעילות, דורש תשומת לב",
-    "connectAgentHeadline": "השתמשו בזיכרון של Omi ב-ChatGPT ובסוכני ה-AI שלכם",
+    "connectAgentHeadline": "השתמשו בזיכרון של cutstone record ב-ChatGPT ובסוכני ה-AI שלכם",
     "connectAgentIntro": "מתחברים פעם אחת. אחר כך אפשר לשאול אותם על השיחות, הזיכרונות והמשימות שלכם.",
     "connectAgentOneTap": "בהקשה אחת",
     "connectAgentComputerAgents": "סוכנים עם מחשב משלהם",
-    "connectAgentComputerAgentsSubtitle": "מעתיקים הנחיה אחת. Omi יוצר מפתח רק עבור הסוכן הזה ושולח אותו בצורה מאובטחת.",
+    "connectAgentComputerAgentsSubtitle": "מעתיקים הנחיה אחת. cutstone record יוצר מפתח רק עבור הסוכן הזה ושולח אותו בצורה מאובטחת.",
     "connectAgentOtherAgent": "סוכן אחר",
     "connectAgentKeyActive": "המפתח פעיל",
     "connectAgentLastUsed": "שימוש אחרון: {time}",
@@ -11633,25 +11634,25 @@
     "connectAgentActionFailed": "משהו השתבש. נסו שוב.",
     "connectChatGptTitle": "חיבור ChatGPT",
     "connectChatGptSubtitle": "לוקח כ-30 שניות. מאשרים בתוך ChatGPT, וזה עובד בטלפון ובמחשב.",
-    "connectChatGptStepOpen": "אנחנו פותחים את Omi ב-ChatGPT",
-    "connectChatGptStepOpenBody": "ChatGPT נפתח ישירות בדף האפליקציה של Omi.",
-    "connectChatGptStepApprove": "הקישו על \"התחבר\" ואז התחברו ל-Omi",
+    "connectChatGptStepOpen": "אנחנו פותחים את cutstone record ב-ChatGPT",
+    "connectChatGptStepOpenBody": "ChatGPT נפתח ישירות בדף האפליקציה של cutstone record.",
+    "connectChatGptStepApprove": "הקישו על \"התחבר\" ואז התחברו ל-cutstone record",
     "connectChatGptStepApproveBody": "השתמשו באותו חשבון שבו אתם משתמשים כאן.",
-    "connectChatGptStepReturn": "חזרו ל-Omi",
+    "connectChatGptStepReturn": "חזרו ל-cutstone record",
     "connectChatGptStepReturnBody": "אנחנו בודקים את החיבור באופן אוטומטי.",
     "openChatGpt": "פתיחת ChatGPT",
     "chatGptConnectedEverywhere": "מחובר בטלפון ובמחשב",
     "tryAskingChatGpt": "נסו לשאול את ChatGPT",
     "tryAskingChatGptFooter": "הקישו על אחת כדי לפתוח את ChatGPT כשהיא כבר כתובה.",
     "chatGptExampleMeetings": "על מה הסכמתי בפגישות של אתמול?",
-    "chatGptExampleTasks": "הפוך את המשימות הפתוחות שלי ב-Omi לתוכנית לשבוע הזה.",
-    "chatGptExampleGoals": "מה Omi יודע על המטרות שלי?",
+    "chatGptExampleTasks": "הפוך את המשימות הפתוחות שלי ב-cutstone record לתוכנית לשבוע הזה.",
+    "chatGptExampleGoals": "מה cutstone record יודע על המטרות שלי?",
     "disconnectChatGpt": "ניתוק ChatGPT",
     "disconnectChatGptQuestion": "לנתק את ChatGPT?",
-    "disconnectChatGptMessage": "ChatGPT לא יוכל עוד לקרוא את הזיכרונות, השיחות או המשימות שלכם ב-Omi.",
+    "disconnectChatGptMessage": "ChatGPT לא יוכל עוד לקרוא את הזיכרונות, השיחות או המשימות שלכם ב-cutstone record.",
     "connectAgentNamed": "חיבור {name}",
-    "connectAgentPromptSubtitle": "מדביקים הנחיה אחת. {name} מגדיר את Omi במחשב שלו.",
-    "connectAgentGenericPromptSubtitle": "מדביקים הנחיה אחת. הסוכן שלכם מגדיר את Omi במחשב שלו.",
+    "connectAgentPromptSubtitle": "מדביקים הנחיה אחת. {name} מגדיר את cutstone record במחשב שלו.",
+    "connectAgentGenericPromptSubtitle": "מדביקים הנחיה אחת. הסוכן שלכם מגדיר את cutstone record במחשב שלו.",
     "connectAgentKeyCreated": "המפתח „{name}” נוצר",
     "connectAgentKeyCreatedBody": "ההנחיה כוללת קישור חד-פעמי, לא את המפתח עצמו. הוא נפתח פעם אחת ותוקפו פג תוך שעה. אפשר לבטל את המפתח כאן בכל עת.",
     "connectAgentPreparing": "יוצרים מפתח וקישור מאובטח…",
@@ -11659,11 +11660,11 @@
     "copyPrompt": "העתקת ההנחיה",
     "connectAgentNewLink": "פג תוקף הקישור? צרו חדש",
     "connectAgentActiveTitle": "{name} מחובר",
-    "connectAgentActiveBody": "ל-{name} יש מפתח Omi. בטלו אותו כדי לחסום את הגישה. אפשר להתחבר מחדש בכל עת.",
+    "connectAgentActiveBody": "ל-{name} יש מפתח cutstone record. בטלו אותו כדי לחסום את הגישה. אפשר להתחבר מחדש בכל עת.",
     "revokeAgentKeyQuestion": "לבטל את המפתח של {name}?",
-    "revokeAgentKeyMessage": "{name} יאבד מיד את הגישה לזיכרון שלכם ב-Omi.",
+    "revokeAgentKeyMessage": "{name} יאבד מיד את הגישה לזיכרון שלכם ב-cutstone record.",
     "askAboutConversation": "שאלו על השיחה הזו",
-    "askAboutConversationSubtitle": "פותח את ChatGPT עם השאלה מוכנה. הוא מאתר את השיחה דרך Omi, כך שאין צורך להדביק את התמליל.",
+    "askAboutConversationSubtitle": "פותח את ChatGPT עם השאלה מוכנה. הוא מאתר את השיחה דרך cutstone record, כך שאין צורך להדביק את התמליל.",
     "askYourQuestion": "השאלה שלכם",
     "askSuggestFollowUp": "נסח מייל המשך על סמך השיחה הזו.",
     "askSuggestCommitments": "למה התחייבתי בשיחה הזו?",
@@ -11676,8 +11677,8 @@
     "connectAgentWaiting": "ממתין לכך שהסוכן ישתמש במפתח שלו",
     "connectAgentWaitingTitle": "{name} עדיין לא מחובר",
     "summaryNotSummarizedYet": "עדיין לא סוכם",
-    "summaryEmptyStateBody": "Omi יכול להפוך את השיחה הזו לסקירה כללית, נקודות עיקריות ומשימות.",
-    "summaryWithOmi": "סיכום עם Omi",
+    "summaryEmptyStateBody": "cutstone record יכול להפוך את השיחה הזו לסקירה כללית, נקודות עיקריות ומשימות.",
+    "summaryWithOmi": "סיכום עם cutstone record",
     "summaryWithTemplate": "סיכום עם {name}",
     "summaryUseDifferentTemplate": "שימוש בתבנית אחרת",
     "summaryFromTheTranscript": "מתוך התמלול",
@@ -11689,14 +11690,14 @@
     "summaryBrowseTemplates": "עיון בתבניות",
     "summaryCreateYourOwn": "יצירת תבנית משלך",
     "summaryUseForNewConversations": "הגדר כברירת המחדל שלי",
-    "summaryTemplatesLoadFailed": "לא ניתן היה לטעון את התבניות שלך. Omi עדיין עובד.",
+    "summaryTemplatesLoadFailed": "לא ניתן היה לטעון את התבניות שלך. cutstone record עדיין עובד.",
     "summaryNoTemplatesYet": "עדיין לא הוספת תבניות. אפשר לעיין בכמה או ליצור תבנית משלך.",
     "summarySummarizingWith": "מסכם עם {name}…",
     "summaryTemplateFailedTitle": "{name} לא הצליח לסיים",
     "summaryTemplateFailedBody": "התבנית לא החזירה סיכום לשיחה הזו.",
-    "summaryWithOmiInstead": "סיכום עם Omi במקום",
+    "summaryWithOmiInstead": "סיכום עם cutstone record במקום",
     "summaryBusyTitle": "העיבוד עדיין מתבצע",
-    "summaryBusyBody": "Omi כבר עובד על השיחה הזו. הסיכום יופיע כאן כשהוא יסתיים.",
+    "summaryBusyBody": "cutstone record כבר עובד על השיחה הזו. הסיכום יופיע כאן כשהוא יסתיים.",
     "summaryCheckAgain": "בדיקה חוזרת",
     "summaryLimitTitle": "הגעת למגבלת הסיכומים",
     "summaryLimitBody": "יצרת מחדש כמה סיכומים בשעה האחרונה. אפשר לנסות שוב מאוחר יותר.",
@@ -11708,15 +11709,15 @@
     },
     "processingTakingLonger": "עדיין בעבודה — זה לוקח יותר זמן מהרגיל.",
     "onDeviceAtCapTitle": "הגעת למכסה של החודש",
-    "onDeviceAtCapBody": "Omi עדיין מקליט. בחר איך לתמלל את שאר החודש.",
+    "onDeviceAtCapBody": "cutstone record עדיין מקליט. בחר איך לתמלל את שאר החודש.",
     "onDeviceLiveHoursReturn": "השימוש שלך מתאפס ב-{date}.",
     "onDeviceTranscribeOnPhone": "תמלול בטלפון הזה",
     "onDeviceIncluded": "כלול",
     "onDeviceOptionChargingBody": "פועל בזמן שהטלפון נטען.",
-    "onDeviceUpgradeBody": "שדרגו ל-Omi Pro להפרדה בין דוברים ולדיוק גבוה יותר",
+    "onDeviceUpgradeBody": "שדרגו ל-cutstone record Pro להפרדה בין דוברים ולדיוק גבוה יותר",
     "onDeviceAtCapFooter": "שום דבר לא הולך לאיבוד בכל מקרה. אפשר לשנות זאת בהגדרות › תמלול.",
     "onDeviceStepOf": "שלב {step} מתוך {total}",
-    "onDeviceSetupBody": "Omi מוריד מודל דיבור פעם אחת. אחר כך ההקלטות שלך הופכות לטקסט ממש כאן, בלי להיכלל בשימוש שלך.",
+    "onDeviceSetupBody": "cutstone record מוריד מודל דיבור פעם אחת. אחר כך ההקלטות שלך הופכות לטקסט ממש כאן, בלי להיכלל בשימוש שלך.",
     "onDeviceSpeechModel": "מודל דיבור",
     "onDeviceMegabytes": "{size} MB",
     "onDeviceDownloadingWifi": "מוריד ב-Wi-Fi · {percent}%",
@@ -11732,7 +11733,7 @@
     "onDeviceWifiOnly": "הורדה ב-Wi-Fi בלבד",
     "onDeviceDownloadModel": "הורדת מודל הדיבור",
     "onDeviceScheduleTitle": "מתי לתמלל",
-    "onDeviceScheduleHeadline": "מתי Omi צריך לתמלל?",
+    "onDeviceScheduleHeadline": "מתי cutstone record צריך לתמלל?",
     "onDeviceScheduleBody": "אפשר לשנות את זה בכל עת.",
     "onDeviceScheduleCharging": "בזמן טעינה",
     "onDeviceScheduleChargingBody": "התמלולים מופיעים אחרי שמחברים לטעינה, בדרך כלל במהלך הלילה.",
@@ -11741,11 +11742,11 @@
     "onDeviceScheduleHoursBody": "משלים את הפער בפרצים קצרים על סוללה, כך שהתמלולים כמעט אף פעם לא מפגרים ביותר מכמה שעות.",
     "onDeviceBatteryPerDay": "סוללה: כ-{percent}% ביום",
     "onDeviceScheduleLive": "תוך כדי דיבור",
-    "onDeviceScheduleLiveBody": "מתמלל באופן קבוע כל עוד Omi פתוח.",
+    "onDeviceScheduleLiveBody": "מתמלל באופן קבוע כל עוד cutstone record פתוח.",
     "onDeviceBatteryPerHour": "סוללה: כ-{percent}% לשעת שיחה",
     "onDeviceQueueWaiting": "{duration} של הקלטות ממתינות לתמלול",
     "onDeviceQueueChargingBody": "הן יהיו מוכנות אחרי שתחבר את הטלפון לטעינה. ההקלטה ממשיכה כרגיל.",
-    "onDeviceQueueHoursBody": "Omi משלים את הפער כל כמה שעות. ההקלטה ממשיכה כרגיל.",
+    "onDeviceQueueHoursBody": "cutstone record משלים את הפער כל כמה שעות. ההקלטה ממשיכה כרגיל.",
     "onDeviceQueueLowBatteryBody": "ממתין למטען כי הסוללה חלשה. ההקלטה ממשיכה כרגיל.",
     "onDeviceTranscribeNow": "תמלול עכשיו",
     "onDeviceUsesBattery": "צורך סוללה",
@@ -11756,24 +11757,24 @@
     "onDeviceTranscribedOnIphone": "תומלל ב-iPhone הזה",
     "onDeviceTranscribedOnPhone": "תומלל בטלפון הזה",
     "onDeviceTranscribedSummarizedOnIphone": "תומלל וסוכם ב-iPhone הזה",
-    "onDeviceSummarizedByCloud": "סוכם על ידי Omi Cloud",
+    "onDeviceSummarizedByCloud": "סוכם על ידי cutstone record Cloud",
     "onDeviceWhyPhoneTitle": "למה זה נעשה בטלפון שלך",
-    "onDeviceWhyLiveHoursUsed": "הגעת למכסה של החודש, ולכן Omi תמלל את זה בטלפון שלך.",
+    "onDeviceWhyLiveHoursUsed": "הגעת למכסה של החודש, ולכן cutstone record תמלל את זה בטלפון שלך.",
     "onDeviceWhySavingLiveHours": "בחרת לתמלל בטלפון הזה כדי לחסוך שימוש.",
     "onDeviceWhySummaryOnPhone": "גם הסיכום נכתב ב-iPhone הזה.",
     "onDeviceWhyNoSummary": "אתה שומר הכול בטלפון הזה, ולכן אין סיכום.",
-    "onDeviceWhyCloudTitle": "למה Omi Cloud כתב את הסיכום הזה",
-    "onDeviceWhyCloudIphone": "ה-iPhone הזה לא יכול לסכם בעצמו (נדרש iPhone 15 Pro ואילך). התמלול נעשה בטלפון שלך, ורק הטקסט שלו נשלח ל-Omi לסיכום. זה לא נכלל בשימוש שלך.",
-    "onDeviceWhyCloudPhone": "הטלפון הזה לא יכול לסכם בעצמו. התמלול נעשה בטלפון שלך, ורק הטקסט שלו נשלח ל-Omi לסיכום. זה לא נכלל בשימוש שלך.",
-    "onDeviceRedoWithCloud": "ביצוע מחדש עם Omi Cloud",
-    "onDeviceRedoHint": "שדרגו ל-Omi Pro להפרדה בין דוברים ולדיוק גבוה יותר",
+    "onDeviceWhyCloudTitle": "למה cutstone record Cloud כתב את הסיכום הזה",
+    "onDeviceWhyCloudIphone": "ה-iPhone הזה לא יכול לסכם בעצמו (נדרש iPhone 15 Pro ואילך). התמלול נעשה בטלפון שלך, ורק הטקסט שלו נשלח ל-cutstone record לסיכום. זה לא נכלל בשימוש שלך.",
+    "onDeviceWhyCloudPhone": "הטלפון הזה לא יכול לסכם בעצמו. התמלול נעשה בטלפון שלך, ורק הטקסט שלו נשלח ל-cutstone record לסיכום. זה לא נכלל בשימוש שלך.",
+    "onDeviceRedoWithCloud": "ביצוע מחדש עם cutstone record Cloud",
+    "onDeviceRedoHint": "שדרגו ל-cutstone record Pro להפרדה בין דוברים ולדיוק גבוה יותר",
     "onDeviceKeepEverything": "לשמור הכול בטלפון הזה",
     "onDeviceKeepEverythingSubtitle": "תמלולים בלבד, בלי סיכומים",
     "onDeviceAfterLiveHours": "כשמגיעים למכסה",
     "onDeviceWhen": "מתי",
     "onDeviceSummaries": "סיכומים",
     "onDeviceSummariesOnIphone": "ב-iPhone הזה",
-    "onDeviceSummariesCloud": "על ידי Omi Cloud",
+    "onDeviceSummariesCloud": "על ידי cutstone record Cloud",
     "onDeviceSaveLiveHours": "תמיד לתמלל בטלפון הזה",
     "onDeviceSaveLiveHoursSubtitle": "חוסך את השימוש. בלי תוויות דוברים.",
     "onDeviceOnThisPhone": "בטלפון הזה",
@@ -11783,7 +11784,7 @@
     "onDeviceRemoveModelMessage": "ההקלטות ימתינו בטלפון הזה עד שתורידו אותו שוב או עד שהשימוש יתאפס.",
     "onDeviceRemove": "הסרה",
     "onDeviceFinishSetupTitle": "סיים את ההגדרה כדי לראות את התמלולים",
-    "onDeviceFinishSetupBody": "הגעת למכסה של החודש. Omi עדיין מקליט ושומר שמע בטלפון שלך. הורידו את מודל הדיבור והוא ישלים את הפער.",
+    "onDeviceFinishSetupBody": "הגעת למכסה של החודש. cutstone record עדיין מקליט ושומר שמע בטלפון שלך. הורידו את מודל הדיבור והוא ישלים את הפער.",
     "onDeviceDownloadSize": "הורדה של {size}",
     "onDeviceUnsupportedBody": "הטלפון הזה עדיין לא יכול להריץ את מודל הדיבור. השמע נשאר שמור עד שהשימוש יתאפס או שתשדרגו.",
     "onDeviceEntrySubtitle": "כשמגיעים למכסה, תמלל בטלפון הזה",
@@ -11796,7 +11797,7 @@
     "heldAudioRecordingTitle": "הקלטה, {time}",
     "heldAudioRecordingSubtitle": "{duration} · ממתין לתמלול",
     "heldAudioLiveTitle": "התמלול בענן מושהה",
-    "heldAudioLiveBody": "הגעת למכסה של החודש. Omi ממשיך להקליט.",
+    "heldAudioLiveBody": "הגעת למכסה של החודש. cutstone record ממשיך להקליט.",
     "heldAudioRecordedSinceLimit": "{minutes} דק הוקלטו מאז המכסה",
     "heldAudioTranscribesOn": "מתומלל אחרי שהמכסה תתאפס ב-{date}",
     "heldAudioWaiting": "{duration} בהמתנה",
@@ -11814,7 +11815,7 @@
     "processingDeferred": "ממתין לעיבוד",
     "processingCount": "{count, plural, =1{שיחה אחת בהמתנה} other{{count} שיחות בהמתנה}}",
     "playbackPartialAudioSaved": "נשמרו {saved} מתוך {total} של אודיו",
-    "activityAttentionLinkStalledSubtitle": "Omi ממשיך להקליט",
+    "activityAttentionLinkStalledSubtitle": "cutstone record ממשיך להקליט",
     "episodeNow": "עכשיו",
     "episodeLiveFor": "בשידור חי · {duration}",
     "episodeMomentsCount": "{count, plural, =1{רגע אחד} other{{count} רגעים}}",
@@ -11830,11 +11831,11 @@
     "captureChunksPending": "מקטעים ממתינים: {pending}",
     "episodeNotesSoon": "ההערות יופיעו אחרי הדקות הראשונות של השיחה.",
     "episodeWrapUpNow": "סכם עכשיו",
-    "episodeWrapsUpHint": "Omi יסכם את זה כשתעבור הלאה",
+    "episodeWrapsUpHint": "cutstone record יסכם את זה כשתעבור הלאה",
     "episodeTaskCaptured": "משימה זוהתה: {text}",
     "episodeReminderCaptured": "תזכורת זוהתה: {text}",
     "episodeTaskSaved": "המשימה נשמרה: {text}",
-    "episodeAddingFromOmi": "מוסיף {duration} מה-Omi שלך",
+    "episodeAddingFromOmi": "מוסיף {duration} מה-cutstone record שלך",
     "episodeListeningNow": "מאזין עכשיו",
     "deviceHeardToday": "נשמע היום",
     "deviceToSync": "לסנכרון",
@@ -11846,18 +11847,18 @@
     "deviceDisconnectedFor": "מנותק למשך {duration}",
     "deviceControls": "פקדים",
     "homeBackgroundLine": "גם: {items}",
-    "deviceOnboardingPressButtonTitle": "לחץ על הכפתור ב‑Omi",
+    "deviceOnboardingPressButtonTitle": "לחץ על הכפתור ב‑cutstone record",
     "deviceOnboardingPressButtonSubtitle": "לחיצה קצרה אחת. ואז שאל מה שתרצה.",
     "deviceOnboardingAskNowTitle": "שאל את השאלה שלך",
-    "deviceOnboardingAskNowSubtitle": "אמור זאת בקול. Omi מקשיב.",
+    "deviceOnboardingAskNowSubtitle": "אמור זאת בקול. memo מקשיב.",
     "deviceOnboardingPressAgainHint": "סיימת? לחץ שוב על הכפתור כדי לשלוח.",
     "trialUpsellTitle": "שודרגת ל‑{days} ימים חינם",
-    "trialUpsellBody": "{days} ימים של Omi Pro עלינו. נזכיר לך לפני כל חיוב. ביטול בכל עת.",
+    "trialUpsellBody": "{days} ימים של cutstone record Pro עלינו. נזכיר לך לפני כל חיוב. ביטול בכל עת.",
     "trialUpsellClaim": "קבל ניסיון של {days} ימים",
     "settingsUpgradeTrialSubtitle": "התחל ניסיון חינם של {days} ימים",
-    "pairingPowerOnTitle": "הפעל את ה‑Omi",
+    "pairingPowerOnTitle": "הפעל את ה‑cutstone record",
     "pairingPowerOnSubtitle": "לחץ פעם אחת על הכפתור והשאר אותו קרוב לטלפון.",
-    "walkthroughBackgroundRecordingNote": "זהו. Omi ימשיך להקליט את השיחות שלך ברקע.",
+    "walkthroughBackgroundRecordingNote": "זהו. cutstone record ימשיך להקליט את השיחות שלך ברקע.",
     "noThanks": "לא, תודה",
     "recapInTheBackground": "ברקע",
     "retentionOfferAccept": "הישארו עם {percent}% הנחה",
@@ -11902,7 +11903,7 @@
     "homeNoiseFoldHide": "{count, plural, =1{הסתר קטע קצר 1} other{הסתר {count} קטעים קצרים}}",
     "deleteLocalRecordingsWarning": "{count, plural, =1{הקלטה אחת עדיין לא הועלתה. מחיקה עכשיו תגרום לאובדנה — השאירו את האפליקציה פתוחה עד לסיום ההעלאה.} other{{count} הקלטות עדיין לא הועלו. מחיקה עכשיו תגרום לאובדן שלהן — השאירו את האפליקציה פתוחה עד לסיום ההעלאה.}}",
     "deleteConfirmGraceSubtitle": "בדקו מה יקרה לנתונים שלכם לפני שתעזבו.",
-    "deletePauseConfirmation": "Omi מושהה. תוכלו לחדש את ההקלטה בכל עת.",
+    "deletePauseConfirmation": "cutstone record מושהה. תוכלו לחדש את ההקלטה בכל עת.",
     "deleteProcessingKept": "{count, plural, =1{הקלטה אחת עדיין בעיבוד. היא נשמרת בחשבונך למשך } other{{count} הקלטות עדיין בעיבוד. הן נשמרות בחשבונך למשך }}{days, plural, =1{יום אחד.} other{{days} ימים.}}",
     "deleteDataErasedAfterDays": "{days, plural, =1{הזיכרונות והשיחות שלכם יימחקו לאחר יום אחד.} other{הזיכרונות והשיחות שלכם יימחקו לאחר {days} ימים.}}",
     "deleteAppsDisconnectImmediately": "החיבור לאפליקציות ולאינטגרציות שלכם ינותק מיד.",
@@ -11919,10 +11920,10 @@
     "deleteRestoreLessThanDayRemaining": "נותר לך פחות מיום לשחזר את החשבון שלך.",
     "deleteFinishNowTitle": "למחוק את החשבון שלך?",
     "syncHealthAlerts": "התראות תקינות סנכרון",
-    "syncHealthAlertsDescription": "התראה אם Omi לא סנכרן הקלטות במשך יותר מיממה",
-    "syncStallAlertTitle": "Omi לא מסתנכרן",
-    "syncStallAlertBody": "לא סונכרנו הקלטות מה-Omi שלך במשך יותר מ-{hours} שעות. פתח את Omi כדי לבדוק את חיבור המכשיר.",
-    "activityAttentionSyncStalledTitle": "Omi לא מסתנכרן",
+    "syncHealthAlertsDescription": "התראה אם cutstone record לא סנכרן הקלטות במשך יותר מיממה",
+    "syncStallAlertTitle": "cutstone record לא מסתנכרן",
+    "syncStallAlertBody": "לא סונכרנו הקלטות מה-cutstone record שלך במשך יותר מ-{hours} שעות. פתח את cutstone record כדי לבדוק את חיבור המכשיר.",
+    "activityAttentionSyncStalledTitle": "cutstone record לא מסתנכרן",
     "activityAttentionSyncStalledSubtitle": "לא סונכרנו הקלטות במשך יותר מ-{hours} שעות",
     "dailyRecapsOnHome": "סיכומים יומיים במסך הבית",
     "dailyRecapsOnHomeDescription": "הצג את הסיכומים האחרונים שלך בראש מסך הבית.",
@@ -11941,7 +11942,7 @@
     "yearlySwitchUnavailable": "תשלום שנתי אינו זמין כרגע לתוכנית שלך.",
     "yearlySwitchDoneTitle": "עברת לתשלום שנתי",
     "yearlySwitchDoneBody": "חויבו היום {amount}. מתחדש ב-{date}.",
-    "chatAppsWaitingMessageIn": "שלחו את ההודעה באפליקציית {app}. המסך הזה יתעדכן ברגע ש-Omi יקבל אותה.",
+    "chatAppsWaitingMessageIn": "שלחו את ההודעה באפליקציית {app}. המסך הזה יתעדכן ברגע ש-memo יקבל אותה.",
     "chatAppsCodeExpiredMessageIn": "קבלו קוד חדש ושלחו אותו מ{app}.",
     "episodeWritingNotes": "כותבים הערות…",
     "episodeWritingNotesDetail": "קודם מסיימים את התמלול. אפשר לעזוב את הדף.",

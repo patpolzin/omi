@@ -53,12 +53,12 @@ final class WearableProbe: NSObject, CBCentralManagerDelegate, CBPeripheralDeleg
         scanning = true
         candidates = central.retrieveConnectedPeripherals(withServices: [CBUUID(string: ProbeBleUUIDs.service)])
         central.scanForPeripherals(withServices: [CBUUID(string: ProbeBleUUIDs.service)])
-        update?("Looking for Omi wearables…")
+        update?("Looking for cutstone record wearables…")
         DispatchQueue.main.asyncAfter(deadline: .now() + 5) { [weak self] in
             guard let self, !self.stopped else { return }
             self.central.stopScan(); self.scanning = false; self.scanFinished = true
             self.record("scan_finished", ["candidate_count": self.candidates.count])
-            if self.candidates.isEmpty { self.update?("No Omi wearable found. Bring it nearby and start a new test.") }
+            if self.candidates.isEmpty { self.update?("No cutstone record wearable found. Bring it nearby and start a new test.") }
             else { self.choose?(self.candidates) }
         }
     }
@@ -161,7 +161,7 @@ final class WearableViewController: UIViewController {
     var duration = 90.0
     override func viewDidLoad() {
         super.viewDidLoad(); view.backgroundColor = .systemBackground
-        let title = UILabel(); title.text = "Omi Wearable Probe"; title.font = .preferredFont(forTextStyle: .title1)
+        let title = UILabel(); title.text = "cutstone record Wearable Probe"; title.font = .preferredFont(forTextStyle: .title1)
         status.numberOfLines = 0
         let stop = UIButton(type: .system); stop.setTitle("Stop wearable test", for: .normal)
         stop.addTarget(self, action: #selector(stopRun), for: .touchUpInside)
@@ -177,9 +177,9 @@ final class WearableViewController: UIViewController {
         probe.update = { [weak self] text in self?.status.text = text }
         probe.choose = { [weak self] candidates in
             guard let self else { return }
-            let alert = UIAlertController(title: "Choose your Omi wearable", message: "Only select your own device.", preferredStyle: .alert)
+            let alert = UIAlertController(title: "Choose your cutstone record wearable", message: "Only select your own device.", preferredStyle: .alert)
             for candidate in candidates {
-                alert.addAction(UIAlertAction(title: candidate.name ?? "Omi \(candidate.identifier.uuidString.suffix(4))", style: .default) { _ in
+                alert.addAction(UIAlertAction(title: candidate.name ?? "cutstone record \(candidate.identifier.uuidString.suffix(4))", style: .default) { _ in
                     self.probe.connect(candidate)
                 })
             }

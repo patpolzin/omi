@@ -39,23 +39,23 @@ enum SiriDebugProbe {
             NSLog("[SiriSceneProbe] syntheticIndexStage=published")
             let now = CheckedIntegerConversion.epochMs()
             try await SiriSnapshotStore.shared.upsert([
-                SiriConversation(id: "spotlight-conversation", title: "Spotlight Omi Probe Conversation",
+                SiriConversation(id: "spotlight-conversation", title: "Spotlight cutstone record Probe Conversation",
                                  summary: "Synthetic probe", startedAtMs: now, updatedAtMs: now)
             ], uid: uid)
             NSLog("[SiriSceneProbe] syntheticIndexStage=conversation")
             try await SiriSnapshotStore.shared.upsert([
-                SiriMemory(id: "spotlight-memory", content: "Spotlight Omi Probe Memory",
+                SiriMemory(id: "spotlight-memory", content: "Spotlight cutstone record Probe Memory",
                            createdAtMs: now, expiresAtMs: nil)
             ], uid: uid)
             NSLog("[SiriSceneProbe] syntheticIndexStage=memory")
             try await SiriSnapshotStore.shared.upsert([
-                SiriTask(id: "spotlight-task", title: "Spotlight Omi Probe Task", completed: false,
+                SiriTask(id: "spotlight-task", title: "Spotlight cutstone record Probe Task", completed: false,
                          createdAtMs: now, dueAtMs: nil, completedAtMs: nil)
             ], uid: uid)
             try await SiriSnapshotStore.shared.rebuildIndex()
             NSLog("[SiriSceneProbe] syntheticIndex=ready owner=%@", uid)
             let found: Int = await withCheckedContinuation { continuation in
-                let query = CSSearchQuery(queryString: "title == \"Spotlight Omi Probe Conversation\"",
+                let query = CSSearchQuery(queryString: "title == \"Spotlight cutstone record Probe Conversation\"",
                                           queryContext: nil)
                 query.completionHandler = { error in
                     NSLog("[SiriSceneProbe] syntheticQueryError=%@", String(describing: error))
@@ -253,7 +253,7 @@ enum SiriDebugProbe {
             let decodedDraft = encodedRoute.flatMap { URLComponents(string: $0)?.queryItems?.first?.value }
             NSLog("[SiriProbe] askOmiDraftEncoding=%@",
                   decodedDraft == reservedDraft && encodedRoute?.contains("%2B") == true ? "PASS" : "FAIL")
-            let normalizedQuestion = cleanedSiriQuestion("  Ask Omi about what I did today  ")
+            let normalizedQuestion = cleanedSiriQuestion("  Ask cutstone record about what I did today  ")
             let normalizedFallback = cleanedSiriQuestion("Ask about what I did today")
             let normalizedBareCarrier = cleanedSiriQuestion("Ask what I did today")
             NSLog("[SiriProbe] askOmiQuestionRouting=%@",
@@ -272,15 +272,15 @@ enum SiriDebugProbe {
                     OpenOmiChatIntent.shouldAutoSend(draft: unattemptedFallback.draft,
                                                      wasAttempted: unattemptedFallback.draftWasAttempted)
                     ? "PASS" : "FAIL")
-            let production = SiriStorageNamespace(bundleID: "com.friend-app-with-wearable.ios12")
-            let development = SiriStorageNamespace(bundleID: "com.friend-app-with-wearable.ios12.development")
+            let production = SiriStorageNamespace(bundleID: "com.patrickpolzin.cutstone.record")
+            let development = SiriStorageNamespace(bundleID: "com.patrickpolzin.cutstone.record.dev")
             let productionKeys = [production.ownerKey, production.pendingWipeOwnersKey,
                 production.generationKey, production.enabledKey, production.pendingRouteKey,
                 production.sessionConfigKey, production.telemetryKey]
             let developmentKeys = [development.ownerKey, development.pendingWipeOwnersKey,
                 development.generationKey, development.enabledKey, development.pendingRouteKey,
                 development.sessionConfigKey, development.telemetryKey]
-            guard let defaults = UserDefaults(suiteName: "group.com.friend-app-with-wearable.ios12") else {
+            guard let defaults = UserDefaults(suiteName: "group.com.patrickpolzin.cutstone.record") else {
                 NSLog("[SiriProbe] flavorNamespace=FAIL (app-group defaults unavailable)")
                 return
             }
@@ -534,7 +534,7 @@ enum SiriDebugProbe {
                         query.start()
                     }
                     NSLog("[SiriProbe] spotlightFetch=%d", fetched)
-                    for title in ["Conversations", "Memories", "Omi"] {
+                    for title in ["Conversations", "Memories", "cutstone record"] {
                         let count: Int = await withCheckedContinuation { continuation in
                             let query = CSSearchQuery(queryString: "title == \"\(title)\"", queryContext: nil)
                             query.completionHandler = { error in
@@ -706,16 +706,16 @@ enum SiriDebugProbe {
                           SiriSnapshotStore.shared.tasks(ids: [oldTask.id]).isEmpty ? "PASS" : "FAIL")
                     NSLog("[SiriProbe] deviceListeningDialog=%@",
                           SiriListeningFailure(pigeonCode: "device_already_listening").spokenDialog(starting: true) ==
-                          "Omi is already listening from your device." ? "PASS" : "FAIL")
+                          "cutstone record is already listening from your device." ? "PASS" : "FAIL")
                     NSLog("[SiriProbe] listeningFailureDialogs=%@",
                           SiriListeningFailure(pigeonCode: "recording_off").spokenDialog(starting: true) ==
-                            "Turn on audio recording in Omi first." &&
+                            "Turn on audio recording in cutstone record first." &&
                           SiriListeningFailure(pigeonCode: "mic_permission_denied").spokenDialog(starting: true) ==
-                            "Allow microphone access in Omi first." &&
+                            "Allow microphone access in cutstone record first." &&
                           SiriListeningFailure(pigeonCode: "capture_paused").spokenDialog(starting: true) ==
-                            "Omi is paused. Open Omi to resume." &&
+                            "cutstone record is paused. Open cutstone record to resume." &&
                           SiriListeningFailure(pigeonCode: "nothing_to_stop").spokenDialog(starting: false) ==
-                            "Omi isn't listening right now." ? "PASS" : "FAIL")
+                            "cutstone record isn't listening right now." ? "PASS" : "FAIL")
                     defaults.removeObject(forKey: SiriStorageNamespace.current.ownerKey)
                     NSLog("[SiriProbe] ownerMissingVisible=%d", SiriSnapshotStore.shared.memories(ids: nil).count)
                     try await SiriSnapshotStore.shared.bind(uid: "siri-probe-next")
@@ -776,7 +776,7 @@ enum SiriDebugProbe {
                         NSLog("[SiriProbe] unsupportedNoteFolder=%@ spoken=%@",
                               SiriProbeURLProtocol.requestCount == beforeUnsupported &&
                               (error as? LocalizedError)?.errorDescription ==
-                              "Omi can only save note text to Memories." ? "PASS" : "FAIL",
+                              "cutstone record can only save note text to Memories." ? "PASS" : "FAIL",
                               (error as? LocalizedError)?.errorDescription ?? "nil")
                     }
                     var extraTask = CreateOmiTaskIntent()
@@ -789,7 +789,7 @@ enum SiriDebugProbe {
                         NSLog("[SiriProbe] unsupportedTaskFields=%@ spoken=%@",
                               SiriProbeURLProtocol.requestCount == beforeUnsupported &&
                               (error as? LocalizedError)?.errorDescription ==
-                              "Omi can only create tasks with a title, due date, and the Omi list." ? "PASS" : "FAIL",
+                              "cutstone record can only create tasks with a title, due date, and the cutstone record list." ? "PASS" : "FAIL",
                               (error as? LocalizedError)?.errorDescription ?? "nil")
                     }
                     for status in [401, 402, 429, 500, 200, 0] {
@@ -985,17 +985,17 @@ enum SiriDebugProbe {
             let owner = SiriSnapshotStore.shared.owner
             let coldSignedInPreserved = owner != nil && auth.currentUser?.uid == owner &&
                 SiriSession.shared.hasMirroredToken() &&
-                (UserDefaults(suiteName: "group.com.friend-app-with-wearable.ios12")?
+                (UserDefaults(suiteName: "group.com.patrickpolzin.cutstone.record")?
                     .stringArray(forKey: SiriStorageNamespace.current.pendingWipeOwnersKey) ?? []).isEmpty
             NSLog("[SiriProbe] coldFirebaseUserPreserved=%@", coldSignedInPreserved ? "PASS" : "FAIL")
             try auth.signOut() // No Flutter engine or Pigeon messenger exists in this probe.
             for _ in 0..<40 {
                 if !SiriSession.shared.hasMirroredToken() &&
-                    !(UserDefaults(suiteName: "group.com.friend-app-with-wearable.ios12")?
+                    !(UserDefaults(suiteName: "group.com.patrickpolzin.cutstone.record")?
                         .stringArray(forKey: SiriStorageNamespace.current.pendingWipeOwnersKey) ?? []).isEmpty { break }
                 try await Task.sleep(nanoseconds: 50_000_000)
             }
-            let pending = !(UserDefaults(suiteName: "group.com.friend-app-with-wearable.ios12")?
+            let pending = !(UserDefaults(suiteName: "group.com.patrickpolzin.cutstone.record")?
                 .stringArray(forKey: SiriStorageNamespace.current.pendingWipeOwnersKey) ?? []).isEmpty
             NSLog("[SiriProbe] firebaseSignOutWithoutPigeon=%@", pending && !SiriSession.shared.hasMirroredToken() ? "PASS" : "FAIL")
             _ = try await SiriSnapshotStore.shared.wipeForAccountTransition()
@@ -1049,7 +1049,7 @@ enum SiriDebugProbe {
                 queriesEmpty = SiriSnapshotStore.shared.memories(ids: nil).isEmpty &&
                     SiriSnapshotStore.shared.tasks(ids: nil).isEmpty
             } else { queriesEmpty = true }
-            let pending = !(UserDefaults(suiteName: "group.com.friend-app-with-wearable.ios12")?
+            let pending = !(UserDefaults(suiteName: "group.com.patrickpolzin.cutstone.record")?
                 .stringArray(forKey: SiriStorageNamespace.current.pendingWipeOwnersKey) ?? []).isEmpty
             NSLog("[SiriProbe] authGateNilRefused=%@ queriesEmpty=%@ fenced=%@",
                   refused ? "PASS" : "FAIL", queriesEmpty ? "PASS" : "FAIL", pending ? "PASS" : "FAIL")
@@ -1088,7 +1088,7 @@ enum SiriDebugProbe {
             SiriSession.shared.simulateKeychainDeleteFailuresRemaining = 2
             SiriSnapshotStore.shared.simulateMarkerFlushFailureOnce = true
             SiriSnapshotStore.shared.prepareForSignOut()
-            let missingMarker = (UserDefaults(suiteName: "group.com.friend-app-with-wearable.ios12")?
+            let missingMarker = (UserDefaults(suiteName: "group.com.patrickpolzin.cutstone.record")?
                 .stringArray(forKey: SiriStorageNamespace.current.pendingWipeOwnersKey) ?? []).isEmpty
             let queryDenied: Bool
             if #available(iOS 27.0, *) { queryDenied = SiriSnapshotStore.shared.memories(ids: nil).isEmpty }

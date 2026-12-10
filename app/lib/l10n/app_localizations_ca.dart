@@ -12,7 +12,7 @@ class AppLocalizationsCa extends AppLocalizations {
   String get sessionExpiredSignInAgain => 'La sessió ha caducat — torna a iniciar la sessió.';
 
   @override
-  String get appTitle => 'Omi';
+  String get appTitle => 'cutstone record';
 
   @override
   String get conversationTab => 'Conversa';
@@ -131,7 +131,7 @@ class AppLocalizationsCa extends AppLocalizations {
   String get editPerson => 'Editar persona';
 
   @override
-  String get createPersonHint => 'Creeu una nova persona i ensenyeu a Omi a reconèixer la seva veu també!';
+  String get createPersonHint => 'Creeu una nova persona i ensenyeu a cutstone record a reconèixer la seva veu també!';
 
   @override
   String get speechProfile => 'Perfil de veu';
@@ -170,7 +170,7 @@ class AppLocalizationsCa extends AppLocalizations {
   String get couldNotAccessFile => 'No s\'ha pogut accedir al fitxer seleccionat';
 
   @override
-  String get askOmi => 'Pregunta a Omi';
+  String get askOmi => 'Pregunta a memo';
 
   @override
   String get done => 'Fet';
@@ -271,7 +271,7 @@ class AppLocalizationsCa extends AppLocalizations {
   String get noMessagesYet => 'Encara no hi ha missatges!\nPer què no comenceu una conversa?';
 
   @override
-  String get deletingMessages => 'Suprimint els teus missatges de la memòria d\'Omi…';
+  String get deletingMessages => 'Suprimint els teus missatges de la memòria d\'cutstone record…';
 
   @override
   String get messageCopied => '✨ Missatge copiat al porta-retalls';
@@ -301,7 +301,7 @@ class AppLocalizationsCa extends AppLocalizations {
   String get maxFilesLimit => 'Només podeu pujar 4 fitxers alhora';
 
   @override
-  String get chatWithOmi => 'Xatejar amb Omi';
+  String get chatWithOmi => 'Xatejar amb memo';
 
   @override
   String get apps => 'Aplicacions';
@@ -329,7 +329,7 @@ class AppLocalizationsCa extends AppLocalizations {
       'No s\'han pogut obtenir les aplicacions :(\n\nComproveu la vostra connexió a internet i torneu-ho a provar.';
 
   @override
-  String get aboutOmi => 'Sobre Omi';
+  String get aboutOmi => 'Sobre cutstone record';
 
   @override
   String get privacyPolicy => 'Política de privadesa';
@@ -433,7 +433,7 @@ class AppLocalizationsCa extends AppLocalizations {
       'Sincronitza automàticament els enregistraments fora de línia quan el dispositiu es connecti';
 
   @override
-  String get omiButtonActions => 'Accions del botó Omi';
+  String get omiButtonActions => 'Accions del botó cutstone record';
 
   @override
   String get deviceSettings => 'Configuració del dispositiu';
@@ -451,7 +451,7 @@ class AppLocalizationsCa extends AppLocalizations {
   String get developerSettings => 'Configuració de desenvolupador';
 
   @override
-  String get getOmiForMac => 'Obtenir Omi per a Mac';
+  String get getOmiForMac => 'Obtenir cutstone record per a Mac';
 
   @override
   String get referralProgram => 'Programa de recomanacions';
@@ -533,7 +533,7 @@ class AppLocalizationsCa extends AppLocalizations {
   String get unpairAndForget => 'Desvincular i oblidar dispositiu';
 
   @override
-  String get deviceDisconnectedMessage => 'El vostre Omi s\'ha desconnectat 😔';
+  String get deviceDisconnectedMessage => 'El vostre cutstone record s\'ha desconnectat 😔';
 
   @override
   String get deviceUnpairedMessage =>
@@ -551,7 +551,7 @@ class AppLocalizationsCa extends AppLocalizations {
 
   @override
   String get connectDeviceMessage =>
-      'Connecteu el vostre dispositiu Omi per accedir\na la configuració i personalització del dispositiu';
+      'Connecteu el vostre dispositiu cutstone record per accedir\na la configuració i personalització del dispositiu';
 
   @override
   String get deviceInfoSection => 'Informació del dispositiu';
@@ -651,7 +651,7 @@ class AppLocalizationsCa extends AppLocalizations {
   String get conversationTimeout => 'Temps d\'espera de conversa';
 
   @override
-  String get conversationTimeoutConfig => 'Quant espera Omi en silenci abans de tancar una conversa';
+  String get conversationTimeoutConfig => 'Quant espera cutstone record en silenci abans de tancar una conversa';
 
   @override
   String get importData => 'Importar dades';
@@ -675,7 +675,7 @@ class AppLocalizationsCa extends AppLocalizations {
   String get docs => 'Documentació';
 
   @override
-  String get yourOmiInsights => 'Les vostres estadístiques d\'Omi';
+  String get yourOmiInsights => 'Les vostres estadístiques d\'cutstone record';
 
   @override
   String get today => 'Avui';
@@ -694,13 +694,13 @@ class AppLocalizationsCa extends AppLocalizations {
 
   @override
   String get startConversationToSeeInsights =>
-      'Comenceu una conversa amb Omi\nper veure les vostres estadístiques d\'ús aquí.';
+      'Comenceu una conversa amb cutstone record\nper veure les vostres estadístiques d\'ús aquí.';
 
   @override
   String get listening => 'Escoltant';
 
   @override
-  String get listeningSubtitle => 'Temps total que Omi ha estat escoltant activament.';
+  String get listeningSubtitle => 'Temps total que cutstone record ha estat escoltant activament.';
 
   @override
   String get understanding => 'Entenent';
@@ -715,7 +715,7 @@ class AppLocalizationsCa extends AppLocalizations {
   String get remembering => 'Recordant';
 
   @override
-  String get unlimitedPlan => 'Omi Pro';
+  String get unlimitedPlan => 'cutstone record Pro';
 
   @override
   String get managePlan => 'Gestionar pla';
@@ -737,7 +737,7 @@ class AppLocalizationsCa extends AppLocalizations {
   String get upgrade => 'Actualitzar';
 
   @override
-  String get upgradeToUnlimited => 'Actualitza a Omi Pro';
+  String get upgradeToUnlimited => 'Actualitza a cutstone record Pro';
 
   @override
   String basicPlanDesc(int limit) {
@@ -745,20 +745,19 @@ class AppLocalizationsCa extends AppLocalizations {
   }
 
   @override
-  String get shareStatsMessage =>
-      'Compartint les meves estadístiques d\'Omi! (omi.me - el vostre assistent d\'IA sempre actiu)';
+  String get shareStatsMessage => 'Compartint les meves estadístiques d\'cutstone record!';
 
   @override
-  String get sharePeriodToday => 'Avui, Omi ha:';
+  String get sharePeriodToday => 'Avui, cutstone record ha:';
 
   @override
-  String get sharePeriodMonth => 'Aquest mes, Omi ha:';
+  String get sharePeriodMonth => 'Aquest mes, cutstone record ha:';
 
   @override
-  String get sharePeriodYear => 'Enguany, Omi ha:';
+  String get sharePeriodYear => 'Enguany, cutstone record ha:';
 
   @override
-  String get sharePeriodAllTime => 'Fins ara, Omi ha:';
+  String get sharePeriodAllTime => 'Fins ara, cutstone record ha:';
 
   @override
   String shareStatsListened(String minutes) {
@@ -790,7 +789,7 @@ class AppLocalizationsCa extends AppLocalizations {
   String get noLogFilesFound => 'No s\'han trobat fitxers de registre.';
 
   @override
-  String get omiDebugLog => 'Registre de depuració d\'Omi';
+  String get omiDebugLog => 'Registre de depuració d\'cutstone record';
 
   @override
   String get logShared => 'Registre compartit';
@@ -814,7 +813,7 @@ class AppLocalizationsCa extends AppLocalizations {
   String get exportDataDesc => 'Exportar converses a un fitxer JSON';
 
   @override
-  String get exportedConversations => 'Converses exportades d\'Omi';
+  String get exportedConversations => 'Converses exportades d\'cutstone record';
 
   @override
   String get exportShared => 'Exportació compartida';
@@ -981,7 +980,7 @@ class AppLocalizationsCa extends AppLocalizations {
   String get addWordsDesc => 'Noms, termes o paraules poc comunes';
 
   @override
-  String get vocabularyHint => 'Omi, Callie, OpenAI';
+  String get vocabularyHint => 'cutstone record, Callie, OpenAI';
 
   @override
   String get connect => 'Connecta';
@@ -1026,7 +1025,7 @@ class AppLocalizationsCa extends AppLocalizations {
 
   @override
   String authAccessMessage(String appName) {
-    return 'Haureu d\'autoritzar Omi per accedir a les vostres dades de $appName. Això obrirà el vostre navegador per a l\'autenticació.';
+    return 'Haureu d\'autoritzar cutstone record per accedir a les vostres dades de $appName. Això obrirà el vostre navegador per a l\'autenticació.';
   }
 
   @override
@@ -1119,7 +1118,7 @@ class AppLocalizationsCa extends AppLocalizations {
   String get editName => 'Editar nom';
 
   @override
-  String get howShouldOmiCallYou => 'Com hauria d\'anomenar-vos Omi?';
+  String get howShouldOmiCallYou => 'Com hauria d\'anomenar-vos cutstone record?';
 
   @override
   String get enterYourName => 'Introduïu el vostre nom';
@@ -1246,7 +1245,8 @@ class AppLocalizationsCa extends AppLocalizations {
   String get tellUsPrimaryLanguage => 'Digueu-nos el vostre idioma principal';
 
   @override
-  String get languageForTranscription => 'Omi usa aquest idioma per a la transcripció, els resums i els records.';
+  String get languageForTranscription =>
+      'cutstone record usa aquest idioma per a la transcripció, els resums i els records.';
 
   @override
   String get singleLanguageModeInfo =>
@@ -1392,7 +1392,7 @@ class AppLocalizationsCa extends AppLocalizations {
 
   @override
   String authorizeOmiForTasks(String appName) {
-    return 'Haureu d\'autoritzar Omi per crear tasques al vostre compte de $appName. Això obrirà el vostre navegador per a l\'autenticació.';
+    return 'Haureu d\'autoritzar cutstone record per crear tasques al vostre compte de $appName. Això obrirà el vostre navegador per a l\'autenticació.';
   }
 
   @override
@@ -1427,13 +1427,13 @@ class AppLocalizationsCa extends AppLocalizations {
   String get bringYourOwn => 'Utilitzeu el vostre propi';
 
   @override
-  String get payYourSttProvider => 'Gratuït a Omi. Pagues directament al proveïdor de transcripció.';
+  String get payYourSttProvider => 'Gratuït a cutstone record. Pagues directament al proveïdor de transcripció.';
 
   @override
   String get freeMinutesMonth => '300 minuts gratuïts/mes inclosos. Il·limitat amb ';
 
   @override
-  String get omiUnlimited => 'Omi Il·limitat';
+  String get omiUnlimited => 'cutstone record Il·limitat';
 
   @override
   String get hostRequired => 'Cal un amfitrió';
@@ -1552,11 +1552,11 @@ class AppLocalizationsCa extends AppLocalizations {
 
   @override
   String deviceUsesCodec(String device, String reason) {
-    return '$device grava en un format que aquest proveïdor no pot llegir ($reason), així que s\'usarà la transcripció d\'Omi.';
+    return '$device grava en un format que aquest proveïdor no pot llegir ($reason), així que s\'usarà la transcripció d\'cutstone record.';
   }
 
   @override
-  String get omiTranscription => 'Transcripció d\'Omi';
+  String get omiTranscription => 'Transcripció d\'cutstone record';
 
   @override
   String get instantSpeakerLabels => 'Etiquetes d\'interlocutor instantànies';
@@ -1696,7 +1696,7 @@ class AppLocalizationsCa extends AppLocalizations {
 
   @override
   String get bluetoothNeeded =>
-      'Omi necessita Bluetooth per connectar-se al vostre dispositiu portàtil. Activeu Bluetooth i torneu-ho a provar.';
+      'cutstone record necessita Bluetooth per connectar-se al vostre dispositiu portàtil. Activeu Bluetooth i torneu-ho a provar.';
 
   @override
   String get contactSupport => 'Contactar amb suport?';
@@ -1712,20 +1712,20 @@ class AppLocalizationsCa extends AppLocalizations {
 
   @override
   String get backgroundActivityDesc =>
-      'Perquè l\'Omi continuï capturant amb la pantalla apagada o quan canvies d\'app.';
+      'Perquè l\'cutstone record continuï capturant amb la pantalla apagada o quan canvies d\'app.';
 
   @override
   String get locationAccess => 'Accés a la ubicació';
 
   @override
-  String get locationAccessDesc => 'Perquè l\'Omi pugui anotar on han tingut lloc les teves converses.';
+  String get locationAccessDesc => 'Perquè l\'cutstone record pugui anotar on han tingut lloc les teves converses.';
 
   @override
   String get notifications => 'Notificacions';
 
   @override
   String get notificationsDesc =>
-      'Perquè l\'Omi et pugui enviar resums de converses, recordatoris de tasques i respostes de les teves apps.';
+      'Perquè l\'cutstone record et pugui enviar resums de converses, recordatoris de tasques i respostes de les teves apps.';
 
   @override
   String get locationServiceDisabled => 'Servei d\'ubicació desactivat';
@@ -1742,14 +1742,14 @@ class AppLocalizationsCa extends AppLocalizations {
       'Aneu a la configuració del dispositiu i establiu el permís d\'ubicació a \"Permetre sempre\"';
 
   @override
-  String get lovingOmi => 'T\'agrada Omi?';
+  String get lovingOmi => 'T\'agrada cutstone record?';
 
   @override
   String get maybeLater => 'Potser més tard';
 
   @override
   String get speechProfileIntro =>
-      'Omi necessita aprendre els vostres objectius i la vostra veu. Podreu modificar-ho més tard.';
+      'cutstone record necessita aprendre els vostres objectius i la vostra veu. Podreu modificar-ho més tard.';
 
   @override
   String get getStarted => 'Començar';
@@ -1804,7 +1804,7 @@ class AppLocalizationsCa extends AppLocalizations {
   String get tryAgain => 'Tornar a provar';
 
   @override
-  String get connectOmiOmiGlass => 'Connectar Omi / OmiGlass';
+  String get connectOmiOmiGlass => 'Connectar cutstone record / cutstone record glass';
 
   @override
   String get continueWithoutDevice => 'Continuar sense dispositiu';
@@ -1838,10 +1838,11 @@ class AppLocalizationsCa extends AppLocalizations {
   String get termsOfUse => 'Condicions d\'ús';
 
   @override
-  String get omiYourAiCompanion => 'Omi – El vostre company d\'IA';
+  String get omiYourAiCompanion => 'cutstone record – El vostre company d\'IA';
 
   @override
-  String get captureEveryMoment => 'Omi grava les teves converses i escriu\nel resum i les tasques per a tu.';
+  String get captureEveryMoment =>
+      'cutstone record grava les teves converses i escriu\nel resum i les tasques per a tu.';
 
   @override
   String get appleWatchSetup => 'Configuració de l\'Apple Watch';
@@ -1854,7 +1855,7 @@ class AppLocalizationsCa extends AppLocalizations {
 
   @override
   String get permissionGrantedNow =>
-      'Permís atorgat! Ara:\n\nObriu l\'aplicació Omi al vostre rellotge i toqueu \"Continuar\" a continuació';
+      'Permís atorgat! Ara:\n\nObriu l\'aplicació cutstone record al vostre rellotge i toqueu \"Continuar\" a continuació';
 
   @override
   String get needMicrophonePermission =>
@@ -1868,7 +1869,7 @@ class AppLocalizationsCa extends AppLocalizations {
 
   @override
   String get troubleshootingSteps =>
-      'Resolució de problemes:\n\n1. Assegureu-vos que Omi està instal·lat al vostre rellotge\n2. Obriu l\'aplicació Omi al vostre rellotge\n3. Busqueu la finestra emergent de permisos\n4. Toqueu \"Permetre\" quan se us demani\n5. L\'aplicació al vostre rellotge es tancarà - torneu a obrir-la\n6. Torneu i toqueu \"Continuar\" al vostre iPhone';
+      'Resolució de problemes:\n\n1. Assegureu-vos que cutstone record està instal·lat al vostre rellotge\n2. Obriu l\'aplicació cutstone record al vostre rellotge\n3. Busqueu la finestra emergent de permisos\n4. Toqueu \"Permetre\" quan se us demani\n5. L\'aplicació al vostre rellotge es tancarà - torneu a obrir-la\n6. Torneu i toqueu \"Continuar\" al vostre iPhone';
 
   @override
   String get recordingStartedSuccessfully => 'Enregistrament iniciat correctament!';
@@ -1891,7 +1892,7 @@ class AppLocalizationsCa extends AppLocalizations {
   String get selectPrimaryLanguage => 'Seleccioneu el vostre idioma principal';
 
   @override
-  String get languageBenefits => 'Omi usa aquest idioma per a la transcripció, els resums i els records.';
+  String get languageBenefits => 'cutstone record usa aquest idioma per a la transcripció, els resums i els records.';
 
   @override
   String get whatsYourPrimaryLanguage => 'Quin és el vostre idioma principal?';
@@ -2024,7 +2025,7 @@ class AppLocalizationsCa extends AppLocalizations {
   String get addFirstMemory => 'Afegiu el vostre primer record';
 
   @override
-  String get clearMemoryTitle => 'Esborrar la memòria d\'Omi';
+  String get clearMemoryTitle => 'Esborrar la memòria d\'cutstone record';
 
   @override
   String get clearMemoryMessage => 'Se suprimiran tots els teus records. Això no es pot desfer.';
@@ -2033,7 +2034,7 @@ class AppLocalizationsCa extends AppLocalizations {
   String get clearMemoryButton => 'Esborrar memòria';
 
   @override
-  String get memoryClearedSuccess => 'La memòria d\'Omi sobre vós s\'ha esborrat';
+  String get memoryClearedSuccess => 'La memòria d\'cutstone record sobre vós s\'ha esborrat';
 
   @override
   String get noMemoriesToDelete => 'No hi ha records per eliminar';
@@ -2190,7 +2191,7 @@ class AppLocalizationsCa extends AppLocalizations {
 
   @override
   String get translationNoticeMessage =>
-      'Omi tradueix les converses al teu idioma principal. Actualitza-ho en qualsevol moment a Configuració → Perfils.';
+      'cutstone record tradueix les converses al teu idioma principal. Actualitza-ho en qualsevol moment a Configuració → Perfils.';
 
   @override
   String get pleaseCheckInternetConnection => 'Si us plau, comprova la teva connexió a Internet i torna-ho a intentar';
@@ -2373,7 +2374,7 @@ class AppLocalizationsCa extends AppLocalizations {
   String get privacyPolicyTitle => 'Política de privadesa';
 
   @override
-  String get omiSttProvider => 'Omi';
+  String get omiSttProvider => 'cutstone record';
 
   @override
   String labelCopied(String label) {
@@ -2387,7 +2388,7 @@ class AppLocalizationsCa extends AppLocalizations {
   String get createKeyToGetStarted => 'Crea una clau per començar';
 
   @override
-  String get setWhenConversationsAutoEnd => 'Quant espera Omi en silenci abans de tancar una conversa';
+  String get setWhenConversationsAutoEnd => 'Quant espera cutstone record en silenci abans de tancar una conversa';
 
   @override
   String get importDataFromOtherSources => 'Importa dades d\'altres fonts';
@@ -2500,7 +2501,7 @@ class AppLocalizationsCa extends AppLocalizations {
   String get checksForAudioFiles => 'Comprova els fitxers d\'àudio a la targeta SD';
 
   @override
-  String get omiSyncsAudioFiles => 'Omi després sincronitza els fitxers d\'àudio amb el servidor';
+  String get omiSyncsAudioFiles => 'cutstone record després sincronitza els fitxers d\'àudio amb el servidor';
 
   @override
   String get serverProcessesAudio => 'El servidor processa els fitxers d\'àudio i crea records';
@@ -2509,7 +2510,7 @@ class AppLocalizationsCa extends AppLocalizations {
   String get youreAllSet => 'Estàs a punt!';
 
   @override
-  String get startUsingOmi => 'Comença a utilitzar Omi';
+  String get startUsingOmi => 'Comença a utilitzar cutstone record';
 
   @override
   String get back => 'Enrere';
@@ -2591,7 +2592,7 @@ class AppLocalizationsCa extends AppLocalizations {
   String get showAll => 'Mostra-ho tot →';
 
   @override
-  String get noTasksForToday => 'No hi ha tasques per avui.\nDemana a Omi més tasques o crea-les manualment.';
+  String get noTasksForToday => 'No hi ha tasques per avui.\nDemana a memo més tasques o crea-les manualment.';
 
   @override
   String get dailyScore => 'PUNTUACIÓ DIÀRIA';
@@ -2737,7 +2738,7 @@ class AppLocalizationsCa extends AppLocalizations {
   String get createNewApp => 'Crear nova aplicació';
 
   @override
-  String get buildSubmitCustomOmiApp => 'Construeix i envia la teva aplicació Omi personalitzada';
+  String get buildSubmitCustomOmiApp => 'Construeix i envia la teva aplicació cutstone record personalitzada';
 
   @override
   String get submittingYourApp => 'Enviant la teva aplicació…';
@@ -2785,7 +2786,7 @@ class AppLocalizationsCa extends AppLocalizations {
 
   @override
   String get submitAppTermsAgreement =>
-      'En enviar aquesta aplicació, accepto les Condicions de Servei i la Política de Privadesa d\'Omi AI';
+      'En enviar aquesta aplicació, accepto les Condicions de Servei i la Política de Privadesa d\'cutstone record AI';
 
   @override
   String get submitApp => 'Enviar aplicació';
@@ -2830,7 +2831,7 @@ class AppLocalizationsCa extends AppLocalizations {
 
   @override
   String get dataAccessWarning =>
-      'Aquesta aplicació accedirà a les teves dades. Omi AI no és responsable de com s\'utilitzen, modifiquen o eliminen les teves dades per aquesta aplicació';
+      'Aquesta aplicació accedirà a les teves dades. cutstone record AI no és responsable de com s\'utilitzen, modifiquen o eliminen les teves dades per aquesta aplicació';
 
   @override
   String get installApp => 'Instal·la l\'aplicació';
@@ -3170,10 +3171,10 @@ class AppLocalizationsCa extends AppLocalizations {
   String get pro => 'Pro';
 
   @override
-  String get upgradeToPro => 'Actualitza a Omi Pro';
+  String get upgradeToPro => 'Actualitza a cutstone record Pro';
 
   @override
-  String get getOmiDevice => 'Obtenir dispositiu Omi';
+  String get getOmiDevice => 'Obtenir dispositiu cutstone record';
 
   @override
   String get loadingMemories => 'Carregant records…';
@@ -3227,7 +3228,7 @@ class AppLocalizationsCa extends AppLocalizations {
   String get makeAllMemoriesPublic => 'Fer públics tots els records';
 
   @override
-  String get permanentlyRemoveAllMemories => 'Eliminar permanentment tots els records d\'Omi';
+  String get permanentlyRemoveAllMemories => 'Eliminar permanentment tots els records d\'cutstone record';
 
   @override
   String get allMemoriesAreNowPrivate => 'Tots els records són ara privats';
@@ -3236,7 +3237,7 @@ class AppLocalizationsCa extends AppLocalizations {
   String get allMemoriesAreNowPublic => 'Tots els records són ara públics';
 
   @override
-  String get clearOmisMemory => 'Esborrar la memòria d\'Omi';
+  String get clearOmisMemory => 'Esborrar la memòria d\'cutstone record';
 
   @override
   String clearMemoryConfirmation(int count) {
@@ -3244,10 +3245,10 @@ class AppLocalizationsCa extends AppLocalizations {
   }
 
   @override
-  String get omisMemoryCleared => 'S\'ha esborrat la memòria d\'Omi sobre tu';
+  String get omisMemoryCleared => 'S\'ha esborrat la memòria d\'cutstone record sobre tu';
 
   @override
-  String get welcomeToOmi => 'Benvingut a Omi';
+  String get welcomeToOmi => 'Benvingut a cutstone record';
 
   @override
   String get continueWithApple => 'Continua amb Apple';
@@ -3309,7 +3310,7 @@ class AppLocalizationsCa extends AppLocalizations {
 
   @override
   String get tellUsHowYouWouldLikeToBeAddressed =>
-      'Digueu-nos com us agradaria que us adrecem. Això ajuda a personalitzar la vostra experiència Omi.';
+      'Digueu-nos com us agradaria que us adrecem. Això ajuda a personalitzar la vostra experiència cutstone record.';
 
   @override
   String charactersCount(int count) {
@@ -3324,7 +3325,7 @@ class AppLocalizationsCa extends AppLocalizations {
 
   @override
   String get microphoneAccessDescription =>
-      'Omi necessita accés al micròfon per enregistrar les vostres converses i proporcionar transcripcions.';
+      'cutstone record necessita accés al micròfon per enregistrar les vostres converses i proporcionar transcripcions.';
 
   @override
   String get screenRecording => 'Gravació de pantalla';
@@ -3334,7 +3335,7 @@ class AppLocalizationsCa extends AppLocalizations {
 
   @override
   String get screenRecordingDescription =>
-      'Omi necessita permís de gravació de pantalla per capturar l\'àudio del sistema de les vostres reunions basades en el navegador.';
+      'cutstone record necessita permís de gravació de pantalla per capturar l\'àudio del sistema de les vostres reunions basades en el navegador.';
 
   @override
   String get accessibility => 'Accessibilitat';
@@ -3344,7 +3345,7 @@ class AppLocalizationsCa extends AppLocalizations {
 
   @override
   String get accessibilityDescription =>
-      'Omi necessita permís d\'accessibilitat per detectar quan us uniu a reunions de Zoom, Meet o Teams al vostre navegador.';
+      'cutstone record necessita permís d\'accessibilitat per detectar quan us uniu a reunions de Zoom, Meet o Teams al vostre navegador.';
 
   @override
   String get pleaseWait => 'Si us plau, espereu…';
@@ -3377,10 +3378,10 @@ class AppLocalizationsCa extends AppLocalizations {
   String get voiceAndPeople => 'Veu i Persones';
 
   @override
-  String get teachOmiYourVoice => 'Ensenya a Omi la teva veu';
+  String get teachOmiYourVoice => 'Ensenya a cutstone record la teva veu';
 
   @override
-  String get tellOmiWhoSaidIt => 'Digues a Omi qui ho va dir 🗣️';
+  String get tellOmiWhoSaidIt => 'Digues a cutstone record qui ho va dir 🗣️';
 
   @override
   String get payment => 'Pagament';
@@ -3392,7 +3393,7 @@ class AppLocalizationsCa extends AppLocalizations {
   String get preferences => 'Preferències';
 
   @override
-  String get helpImproveOmiBySharing => 'Ajuda a millorar Omi compartint dades d\'anàlisi anonimitzades';
+  String get helpImproveOmiBySharing => 'Ajuda a millorar cutstone record compartint dades d\'anàlisi anonimitzades';
 
   @override
   String get deleteAccount => 'Eliminar Compte';
@@ -3418,7 +3419,7 @@ class AppLocalizationsCa extends AppLocalizations {
 
   @override
   String get mcpDescription =>
-      'Per connectar Omi amb altres aplicacions per llegir, cercar i gestionar els vostres records i converses. Creeu una clau per començar.';
+      'Per connectar cutstone record amb altres aplicacions per llegir, cercar i gestionar els vostres records i converses. Creeu una clau per començar.';
 
   @override
   String get apiKeys => 'Claus API';
@@ -3453,7 +3454,8 @@ class AppLocalizationsCa extends AppLocalizations {
   String get triggersWhenDaySummaryGenerated => 'S\'activa quan es genera un resum del dia.';
 
   @override
-  String get tryLatestExperimentalFeatures => 'Proveu les últimes funcions experimentals de l\'equip d\'Omi.';
+  String get tryLatestExperimentalFeatures =>
+      'Proveu les últimes funcions experimentals de l\'equip d\'cutstone record.';
 
   @override
   String get transcriptionServiceDiagnosticStatus => 'Estat de diagnòstic del servei de transcripció';
@@ -3525,7 +3527,7 @@ class AppLocalizationsCa extends AppLocalizations {
   }
 
   @override
-  String get letOmiChooseAutomatically => 'Deixeu que Omi esculli automàticament la millor aplicació';
+  String get letOmiChooseAutomatically => 'Deixeu que cutstone record esculli automàticament la millor aplicació';
 
   @override
   String get deleteConversationConfirmation => 'Vols eliminar aquesta conversa? Això no es pot desfer.';
@@ -3652,7 +3654,7 @@ class AppLocalizationsCa extends AppLocalizations {
   }
 
   @override
-  String get translatedByOmi => 'traduït per Omi';
+  String get translatedByOmi => 'traduït per cutstone record';
 
   @override
   String get backToConversations => 'Tornar a Converses';
@@ -3714,7 +3716,7 @@ class AppLocalizationsCa extends AppLocalizations {
   String get customVocabularyHeader => 'VOCABULARI PERSONALITZAT';
 
   @override
-  String get addWordsDescription => 'Afegeix paraules que Omi hauria de reconèixer durant la transcripció.';
+  String get addWordsDescription => 'Afegeix paraules que cutstone record hauria de reconèixer durant la transcripció.';
 
   @override
   String get enterWordsHint => 'Introdueix paraules (separades per comes)';
@@ -3783,7 +3785,7 @@ class AppLocalizationsCa extends AppLocalizations {
   String get deleteKnowledgeGraphQuestion => 'Eliminar Gràfic de Coneixement?';
 
   @override
-  String get connectOmiWithAI => 'Connecta Omi amb assistents d\'IA';
+  String get connectOmiWithAI => 'Connecta cutstone record amb assistents d\'IA';
 
   @override
   String get noAPIKeys => 'No hi ha claus API. Crea\'n una per començar.';
@@ -3816,7 +3818,7 @@ class AppLocalizationsCa extends AppLocalizations {
   String get holdOnPreparingForm => 'Espera, estem preparant el formulari per a tu';
 
   @override
-  String get bySubmittingYouAgreeToOmi => 'En enviar, acceptes Omi ';
+  String get bySubmittingYouAgreeToOmi => 'En enviar, acceptes cutstone record ';
 
   @override
   String get termsAndPrivacyPolicy => 'Termes i Política de Privacitat';
@@ -3976,7 +3978,7 @@ class AppLocalizationsCa extends AppLocalizations {
 
   @override
   String get dataAccessNoticeDescription =>
-      'Aquesta aplicació accedirà a les teves dades. Omi AI no és responsable de com s\'utilitzen les teves dades.';
+      'Aquesta aplicació accedirà a les teves dades. cutstone record AI no és responsable de com s\'utilitzen les teves dades.';
 
   @override
   String get copyUrl => 'Copia l\'URL';
@@ -4061,14 +4063,14 @@ class AppLocalizationsCa extends AppLocalizations {
   }
 
   @override
-  String get omiApiKeys => 'Claus API d\'Omi';
+  String get omiApiKeys => 'Claus API d\'cutstone record';
 
   @override
   String get apiKeysDescription =>
-      'Les claus API s\'utilitzen per a l\'autenticació quan la teva aplicació es comunica amb el servidor Omi. Permeten que la teva aplicació creï records i accedeixi a altres serveis d\'Omi de manera segura.';
+      'Les claus API s\'utilitzen per a l\'autenticació quan la teva aplicació es comunica amb el servidor cutstone record. Permeten que la teva aplicació creï records i accedeixi a altres serveis d\'cutstone record de manera segura.';
 
   @override
-  String get aboutOmiApiKeys => 'Sobre les claus API d\'Omi';
+  String get aboutOmiApiKeys => 'Sobre les claus API d\'cutstone record';
 
   @override
   String get yourNewKey => 'La teva nova clau:';
@@ -4292,20 +4294,21 @@ class AppLocalizationsCa extends AppLocalizations {
   }
 
   @override
-  String get omiTraining => 'Entrenament Omi';
+  String get omiTraining => 'Entrenament cutstone record';
 
   @override
   String get trainingDataProgram => 'Programa de dades d\'entrenament';
 
   @override
-  String get getOmiUnlimitedFree => 'Obtén Omi Pro gratis contribuint les teves dades per entrenar models d\'IA.';
+  String get getOmiUnlimitedFree =>
+      'Obtén cutstone record Pro gratis contribuint les teves dades per entrenar models d\'IA.';
 
   @override
   String get trainingDataBullets =>
       '• Les teves dades ajuden a millorar els models d\'IA\n• Només es comparteixen dades no sensibles';
 
   @override
-  String get learnMoreAtOmiTraining => 'Aprèn més a omi.me/training';
+  String get learnMoreAtOmiTraining => 'Més informació…';
 
   @override
   String get agreeToContributeData => 'Entenc i accepto contribuir amb les meves dades per a l\'entrenament d\'IA';
@@ -4422,7 +4425,7 @@ class AppLocalizationsCa extends AppLocalizations {
   String get unlimitedConversations => 'Converses il·limitades';
 
   @override
-  String get askOmiAnything => 'Pregunta a Omi qualsevol cosa sobre la teva vida';
+  String get askOmiAnything => 'Pregunta a memo qualsevol cosa sobre la teva vida';
 
   @override
   String get unlockOmiInfiniteMemory => 'Records il·limitats';
@@ -4575,7 +4578,7 @@ class AppLocalizationsCa extends AppLocalizations {
   String get minutes => 'minuts';
 
   @override
-  String get omiHas => 'Omi té:';
+  String get omiHas => 'cutstone record té:';
 
   @override
   String get premiumMinutesUsed => 'Minuts premium utilitzats.';
@@ -4934,7 +4937,7 @@ class AppLocalizationsCa extends AppLocalizations {
 
   @override
   String get consentDataMessage =>
-      'Continuant, les vostres converses, enregistraments i informació personal s\'emmagatzemaran de manera segura als nostres servidors. Els vostres enregistraments d\'àudio i transcripcions són processats per serveis d\'IA de tercers (incloent Deepgram per a la transcripció i OpenAI per a l\'anàlisi) per proporcionar-vos informació impulsada per IA i habilitar totes les funcions de l\'aplicació.';
+      'Si continues, acceptes que les teves converses, gravacions i dades personals es desin de manera segura al teu servidor de cutstone record. Les gravacions es transcriuen al telèfon, de manera que l\'àudio es queda al dispositiu tret que activis la transcripció al núvol a Configuració. memo llegeix les teves transcripcions a través de Maple AI, un servei d\'IA privat i xifrat, per escriure resums, trobar tasques i respondre les teves preguntes.';
 
   @override
   String get tasksEmptyStateMessage => 'Inicia una conversa per crear una tasca.';
@@ -4946,7 +4949,10 @@ class AppLocalizationsCa extends AppLocalizations {
   String get enableApps => 'Activar aplicacions';
 
   @override
-  String get omiAppName => 'Omi';
+  String get omiAppName => 'cutstone record';
+
+  @override
+  String get assistantName => 'memo';
 
   @override
   String get showMore => 'mostra més ↓';
@@ -4970,18 +4976,18 @@ class AppLocalizationsCa extends AppLocalizations {
   String get checkingAppleWatch => 'Comprovant Apple Watch…';
 
   @override
-  String get installOmiOnAppleWatch => 'Instal·la Omi al teu\nApple Watch';
+  String get installOmiOnAppleWatch => 'Instal·la cutstone record al teu\nApple Watch';
 
   @override
   String get installOmiOnAppleWatchDescription =>
-      'Per utilitzar el teu Apple Watch amb Omi, primer has d\'instal·lar l\'aplicació Omi al teu rellotge.';
+      'Per utilitzar el teu Apple Watch amb cutstone record, primer has d\'instal·lar l\'aplicació cutstone record al teu rellotge.';
 
   @override
-  String get openOmiOnAppleWatch => 'Obre Omi al teu\nApple Watch';
+  String get openOmiOnAppleWatch => 'Obre cutstone record al teu\nApple Watch';
 
   @override
   String get openOmiOnAppleWatchDescription =>
-      'L\'aplicació Omi està instal·lada al teu Apple Watch. Obre-la i toca Iniciar per començar.';
+      'L\'aplicació cutstone record està instal·lada al teu Apple Watch. Obre-la i toca Iniciar per començar.';
 
   @override
   String get openWatchApp => 'Obre l\'aplicació Watch';
@@ -4991,14 +4997,14 @@ class AppLocalizationsCa extends AppLocalizations {
 
   @override
   String get unableToOpenWatchApp =>
-      'No s\'ha pogut obrir l\'aplicació Apple Watch. Obre manualment l\'aplicació Watch al teu Apple Watch i instal·la Omi des de la secció \"Aplicacions disponibles\".';
+      'No s\'ha pogut obrir l\'aplicació Apple Watch. Obre manualment l\'aplicació Watch al teu Apple Watch i instal·la cutstone record des de la secció \"Aplicacions disponibles\".';
 
   @override
   String get appleWatchConnectedSuccessfully => 'Apple Watch connectat correctament!';
 
   @override
   String get appleWatchNotReachable =>
-      'Apple Watch encara no és accessible. Assegura\'t que l\'aplicació Omi estigui oberta al teu rellotge.';
+      'Apple Watch encara no és accessible. Assegura\'t que l\'aplicació cutstone record estigui oberta al teu rellotge.';
 
   @override
   String errorCheckingConnection(String error) {
@@ -5073,7 +5079,7 @@ class AppLocalizationsCa extends AppLocalizations {
   String get noSummary => 'Sense resum';
 
   @override
-  String get updateOmiFirmware => 'Actualitza el firmware d\'Omi';
+  String get updateOmiFirmware => 'Actualitza el firmware d\'cutstone record';
 
   @override
   String get anErrorOccurredTryAgain => 'S\'ha produït un error. Si us plau, torna-ho a provar.';
@@ -5082,7 +5088,8 @@ class AppLocalizationsCa extends AppLocalizations {
   String get welcomeBackSimple => 'Benvingut de nou';
 
   @override
-  String get addVocabularyDescription => 'Afegeix paraules que Omi hauria de reconèixer durant la transcripció.';
+  String get addVocabularyDescription =>
+      'Afegeix paraules que cutstone record hauria de reconèixer durant la transcripció.';
 
   @override
   String get enterWordsCommaSeparated => 'Introdueix paraules (separades per comes)';
@@ -5243,13 +5250,13 @@ class AppLocalizationsCa extends AppLocalizations {
   String get wrappedNoDataAvailable => 'No hi ha dades disponibles';
 
   @override
-  String get wrappedOmiLifeRecap => 'Resum de vida Omi';
+  String get wrappedOmiLifeRecap => 'Resum de vida cutstone record';
 
   @override
   String get wrappedSwipeUpToBegin => 'Llisca amunt per començar';
 
   @override
-  String get wrappedShareText => 'El meu 2025, recordat per Omi ✨ omi.me/wrapped';
+  String get wrappedShareText => 'El meu 2025, recordat per cutstone record ✨';
 
   @override
   String get wrappedFailedToShare => 'No s\'ha pogut compartir. Torna a provar.';
@@ -5270,7 +5277,7 @@ class AppLocalizationsCa extends AppLocalizations {
   String get wrappedMy2025 => 'El meu 2025';
 
   @override
-  String get wrappedRememberedByOmi => 'recordat per Omi';
+  String get wrappedRememberedByOmi => 'recordat per cutstone record';
 
   @override
   String get wrappedMostFunDay => 'Més divertit';
@@ -5486,7 +5493,8 @@ class AppLocalizationsCa extends AppLocalizations {
   String get notificationFrequency => 'Freqüència de notificacions';
 
   @override
-  String get controlNotificationFrequency => 'Controla amb quina freqüència Omi t\'envia notificacions proactives.';
+  String get controlNotificationFrequency =>
+      'Controla amb quina freqüència cutstone record t\'envia notificacions proactives.';
 
   @override
   String get yourScore => 'La teva puntuació';
@@ -5512,7 +5520,7 @@ class AppLocalizationsCa extends AppLocalizations {
 
   @override
   String get notificationFrequencyDescription =>
-      'Controla amb quina freqüència Omi t\'envia notificacions proactives i recordatoris.';
+      'Controla amb quina freqüència cutstone record t\'envia notificacions proactives i recordatoris.';
 
   @override
   String get sliderOff => 'Apagat';
@@ -5705,7 +5713,7 @@ class AppLocalizationsCa extends AppLocalizations {
   String get noRecordings => 'Sense enregistraments';
 
   @override
-  String get audioFromOmiWillAppearHere => 'L\'àudio del teu dispositiu Omi apareixerà aquí';
+  String get audioFromOmiWillAppearHere => 'L\'àudio del teu dispositiu cutstone record apareixerà aquí';
 
   @override
   String get deleteProcessed => 'Eliminar processats';
@@ -5827,7 +5835,7 @@ class AppLocalizationsCa extends AppLocalizations {
   String get batteryUsageHigher => 'El consum de bateria serà més alt que la transcripció al núvol.';
 
   @override
-  String get considerOmiCloud => 'Considera utilitzar Omi Cloud per a un millor rendiment.';
+  String get considerOmiCloud => 'Considera utilitzar cutstone record Cloud per a un millor rendiment.';
 
   @override
   String get highResourceUsage => 'Alt ús de recursos';
@@ -5986,7 +5994,7 @@ class AppLocalizationsCa extends AppLocalizations {
 
   @override
   String get omiTranscriptionOptimized =>
-      'La transcripció en directe d\'Omi està pensada per a converses en temps real i indica qui ha dit què.';
+      'La transcripció en directe d\'cutstone record està pensada per a converses en temps real i indica qui ha dit què.';
 
   @override
   String get reset => 'Restablir';
@@ -6074,13 +6082,13 @@ class AppLocalizationsCa extends AppLocalizations {
   String get writeReviewOptional => 'Escriu una ressenya (opcional)';
 
   @override
-  String get setupQuestionsIntro => 'Ajuda\'ns a millorar Omi responent unes quantes preguntes.  🫶 💜';
+  String get setupQuestionsIntro => 'Ajuda\'ns a millorar cutstone record responent unes quantes preguntes.  🫶 💜';
 
   @override
   String get setupQuestionProfession => '1. A què et dediques?';
 
   @override
-  String get setupQuestionUsage => '2. On planifiques utilitzar el teu Omi?';
+  String get setupQuestionUsage => '2. On planifiques utilitzar el teu cutstone record?';
 
   @override
   String get setupQuestionAge => '3. Quin és el teu rang d\'edat?';
@@ -6595,23 +6603,24 @@ class AppLocalizationsCa extends AppLocalizations {
   }
 
   @override
-  String get batteryFullyChargedTitle => 'L\'Omi està completament carregat';
+  String get batteryFullyChargedTitle => 'L\'cutstone record està completament carregat';
 
   @override
-  String get batteryFullyChargedBody => 'El teu dispositiu Omi està completament carregat. Pots desconnectar-lo!';
+  String get batteryFullyChargedBody =>
+      'El teu dispositiu cutstone record està completament carregat. Pots desconnectar-lo!';
 
   @override
-  String get deviceDisconnectedNotificationTitle => 'El teu dispositiu Omi s\'ha desconnectat';
+  String get deviceDisconnectedNotificationTitle => 'El teu dispositiu cutstone record s\'ha desconnectat';
 
   @override
-  String get deviceDisconnectedNotificationBody => 'Si us plau, reconnecta per continuar utilitzant Omi.';
+  String get deviceDisconnectedNotificationBody => 'Si us plau, reconnecta per continuar utilitzant cutstone record.';
 
   @override
   String get firmwareUpdateAvailable => 'Actualització de firmware disponible';
 
   @override
   String firmwareUpdateAvailableDescription(String version) {
-    return 'Hi ha una nova actualització de firmware ($version) disponible per al teu dispositiu Omi. Vols actualitzar ara?';
+    return 'Hi ha una nova actualització de firmware ($version) disponible per al teu dispositiu cutstone record. Vols actualitzar ara?';
   }
 
   @override
@@ -6649,7 +6658,7 @@ class AppLocalizationsCa extends AppLocalizations {
   String get almostDone => 'Gairebé acabat…';
 
   @override
-  String get omiSays => 'Omi diu';
+  String get omiSays => 'memo diu';
 
   @override
   String get analyzingYourData => 'Analitzant les teves dades…';
@@ -6890,7 +6899,7 @@ class AppLocalizationsCa extends AppLocalizations {
   String get nextButton => 'Següent';
 
   @override
-  String get connectOmiDevice => 'Connectar dispositiu Omi';
+  String get connectOmiDevice => 'Connectar dispositiu cutstone record';
 
   @override
   String planSwitchingDescriptionWithTitle(String title) {
@@ -6922,7 +6931,7 @@ class AppLocalizationsCa extends AppLocalizations {
   String get transcriptionJsonPlaceholder => 'Enganxa la teva configuració JSON aquí…';
 
   @override
-  String get transcriptionSourceOmi => 'Omi';
+  String get transcriptionSourceOmi => 'cutstone record';
 
   @override
   String get pricePlaceholder => '0,00';
@@ -6946,7 +6955,7 @@ class AppLocalizationsCa extends AppLocalizations {
   }
 
   @override
-  String get actionItemReminderTitle => 'Recordatori d\'Omi';
+  String get actionItemReminderTitle => 'Recordatori d\'cutstone record';
 
   @override
   String deviceDisconnectedTitle(String deviceName) {
@@ -6974,7 +6983,7 @@ class AppLocalizationsCa extends AppLocalizations {
   String get onboardingComplete => 'Complet';
 
   @override
-  String get onboardingWelcomeToOmi => 'Benvingut a Omi';
+  String get onboardingWelcomeToOmi => 'Benvingut a cutstone record';
 
   @override
   String get onboardingTellUsAboutYourself => 'Explica\'ns sobre tu';
@@ -7711,20 +7720,20 @@ class AppLocalizationsCa extends AppLocalizations {
   String get reportAnIssue => 'Informar d\'un problema';
 
   @override
-  String get pairingTitleOmi => 'Enceneu Omi';
+  String get pairingTitleOmi => 'Enceneu cutstone record';
 
   @override
   String get pairingDescOmi => 'Manteniu premut el dispositiu fins que vibri per encendre\'l.';
 
   @override
-  String get pairingTitleOmiDevkit => 'Posa Omi DevKit en mode d\'aparellament';
+  String get pairingTitleOmiDevkit => 'Posa cutstone record DevKit en mode d\'aparellament';
 
   @override
   String get pairingDescOmiDevkit =>
       'Premeu el botó un cop per encendre. El LED parpellejarà en violeta en mode d\'aparellament.';
 
   @override
-  String get pairingTitleOmiGlass => 'Enceneu Omi Glass';
+  String get pairingTitleOmiGlass => 'Enceneu cutstone record Glass';
 
   @override
   String get pairingDescOmiGlass => 'Manteniu premut el botó lateral durant 3 segons per encendre.';
@@ -7767,7 +7776,7 @@ class AppLocalizationsCa extends AppLocalizations {
 
   @override
   String get pairingDescAppleWatch =>
-      'Instal·leu i obriu l\'aplicació Omi al vostre Apple Watch, després toqueu Connectar a l\'aplicació.';
+      'Instal·leu i obriu l\'aplicació cutstone record al vostre Apple Watch, després toqueu Connectar a l\'aplicació.';
 
   @override
   String get pairingTitleNeoOne => 'Posa Neo One en mode d\'aparellament';
@@ -7915,7 +7924,7 @@ class AppLocalizationsCa extends AppLocalizations {
   String get tasksOverdue => 'Endarrerits';
 
   @override
-  String get phoneCallsWithOmi => 'Trucades amb Omi';
+  String get phoneCallsWithOmi => 'Trucades amb cutstone record';
 
   @override
   String get phoneCallsSubtitle => 'Fes trucades amb transcripcio en temps real';
@@ -8118,11 +8127,11 @@ class AppLocalizationsCa extends AppLocalizations {
   String get showTasksOnHomepage => 'Mostra les tasques a la pàgina principal';
 
   @override
-  String get phoneCallsUnlimitedOnly => 'Trucades telefòniques via Omi';
+  String get phoneCallsUnlimitedOnly => 'Trucades telefòniques via cutstone record';
 
   @override
   String get phoneCallsUpsellSubtitle =>
-      'Fes trucades a través d\'Omi i obtin transcripció en temps real, resums automàtics i més.';
+      'Fes trucades a través d\'cutstone record i obtin transcripció en temps real, resums automàtics i més.';
 
   @override
   String get phoneCallsUpsellFeature1 => 'Transcripció en temps real de cada trucada';
@@ -8239,7 +8248,7 @@ class AppLocalizationsCa extends AppLocalizations {
 
   @override
   String get fairUseAboutBody =>
-      'Omi està pensat per a converses personals, reunions i interaccions en directe. L\'ús es mesura pel temps que parles, no pel temps connectat. Si el teu ús és molt superior al d\'un ús personal normal, rebràs primer un avís. Un ús intensiu continuat pot alentir o limitar la transcripció.';
+      'cutstone record està pensat per a converses personals, reunions i interaccions en directe. L\'ús es mesura pel temps que parles, no pel temps connectat. Si el teu ús és molt superior al d\'un ús personal normal, rebràs primer un avís. Un ús intensiu continuat pot alentir o limitar la transcripció.';
 
   @override
   String fairUseCaseRefCopied(String caseRef) {
@@ -8278,7 +8287,7 @@ class AppLocalizationsCa extends AppLocalizations {
 
   @override
   String get improveConnectionContent =>
-      'Hem millorat com Omi es manté connectat al teu dispositiu. Per activar-ho, ves a la pàgina d\'informació del dispositiu, toca \"Desconnectar dispositiu\" i torna a vincular el teu dispositiu.';
+      'Hem millorat com cutstone record es manté connectat al teu dispositiu. Per activar-ho, ves a la pàgina d\'informació del dispositiu, toca \"Desconnectar dispositiu\" i torna a vincular el teu dispositiu.';
 
   @override
   String get improveConnectionAction => 'Entesos';
@@ -8289,7 +8298,7 @@ class AppLocalizationsCa extends AppLocalizations {
   }
 
   @override
-  String get omisStorage => 'Emmagatzematge d\'Omi';
+  String get omisStorage => 'Emmagatzematge d\'cutstone record';
 
   @override
   String get phoneStorage => 'Emmagatzematge del telèfon';
@@ -8334,7 +8343,7 @@ class AppLocalizationsCa extends AppLocalizations {
 
   @override
   String get phoneStorageDesc =>
-      'Quan l\'Omi es reconnecta, els enregistraments es transfereixen automàticament al telèfon com a àrea temporal abans de pujar-los.';
+      'Quan l\'cutstone record es reconnecta, els enregistraments es transfereixen automàticament al telèfon com a àrea temporal abans de pujar-los.';
 
   @override
   String get cloudStorageDesc =>
@@ -8363,11 +8372,11 @@ class AppLocalizationsCa extends AppLocalizations {
 
   @override
   String get permissionsPageDescription =>
-      'Omi utilitza aquests permisos per connectar-se al dispositiu, gravar àudio, seguir funcionant en segon pla, enviar recordatoris i anotar on han tingut lloc les converses.';
+      'cutstone record utilitza aquests permisos per connectar-se al dispositiu, gravar àudio, seguir funcionant en segon pla, enviar recordatoris i anotar on han tingut lloc les converses.';
 
   @override
   String get permissionsRequiredDescription =>
-      'Omi necessita alguns permisos per funcionar correctament. Si us plau, concediu-los per continuar.';
+      'cutstone record necessita alguns permisos per funcionar correctament. Si us plau, concediu-los per continuar.';
 
   @override
   String get permissionsSetupTitle => 'Obteniu la millor experiència';
@@ -8465,7 +8474,7 @@ class AppLocalizationsCa extends AppLocalizations {
   String get feedbackTitleFoundAlternative => 'A què estàs canviant?';
 
   @override
-  String get feedbackTitleNotUsing => 'Què et faria utilitzar Omi més?';
+  String get feedbackTitleNotUsing => 'Què et faria utilitzar cutstone record més?';
 
   @override
   String get feedbackSubtitleTooExpensive => 'Els teus comentaris ens ajuden a trobar l\'equilibri correcte.';
@@ -8483,7 +8492,7 @@ class AppLocalizationsCa extends AppLocalizations {
   String get feedbackSubtitleFoundAlternative => 'Ens encantaria saber què t\'ha cridat l\'atenció.';
 
   @override
-  String get feedbackSubtitleNotUsing => 'Volem fer Omi més útil per a tu.';
+  String get feedbackSubtitleNotUsing => 'Volem fer cutstone record més útil per a tu.';
 
   @override
   String get deviceDiagnostics => 'Diagnòstics del dispositiu';
@@ -8704,7 +8713,7 @@ class AppLocalizationsCa extends AppLocalizations {
 
   @override
   String get appleHealthManageNote =>
-      'Omi accedeix a Apple Health a través del framework HealthKit d\'Apple. Pots revocar l\'accés en qualsevol moment a la configuració d\'iOS.';
+      'cutstone record accedeix a Apple Health a través del framework HealthKit d\'Apple. Pots revocar l\'accés en qualsevol moment a la configuració d\'iOS.';
 
   @override
   String get appleHealthConnectCta => 'Connectar a Apple Health';
@@ -8720,33 +8729,33 @@ class AppLocalizationsCa extends AppLocalizations {
 
   @override
   String get appleHealthFeatureChatDesc =>
-      'Pregunta a Omi sobre els teus passos, son, freqüència cardíaca i entrenaments.';
+      'Pregunta a memo sobre els teus passos, son, freqüència cardíaca i entrenaments.';
 
   @override
   String get appleHealthFeatureReadOnlyTitle => 'Accés només de lectura';
 
   @override
-  String get appleHealthFeatureReadOnlyDesc => 'Omi mai escriu a Apple Health ni modifica les teves dades.';
+  String get appleHealthFeatureReadOnlyDesc => 'cutstone record mai escriu a Apple Health ni modifica les teves dades.';
 
   @override
   String get appleHealthFeatureSecureTitle => 'Sincronització segura';
 
   @override
   String get appleHealthFeatureSecureDesc =>
-      'Les teves dades d\'Apple Health se sincronitzen de forma privada amb el teu compte d\'Omi.';
+      'Les teves dades d\'Apple Health se sincronitzen de forma privada amb el teu compte d\'cutstone record.';
 
   @override
   String get appleHealthDeniedTitle => 'Accés a Apple Health denegat';
 
   @override
   String get appleHealthDeniedBody =>
-      'Omi no té permís per llegir les teves dades d\'Apple Health. Activa-ho a Configuració d\'iOS → Privadesa i seguretat → Health → Omi.';
+      'cutstone record no té permís per llegir les teves dades d\'Apple Health. Activa-ho a Configuració d\'iOS → Privadesa i seguretat → Health → cutstone record.';
 
   @override
   String get deleteFlowReasonTitle => 'Per què te\'n vas?';
 
   @override
-  String get deleteFlowReasonSubtitle => 'El teu feedback ens ajuda a millorar Omi per a tothom.';
+  String get deleteFlowReasonSubtitle => 'El teu feedback ens ajuda a millorar cutstone record per a tothom.';
 
   @override
   String get deleteReasonPrivacy => 'Preocupacions de privadesa';
@@ -8770,7 +8779,7 @@ class AppLocalizationsCa extends AppLocalizations {
   String get deleteReasonOther => 'Altres';
 
   @override
-  String get deletePauseInsteadTitle => 'Posar Omi en pausa?';
+  String get deletePauseInsteadTitle => 'Posar cutstone record en pausa?';
 
   @override
   String get deletePauseInsteadSubtitle => 'Atureu la gravació i conserveu-ho tot. Podeu tornar quan vulgueu.';
@@ -8786,7 +8795,7 @@ class AppLocalizationsCa extends AppLocalizations {
       'La sessió continuarà iniciada. Podeu reprendre la gravació quan vulgueu. La subscripció continuarà sense canvis.';
 
   @override
-  String get pauseOmiButton => 'Posa Omi en pausa';
+  String get pauseOmiButton => 'Posa cutstone record en pausa';
 
   @override
   String get continueDeletingButton => 'Continua eliminant';
@@ -8795,7 +8804,7 @@ class AppLocalizationsCa extends AppLocalizations {
   String get deleteFlowFeedbackTitle => 'Explica\'ns més';
 
   @override
-  String get deleteFlowFeedbackSubtitle => 'Què hauria fet que Omi funcionés per a tu?';
+  String get deleteFlowFeedbackSubtitle => 'Què hauria fet que cutstone record funcionés per a tu?';
 
   @override
   String get deleteFlowFeedbackHint => 'Opcional — les teves idees ens ajuden a crear un producte millor.';
@@ -8957,14 +8966,14 @@ class AppLocalizationsCa extends AppLocalizations {
   }
 
   @override
-  String get chatQuotaSubtitle => 'AI chat messages used with Omi this month.';
+  String get chatQuotaSubtitle => 'AI chat messages used with memo this month.';
 
   @override
   String get chatQuotaExceededReply =>
-      'Has assolit el teu límit mensual. Actualitza per continuar xatejant amb Omi sense restriccions.';
+      'Has assolit el teu límit mensual. Actualitza per continuar xatejant amb memo sense restriccions.';
 
   @override
-  String get voiceResponseAudio => 'Llegeix la resposta d\'Omi en veu alta';
+  String get voiceResponseAudio => 'Llegeix la resposta d\'cutstone record en veu alta';
 
   @override
   String get voiceResponseMode => 'Resposta de veu';
@@ -8997,7 +9006,7 @@ class AppLocalizationsCa extends AppLocalizations {
   String get voiceMode => 'Mode de veu';
 
   @override
-  String get quickActionAskOmi => 'Pregunta-li qualsevol cosa a l\'Omi';
+  String get quickActionAskOmi => 'Pregunta-li qualsevol cosa a l\'memo';
 
   @override
   String get record => 'Grava';
@@ -9109,14 +9118,14 @@ class AppLocalizationsCa extends AppLocalizations {
   String get syncInProgress => 'Sincronització en curs';
 
   @override
-  String get syncStatusUploaded => 'Pujat · processant-se a Omi';
+  String get syncStatusUploaded => 'Pujat · processant-se a cutstone record';
 
   @override
   String get deleteWhileProcessingTitle => 'Encara s\'està processant';
 
   @override
   String get deleteWhileProcessingMessage =>
-      'Aquest enregistrament s\'ha pujat però Omi encara està creant la conversa. Si l\'elimines ara i el processament falla, no es podrà recuperar. Vols eliminar-lo igualment?';
+      'Aquest enregistrament s\'ha pujat però cutstone record encara està creant la conversa. Si l\'elimines ara i el processament falla, no es podrà recuperar. Vols eliminar-lo igualment?';
 
   @override
   String get syncCardAllBackedUp => 'Tots els enregistraments sincronitzats';
@@ -9133,7 +9142,7 @@ class AppLocalizationsCa extends AppLocalizations {
   }
 
   @override
-  String get syncCardProcessing => 'Processant a Omi…';
+  String get syncCardProcessing => 'Processant a cutstone record…';
 
   @override
   String get syncCardWaitingInternet => 'Esperant connexió';
@@ -9151,19 +9160,19 @@ class AppLocalizationsCa extends AppLocalizations {
 
   @override
   String get syncFlowIntro =>
-      'Els enregistraments es transfereixen del teu dispositiu a aquest telèfon i s\'emmagatzemen localment, i després es pugen al servidor d\'Omi, on es transcriuen i es converteixen en converses.';
+      'Els enregistraments es transfereixen del teu dispositiu a aquest telèfon i s\'emmagatzemen localment, i després es pugen al servidor d\'cutstone record, on es transcriuen i es converteixen en converses.';
 
   @override
   String get syncStepUpload => 'Sincronitza';
 
   @override
-  String get syncStepUploadDesc => 'La teva gravació s\'envia al servidor d\'Omi';
+  String get syncStepUploadDesc => 'La teva gravació s\'envia al servidor d\'cutstone record';
 
   @override
   String get syncStepProcess => 'Transcripció';
 
   @override
-  String get syncStepProcessDesc => 'Omi converteix l\'àudio en una conversa';
+  String get syncStepProcessDesc => 'cutstone record converteix l\'àudio en una conversa';
 
   @override
   String get syncStepBackedUp => 'Conversa a punt';
@@ -9179,7 +9188,7 @@ class AppLocalizationsCa extends AppLocalizations {
   String get syncStatusConversationCreated => 'Conversa creada';
 
   @override
-  String get syncCardUploadingTitle => 'Pujant a Omi';
+  String get syncCardUploadingTitle => 'Pujant a cutstone record';
 
   @override
   String get syncCardDownloadingTitle => 'S\'està baixant del teu dispositiu';
@@ -9217,7 +9226,7 @@ class AppLocalizationsCa extends AppLocalizations {
 
   @override
   String get syncCardBackendBusy =>
-      'Els servidors d\'Omi estan saturats — els enregistraments se sincronitzaran quan hi hagi capacitat disponible';
+      'Els servidors d\'cutstone record estan saturats — els enregistraments se sincronitzaran quan hi hagi capacitat disponible';
 
   @override
   String get unableToDetermineFirmwareVersion => 'No s\'ha pogut determinar la versió actual del firmware';
@@ -9236,11 +9245,11 @@ class AppLocalizationsCa extends AppLocalizations {
 
   @override
   String get backgroundModeDescription =>
-      'Mantén l\'Omi gravant fins i tot quan l\'aplicació està completament tancada.';
+      'Mantén l\'cutstone record gravant fins i tot quan l\'aplicació està completament tancada.';
 
   @override
   String get backgroundModeUnavailable =>
-      'El mode en segon pla no està disponible perquè no hi ha cap dispositiu compatible connectat. Connecta un dispositiu Omi, OpenGlass o Friend Pendant per utilitzar aquesta funció.';
+      'El mode en segon pla no està disponible perquè no hi ha cap dispositiu compatible connectat. Connecta un dispositiu cutstone record, OpenGlass o Friend Pendant per utilitzar aquesta funció.';
 
   @override
   String get regenerateRecap => 'Regenera el resum';
@@ -9258,11 +9267,11 @@ class AppLocalizationsCa extends AppLocalizations {
   String get recapRegenerateNoConversations => 'No hi ha converses per resumir d\'aquest dia.';
 
   @override
-  String get syncCustomSttWarningTitle => 'La sincronització utilitza la transcripció d\'Omi';
+  String get syncCustomSttWarningTitle => 'La sincronització utilitza la transcripció d\'cutstone record';
 
   @override
   String get syncCustomSttWarningMessage =>
-      'Utilitzes el teu propi proveïdor de transcripció. Sincronitzar aquests enregistraments els transcriu als servidors d\'Omi i compten per al límit de transcripció del teu pla.';
+      'Utilitzes el teu propi proveïdor de transcripció. Sincronitzar aquests enregistraments els transcriu als servidors d\'cutstone record i compten per al límit de transcripció del teu pla.';
 
   @override
   String get transcribeLaterTitle => 'Transcriure més tard';
@@ -9273,7 +9282,7 @@ class AppLocalizationsCa extends AppLocalizations {
 
   @override
   String get transcribeLaterNote =>
-      'Funciona amb el micròfon del telèfon i amb dispositius Omi i Limitless. L\'àudio es queda al teu telèfon fins que decideixis pujar-lo.';
+      'Funciona amb el micròfon del telèfon i amb dispositius cutstone record i Limitless. L\'àudio es queda al teu telèfon fins que decideixis pujar-lo.';
 
   @override
   String get transcribeLaterStorageFull =>
@@ -9319,10 +9328,10 @@ class AppLocalizationsCa extends AppLocalizations {
   String get memoryProvenanceAndroid => 'Android';
 
   @override
-  String get deviceTutorial => 'Com utilitzar l\'Omi';
+  String get deviceTutorial => 'Com utilitzar l\'cutstone record';
 
   @override
-  String get deviceOnboardingTranscriptionTitle => 'Parla a l\'Omi';
+  String get deviceOnboardingTranscriptionTitle => 'Parla a l\'cutstone record';
 
   @override
   String get deviceOnboardingTranscriptionSubtitle => 'Digues unes paraules i mira com apareixen en temps real';
@@ -9334,7 +9343,7 @@ class AppLocalizationsCa extends AppLocalizations {
   String get deviceOnboardingStartSpeaking => 'Comença a parlar…';
 
   @override
-  String get deviceOnboardingAskQuestionTitle => 'Fes una pregunta a l\'Omi';
+  String get deviceOnboardingAskQuestionTitle => 'Fes una pregunta a l\'memo';
 
   @override
   String get deviceOnboardingAskQuestionSubtitle =>
@@ -9398,7 +9407,7 @@ class AppLocalizationsCa extends AppLocalizations {
   String get deviceOnboardingSingleTapHint => 'Això ha estat un sol toc: prova de tocar dues vegades ràpidament!';
 
   @override
-  String get deviceOnboardingTryDoubleTap => 'Prova-ho ara! Fes un doble toc a l\'Omi';
+  String get deviceOnboardingTryDoubleTap => 'Prova-ho ara! Fes un doble toc a l\'cutstone record';
 
   @override
   String get deviceOnboardingContinue => 'Continua';
@@ -9407,7 +9416,7 @@ class AppLocalizationsCa extends AppLocalizations {
   String get deviceOnboardingFinish => 'Finalitza';
 
   @override
-  String get deviceOnboardingIntroTitle => 'Coneix el teu Omi';
+  String get deviceOnboardingIntroTitle => 'Coneix el teu cutstone record';
 
   @override
   String get deviceOnboardingIntroSubtitle =>
@@ -9457,7 +9466,7 @@ class AppLocalizationsCa extends AppLocalizations {
 
   @override
   String get raybanMetaSetupDescription =>
-      'Utilitzeu les vostres ulleres Ray-Ban Meta com a dispositiu de captura d\'Omi per a converses i context visual. Omi obrirà l\'app Meta AI per vincular les vostres ulleres.';
+      'Utilitzeu les vostres ulleres Ray-Ban Meta com a dispositiu de captura d\'cutstone record per a converses i context visual. cutstone record obrirà l\'app Meta AI per vincular les vostres ulleres.';
 
   @override
   String get raybanMetaOpenMetaAI => 'Connecta a través de Meta AI';
@@ -9473,7 +9482,7 @@ class AppLocalizationsCa extends AppLocalizations {
 
   @override
   String get raybanMetaCameraExplanation =>
-      'Omi utilitza la càmera de les vostres ulleres per afegir fotos a les vostres converses. Podeu ometre-ho i utilitzar només àudio.';
+      'cutstone record utilitza la càmera de les vostres ulleres per afegir fotos a les vostres converses. Podeu ometre-ho i utilitzar només àudio.';
 
   @override
   String get raybanMetaSkipForNow => 'Omet per ara';
@@ -9483,7 +9492,7 @@ class AppLocalizationsCa extends AppLocalizations {
 
   @override
   String get raybanMetaAudioOnlyExplanation =>
-      'Aquesta versió d\'Omi pot utilitzar el micròfon de les vostres ulleres per Bluetooth. La captura de fotos requereix la versió per a desenvolupadors de Meta d\'Omi.';
+      'Aquesta versió d\'cutstone record pot utilitzar el micròfon de les vostres ulleres per Bluetooth. La captura de fotos requereix la versió per a desenvolupadors de Meta d\'cutstone record.';
 
   @override
   String get raybanMetaMusicPauseNote =>
@@ -9699,7 +9708,7 @@ class AppLocalizationsCa extends AppLocalizations {
 
   @override
   String get rayBanMetaMicPickerDescription =>
-      'Selecciona el micròfon Bluetooth de les ulleres. La música s\'atura mentre Omi l\'utilitza.';
+      'Selecciona el micròfon Bluetooth de les ulleres. La música s\'atura mentre cutstone record l\'utilitza.';
 
   @override
   String get rayBanMetaMicPickerEmpty =>
@@ -9714,7 +9723,7 @@ class AppLocalizationsCa extends AppLocalizations {
       'No s\'ha pogut connectar a aquest micròfon. Assegura\'t que estigui connectat a la configuració de l\'iPhone.';
 
   @override
-  String get syncStatusTooOld => 'Massa antic per sincronitzar — Omi no el pot acceptar';
+  String get syncStatusTooOld => 'Massa antic per sincronitzar — cutstone record no el pot acceptar';
 
   @override
   String get planSheetChooseYourPlan => 'Tria el pla que t\'encaixi.';
@@ -9749,7 +9758,7 @@ class AppLocalizationsCa extends AppLocalizations {
 
   @override
   String get freemiumLimitsIntro =>
-      'Omi és gratuït, però la versió gratuïta té límits que afecten la teva experiència:';
+      'cutstone record és gratuït, però la versió gratuïta té límits que afecten la teva experiència:';
 
   @override
   String get downgradeLimitDelayNotRealTime => 'Retard de 5-7 segons (no en temps real)';
@@ -9758,7 +9767,7 @@ class AppLocalizationsCa extends AppLocalizations {
   String get downgradeToFreemiumAction => 'Passa a la versió gratuïta';
 
   @override
-  String get getFreeUnlimitedAccess => 'Aconsegueix Omi Pro gratis';
+  String get getFreeUnlimitedAccess => 'Aconsegueix cutstone record Pro gratis';
 
   @override
   String get shareDataForTraining => 'Comparteix dades per a l\'entrenament';
@@ -9771,7 +9780,7 @@ class AppLocalizationsCa extends AppLocalizations {
 
   @override
   String get accountCutoverUpdateRequiredMessage =>
-      'Instala la última app de Omi para continuar después de la migración de la cuenta.';
+      'Instala la última app de cutstone record para continuar después de la migración de la cuenta.';
 
   @override
   String get accountCutoverMigrationInProgressTitle => 'Migración en curso';
@@ -9796,11 +9805,11 @@ class AppLocalizationsCa extends AppLocalizations {
   String get askAboutThisConversation => 'Pregunta sobre això';
 
   @override
-  String get sendRawAudioToOmi => 'Envia l\'àudio sense processar a Omi';
+  String get sendRawAudioToOmi => 'Envia l\'àudio sense processar a cutstone record';
 
   @override
   String get sendRawAudioToOmiDescription =>
-      'Desactiva-ho per impedir que l\'àudio sense processar s\'enviï a Omi. Les transcripcions i les dades necessàries per a les funcions al núvol encara es poden enviar a Omi.';
+      'Desactiva-ho per impedir que l\'àudio sense processar s\'enviï a cutstone record. Les transcripcions i les dades necessàries per a les funcions al núvol encara es poden enviar a cutstone record.';
 
   @override
   String get findDevice => 'Troba';
@@ -9816,7 +9825,7 @@ class AppLocalizationsCa extends AppLocalizations {
       'El seu endpoint va fallar durant 72 hores seguides, així que es van aturar els enviaments.';
 
   @override
-  String get appDisabledGeneric => 'La va desactivar Omi.';
+  String get appDisabledGeneric => 'La va desactivar cutstone record.';
 
   @override
   String get appDisabledOwnerHint =>
@@ -9932,7 +9941,7 @@ class AppLocalizationsCa extends AppLocalizations {
 
   @override
   String get speechProfileEnrollmentPrompt =>
-      'Perquè Omi sàpiga quina veu és la teva — parla de qualsevol cosa durant uns 5 segons.';
+      'Perquè cutstone record sàpiga quina veu és la teva — parla de qualsevol cosa durant uns 5 segons.';
 
   @override
   String get home => 'Inici';
@@ -9984,9 +9993,9 @@ class AppLocalizationsCa extends AppLocalizations {
     String _temp0 = intl.Intl.selectLogic(
       part,
       {
-        'title': 'Let Omi get to know you',
+        'title': 'Let cutstone record get to know you',
         'intro':
-            'Finish four short sentences out loud. This helps Omi recognize your voice and remember what matters to you. Share only what you want.',
+            'Finish four short sentences out loud. This helps cutstone record recognize your voice and remember what matters to you. Share only what you want.',
         'hint': 'Say the whole sentence and finish it in your own words.',
         'name': 'My name is ___, and I spend most of my time ___.',
         'work': 'Right now, I am working on ___.',
@@ -10014,7 +10023,7 @@ class AppLocalizationsCa extends AppLocalizations {
         'uploadError': 'Your voice profile could not be saved. Retry with the same recording, or set it up later.',
         'memoryError': 'Some answers could not be saved. Saved items are safe; retry to save the rest.',
         'transcriptionError': 'We could not transcribe that answer. Try again, keep speaking, or skip this question.',
-        'noMemories': 'You can tell Omi more about yourself whenever you like.',
+        'noMemories': 'You can tell cutstone record more about yourself whenever you like.',
         'voiceOnlyHint': 'You can skip any personal prompt and talk about something else.',
         'goalPrompt': 'Right now my number one goal is to ___.',
         'savedGoal': 'Your goal is saved',
@@ -10403,7 +10412,7 @@ class AppLocalizationsCa extends AppLocalizations {
   String get phoneNoVerifiedNumbersTitle => 'Cap número verificat';
 
   @override
-  String get phoneNoVerifiedNumbersMessage => 'Verifica el teu número per fer trucades amb Omi.';
+  String get phoneNoVerifiedNumbersMessage => 'Verifica el teu número per fer trucades amb cutstone record.';
 
   @override
   String get phoneDeleteNumberFailed => 'No s\'ha pogut suprimir aquest número';
@@ -10412,7 +10421,7 @@ class AppLocalizationsCa extends AppLocalizations {
   String get forgetDeviceConfirmTitle => 'Oblidar el dispositiu?';
 
   @override
-  String get forgetDeviceConfirmMessage => 'Omi deixarà de connectar-se a aquest dispositiu.';
+  String get forgetDeviceConfirmMessage => 'cutstone record deixarà de connectar-se a aquest dispositiu.';
 
   @override
   String get deviceForgottenMessage => 'Dispositiu oblidat';
@@ -10429,7 +10438,7 @@ class AppLocalizationsCa extends AppLocalizations {
   }
 
   @override
-  String get diagnosticsExportTitle => 'Diagnòstics del dispositiu Omi';
+  String get diagnosticsExportTitle => 'Diagnòstics del dispositiu cutstone record';
 
   @override
   String get diagnosticsFailBadge => 'Error';
@@ -10543,7 +10552,7 @@ class AppLocalizationsCa extends AppLocalizations {
 
   @override
   String get customFirmwareWarning =>
-      'Un firmware personalitzat pot inutilitzar el dispositiu. Assegura\'t que és una versió vàlida del firmware d\'Omi i no el desconnectis durant l\'actualització.';
+      'Un firmware personalitzat pot inutilitzar el dispositiu. Assegura\'t que és una versió vàlida del firmware d\'cutstone record i no el desconnectis durant l\'actualització.';
 
   @override
   String get firmwareFlashed => 'Firmware instal·lat';
@@ -10595,7 +10604,7 @@ class AppLocalizationsCa extends AppLocalizations {
 
   @override
   String get onboardingCompleteMessage =>
-      'Deixa Omi en funcionament un parell de dies. Les teves converses, records i tasques començaran a omplir-se.';
+      'Deixa cutstone record en funcionament un parell de dies. Les teves converses, records i tasques començaran a omplir-se.';
 
   @override
   String get cantFindDeviceHint =>
@@ -10621,7 +10630,7 @@ class AppLocalizationsCa extends AppLocalizations {
   }
 
   @override
-  String get updateOmiGlassFirmware => 'Actualitza el firmware de l\'OmiGlass';
+  String get updateOmiGlassFirmware => 'Actualitza el firmware de l\'cutstone record glass';
 
   @override
   String get deviceConnecting => 'S\'està connectant…';
@@ -10710,15 +10719,15 @@ class AppLocalizationsCa extends AppLocalizations {
   String get appNotFoundOrRemoved => 'Aquesta aplicació ja no està disponible';
 
   @override
-  String get startupFailedTitle => 'L\'Omi no s\'ha pogut iniciar';
+  String get startupFailedTitle => 'L\'cutstone record no s\'ha pogut iniciar';
 
   @override
   String get startupFailedMessage =>
-      'S\'ha produït un error mentre l\'Omi s\'iniciava. Comprova la teva connexió i torna-ho a provar.';
+      'S\'ha produït un error mentre l\'cutstone record s\'iniciava. Comprova la teva connexió i torna-ho a provar.';
 
   @override
   String get startupFailedConfigMessage =>
-      'Aquesta versió de l\'Omi té un problema de configuració. No és un problema del teu dispositiu. Contacta amb el suport i inclou els detalls següents.';
+      'Aquesta versió de l\'cutstone record té un problema de configuració. No és un problema del teu dispositiu. Contacta amb el suport i inclou els detalls següents.';
 
   @override
   String get discardRecordingTitle => 'Vols descartar l\'enregistrament?';
@@ -10739,7 +10748,7 @@ class AppLocalizationsCa extends AppLocalizations {
 
   @override
   String appDataAccessMessage(String appName) {
-    return '$appName rebrà les teves converses, records i enregistraments al servidor del seu desenvolupador. Omi no es fa responsable de com s\'hi utilitzen aquestes dades.';
+    return '$appName rebrà les teves converses, records i enregistraments al servidor del seu desenvolupador. cutstone record no es fa responsable de com s\'hi utilitzen aquestes dades.';
   }
 
   @override
@@ -10796,7 +10805,7 @@ class AppLocalizationsCa extends AppLocalizations {
   String get chatOfflineHint => 'No tens connexió. Torna\'t a connectar per enviar missatges.';
 
   @override
-  String get chatReplyFailed => 'Omi no ha pogut respondre. Comprova la connexió i torna-ho a provar.';
+  String get chatReplyFailed => 'memo no ha pogut respondre. Comprova la connexió i torna-ho a provar.';
 
   @override
   String disableAppNamed(String appName) {
@@ -11033,7 +11042,7 @@ class AppLocalizationsCa extends AppLocalizations {
   String get helpAndAbout => 'Ajuda i informació';
 
   @override
-  String get speakerTagPromptTitle => 'Ajuda l’Omi a reconèixer veus';
+  String get speakerTagPromptTitle => 'Ajuda l’cutstone record a reconèixer veus';
 
   @override
   String get speakerTagPromptIsThisYou => 'Éreu vosaltres?';
@@ -11074,10 +11083,10 @@ class AppLocalizationsCa extends AppLocalizations {
 
   @override
   String get speakerTagPromptSaveVoicesBody =>
-      'L’Omi guarda una mostra de veu breu per reconèixer-los la propera vegada. Pots canviar-ho quan vulguis a Configuració.';
+      'L’cutstone record guarda una mostra de veu breu per reconèixer-los la propera vegada. Pots canviar-ho quan vulguis a Configuració.';
 
   @override
-  String get speakerTagPromptThanks => 'Gràcies! L’Omi reconeixerà les veus cada cop millor.';
+  String get speakerTagPromptThanks => 'Gràcies! L’cutstone record reconeixerà les veus cada cop millor.';
 
   @override
   String get speakerTagPromptNameHint => 'El seu nom';
@@ -11093,11 +11102,11 @@ class AppLocalizationsCa extends AppLocalizations {
 
   @override
   String get voiceSettingsAskToTagSubtitle =>
-      'De tant en tant, l’Omi et pregunta qui parlava a les teves converses recents';
+      'De tant en tant, l’cutstone record et pregunta qui parlava a les teves converses recents';
 
   @override
   String get voiceSettingsSaveOthersSubtitle =>
-      'Quan anomenes algú, l’Omi guarda una mostra de veu breu per reconèixer-lo la propera vegada';
+      'Quan anomenes algú, l’cutstone record guarda una mostra de veu breu per reconèixer-lo la propera vegada';
 
   @override
   String get leaveBlank => 'Deixa-ho en blanc';
@@ -11149,7 +11158,7 @@ class AppLocalizationsCa extends AppLocalizations {
   String get pendantIsListeningTitle => 'El teu penjoll està escoltant';
 
   @override
-  String get oneSourceAtATime => 'Omi grava des d\'una sola font alhora.';
+  String get oneSourceAtATime => 'cutstone record grava des d\'una sola font alhora.';
 
   @override
   String get recordWithPhoneInstead => 'Grava amb el telèfon en lloc seu';
@@ -11173,7 +11182,7 @@ class AppLocalizationsCa extends AppLocalizations {
   String get openCall => 'Obre la trucada';
 
   @override
-  String get captureRecoveryBannerTitle => 'Omi no envia àudio';
+  String get captureRecoveryBannerTitle => 'cutstone record no envia àudio';
 
   @override
   String get phoneRecordingBlockedByPendantBatch =>
@@ -11193,7 +11202,7 @@ class AppLocalizationsCa extends AppLocalizations {
 
   @override
   String get captureWedgeBleExplanation =>
-      'L\'enllaç Bluetooth amb el vostre Omi s\'ha aturat, per tant l\'àudio no arriba a l\'aplicació. L\'Omi segueix enregistrant al dispositiu i se sincronitzarà quan l\'enllaç es recuperi. Reintentar torna a connectar l\'enllaç; si continua fallant, comproveu el dispositiu a Configuració > Dispositiu.';
+      'L\'enllaç Bluetooth amb el vostre cutstone record s\'ha aturat, per tant l\'àudio no arriba a l\'aplicació. L\'cutstone record segueix enregistrant al dispositiu i se sincronitzarà quan l\'enllaç es recuperi. Reintentar torna a connectar l\'enllaç; si continua fallant, comproveu el dispositiu a Configuració > Dispositiu.';
 
   @override
   String get captureConnecting => 'S’està connectant…';
@@ -11202,11 +11211,12 @@ class AppLocalizationsCa extends AppLocalizations {
   String get captureNoAudioDetail => 'El penjoll està connectat, però cap àudio no arriba al telèfon';
 
   @override
-  String get captureIngressNeedsReconnect => 'L\'àudio no arriba a l\'aplicació — torneu a connectar l\'Omi';
+  String get captureIngressNeedsReconnect =>
+      'L\'àudio no arriba a l\'aplicació — torneu a connectar l\'cutstone record';
 
   @override
   String get captureIngressNeedsReconnectExplanation =>
-      'L\'aplicació ja no pot rebre àudio del dispositiu Omi i no ha pogut restaurar la connexió automàticament. Desconnecteu i torneu a connectar el dispositiu — des de la configuració del dispositiu o apagant-lo i engegant-lo. L\'àudio desat al dispositiu se sincronitzarà més tard.';
+      'L\'aplicació ja no pot rebre àudio del dispositiu cutstone record i no ha pogut restaurar la connexió automàticament. Desconnecteu i torneu a connectar el dispositiu — des de la configuració del dispositiu o apagant-lo i engegant-lo. L\'àudio desat al dispositiu se sincronitzarà més tard.';
 
   @override
   String get captureStillRecording => 'Encara s\'està gravant';
@@ -11216,11 +11226,11 @@ class AppLocalizationsCa extends AppLocalizations {
 
   @override
   String get captureMicInterruptedDetail =>
-      'Una trucada o una altra app ha agafat el micròfon, així que ara Omi no pot escoltar. Omi es reprendrà sol quan el micròfon estigui lliure. Tot el que s\'ha gravat abans és segur.';
+      'Una trucada o una altra app ha agafat el micròfon, així que ara cutstone record no pot escoltar. cutstone record es reprendrà sol quan el micròfon estigui lliure. Tot el que s\'ha gravat abans és segur.';
 
   @override
   String get captureCustomSttUnreachableDetail =>
-      'No es pot accedir al teu servei personalitzat de veu a text. Omi guarda l\'àudio en aquest telèfon i l\'enviarà quan el servei torni. No es perd res.';
+      'No es pot accedir al teu servei personalitzat de veu a text. cutstone record guarda l\'àudio en aquest telèfon i l\'enviarà quan el servei torni. No es perd res.';
 
   @override
   String get captureStarting => 'S\'està iniciant…';
@@ -11237,7 +11247,7 @@ class AppLocalizationsCa extends AppLocalizations {
   }
 
   @override
-  String get deviceOnboardingVoiceReplyTitle => 'Escolta les respostes d\'Omi';
+  String get deviceOnboardingVoiceReplyTitle => 'Escolta les respostes d\'memo';
 
   @override
   String get deviceOnboardingVoiceReplySample => 'Entesos. La teva pròxima reunió comença d\'aquí a vint minuts.';
@@ -11256,7 +11266,7 @@ class AppLocalizationsCa extends AppLocalizations {
 
   @override
   String get deviceOnboardingVoiceReplySubtitle =>
-      'Quan pregunteu amb el botó, Omi pot llegir la seva resposta en veu alta.';
+      'Quan pregunteu amb el botó, memo pot llegir la seva resposta en veu alta.';
 
   @override
   String get deviceOnboardingVoiceReplyPreviewIdle => 'Escolta la teva última resposta';
@@ -11288,16 +11298,16 @@ class AppLocalizationsCa extends AppLocalizations {
 
   @override
   String get deviceOnboardingVoiceReplyStatusOff =>
-      'Omi romandrà en silenci. Les respostes encara apareixen a l\'aplicació.';
+      'memo romandrà en silenci. Les respostes encara apareixen a l\'aplicació.';
 
   @override
   String deviceOnboardingVoiceReplyStatusHeadphonesConnected(String device) {
-    return '$device connectat. Omi parlarà aquí.';
+    return '$device connectat. memo parlarà aquí.';
   }
 
   @override
   String get deviceOnboardingVoiceReplyStatusHeadphonesDisconnected =>
-      'No hi ha auriculars connectats. Omi roman en silenci fins que en connecteu algun.';
+      'No hi ha auriculars connectats. memo roman en silenci fins que en connecteu algun.';
 
   @override
   String deviceOnboardingVoiceReplyStatusAlwaysHeadphones(String device) {
@@ -11385,7 +11395,7 @@ class AppLocalizationsCa extends AppLocalizations {
   String get voiceQuestionNoSpeech => 'No ho he entès — torna-ho a provar';
 
   @override
-  String get siriIndexSetting => 'Use Omi with Siri & Apple Intelligence';
+  String get siriIndexSetting => 'Use cutstone record with Siri & Apple Intelligence';
 
   @override
   String get siriIndexSettingDescription =>
@@ -11556,7 +11566,7 @@ class AppLocalizationsCa extends AppLocalizations {
   String get askSuggestOwe => 'Què encara dec a la gent?';
 
   @override
-  String get askSuggestNotice => 'Què ha notat l\'Omi?';
+  String get askSuggestNotice => 'Què ha notat l\'cutstone record?';
 
   @override
   String get pastChats => 'Xats anteriors';
@@ -11568,7 +11578,7 @@ class AppLocalizationsCa extends AppLocalizations {
   String get startFresh => 'Comença de nou';
 
   @override
-  String get noPastChats => 'Els teus xats amb Omi apareixen aquí.';
+  String get noPastChats => 'Els teus xats amb memo apareixen aquí.';
 
   @override
   String get deleteChatQuestion => 'Vols suprimir aquest xat?';
@@ -11580,7 +11590,7 @@ class AppLocalizationsCa extends AppLocalizations {
   String get deleteChat => 'Suprimeix el xat';
 
   @override
-  String get appsAskWith => 'Pregunta a Omi amb';
+  String get appsAskWith => 'Pregunta a memo amb';
 
   @override
   String conversationsTodayCount(int count) {
@@ -11711,17 +11721,17 @@ class AppLocalizationsCa extends AppLocalizations {
 
   @override
   String confidenceSummaryConfirmed(String name) {
-    return 'Omi reconeix la veu de $name i tu ho has confirmat.';
+    return 'cutstone record reconeix la veu de $name i tu ho has confirmat.';
   }
 
   @override
   String confidenceSummaryLikely(String name) {
-    return 'Omi normalment reconeix la veu de $name, però només ho has confirmat unes quantes vegades.';
+    return 'cutstone record normalment reconeix la veu de $name, però només ho has confirmat unes quantes vegades.';
   }
 
   @override
   String confidenceSummaryUnverified(String name) {
-    return 'Encara no has etiquetat ni confirmat $name, així que Omi no està segur de conèixer la seva veu.';
+    return 'Encara no has etiquetat ni confirmat $name, així que cutstone record no està segur de conèixer la seva veu.';
   }
 
   @override
@@ -11828,7 +11838,7 @@ class AppLocalizationsCa extends AppLocalizations {
 
   @override
   String confidenceNextVoice(String name) {
-    return 'Omi també necessita una mostra de veu de $name. Etiqueta aquesta persona amb «Recorda les veus» activat.';
+    return 'cutstone record també necessita una mostra de veu de $name. Etiqueta aquesta persona amb «Recorda les veus» activat.';
   }
 
   @override
@@ -11876,7 +11886,7 @@ class AppLocalizationsCa extends AppLocalizations {
 
   @override
   String deletePinnedPersonMessage(String name) {
-    return '$name està fixat. S\'eliminen les seves mostres de veu, Omi deixa de reconèixer-lo i les transcripcions anteriors el mostren com a parlant sense nom. Això no es pot desfer.';
+    return '$name està fixat. S\'eliminen les seves mostres de veu, cutstone record deixa de reconèixer-lo i les transcripcions anteriors el mostren com a parlant sense nom. Això no es pot desfer.';
   }
 
   @override
@@ -11895,8 +11905,8 @@ class AppLocalizationsCa extends AppLocalizations {
     String _temp0 = intl.Intl.pluralLogic(
       count,
       locale: localeName,
-      other: '$count persones de qui Omi no està segur',
-      one: '1 persona de qui Omi no està segur',
+      other: '$count persones de qui cutstone record no està segur',
+      one: '1 persona de qui cutstone record no està segur',
     );
     return '$_temp0';
   }
@@ -11916,8 +11926,8 @@ class AppLocalizationsCa extends AppLocalizations {
       count,
       locale: localeName,
       other:
-          'Omi no està segur d\'aquestes $count persones. La majoria són noms mal sentits a les transcripcions. Desmarca qui vulguis conservar.',
-      one: 'Omi no està segur d\'aquesta persona. Desmarca-la per conservar-la.',
+          'cutstone record no està segur d\'aquestes $count persones. La majoria són noms mal sentits a les transcripcions. Desmarca qui vulguis conservar.',
+      one: 'cutstone record no està segur d\'aquesta persona. Desmarca-la per conservar-la.',
     );
     return '$_temp0';
   }
@@ -11951,7 +11961,7 @@ class AppLocalizationsCa extends AppLocalizations {
   String get cleanUpNothingTitle => 'Res a netejar';
 
   @override
-  String get cleanUpNothingMessage => 'Ara mateix Omi no dubta de ningú.';
+  String get cleanUpNothingMessage => 'Ara mateix cutstone record no dubta de ningú.';
 
   @override
   String get selectAllSkipsPinned =>
@@ -11973,7 +11983,7 @@ class AppLocalizationsCa extends AppLocalizations {
   String get restoreAction => 'Restaura';
 
   @override
-  String get voiceRestoredToast => 'Omi pot tornar a preguntar per aquesta veu';
+  String get voiceRestoredToast => 'cutstone record pot tornar a preguntar per aquesta veu';
 
   @override
   String get speakerTagPromptSomeoneElse => 'Una altra persona…';
@@ -12008,7 +12018,8 @@ class AppLocalizationsCa extends AppLocalizations {
   }
 
   @override
-  String get speakerTagPromptHintIdentify => 'La teva resposta ajuda Omi a reconèixer aquesta veu la pròxima vegada.';
+  String get speakerTagPromptHintIdentify =>
+      'La teva resposta ajuda cutstone record a reconèixer aquesta veu la pròxima vegada.';
 
   @override
   String get speakerTagPromptHintOwner => 'La resposta només etiqueta el fragment reproduït.';
@@ -12022,7 +12033,7 @@ class AppLocalizationsCa extends AppLocalizations {
   String get speakerTagPromptSavedAsYou => 'Desat com a tu';
 
   @override
-  String get speakerTagPromptIgnoredNote => 'Omi no tornarà a preguntar per aquesta veu';
+  String get speakerTagPromptIgnoredNote => 'cutstone record no tornarà a preguntar per aquesta veu';
 
   @override
   String speakerTagPromptLabeledToast(String name) {
@@ -12079,7 +12090,7 @@ class AppLocalizationsCa extends AppLocalizations {
 
   @override
   String siriShortcutsSetupHint(String askPhrase, String questionPhrase) {
-    return 'Activa Omi a Dreceres → Siri. Digueu «$askPhrase» o «$questionPhrase» i feu la vostra pregunta.';
+    return 'Activa cutstone record a Dreceres → Siri. Digueu «$askPhrase» o «$questionPhrase» i feu la vostra pregunta.';
   }
 
   @override
@@ -12091,18 +12102,18 @@ class AppLocalizationsCa extends AppLocalizations {
   String get updateAvailableTitle => 'Actualització disponible';
 
   @override
-  String get updateAvailableMessage => 'Hi ha una nova versió d\'Omi a punt, amb correccions i millores.';
+  String get updateAvailableMessage => 'Hi ha una nova versió d\'cutstone record a punt, amb correccions i millores.';
 
   @override
   String get updateRequiredTitle => 'Cal actualitzar';
 
   @override
   String get updateRequiredMessage =>
-      'Aquesta versió d\'Omi ja no és compatible. Actualitza-la per continuar gravant i sincronitzant.';
+      'Aquesta versió d\'cutstone record ja no és compatible. Actualitza-la per continuar gravant i sincronitzant.';
 
   @override
   String get exportingAllData =>
-      'S\'estan exportant les teves dades… No tanquis Omi; els comptes grans poden trigar diversos minuts.';
+      'S\'estan exportant les teves dades… No tanquis cutstone record; els comptes grans poden trigar diversos minuts.';
 
   @override
   String transcriptSpeakerCount(int count) {
@@ -12158,10 +12169,10 @@ class AppLocalizationsCa extends AppLocalizations {
     String _temp0 = intl.Intl.selectLogic(
       state,
       {
-        'learned': 'Omi reconeixerà $name la propera vegada.',
+        'learned': 'cutstone record reconeixerà $name la propera vegada.',
         'pending': 'Això triga uns segons.',
-        'disabled': 'Activa el desament de veus a Configuració perquè Omi pugui reconèixer $name.',
-        'other': 'Omi necessita més parla clara de $name i continuarà intentant-ho.',
+        'disabled': 'Activa el desament de veus a Configuració perquè cutstone record pugui reconèixer $name.',
+        'other': 'cutstone record necessita més parla clara de $name i continuarà intentant-ho.',
       },
     );
     return '$_temp0';
@@ -12187,7 +12198,7 @@ class AppLocalizationsCa extends AppLocalizations {
         'soundsLike': 'Sona com $name',
         'notPerson': 'No és $name',
         'alsoTitle': 'Aquesta veu també és $name?',
-        'alsoBody': 'Omi ha trobat la mateixa veu en converses anteriors.',
+        'alsoBody': 'cutstone record ha trobat la mateixa veu en converses anteriors.',
         'confirmed': 'Has confirmat aquesta etiqueta',
         'other': 'Revisa',
       },
@@ -12201,7 +12212,7 @@ class AppLocalizationsCa extends AppLocalizations {
   }
 
   @override
-  String get findDeviceNoneTitle => 'No s\'ha trobat cap Omi';
+  String get findDeviceNoneTitle => 'No s\'ha trobat cap cutstone record';
 
   @override
   String get findDeviceNoneMessage => 'Engega\'l i mantén-lo a prop del telèfon.';
@@ -12295,7 +12306,7 @@ class AppLocalizationsCa extends AppLocalizations {
   String get readChatRepliesAloudDescription => 'Només parla quan la \"Resposta de veu\" ho permet.';
 
   @override
-  String get voicePreviewSample => 'Hola, soc l\'Omi. Aquesta és la meva veu.';
+  String get voicePreviewSample => 'Hola, soc l\'cutstone record. Aquesta és la meva veu.';
 
   @override
   String get peopleStatsIncomplete => 'Els recomptes poden ser incomplets.';
@@ -12344,7 +12355,7 @@ class AppLocalizationsCa extends AppLocalizations {
 
   @override
   String get unresolvedSpeakersMessage =>
-      'Omi no ha pogut distingir les altres veus entre els enregistraments. Toca una etiqueta de parlant per posar nom a qui parla.';
+      'cutstone record no ha pogut distingir les altres veus entre els enregistraments. Toca una etiqueta de parlant per posar nom a qui parla.';
 
   @override
   String get nameSpeakerTitle => 'Anomena el parlant';
@@ -12375,10 +12386,10 @@ class AppLocalizationsCa extends AppLocalizations {
       'Aquest compte s\'està suprimint. Inicia la sessió amb un altre compte o espera uns minuts i torna-ho a provar.';
 
   @override
-  String get onboardingSetupTitle => 'Configurant el teu Omi';
+  String get onboardingSetupTitle => 'Configurant el teu cutstone record';
 
   @override
-  String get onboardingSetupSubtitle => 'Dona un moment a Omi per personalitzar-se';
+  String get onboardingSetupSubtitle => 'Dona un moment a cutstone record per personalitzar-se';
 
   @override
   String get onboardingSetupStepWorkspace => 'Preparant el teu espai de treball';
@@ -12396,7 +12407,7 @@ class AppLocalizationsCa extends AppLocalizations {
   String get onboardingSetupStepPersonalize => 'Personalitzant la teva experiència';
 
   @override
-  String get onboardingRatingPromptTitle => 'T\'agrada Omi?';
+  String get onboardingRatingPromptTitle => 'T\'agrada cutstone record?';
 
   @override
   String get onboardingRatingPromptYes => 'Sí';
@@ -12535,7 +12546,7 @@ class AppLocalizationsCa extends AppLocalizations {
   String get reviewCaughtUpTitle => 'Res per respondre';
 
   @override
-  String get reviewCaughtUpBody => 'Omi només preguntarà aquí quan et necessiti.';
+  String get reviewCaughtUpBody => 'cutstone record només preguntarà aquí quan et necessiti.';
 
   @override
   String get reviewRecentChanges => 'Canvis recents';
@@ -12551,10 +12562,10 @@ class AppLocalizationsCa extends AppLocalizations {
 
   @override
   String get reviewChangesIntro =>
-      'El que Omi ha canviat pel seu compte en els últims 30 dies. Desfés qualsevol cosa que no sembli correcta.';
+      'El que cutstone record ha canviat pel seu compte en els últims 30 dies. Desfés qualsevol cosa que no sembli correcta.';
 
   @override
-  String get reviewChangeUndone => 'Desfet. Omi no ho tornarà a fer pel seu compte.';
+  String get reviewChangeUndone => 'Desfet. cutstone record no ho tornarà a fer pel seu compte.';
 
   @override
   String get reviewChangeFailed => 'No s’ha pogut actualitzar aquest canvi. Torna-ho a provar.';
@@ -12566,7 +12577,7 @@ class AppLocalizationsCa extends AppLocalizations {
   String get reviewNoChangesTitle => 'Encara no hi ha canvis';
 
   @override
-  String get reviewNoChangesBody => 'Quan Omi endreci les teves notes, els canvis apareixeran aquí.';
+  String get reviewNoChangesBody => 'Quan cutstone record endreci les teves notes, els canvis apareixeran aquí.';
 
   @override
   String get reviewChangesSectionTerms => 'Noms i termes';
@@ -12625,7 +12636,7 @@ class AppLocalizationsCa extends AppLocalizations {
   String get reviewShowMore => 'Mostra’n més';
 
   @override
-  String get entityKeptCurrent => 'Mantingut al dia per Omi';
+  String get entityKeptCurrent => 'Mantingut al dia per cutstone record';
 
   @override
   String get entityNotRight => 'No és correcte?';
@@ -12634,10 +12645,10 @@ class AppLocalizationsCa extends AppLocalizations {
   String get entityCorrectionTitle => 'Què no és correcte?';
 
   @override
-  String get entityCorrectionHint => 'Digues a Omi què ha de corregir';
+  String get entityCorrectionHint => 'Digues a cutstone record què ha de corregir';
 
   @override
-  String get entityCorrectionSaved => 'Gràcies. Omi ho corregirà.';
+  String get entityCorrectionSaved => 'Gràcies. cutstone record ho corregirà.';
 
   @override
   String get entityCorrectionFailed => 'No s’ha pogut enviar la teva correcció. Torna-ho a provar.';
@@ -12671,7 +12682,7 @@ class AppLocalizationsCa extends AppLocalizations {
   }
 
   @override
-  String get entityWhatOmiKnows => 'Què sap Omi';
+  String get entityWhatOmiKnows => 'Què sap cutstone record';
 
   @override
   String get entityRecentConversations => 'Converses recents';
@@ -12758,7 +12769,7 @@ class AppLocalizationsCa extends AppLocalizations {
   String get dreamReportLearnedWords => 'Paraules que ha après';
 
   @override
-  String get dreamReportFeedback => 'Informat a l\'equip d\'Omi';
+  String get dreamReportFeedback => 'Informat a l\'equip d\'cutstone record';
 
   @override
   String get dreamReportDeletedItem => 'Element eliminat';
@@ -12850,7 +12861,7 @@ class AppLocalizationsCa extends AppLocalizations {
 
   @override
   String chatAppsReadOnlyBanner(String app) {
-    return 'Només lectura. Respon a l\'Omi a $app.';
+    return 'Només lectura. Respon a l\'memo a $app.';
   }
 
   @override
@@ -12882,7 +12893,7 @@ class AppLocalizationsCa extends AppLocalizations {
   }
 
   @override
-  String get chatAppsConnectTelegramMessage => 'L\'Omi obrirà Telegram amb un enllaç privat només per a tu.';
+  String get chatAppsConnectTelegramMessage => 'L\'memo obrirà Telegram amb un enllaç privat només per a tu.';
 
   @override
   String get chatAppsOpenMessages => 'Obre Missatges';
@@ -12898,15 +12909,15 @@ class AppLocalizationsCa extends AppLocalizations {
 
   @override
   String get chatAppsConnectIMessageMessage =>
-      'Envia un sol missatge a l\'Omi des del número que vulguis fer servir. El codi que conté vincula aquest número al teu compte.';
+      'Envia un sol missatge a l\'memo des del número que vulguis fer servir. El codi que conté vincula aquest número al teu compte.';
 
   @override
   String get chatAppsWhatsAppMessage =>
-      'Estem treballant per portar l\'Omi a WhatsApp. Apareixerà aquí quan estigui a punt.';
+      'Estem treballant per portar l\'memo a WhatsApp. Apareixerà aquí quan estigui a punt.';
 
   @override
   String chatAppsNoChatsMessage(String app) {
-    return 'Els xats que tinguis amb l\'Omi a $app apareixeran aquí.';
+    return 'Els xats que tinguis amb l\'memo a $app apareixeran aquí.';
   }
 
   @override
@@ -12914,7 +12925,7 @@ class AppLocalizationsCa extends AppLocalizations {
 
   @override
   String chatAppsDisconnectMessage(String app) {
-    return 'L\'Omi deixarà de respondre a $app i esborrarà l\'historial de xat que en guarda. Els missatges que ja són a $app hi continuaran.';
+    return 'L\'memo deixarà de respondre a $app i esborrarà l\'historial de xat que en guarda. Els missatges que ja són a $app hi continuaran.';
   }
 
   @override
@@ -12923,10 +12934,10 @@ class AppLocalizationsCa extends AppLocalizations {
   }
 
   @override
-  String get chatAppsAddToContacts => 'Afegeix l\'Omi als Contactes';
+  String get chatAppsAddToContacts => 'Afegeix l\'memo als Contactes';
 
   @override
-  String get chatAppsProPerkContext => 'L\'Omi recorda el context a totes les aplicacions';
+  String get chatAppsProPerkContext => 'L\'memo recorda el context a totes les aplicacions';
 
   @override
   String get chatAppsWhatsAppMeantime => 'Telegram i iMessage funcionen avui, amb els mateixos records i tasques.';
@@ -12952,7 +12963,7 @@ class AppLocalizationsCa extends AppLocalizations {
   String get chatAppsLoadFailedTitle => 'No s\'han pogut carregar les aplicacions de xat';
 
   @override
-  String get chatAppsInsights => 'Idees de l\'Omi';
+  String get chatAppsInsights => 'Idees de l\'memo';
 
   @override
   String chatAppsShowInAppOff(String app) {
@@ -12960,13 +12971,13 @@ class AppLocalizationsCa extends AppLocalizations {
   }
 
   @override
-  String get chatAppsProPerkText => 'Escriu a l\'Omi des de Telegram i iMessage';
+  String get chatAppsProPerkText => 'Escriu a l\'memo des de Telegram i iMessage';
 
   @override
-  String get chatAppsVoiceNotesSubtitle => 'Envia una nota de veu i l\'Omi et respondrà.';
+  String get chatAppsVoiceNotesSubtitle => 'Envia una nota de veu i l\'memo et respondrà.';
 
   @override
-  String get chatAppsPartOfPro => 'Les aplicacions de xat formen part de Omi Pro';
+  String get chatAppsPartOfPro => 'Les aplicacions de xat formen part de cutstone record Pro';
 
   @override
   String get chatAppsMessagesApp => 'Missatges';
@@ -12976,7 +12987,7 @@ class AppLocalizationsCa extends AppLocalizations {
 
   @override
   String get chatAppsHeroMessage =>
-      'Pregunta sobre el teu dia, desa records i gestiona tasques des de Telegram o iMessage. Els teus xats es queden a l\'aplicació que fas servir, i l\'Omi recorda de què heu parlat a tot arreu.';
+      'Pregunta sobre el teu dia, desa records i gestiona tasques des de Telegram o iMessage. Els teus xats es queden a l\'aplicació que fas servir, i l\'cutstone record recorda de què heu parlat a tot arreu.';
 
   @override
   String get chatAppsTryRemind => 'Recorda\'m trucar a la mare diumenge';
@@ -12993,7 +13004,7 @@ class AppLocalizationsCa extends AppLocalizations {
   }
 
   @override
-  String get chatAppsIncludedWithPro => 'INCLÒS AMB OMI PRO';
+  String get chatAppsIncludedWithPro => 'INCLÒS AMB cutstone record PRO';
 
   @override
   String get chatAppsLink => 'Enllaç';
@@ -13006,13 +13017,13 @@ class AppLocalizationsCa extends AppLocalizations {
 
   @override
   String get chatAppsTelegramPrivacyNote =>
-      'Telegram també desa els teus xats amb l\'Omi. L\'Omi només et respon a tu, mai a altres persones, i et pots desconnectar quan vulguis.';
+      'Telegram també desa els teus xats amb l\'memo. L\'memo només et respon a tu, mai a altres persones, i et pots desconnectar quan vulguis.';
 
   @override
   String get chatAppsProblemOffline => 'No tens connexió. Comprova-la i torna-ho a provar.';
 
   @override
-  String get chatAppsIMessageSubtitle => 'Escriu a l\'Omi des del teu número de telèfon';
+  String get chatAppsIMessageSubtitle => 'Escriu a l\'memo des del teu número de telèfon';
 
   @override
   String get chatAppsPrivateMemories => 'Mantén els records privats a l\'aplicació';
@@ -13021,13 +13032,13 @@ class AppLocalizationsCa extends AppLocalizations {
   String get chatAppsConnectTelegramTitle => 'Connecta Telegram';
 
   @override
-  String get chatAppsInsightsSubtitle => 'Deixa que l\'Omi t\'enviï aquí un resum o una idea.';
+  String get chatAppsInsightsSubtitle => 'Deixa que l\'memo t\'enviï aquí un resum o una idea.';
 
   @override
   String get chatAppsTelegramWaiting => 'Esperant que toquis Comença a Telegram…';
 
   @override
-  String get chatAppsEntrySubtitle => 'Parla amb l\'Omi des de les aplicacions que ja fas servir cada dia.';
+  String get chatAppsEntrySubtitle => 'Parla amb l\'memo des de les aplicacions que ja fas servir cada dia.';
 
   @override
   String chatAppsConnectedAs(String handle) {
@@ -13038,14 +13049,14 @@ class AppLocalizationsCa extends AppLocalizations {
   String get chatAppsProPerkSave => 'Desa records i gestiona tasques directament des del xat';
 
   @override
-  String get chatAppsConnectIMessageTitle => 'Escriu a l\'Omi per connectar';
+  String get chatAppsConnectIMessageTitle => 'Escriu a l\'memo per connectar';
 
   @override
   String get chatAppsWaitingMessage =>
-      'Envia el missatge a Missatges. Aquesta pantalla s\'actualitzarà quan l\'Omi el rebi.';
+      'Envia el missatge a Missatges. Aquesta pantalla s\'actualitzarà quan l\'memo el rebi.';
 
   @override
-  String get chatAppsShowInApp => 'Mostra aquests xats a l\'aplicació Omi';
+  String get chatAppsShowInApp => 'Mostra aquests xats a l\'aplicació cutstone record';
 
   @override
   String get chatAppsCodeExpiredMessage => 'Obtén un codi nou i envia\'l des de Missatges.';
@@ -13054,7 +13065,7 @@ class AppLocalizationsCa extends AppLocalizations {
   String get chatAppsNoMessages => 'Cap missatge';
 
   @override
-  String get chatAppsHeroTitle => 'Xateja amb l\'Omi allà on ja xategs';
+  String get chatAppsHeroTitle => 'Xateja amb l\'memo allà on ja xategs';
 
   @override
   String get chatAppsEntryRowSubtitle => 'Telegram, iMessage i més';
@@ -13068,16 +13079,16 @@ class AppLocalizationsCa extends AppLocalizations {
   String get chatAppsNotConnectedMessage => 'Aquesta aplicació de xat s\'ha desconnectat.';
 
   @override
-  String get chatAppsRepliesOnlyNote => 'L\'Omi només et respon a tu. Mai escriu primer.';
+  String get chatAppsRepliesOnlyNote => 'L\'memo només et respon a tu. Mai escriu primer.';
 
   @override
   String chatAppsDisconnectFooter(String app) {
-    return 'Si el desconnectes, s\'esborra l\'historial que l\'Omi guarda de $app.';
+    return 'Si el desconnectes, s\'esborra l\'historial que l\'memo guarda de $app.';
   }
 
   @override
   String chatAppsReplyThereAnytime(String app) {
-    return 'Escriu a l\'Omi a $app quan vulguis.';
+    return 'Escriu a l\'memo a $app quan vulguis.';
   }
 
   @override
@@ -13094,7 +13105,7 @@ class AppLocalizationsCa extends AppLocalizations {
 
   @override
   String chatAppsChannelFooter(String app) {
-    return 'Els teus xats de $app es queden a $app. L\'Omi continua sabent de què heu parlat a l\'aplicació i a les teves altres aplicacions de xat.';
+    return 'Els teus xats de $app es queden a $app. L\'memo continua sabent de què heu parlat a l\'aplicació i a les teves altres aplicacions de xat.';
   }
 
   @override
@@ -13107,7 +13118,7 @@ class AppLocalizationsCa extends AppLocalizations {
   String get chatAppsProblemUnavailable => 'Les aplicacions de xat encara no estan disponibles per al teu compte.';
 
   @override
-  String get chatAppsWhatOmiDoes => 'Què fa l\'Omi a les aplicacions de xat';
+  String get chatAppsWhatOmiDoes => 'Què fa l\'memo a les aplicacions de xat';
 
   @override
   String get chatAppsVoiceNotes => 'Notes de veu';
@@ -13127,13 +13138,13 @@ class AppLocalizationsCa extends AppLocalizations {
   String get chatAppsWaitingTitle => 'Esperant el teu missatge';
 
   @override
-  String get chatAppsEntryTitle => 'Xateja amb l\'Omi';
+  String get chatAppsEntryTitle => 'Xateja amb l\'memo';
 
   @override
   String get chatAppsTelegramStepOpen => 'Toca Obre Telegram a sota';
 
   @override
-  String get chatAppsShowInAppOn => 'Activat: apareixen a l\'aplicació Omi com a xats de només lectura.';
+  String get chatAppsShowInAppOn => 'Activat: apareixen a l\'aplicació cutstone record com a xats de només lectura.';
 
   @override
   String chatAppsDisconnectChannel(String app) {
@@ -13141,14 +13152,14 @@ class AppLocalizationsCa extends AppLocalizations {
   }
 
   @override
-  String get chatAppsTelegramStepStart => 'Toca Comença al xat amb l\'Omi';
+  String get chatAppsTelegramStepStart => 'Toca Comença al xat amb l\'memo';
 
   @override
-  String get chatAppsLocked => 'Requereix Omi Pro';
+  String get chatAppsLocked => 'Requereix cutstone record Pro';
 
   @override
   String chatAppsIMessageBody(String code) {
-    return 'Hola Omi, codi de vinculació $code';
+    return 'Hola memo, codi de vinculació $code';
   }
 
   @override
@@ -13187,11 +13198,11 @@ class AppLocalizationsCa extends AppLocalizations {
 
   @override
   String chatAppsIMessageTo(String address) {
-    return 'Per a: Omi · $address';
+    return 'Per a: memo · $address';
   }
 
   @override
-  String get chatAppsOmiPro => 'OMI PRO';
+  String get chatAppsOmiPro => 'cutstone record PRO';
 
   @override
   String reviewProposalCloseTask(String task) {
@@ -13283,7 +13294,7 @@ class AppLocalizationsCa extends AppLocalizations {
   String get firstCaptureDescription => 'Choose how you want to capture your first conversation.';
 
   @override
-  String get firstCaptureOmi => 'I Have an Omi';
+  String get firstCaptureOmi => 'I Have an cutstone record';
 
   @override
   String get firstCapturePhone => 'This Phone';
@@ -13292,24 +13303,24 @@ class AppLocalizationsCa extends AppLocalizations {
   String get firstCaptureWatch => 'Apple Watch';
 
   @override
-  String get firstCaptureConnectTitle => 'Connecta el teu Omi';
+  String get firstCaptureConnectTitle => 'Connecta el teu cutstone record';
 
   @override
   String get firstCaptureConnectDescription =>
-      'Vincula el teu Omi i capturarà les teves converses sense mans, tot el dia.';
+      'Vincula el teu cutstone record i capturarà les teves converses sense mans, tot el dia.';
 
   @override
-  String get firstCaptureConnect => 'Connecta el meu Omi';
+  String get firstCaptureConnect => 'Connecta el meu cutstone record';
 
   @override
-  String get firstCaptureNoDevice => 'Encara no tinc un Omi';
+  String get firstCaptureNoDevice => 'Encara no tinc un cutstone record';
 
   @override
   String get firstCaptureSkip => 'Skip for Now';
 
   @override
   String get firstCapturePrompt =>
-      'Tell Omi what you\'re working on today, or what\'s on your mind. Talk for about 30 seconds.';
+      'Tell cutstone record what you\'re working on today, or what\'s on your mind. Talk for about 30 seconds.';
 
   @override
   String get firstCaptureKeepGoing => 'Keep going… 30 seconds is ideal.';
@@ -13339,48 +13350,49 @@ class AppLocalizationsCa extends AppLocalizations {
   String get watchCaptureTitle => 'Record from your Apple Watch';
 
   @override
-  String get watchCaptureOpen => 'Open Omi on your Apple Watch.';
+  String get watchCaptureOpen => 'Open cutstone record on your Apple Watch.';
 
   @override
   String get watchCaptureRecord => 'Tap Record. Allow microphone access if asked.';
 
   @override
-  String get watchCaptureSync => 'Your recording syncs to Omi on this phone.';
+  String get watchCaptureSync => 'Your recording syncs to cutstone record on this phone.';
 
   @override
   String get pairingBluetoothOff => 'Turn on Bluetooth on your phone, then try again.';
 
   @override
-  String get pairingBluetoothPermission => 'Allow Bluetooth access for Omi in Settings, then try again.';
+  String get pairingBluetoothPermission => 'Allow Bluetooth access for cutstone record in Settings, then try again.';
 
   @override
-  String get pairingNearbyPermission => 'Allow Nearby devices access for Omi in Settings, then try again.';
+  String get pairingNearbyPermission => 'Allow Nearby devices access for cutstone record in Settings, then try again.';
 
   @override
   String get pairingLocationPermission =>
-      'Allow location access for Omi in Settings so this phone can find your device, then try again.';
+      'Allow location access for cutstone record in Settings so this phone can find your device, then try again.';
 
   @override
   String get pairingNotFoundOrDropped =>
-      'Couldn\'t reach your Omi. Make sure it\'s charged, close to your phone, and its light is blinking, then try again.';
+      'Couldn\'t reach your cutstone record. Make sure it\'s charged, close to your phone, and its light is blinking, then try again.';
 
   @override
-  String get pairingBondRecovery => 'Forget Omi in your phone’s Bluetooth settings, then try pairing again.';
+  String get pairingBondRecovery =>
+      'Forget cutstone record in your phone’s Bluetooth settings, then try pairing again.';
 
   @override
   String get pairingHowTo => 'How to pair';
 
   @override
   String get firstCaptureWatchInstructions =>
-      'Open Omi on your Apple Watch and tap Record. Allow microphone access if asked. Your capture will sync to Omi on this phone.';
+      'Open cutstone record on your Apple Watch and tap Record. Allow microphone access if asked. Your capture will sync to cutstone record on this phone.';
 
   @override
   String get firstCaptureWatchInstall =>
-      'In the Watch app on your iPhone, install Omi on your Apple Watch. Then open Omi on your watch and tap Record.';
+      'In the Watch app on your iPhone, install cutstone record on your Apple Watch. Then open cutstone record on your watch and tap Record.';
 
   @override
   String get firstCaptureWatchPair =>
-      'Pair your Apple Watch with this iPhone using the Watch app, then install and open Omi on your watch.';
+      'Pair your Apple Watch with this iPhone using the Watch app, then install and open cutstone record on your watch.';
 
   @override
   String get firstCaptureUnavailable =>
@@ -13397,17 +13409,18 @@ class AppLocalizationsCa extends AppLocalizations {
   String get firstCaptureShortTitle => 'Finish This Recording?';
 
   @override
-  String get firstCaptureShortWarning => 'A few more sentences help Omi understand you. About 30 seconds is ideal.';
+  String get firstCaptureShortWarning =>
+      'A few more sentences help cutstone record understand you. About 30 seconds is ideal.';
 
   @override
   String get firstCaptureCancelTitle => 'Leave This Recording?';
 
   @override
   String get firstCaptureCancelWarning =>
-      'Going back stops this recording. Keep talking to give Omi a few more sentences.';
+      'Going back stops this recording. Keep talking to give cutstone record a few more sentences.';
 
   @override
-  String get firstCaptureSiriTip => 'Tip: Enable Omi in Shortcuts → Siri.';
+  String get firstCaptureSiriTip => 'Tip: Enable cutstone record in Shortcuts → Siri.';
 
   @override
   String get paywallOutlineHeadline => 'No et perdis mai més ni una paraula.';
@@ -13437,7 +13450,7 @@ class AppLocalizationsCa extends AppLocalizations {
   }
 
   @override
-  String get paywallTrialBrand => 'Omi Pro';
+  String get paywallTrialBrand => 'cutstone record Pro';
 
   @override
   String get paywallTrialHeadline => 'Així funciona la teva prova gratuïta.';
@@ -13498,7 +13511,7 @@ class AppLocalizationsCa extends AppLocalizations {
 
   @override
   String paywallTrialFreeDaysBody(int days) {
-    return '$days dies d\'Omi Pro, de la nostra part.';
+    return '$days dies d\'cutstone record Pro, de la nostra part.';
   }
 
   @override
@@ -13513,7 +13526,7 @@ class AppLocalizationsCa extends AppLocalizations {
   String get paywallTrialFeatureModels => 'Els últims models d\'IA';
 
   @override
-  String get paywallTrialFeatureAsk => 'Unlimited Ask Omi';
+  String get paywallTrialFeatureAsk => 'Unlimited Ask memo';
 
   @override
   String get paywallTrialBilledMonthly => 'Facturat mensualment';
@@ -13536,7 +13549,7 @@ class AppLocalizationsCa extends AppLocalizations {
 
   @override
   String paywallTrialStarted(int days) {
-    return 'La teva prova gratuïta de $days dies d\'Omi Pro ha començat.';
+    return 'La teva prova gratuïta de $days dies d\'cutstone record Pro ha començat.';
   }
 
   @override
@@ -13559,7 +13572,7 @@ class AppLocalizationsCa extends AppLocalizations {
 
   @override
   String syncStepDownloadingAmount(String done, String total) {
-    return 'Baixant des de l\'Omi · $done de $total';
+    return 'Baixant des de l\'cutstone record · $done de $total';
   }
 
   @override
@@ -13583,7 +13596,7 @@ class AppLocalizationsCa extends AppLocalizations {
   }
 
   @override
-  String get syncStepLabelDownload => 'Omi → mòbil';
+  String get syncStepLabelDownload => 'cutstone record → mòbil';
 
   @override
   String get syncStepLabelUpload => 'Pujada';
@@ -13598,19 +13611,19 @@ class AppLocalizationsCa extends AppLocalizations {
   String get syncDetailsRightNow => 'Ara mateix';
 
   @override
-  String get syncDetailsYourOmi => 'El teu Omi';
+  String get syncDetailsYourOmi => 'El teu cutstone record';
 
   @override
   String get syncDetailsTransferSpeed => 'Velocitat de transferència';
 
   @override
-  String get syncDetailsWaitingOnOmi => 'Esperant l\'Omi';
+  String get syncDetailsWaitingOnOmi => 'Esperant l\'cutstone record';
 
   @override
   String get syncDetailsWaitingOnPhone => 'Esperant aquest mòbil';
 
   @override
-  String get syncDetailsTranscribing => 'Transcrivint a Omi';
+  String get syncDetailsTranscribing => 'Transcrivint a cutstone record';
 
   @override
   String get syncDetailsForSupport => 'Per a assistència';
@@ -13625,7 +13638,7 @@ class AppLocalizationsCa extends AppLocalizations {
   String get syncDetailsCopy => 'Copia els detalls per a assistència';
 
   @override
-  String get chatAppsChannelPlanRequired => 'Disponible amb Omi Pro';
+  String get chatAppsChannelPlanRequired => 'Disponible amb cutstone record Pro';
 
   @override
   String chatAppsAtCapacity(String app) {
@@ -13660,10 +13673,10 @@ class AppLocalizationsCa extends AppLocalizations {
   String get onboardingActDemoTitle => 'Dinar amb la Sam';
 
   @override
-  String get onboardingActDictateBody => 'Digues-ho a la teva manera. Omi s\'encarrega de la resta.';
+  String get onboardingActDictateBody => 'Digues-ho a la teva manera. cutstone record s\'encarrega de la resta.';
 
   @override
-  String get onboardingActDictateBodyOmi => 'Només parla. El teu Omi t\'escolta.';
+  String get onboardingActDictateBodyOmi => 'Només parla. El teu cutstone record t\'escolta.';
 
   @override
   String get onboardingActDictateExample =>
@@ -13673,10 +13686,10 @@ class AppLocalizationsCa extends AppLocalizations {
   String get onboardingActDictateHint => 'Toca la marca quan acabis';
 
   @override
-  String get onboardingActDictateTitle => 'Explica-li a Omi el teu dia';
+  String get onboardingActDictateTitle => 'Explica-li a cutstone record el teu dia';
 
   @override
-  String get onboardingActIntro => 'Provem Omi.';
+  String get onboardingActIntro => 'Provem cutstone record.';
 
   @override
   String get onboardingActJustNow => 'Ara mateix';
@@ -13685,16 +13698,17 @@ class AppLocalizationsCa extends AppLocalizations {
   String get onboardingActMicAllow => 'Permet el micròfon';
 
   @override
-  String get onboardingActMicBody => 'Perquè Omi et senti quan li parlis.';
+  String get onboardingActMicBody => 'Perquè cutstone record et senti quan li parlis.';
 
   @override
-  String get onboardingActMicFallbackBody => 'L\'Omi encara no envia àudio. De moment, fes servir el telèfon.';
+  String get onboardingActMicFallbackBody =>
+      'L\'cutstone record encara no envia àudio. De moment, fes servir el telèfon.';
 
   @override
-  String get onboardingActMicTitle => 'Omi necessita el micròfon';
+  String get onboardingActMicTitle => 'cutstone record necessita el micròfon';
 
   @override
-  String get onboardingActNoAudioOmi => 'No sentim l\'Omi. Comprova que estigui encès i a prop.';
+  String get onboardingActNoAudioOmi => 'No sentim l\'cutstone record. Comprova que estigui encès i a prop.';
 
   @override
   String get onboardingActNoAudioPhone => 'Encara no et sentim. Prova de parlar una mica més fort.';
@@ -13706,16 +13720,16 @@ class AppLocalizationsCa extends AppLocalizations {
   String get onboardingActPhoneMic => 'Micròfon del telèfon';
 
   @override
-  String get onboardingActRateTitle => 'T\'agrada Omi de moment?';
+  String get onboardingActRateTitle => 'T\'agrada cutstone record de moment?';
 
   @override
-  String get onboardingActRemembers => 'L\'Omi ho recorda perquè tu no ho hagis de fer';
+  String get onboardingActRemembers => 'L\'cutstone record ho recorda perquè tu no ho hagis de fer';
 
   @override
   String get onboardingActSavedToTasks => 'Desat a les teves tasques';
 
   @override
-  String get onboardingActTasksLabel => 'Omi ha trobat les teves tasques';
+  String get onboardingActTasksLabel => 'cutstone record ha trobat les teves tasques';
 
   @override
   String get onboardingActWriting => 'Resumint…';
@@ -13724,13 +13738,13 @@ class AppLocalizationsCa extends AppLocalizations {
   String get onboardingActYourWords => 'Això és el que has dit';
 
   @override
-  String get onboardingConnectOmi => 'Connecta l\'Omi';
+  String get onboardingConnectOmi => 'Connecta l\'cutstone record';
 
   @override
-  String get onboardingConnectTapToConnect => 'Toca el teu Omi per connectar-lo.';
+  String get onboardingConnectTapToConnect => 'Toca el teu cutstone record per connectar-lo.';
 
   @override
-  String get onboardingNoOmiYet => 'Encara no tens l\'Omi?';
+  String get onboardingNoOmiYet => 'Encara no tens l\'cutstone record?';
 
   @override
   String get onboardingOmiNotOrdered => 'Encara no l\'he demanat';
@@ -13809,7 +13823,7 @@ class AppLocalizationsCa extends AppLocalizations {
   String get activityAttentionSemantics => 'Activitat, requereix atenció';
 
   @override
-  String get connectAgentHeadline => 'Fes servir la memòria d\'Omi a ChatGPT i als teus agents d\'IA';
+  String get connectAgentHeadline => 'Fes servir la memòria d\'cutstone record a ChatGPT i als teus agents d\'IA';
 
   @override
   String get connectAgentIntro =>
@@ -13823,7 +13837,7 @@ class AppLocalizationsCa extends AppLocalizations {
 
   @override
   String get connectAgentComputerAgentsSubtitle =>
-      'Copia una sola indicació. Omi crea una clau només per a aquell agent i l\'envia de manera segura.';
+      'Copia una sola indicació. cutstone record crea una clau només per a aquell agent i l\'envia de manera segura.';
 
   @override
   String get connectAgentOtherAgent => 'Un altre agent';
@@ -13853,19 +13867,19 @@ class AppLocalizationsCa extends AppLocalizations {
       'Triga uns 30 segons. Ho aproves dins de ChatGPT i funciona al telèfon i a l\'ordinador.';
 
   @override
-  String get connectChatGptStepOpen => 'Obrim Omi a ChatGPT';
+  String get connectChatGptStepOpen => 'Obrim cutstone record a ChatGPT';
 
   @override
-  String get connectChatGptStepOpenBody => 'ChatGPT s\'obre directament a la pàgina de l\'aplicació Omi.';
+  String get connectChatGptStepOpenBody => 'ChatGPT s\'obre directament a la pàgina de l\'aplicació cutstone record.';
 
   @override
-  String get connectChatGptStepApprove => 'Toca «Connecta» i després inicia la sessió a Omi';
+  String get connectChatGptStepApprove => 'Toca «Connecta» i després inicia la sessió a cutstone record';
 
   @override
   String get connectChatGptStepApproveBody => 'Fes servir el mateix compte que utilitzes aquí.';
 
   @override
-  String get connectChatGptStepReturn => 'Torna a Omi';
+  String get connectChatGptStepReturn => 'Torna a cutstone record';
 
   @override
   String get connectChatGptStepReturnBody => 'Comprovem la connexió automàticament.';
@@ -13886,10 +13900,11 @@ class AppLocalizationsCa extends AppLocalizations {
   String get chatGptExampleMeetings => 'A què em vaig comprometre a les reunions d\'ahir?';
 
   @override
-  String get chatGptExampleTasks => 'Converteix les meves tasques obertes d\'Omi en un pla per a aquesta setmana.';
+  String get chatGptExampleTasks =>
+      'Converteix les meves tasques obertes d\'cutstone record en un pla per a aquesta setmana.';
 
   @override
-  String get chatGptExampleGoals => 'Què sap Omi dels meus objectius?';
+  String get chatGptExampleGoals => 'Què sap cutstone record dels meus objectius?';
 
   @override
   String get disconnectChatGpt => 'Desconnecta ChatGPT';
@@ -13898,7 +13913,8 @@ class AppLocalizationsCa extends AppLocalizations {
   String get disconnectChatGptQuestion => 'Vols desconnectar ChatGPT?';
 
   @override
-  String get disconnectChatGptMessage => 'ChatGPT ja no podrà llegir els teus records, converses ni tasques d\'Omi.';
+  String get disconnectChatGptMessage =>
+      'ChatGPT ja no podrà llegir els teus records, converses ni tasques d\'cutstone record.';
 
   @override
   String connectAgentNamed(String name) {
@@ -13907,12 +13923,12 @@ class AppLocalizationsCa extends AppLocalizations {
 
   @override
   String connectAgentPromptSubtitle(String name) {
-    return 'Enganxa una sola indicació. $name configura Omi al seu propi ordinador.';
+    return 'Enganxa una sola indicació. $name configura cutstone record al seu propi ordinador.';
   }
 
   @override
   String get connectAgentGenericPromptSubtitle =>
-      'Enganxa una sola indicació. El teu agent configura Omi al seu propi ordinador.';
+      'Enganxa una sola indicació. El teu agent configura cutstone record al seu propi ordinador.';
 
   @override
   String connectAgentKeyCreated(String name) {
@@ -13942,7 +13958,7 @@ class AppLocalizationsCa extends AppLocalizations {
 
   @override
   String connectAgentActiveBody(String name) {
-    return '$name té una clau d\'Omi. Revoca-la per tallar l\'accés. Pots tornar a connectar-lo quan vulguis.';
+    return '$name té una clau d\'cutstone record. Revoca-la per tallar l\'accés. Pots tornar a connectar-lo quan vulguis.';
   }
 
   @override
@@ -13952,7 +13968,7 @@ class AppLocalizationsCa extends AppLocalizations {
 
   @override
   String revokeAgentKeyMessage(String name) {
-    return '$name perd l\'accés a la teva memòria d\'Omi immediatament.';
+    return '$name perd l\'accés a la teva memòria d\'cutstone record immediatament.';
   }
 
   @override
@@ -13960,7 +13976,7 @@ class AppLocalizationsCa extends AppLocalizations {
 
   @override
   String get askAboutConversationSubtitle =>
-      'Obre ChatGPT amb la pregunta a punt. Busca la conversa a través d\'Omi, així que no cal enganxar la transcripció.';
+      'Obre ChatGPT amb la pregunta a punt. Busca la conversa a través d\'cutstone record, així que no cal enganxar la transcripció.';
 
   @override
   String get askYourQuestion => 'La teva pregunta';
@@ -14001,10 +14017,11 @@ class AppLocalizationsCa extends AppLocalizations {
   String get summaryNotSummarizedYet => 'Encara no s\'ha resumit';
 
   @override
-  String get summaryEmptyStateBody => 'Omi pot convertir aquesta conversa en una visió general, punts clau i tasques.';
+  String get summaryEmptyStateBody =>
+      'cutstone record pot convertir aquesta conversa en una visió general, punts clau i tasques.';
 
   @override
-  String get summaryWithOmi => 'Resumeix amb Omi';
+  String get summaryWithOmi => 'Resumeix amb cutstone record';
 
   @override
   String summaryWithTemplate(String name) {
@@ -14042,7 +14059,8 @@ class AppLocalizationsCa extends AppLocalizations {
   String get summaryUseForNewConversations => 'Fes-ho el meu predeterminat';
 
   @override
-  String get summaryTemplatesLoadFailed => 'No s\'han pogut carregar les teves plantilles. Omi continua funcionant.';
+  String get summaryTemplatesLoadFailed =>
+      'No s\'han pogut carregar les teves plantilles. cutstone record continua funcionant.';
 
   @override
   String get summaryNoTemplatesYet => 'Encara no has afegit cap plantilla. Explora\'n algunes o crea la teva.';
@@ -14061,13 +14079,14 @@ class AppLocalizationsCa extends AppLocalizations {
   String get summaryTemplateFailedBody => 'La plantilla no ha retornat cap resum per a aquesta conversa.';
 
   @override
-  String get summaryWithOmiInstead => 'Resumeix amb Omi en lloc d\'això';
+  String get summaryWithOmiInstead => 'Resumeix amb cutstone record en lloc d\'això';
 
   @override
   String get summaryBusyTitle => 'Encara s\'està processant';
 
   @override
-  String get summaryBusyBody => 'Omi ja està treballant en aquesta conversa. El resum apareixerà aquí quan acabi.';
+  String get summaryBusyBody =>
+      'cutstone record ja està treballant en aquesta conversa. El resum apareixerà aquí quan acabi.';
 
   @override
   String get summaryCheckAgain => 'Torna-ho a comprovar';
@@ -14095,7 +14114,7 @@ class AppLocalizationsCa extends AppLocalizations {
   String get onDeviceAtCapTitle => 'Has arribat al límit d\'aquest mes';
 
   @override
-  String get onDeviceAtCapBody => 'Omi continua enregistrant. Trieu com es transcriurà la resta del mes.';
+  String get onDeviceAtCapBody => 'cutstone record continua enregistrant. Trieu com es transcriurà la resta del mes.';
 
   @override
   String onDeviceLiveHoursReturn(String date) {
@@ -14112,7 +14131,7 @@ class AppLocalizationsCa extends AppLocalizations {
   String get onDeviceOptionChargingBody => 'Funciona mentre el telèfon es carrega.';
 
   @override
-  String get onDeviceUpgradeBody => 'Passa a Omi Pro per separar els parlants i obtenir més precisió';
+  String get onDeviceUpgradeBody => 'Passa a cutstone record Pro per separar els parlants i obtenir més precisió';
 
   @override
   String get onDeviceAtCapFooter => 'En cap cas no es perd res. Podeu canviar-ho a Configuració › Transcripció.';
@@ -14124,7 +14143,7 @@ class AppLocalizationsCa extends AppLocalizations {
 
   @override
   String get onDeviceSetupBody =>
-      'Omi baixa un model de veu una sola vegada. Després, les gravacions es converteixen en text aquí mateix, sense comptar per al teu ús.';
+      'cutstone record baixa un model de veu una sola vegada. Després, les gravacions es converteixen en text aquí mateix, sense comptar per al teu ús.';
 
   @override
   String get onDeviceSpeechModel => 'Model de veu';
@@ -14182,7 +14201,7 @@ class AppLocalizationsCa extends AppLocalizations {
   String get onDeviceScheduleTitle => 'Quan transcriure';
 
   @override
-  String get onDeviceScheduleHeadline => 'Quan ha de transcriure Omi?';
+  String get onDeviceScheduleHeadline => 'Quan ha de transcriure cutstone record?';
 
   @override
   String get onDeviceScheduleBody => 'Ho pots canviar en qualsevol moment.';
@@ -14213,7 +14232,7 @@ class AppLocalizationsCa extends AppLocalizations {
   String get onDeviceScheduleLive => 'Mentre parleu';
 
   @override
-  String get onDeviceScheduleLiveBody => 'Transcriu regularment mentre Omi està obert.';
+  String get onDeviceScheduleLiveBody => 'Transcriu regularment mentre cutstone record està obert.';
 
   @override
   String onDeviceBatteryPerHour(int percent) {
@@ -14231,7 +14250,7 @@ class AppLocalizationsCa extends AppLocalizations {
 
   @override
   String get onDeviceQueueHoursBody =>
-      'Omi es posa al dia cada poques hores. L\'enregistrament continua amb normalitat.';
+      'cutstone record es posa al dia cada poques hores. L\'enregistrament continua amb normalitat.';
 
   @override
   String get onDeviceQueueLowBatteryBody =>
@@ -14265,14 +14284,14 @@ class AppLocalizationsCa extends AppLocalizations {
   String get onDeviceTranscribedSummarizedOnIphone => 'Transcrit i resumit en aquest iPhone';
 
   @override
-  String get onDeviceSummarizedByCloud => 'Resumit per Omi Cloud';
+  String get onDeviceSummarizedByCloud => 'Resumit per cutstone record Cloud';
 
   @override
   String get onDeviceWhyPhoneTitle => 'Per què s\'ha fet al vostre telèfon';
 
   @override
   String get onDeviceWhyLiveHoursUsed =>
-      'Has arribat al límit d\'aquest mes, així que l\'Omi ho ha transcrit al teu telèfon.';
+      'Has arribat al límit d\'aquest mes, així que l\'cutstone record ho ha transcrit al teu telèfon.';
 
   @override
   String get onDeviceWhySavingLiveHours => 'Has triat transcriure en aquest telèfon per estalviar ús.';
@@ -14284,21 +14303,21 @@ class AppLocalizationsCa extends AppLocalizations {
   String get onDeviceWhyNoSummary => 'Ho conserveu tot en aquest telèfon, per això no hi ha resum.';
 
   @override
-  String get onDeviceWhyCloudTitle => 'Per què Omi Cloud ha escrit aquest resum';
+  String get onDeviceWhyCloudTitle => 'Per què cutstone record Cloud ha escrit aquest resum';
 
   @override
   String get onDeviceWhyCloudIphone =>
-      'Aquest iPhone no pot fer resums per si sol (cal un iPhone 15 Pro o posterior). La transcripció s\'ha fet al vostre telèfon i només se n\'ha enviat el text a Omi per resumir-lo. No compta per al vostre ús.';
+      'Aquest iPhone no pot fer resums per si sol (cal un iPhone 15 Pro o posterior). La transcripció s\'ha fet al vostre telèfon i només se n\'ha enviat el text a cutstone record per resumir-lo. No compta per al vostre ús.';
 
   @override
   String get onDeviceWhyCloudPhone =>
-      'Aquest telèfon no pot fer resums per si sol. La transcripció s\'ha fet al vostre telèfon i només se n\'ha enviat el text a Omi per resumir-lo. No compta per al vostre ús.';
+      'Aquest telèfon no pot fer resums per si sol. La transcripció s\'ha fet al vostre telèfon i només se n\'ha enviat el text a cutstone record per resumir-lo. No compta per al vostre ús.';
 
   @override
-  String get onDeviceRedoWithCloud => 'Refés amb Omi Cloud';
+  String get onDeviceRedoWithCloud => 'Refés amb cutstone record Cloud';
 
   @override
-  String get onDeviceRedoHint => 'Passa a Omi Pro per separar els parlants i obtenir més precisió';
+  String get onDeviceRedoHint => 'Passa a cutstone record Pro per separar els parlants i obtenir més precisió';
 
   @override
   String get onDeviceKeepEverything => 'Conserva-ho tot en aquest telèfon';
@@ -14319,7 +14338,7 @@ class AppLocalizationsCa extends AppLocalizations {
   String get onDeviceSummariesOnIphone => 'En aquest iPhone';
 
   @override
-  String get onDeviceSummariesCloud => 'Amb Omi Cloud';
+  String get onDeviceSummariesCloud => 'Amb cutstone record Cloud';
 
   @override
   String get onDeviceSaveLiveHours => 'Transcriu sempre en aquest telèfon';
@@ -14351,7 +14370,7 @@ class AppLocalizationsCa extends AppLocalizations {
 
   @override
   String get onDeviceFinishSetupBody =>
-      'Has arribat al límit d\'aquest mes. Omi encara grava i desa l\'àudio al teu telèfon. Baixa el model de veu i es posarà al dia.';
+      'Has arribat al límit d\'aquest mes. cutstone record encara grava i desa l\'àudio al teu telèfon. Baixa el model de veu i es posarà al dia.';
 
   @override
   String onDeviceDownloadSize(String size) {
@@ -14407,7 +14426,7 @@ class AppLocalizationsCa extends AppLocalizations {
   String get heldAudioLiveTitle => 'Transcripció al núvol en pausa';
 
   @override
-  String get heldAudioLiveBody => 'Has arribat al límit d\'aquest mes. Omi continua gravant.';
+  String get heldAudioLiveBody => 'Has arribat al límit d\'aquest mes. cutstone record continua gravant.';
 
   @override
   String heldAudioRecordedSinceLimit(int minutes) {
@@ -14495,7 +14514,7 @@ class AppLocalizationsCa extends AppLocalizations {
   }
 
   @override
-  String get activityAttentionLinkStalledSubtitle => 'Omi continua enregistrant';
+  String get activityAttentionLinkStalledSubtitle => 'cutstone record continua enregistrant';
 
   @override
   String get episodeNow => 'Ara';
@@ -14559,7 +14578,7 @@ class AppLocalizationsCa extends AppLocalizations {
   String get episodeWrapUpNow => 'Tanca ara';
 
   @override
-  String get episodeWrapsUpHint => 'Omi ho tanca quan passes a una altra cosa';
+  String get episodeWrapsUpHint => 'cutstone record ho tanca quan passes a una altra cosa';
 
   @override
   String episodeTaskCaptured(String text) {
@@ -14578,7 +14597,7 @@ class AppLocalizationsCa extends AppLocalizations {
 
   @override
   String episodeAddingFromOmi(String duration) {
-    return 's\'afegeixen $duration del teu Omi';
+    return 's\'afegeixen $duration del teu cutstone record';
   }
 
   @override
@@ -14623,7 +14642,7 @@ class AppLocalizationsCa extends AppLocalizations {
   }
 
   @override
-  String get deviceOnboardingPressButtonTitle => 'Prem el botó de l\'Omi';
+  String get deviceOnboardingPressButtonTitle => 'Prem el botó de l\'cutstone record';
 
   @override
   String get deviceOnboardingPressButtonSubtitle => 'Una pulsació curta. Després pregunta el que vulguis.';
@@ -14632,7 +14651,7 @@ class AppLocalizationsCa extends AppLocalizations {
   String get deviceOnboardingAskNowTitle => 'Fes la teva pregunta';
 
   @override
-  String get deviceOnboardingAskNowSubtitle => 'Digues-ho en veu alta. L\'Omi t\'escolta.';
+  String get deviceOnboardingAskNowSubtitle => 'Digues-ho en veu alta. L\'memo t\'escolta.';
 
   @override
   String get deviceOnboardingPressAgainHint => 'Fet? Prem el botó de nou per enviar.';
@@ -14644,7 +14663,7 @@ class AppLocalizationsCa extends AppLocalizations {
 
   @override
   String trialUpsellBody(int days) {
-    return '$days dies d\'Omi Pro a càrrec nostre. T\'avisarem abans de cobrar. Cancel·la quan vulguis.';
+    return '$days dies d\'cutstone record Pro a càrrec nostre. T\'avisarem abans de cobrar. Cancel·la quan vulguis.';
   }
 
   @override
@@ -14658,14 +14677,14 @@ class AppLocalizationsCa extends AppLocalizations {
   }
 
   @override
-  String get pairingPowerOnTitle => 'Encén l\'Omi';
+  String get pairingPowerOnTitle => 'Encén l\'cutstone record';
 
   @override
   String get pairingPowerOnSubtitle => 'Prem el botó un cop i mantén-lo a prop del mòbil.';
 
   @override
   String get walkthroughBackgroundRecordingNote =>
-      'Ja està. L\'Omi continuarà gravant les teves converses en segon pla.';
+      'Ja està. L\'cutstone record continuarà gravant les teves converses en segon pla.';
 
   @override
   String get noThanks => 'No, gràcies';
@@ -14846,7 +14865,7 @@ class AppLocalizationsCa extends AppLocalizations {
   String get deleteConfirmGraceSubtitle => 'Reviseu què passarà amb les vostres dades abans de marxar.';
 
   @override
-  String get deletePauseConfirmation => 'Omi està en pausa. Podeu reprendre la gravació quan vulgueu.';
+  String get deletePauseConfirmation => 'cutstone record està en pausa. Podeu reprendre la gravació quan vulgueu.';
 
   @override
   String deleteProcessingKept(int count, int days) {
@@ -14929,18 +14948,19 @@ class AppLocalizationsCa extends AppLocalizations {
   String get syncHealthAlerts => 'Alertes d\'estat de sincronització';
 
   @override
-  String get syncHealthAlertsDescription => 'Avisa si l\'Omi no ha sincronitzat enregistraments durant més d\'un dia';
+  String get syncHealthAlertsDescription =>
+      'Avisa si l\'cutstone record no ha sincronitzat enregistraments durant més d\'un dia';
 
   @override
-  String get syncStallAlertTitle => 'Omi no se sincronitza';
+  String get syncStallAlertTitle => 'cutstone record no se sincronitza';
 
   @override
   String syncStallAlertBody(int hours) {
-    return 'Fa més de $hours hores que no se sincronitza cap enregistrament del teu Omi. Obre Omi per comprovar la connexió del dispositiu.';
+    return 'Fa més de $hours hores que no se sincronitza cap enregistrament del teu cutstone record. Obre cutstone record per comprovar la connexió del dispositiu.';
   }
 
   @override
-  String get activityAttentionSyncStalledTitle => 'Omi no se sincronitza';
+  String get activityAttentionSyncStalledTitle => 'cutstone record no se sincronitza';
 
   @override
   String activityAttentionSyncStalledSubtitle(int hours) {
@@ -15008,7 +15028,7 @@ class AppLocalizationsCa extends AppLocalizations {
 
   @override
   String chatAppsWaitingMessageIn(String app) {
-    return 'Envia el missatge a $app. Aquesta pantalla s\'actualitzarà quan l\'Omi el rebi.';
+    return 'Envia el missatge a $app. Aquesta pantalla s\'actualitzarà quan l\'memo el rebi.';
   }
 
   @override

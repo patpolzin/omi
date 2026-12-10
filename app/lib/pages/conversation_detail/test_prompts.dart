@@ -27,10 +27,10 @@ class _TestPromptsPageState extends State<TestPromptsPage> {
   @override
   Widget build(BuildContext context) {
     return Scaffold(
-      backgroundColor: OmiColors.surface0,
+      backgroundColor: Colors.transparent,
       appBar: AppBar(
         title: Text(context.l10n.testConversationPrompt),
-        backgroundColor: OmiColors.surface0,
+        backgroundColor: Colors.transparent,
         actions: [
           IconButton(
             onPressed: onTap,

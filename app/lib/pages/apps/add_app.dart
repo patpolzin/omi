@@ -155,11 +155,11 @@ class _AddAppPageState extends State<AddAppPage> {
     return Consumer<AddAppProvider>(
       builder: (context, provider, child) {
         return Scaffold(
-          backgroundColor: OmiColors.surface0,
+          backgroundColor: Colors.transparent,
           appBar: AppBar(
             leading: const OmiBackButton(),
             title: Text(l10n.submitApp),
-            backgroundColor: OmiColors.surface0,
+            backgroundColor: Colors.transparent,
             actions: [
               Center(
                 child: Padding(

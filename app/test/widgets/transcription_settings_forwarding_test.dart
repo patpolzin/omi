@@ -57,7 +57,8 @@ void main() {
 
     OmiSwitch forwardingTile() => tester.widget<OmiSwitch>(
           find.descendant(
-              of: find.widgetWithText(OmiSettingsRow, 'Send raw audio to Omi'), matching: find.byType(OmiSwitch)),
+              of: find.widgetWithText(OmiSettingsRow, 'Send raw audio to cutstone record'),
+              matching: find.byType(OmiSwitch)),
         );
 
     expect(forwardingTile().value, isFalse);

@@ -1,5 +1,6 @@
 import 'package:flutter/foundation.dart';
 
+import 'package:omi/env/on_device_first.dart';
 import 'package:omi/utils/analytics/analytics_manager.dart';
 
 /// Client presentation gate for on-device transcription once live hours run out (the at-cap
@@ -9,6 +10,8 @@ import 'package:omi/utils/analytics/analytics_manager.dart';
 /// Evaluated from the PostHog flag `mobile-on-device-overflow`, registered in
 /// `config/feature-flags.yaml`. Fail-closed: no analytics identity or a failed read means off.
 /// Lifecycle: rollout; owner: dazheng; review-by: 2026-11-13; default off.
+///
+/// An on-device-first build is always on: the phone is its only transcriber.
 abstract final class OnDeviceOverflowGate {
   static const enabledFlag = 'mobile-on-device-overflow';
 
@@ -18,7 +21,7 @@ abstract final class OnDeviceOverflowGate {
   static bool get debugOverrideActive => kDebugMode && _debugForce;
 
   static Future<bool> read({Future<bool> Function(String key)? readFlag}) async {
-    if (debugOverrideActive) return true;
+    if (debugOverrideActive || OnDeviceFirst.enabled) return true;
     try {
       return await (readFlag ?? AnalyticsManager().isFeatureEnabled)(enabledFlag);
     } catch (_) {

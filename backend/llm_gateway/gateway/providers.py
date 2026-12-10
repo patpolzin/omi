@@ -117,12 +117,23 @@ class OpenAICompatibleChatCompletionProvider:
         base_url: str | None = None,
         default_headers: Mapping[str, str] | None = None,
         http_client: httpx.AsyncClient | None = None,
+        default_api_key: str | None = None,
     ) -> None:
         self._api_key_env = api_key_env
+        # Sent when the key variable is unset: a keyless local server still expects a Bearer value.
+        self._default_api_key = default_api_key
         self._base_url = (base_url or os.getenv(OPENAI_BASE_URL_ENV_VAR, DEFAULT_OPENAI_BASE_URL)).rstrip('/')
         self._default_headers = dict(default_headers or {})
         self._http_client = http_client or httpx.AsyncClient()
         self._owns_http_client = http_client is None
+
+    def _api_key(self, credentials: CredentialContext, provider_ref: ProviderRef) -> str:
+        return _resolve_provider_api_key(
+            credentials=credentials,
+            provider_ref=provider_ref,
+            api_key_env=self._api_key_env,
+            default_api_key=self._default_api_key,
+        )
 
     async def create_chat_completion(
         self,
@@ -134,11 +145,7 @@ class OpenAICompatibleChatCompletionProvider:
     ) -> ProviderResponse:
         cache_policy = request.get(INTERNAL_POLICY, {})
         request = provider_cache_request(request, owner=cache_owner_scope(credentials.caller))
-        api_key = _resolve_provider_api_key(
-            credentials=credentials,
-            provider_ref=provider_ref,
-            api_key_env=self._api_key_env,
-        )
+        api_key = self._api_key(credentials, provider_ref)
 
         try:
             async with self._http_client.stream(
@@ -198,11 +205,7 @@ class OpenAICompatibleChatCompletionProvider:
     ):
         cache_policy = request.get(INTERNAL_POLICY, {})
         request = provider_cache_request(request, owner=cache_owner_scope(credentials.caller))
-        api_key = _resolve_provider_api_key(
-            credentials=credentials,
-            provider_ref=provider_ref,
-            api_key_env=self._api_key_env,
-        )
+        api_key = self._api_key(credentials, provider_ref)
 
         try:
             async with self._http_client.stream(
@@ -261,11 +264,7 @@ class OpenAICompatibleChatCompletionProvider:
         credentials: CredentialContext,
         timeout_ms: int,
     ) -> ProviderResponse:
-        api_key = _resolve_provider_api_key(
-            credentials=credentials,
-            provider_ref=provider_ref,
-            api_key_env=self._api_key_env,
-        )
+        api_key = self._api_key(credentials, provider_ref)
         payload = {'model': provider_ref.model, 'input': list(request['input'])}
         try:
             async with self._http_client.stream(
@@ -326,11 +325,7 @@ class OpenAICompatibleChatCompletionProvider:
         The answer body is typed (``answers.<name>.noul`` / ``choice`` /
         ``score``); only its shape is checked here. Callers interpret it.
         """
-        api_key = _resolve_provider_api_key(
-            credentials=credentials,
-            provider_ref=provider_ref,
-            api_key_env=self._api_key_env,
-        )
+        api_key = self._api_key(credentials, provider_ref)
         payload = {
             'model': provider_ref.model,
             'state': request['state'],
@@ -1194,13 +1189,14 @@ def _resolve_provider_api_key(
     credentials: CredentialContext,
     provider_ref: ProviderRef,
     api_key_env: str,
+    default_api_key: str | None = None,
 ) -> str:
     if credentials.mode == CredentialMode.BYOK:
         forwarded = credentials.forwarded_key_for(provider_ref.provider)
         if not forwarded:
             raise ProviderFailure(FailureClass.MISSING_BYOK_KEY)
         return forwarded
-    api_key = os.getenv(api_key_env, '').strip()
+    api_key = os.getenv(api_key_env, '').strip() or (default_api_key or '')
     if not api_key:
         raise ProviderFailure(FailureClass.INVALID_CONFIG)
     return api_key

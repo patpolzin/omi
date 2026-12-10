@@ -15,6 +15,7 @@ semantic-vs-build comparison the announcements module already uses, so an
 entry like "1.0.531" matches every build of that semantic version.
 """
 
+from config.no_paywall import no_paywall
 from typing import Any, Optional, cast
 
 from database._client import db
@@ -45,6 +46,8 @@ _SUPPORTED_PLATFORMS = {"ios", "macos"}
 
 def should_hide_subscription_ui(uid: str, platform: Optional[str], app_version: Optional[str]) -> bool:
     """True when subscription surfaces should be hidden for this caller."""
+    if no_paywall():
+        return True
     normalized = (platform or "").lower()
     if normalized not in _SUPPORTED_PLATFORMS:
         return False

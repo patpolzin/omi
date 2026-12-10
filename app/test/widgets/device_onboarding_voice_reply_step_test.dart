@@ -131,15 +131,15 @@ void main() {
 
     routes.emit(const VoiceOutputRoute.headphones('AirPods Pro'));
     await tester.pump();
-    expect(find.text('AirPods Pro connected. Omi will speak here.'), findsOneWidget);
+    expect(find.text('AirPods Pro connected. memo will speak here.'), findsOneWidget);
 
     routes.emit(const VoiceOutputRoute.speaker());
     await tester.pump();
-    expect(find.text('No headphones connected. Omi stays silent until you connect some.'), findsOneWidget);
+    expect(find.text('No headphones connected. memo stays silent until you connect some.'), findsOneWidget);
 
     routes.emit(const VoiceOutputRoute.unknown());
     await tester.pump();
-    expect(find.text('No headphones connected. Omi stays silent until you connect some.'), findsOneWidget);
+    expect(find.text('No headphones connected. memo stays silent until you connect some.'), findsOneWidget);
 
     await tester.tap(find.byKey(const Key('voice_reply_mode_always')));
     routes.emit(const VoiceOutputRoute.speaker());
@@ -152,7 +152,7 @@ void main() {
 
     await tester.tap(find.byKey(const Key('voice_reply_mode_off')));
     await tester.pump();
-    expect(find.text('Omi will stay silent. Answers still appear in the app.'), findsOneWidget);
+    expect(find.text('memo will stay silent. Answers still appear in the app.'), findsOneWidget);
   });
 
   testWidgets('teaching copy explains preview, modes, and settings paths', (tester) async {
@@ -176,7 +176,7 @@ void main() {
     routes.emit(const VoiceOutputRoute.headphones('AirPods Pro'));
     await tester.pump();
 
-    expect(find.text('When you ask with the button, Omi can read its answer out loud.'), findsOneWidget);
+    expect(find.text('When you ask with the button, memo can read its answer out loud.'), findsOneWidget);
     expect(find.text('Hear your last answer'), findsOneWidget);
     expect(find.text('Through AirPods Pro'), findsOneWidget);
     expect(find.text('Answers stay on screen. Nothing is spoken.'), findsOneWidget);
@@ -232,7 +232,7 @@ void main() {
     expect(find.text('Headphones only'), findsOneWidget);
     expect(find.text('Star Ongoing Conversation'), findsOneWidget);
     expect(
-      find.text('Replay this tour anytime in Settings › Device Settings › How to Use Your Omi'),
+      find.text('Replay this tour anytime in Settings › Device Settings › How to Use Your cutstone record'),
       findsOneWidget,
     );
     expect(find.byKey(const Key('all_set_press_once')), findsOneWidget);

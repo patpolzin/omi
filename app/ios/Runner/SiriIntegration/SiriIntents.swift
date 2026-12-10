@@ -57,11 +57,11 @@ struct SiriSpokenError: LocalizedError {
     }
     var errorDescription: String? {
         switch failure {
-        case .auth, .invalidConfiguration: "Open Omi and sign in first."
-        case .network: "I couldn't reach Omi, so \(action)."
-        case .quota: "Your Omi limit has been reached, so \(action)."
-        case .rateLimited: "Omi is receiving too many requests. Try again shortly."
-        case .server: "Omi couldn't \(serverAction) right now."
+        case .auth, .invalidConfiguration: "Open cutstone record and sign in first."
+        case .network: "I couldn't reach cutstone record, so \(action)."
+        case .quota: "Your cutstone record limit has been reached, so \(action)."
+        case .rateLimited: "cutstone record is receiving too many requests. Try again shortly."
+        case .server: "cutstone record couldn't \(serverAction) right now."
         }
     }
 }
@@ -71,38 +71,38 @@ private struct SiriUnsupportedInput: LocalizedError {
     let kind: Kind
     var errorDescription: String? {
         switch kind {
-        case .note: "Omi can only save note text to Memories."
-        case .createTask: "Omi can only create tasks with a title, due date, and the Omi list."
-        case .completeTask: "Omi can only change task completion through Siri."
-        case .open: "That item is no longer available in Omi."
+        case .note: "cutstone record can only save note text to Memories."
+        case .createTask: "cutstone record can only create tasks with a title, due date, and the cutstone record list."
+        case .completeTask: "cutstone record can only change task completion through Siri."
+        case .open: "That item is no longer available in cutstone record."
         }
     }
 }
 
 @available(iOS 16.0, *)
 struct RememberIntent: AppIntent {
-    static var title: LocalizedStringResource = "Remember in Omi"
-    static var description = IntentDescription("Save a private memory in Omi.")
+    static var title: LocalizedStringResource = "Remember in cutstone record"
+    static var description = IntentDescription("Save a private memory in cutstone record.")
     static var authenticationPolicy: IntentAuthenticationPolicy = .requiresLocalDeviceAuthentication
     static var openAppWhenRun: Bool = false
-    @Parameter(title: "What should Omi remember?") var content: String
+    @Parameter(title: "What should cutstone record remember?") var content: String
 
     func perform() async throws -> some IntentResult & ProvidesDialog {
         let started = Date()
         var outcome = "server"
         defer { SiriTelemetry.intent("remember", outcome: outcome, started: started) }
         let value = cleanedMemory(content)
-        guard !value.isEmpty else { outcome = "cancelled"; return .result(dialog: "What should Omi remember?") }
+        guard !value.isEmpty else { outcome = "cancelled"; return .result(dialog: "What should cutstone record remember?") }
         do {
             guard let owner = SiriSession.shared.currentConfig() else { throw SiriSession.Failure.auth }
             try await saveSiriMemory(value, owner: owner)
             outcome = "ok"
-            return .result(dialog: "Saved to Omi")
-        } catch SiriSession.Failure.auth { outcome = "auth"; return .result(dialog: "Open Omi and sign in first.") }
-        catch SiriSession.Failure.network { outcome = "network"; return .result(dialog: "I couldn't reach Omi, so nothing was saved.") }
-        catch SiriSession.Failure.quota { outcome = "quota"; return .result(dialog: "Your Omi limit has been reached, so nothing was saved.") }
-        catch SiriSession.Failure.rateLimited { outcome = "rateLimited"; return .result(dialog: "Omi is receiving too many requests. Try again shortly.") }
-        catch { return .result(dialog: "Omi couldn't save that right now.") }
+            return .result(dialog: "Saved to cutstone record")
+        } catch SiriSession.Failure.auth { outcome = "auth"; return .result(dialog: "Open cutstone record and sign in first.") }
+        catch SiriSession.Failure.network { outcome = "network"; return .result(dialog: "I couldn't reach cutstone record, so nothing was saved.") }
+        catch SiriSession.Failure.quota { outcome = "quota"; return .result(dialog: "Your cutstone record limit has been reached, so nothing was saved.") }
+        catch SiriSession.Failure.rateLimited { outcome = "rateLimited"; return .result(dialog: "cutstone record is receiving too many requests. Try again shortly.") }
+        catch { return .result(dialog: "cutstone record couldn't save that right now.") }
     }
 }
 
@@ -111,8 +111,8 @@ struct RememberIntent: AppIntent {
 /// optional draft as the primary one-breath question surface.
 @available(iOS 16.0, *)
 struct OpenOmiChatIntent: AppIntent {
-    static var title: LocalizedStringResource = "Open Omi chat"
-    static var description = IntentDescription("Open Omi's chat without asking a new question.")
+    static var title: LocalizedStringResource = "Open cutstone record chat"
+    static var description = IntentDescription("Open cutstone record's chat without asking a new question.")
     static var isDiscoverable = false
     static var openAppWhenRun = true
     @Parameter(title: "Draft") var draft: String?
@@ -182,8 +182,8 @@ struct OpenOmiChatIntent: AppIntent {
 /// above keeps its draft parameter out of Siri's question matching surface.
 @available(iOS 16.0, *)
 struct OpenOmiChatActionIntent: AppIntent {
-    static var title: LocalizedStringResource = "Open Omi chat"
-    static var description = IntentDescription("Open Omi chat to view or continue a conversation.")
+    static var title: LocalizedStringResource = "Open cutstone record chat"
+    static var description = IntentDescription("Open cutstone record chat to view or continue a conversation.")
     static var openAppWhenRun = true
 
     func perform() async throws -> some IntentResult {
@@ -193,20 +193,20 @@ struct OpenOmiChatActionIntent: AppIntent {
 
 @available(iOS 16.0, *)
 struct AskOmiIntent: AppIntent {
-    static var title: LocalizedStringResource = "Ask Omi"
+    static var title: LocalizedStringResource = "Ask cutstone record"
     static var description = IntentDescription(
-        "Ask Omi a question about your conversations, memories, and tasks and get a spoken answer."
+        "Ask cutstone record a question about your conversations, memories, and tasks and get a spoken answer."
     )
     // Personal answers require an authenticated invoking device, including on lock screen.
     static var authenticationPolicy: IntentAuthenticationPolicy = .requiresAuthentication
     static var openAppWhenRun = false
     static var parameterSummary: some ParameterSummary {
-        Summary("Ask Omi \(\.$question)")
+        Summary("Ask cutstone record \(\.$question)")
     }
     @Parameter(
         title: "Question",
-        description: "A question for Omi to answer from your conversations, memories, and tasks.",
-        requestValueDialog: "What would you like to ask Omi?"
+        description: "A question for cutstone record to answer from your conversations, memories, and tasks.",
+        requestValueDialog: "What would you like to ask cutstone record?"
     )
     var question: String
 
@@ -244,10 +244,10 @@ struct AskOmiIntent: AppIntent {
         let value = cleanedSiriQuestion(question)
         let openChat = OpenOmiChatIntent()
         guard !value.isEmpty else {
-            return (.result(dialog: "What would you like to ask Omi?"), "cancelled")
+            return (.result(dialog: "What would you like to ask cutstone record?"), "cancelled")
         }
         if Self.rememberRedirectDialog(for: value) != nil {
-            return (.result(dialog: "To save that, say 'Remember something in Omi' instead."), "cancelled")
+            return (.result(dialog: "To save that, say 'Remember something in cutstone record' instead."), "cancelled")
         }
         var didAttemptChatPost = false
         do {
@@ -261,16 +261,16 @@ struct AskOmiIntent: AppIntent {
             // rest lives so the user keeps a route to the full text in chat.
             return (.result(dialog: IntentDialog("\(Self.spokenAnswer(answer))")), "ok")
         } catch SiriSession.Failure.auth {
-            return (await Self.offerChat(openChat, dialog: "Open Omi and sign in first."), "auth")
+            return (await Self.offerChat(openChat, dialog: "Open cutstone record and sign in first."), "auth")
         } catch SiriSession.Failure.network {
             return (await Self.offerChat(Self.fallbackOpenChat(openChat, question: value,
                                                                didAttemptChatPost: didAttemptChatPost),
-                                        dialog: "Omi couldn't confirm the answer. Open Omi chat to check before trying again."),
+                                        dialog: "cutstone record couldn't confirm the answer. Open cutstone record chat to check before trying again."),
                     "network")
         } catch {
             return (await Self.offerChat(Self.fallbackOpenChat(openChat, question: value,
                                                                didAttemptChatPost: didAttemptChatPost),
-                                        dialog: "Omi couldn't confirm the answer. Open Omi chat to check before trying again."),
+                                        dialog: "cutstone record couldn't confirm the answer. Open cutstone record chat to check before trying again."),
                     SiriTelemetry.outcome(error))
         }
     }
@@ -284,7 +284,7 @@ struct AskOmiIntent: AppIntent {
     static func rememberRedirectDialog(for question: String) -> String? {
         let lower = question.lowercased()
         guard lower.hasPrefix("remember ") || lower.hasPrefix("to remember ") else { return nil }
-        return "To save that, say 'Remember something in Omi' instead."
+        return "To save that, say 'Remember something in cutstone record' instead."
     }
 
     /// The answer is also persisted to the owner's chat, so a truncated spoken
@@ -292,14 +292,14 @@ struct AskOmiIntent: AppIntent {
     static func spokenAnswer(_ answer: String) -> String {
         let trimmed = answer.trimmingCharacters(in: .whitespacesAndNewlines)
         guard trimmed.count > 450 else { return trimmed }
-        return String(trimmed.prefix(447)) + "… Open Omi chat for the rest."
+        return String(trimmed.prefix(447)) + "… Open cutstone record chat for the rest."
     }
 }
 
 @available(iOS 27.0, *)
 @AppIntent(schema: .notes.createNote)
 struct OmiCreateNoteIntent {
-    static var title: LocalizedStringResource = "Save a memory in Omi"
+    static var title: LocalizedStringResource = "Save a memory in cutstone record"
     static var authenticationPolicy: IntentAuthenticationPolicy = .requiresLocalDeviceAuthentication
     var name: String
     var content: AttributedString?
@@ -335,7 +335,7 @@ struct OmiCreateNoteIntent {
         }
         SiriBridge.shared.memoryCreated(id)
         SiriTelemetry.intent("createNote", outcome: "ok", started: started)
-        return .result(value: ConversationEntity(memoryId: id, content: value, creationDate: Date()), dialog: "Saved to Omi")
+        return .result(value: ConversationEntity(memoryId: id, content: value, creationDate: Date()), dialog: "Saved to cutstone record")
         } catch {
             SiriTelemetry.intent("createNote", outcome: SiriTelemetry.outcome(error), started: started)
             if let unsupported = error as? SiriUnsupportedInput { throw unsupported }
@@ -347,7 +347,7 @@ struct OmiCreateNoteIntent {
 @available(iOS 27.0, *)
 @AppIntent(schema: .system.open)
 struct OpenOmiIntent: OpenIntent {
-    static var title: LocalizedStringResource = "Open in Omi"
+    static var title: LocalizedStringResource = "Open in cutstone record"
     @Parameter(title: "Conversation") var target: ConversationEntity
     func perform() async throws -> some IntentResult {
         let started = Date()
@@ -377,7 +377,7 @@ struct OpenOmiIntent: OpenIntent {
 @available(iOS 27.0, *)
 @AppIntent(schema: .system.open)
 struct OpenOmiMemoryIntent: OpenIntent {
-    static var title: LocalizedStringResource = "Open Omi memory"
+    static var title: LocalizedStringResource = "Open cutstone record memory"
     @Parameter(title: "Memory") var target: MemoryEntity
     func perform() async throws -> some IntentResult {
         let started = Date()
@@ -402,7 +402,7 @@ struct OpenOmiMemoryIntent: OpenIntent {
 @available(iOS 27.0, *)
 @AppIntent(schema: .system.open)
 struct OpenOmiTaskIntent: OpenIntent {
-    static var title: LocalizedStringResource = "Open Omi task"
+    static var title: LocalizedStringResource = "Open cutstone record task"
     @Parameter(title: "Task") var target: TaskEntity
     func perform() async throws -> some IntentResult {
         let started = Date()
@@ -427,7 +427,7 @@ struct OpenOmiTaskIntent: OpenIntent {
 @available(iOS 27.0, *)
 @AppIntent(schema: .system.open)
 struct OpenOmiFolderIntent: OpenIntent {
-    static var title: LocalizedStringResource = "Open Omi folder"
+    static var title: LocalizedStringResource = "Open cutstone record folder"
     @Parameter(title: "Folder") var target: OmiFolderEntity
     func perform() async throws -> some IntentResult {
         let started = Date()
@@ -450,7 +450,7 @@ struct OpenOmiFolderIntent: OpenIntent {
 @available(iOS 27.0, *)
 @AppIntent(schema: .system.open)
 struct OpenOmiListIntent: OpenIntent {
-    static var title: LocalizedStringResource = "Open Omi task list"
+    static var title: LocalizedStringResource = "Open cutstone record task list"
     @Parameter(title: "List") var target: OmiListEntity
     func perform() async throws -> some IntentResult {
         let started = Date()
@@ -475,7 +475,7 @@ struct OpenOmiListIntent: OpenIntent {
 @AppIntent(schema: .system.searchInApp)
 struct SearchOmiIntent: ShowInAppSearchResultsIntent {
     static var searchScopes: [StringSearchScope] = [.general]
-    static var title: LocalizedStringResource = "Search Omi and answer"
+    static var title: LocalizedStringResource = "Search cutstone record and answer"
     // The system search schema requires local device authentication.
     static var authenticationPolicy: IntentAuthenticationPolicy = .requiresLocalDeviceAuthentication
     @Parameter(title: "Search") var criteria: StringSearchCriteria
@@ -502,7 +502,7 @@ struct SearchOmiIntent: ShowInAppSearchResultsIntent {
 @available(iOS 27.0, *)
 @AppIntent(schema: .reminders.updateReminder)
 struct CompleteOmiTaskIntent {
-    static var title: LocalizedStringResource = "Complete an Omi task"
+    static var title: LocalizedStringResource = "Complete an cutstone record task"
     static var authenticationPolicy: IntentAuthenticationPolicy = .requiresLocalDeviceAuthentication
     var target: TaskEntity
     var title: String?
@@ -544,7 +544,7 @@ struct CompleteOmiTaskIntent {
                                 dueDate: target.dueDate.flatMap { Calendar.current.date(from: $0) },
                                 completionDate: Date())
         SiriTelemetry.intent("completeTask", outcome: "ok", started: started)
-        return .result(value: entity, dialog: "Marked the task done in Omi.")
+        return .result(value: entity, dialog: "Marked the task done in cutstone record.")
         } catch {
             SiriTelemetry.intent("completeTask", outcome: SiriTelemetry.outcome(error), started: started)
             if let unsupported = error as? SiriUnsupportedInput { throw unsupported }
@@ -556,7 +556,7 @@ struct CompleteOmiTaskIntent {
 @available(iOS 27.0, *)
 @AppIntent(schema: .reminders.createReminder)
 struct CreateOmiTaskIntent {
-    static var title: LocalizedStringResource = "Create an Omi task"
+    static var title: LocalizedStringResource = "Create an cutstone record task"
     static var authenticationPolicy: IntentAuthenticationPolicy = .requiresLocalDeviceAuthentication
     var title: String
     var list: OmiListEntity?
@@ -603,7 +603,7 @@ struct CreateOmiTaskIntent {
         let entity = TaskEntity(id: id, title: value, isCompleted: false, creationDate: Date(),
                                 dueDate: due, completionDate: nil)
         SiriTelemetry.intent("createTask", outcome: "ok", started: started)
-        return .result(value: entity, dialog: "Added the task to Omi.")
+        return .result(value: entity, dialog: "Added the task to cutstone record.")
         } catch {
             SiriTelemetry.intent("createTask", outcome: SiriTelemetry.outcome(error), started: started)
             if let unsupported = error as? SiriUnsupportedInput { throw unsupported }
@@ -614,7 +614,7 @@ struct CreateOmiTaskIntent {
 
 @available(iOS 16.0, *)
 struct StartOmiListeningIntent: AppIntent {
-    static var title: LocalizedStringResource = "Start listening with Omi"
+    static var title: LocalizedStringResource = "Start listening with cutstone record"
     static var openAppWhenRun: Bool = true
     func perform() async throws -> some IntentResult & ProvidesDialog {
         let started = Date()
@@ -622,26 +622,26 @@ struct StartOmiListeningIntent: AppIntent {
             try requireSignedInSiriSession()
             try await SiriBridge.shared.setListening(true)
             SiriTelemetry.intent("startListening", outcome: "ok", started: started)
-            return .result(dialog: "Omi is listening.")
+            return .result(dialog: "cutstone record is listening.")
         } catch SiriListeningFailure.deviceAlreadyListening {
             SiriTelemetry.intent("startListening", outcome: "ok", started: started)
-            return .result(dialog: "Omi is already listening from your device.")
+            return .result(dialog: "cutstone record is already listening from your device.")
         } catch let failure as SiriListeningFailure {
             SiriTelemetry.intent("startListening", outcome: SiriTelemetry.outcome(failure), started: started)
             return .result(dialog: IntentDialog("\(failure.spokenDialog(starting: true))"))
         } catch SiriSession.Failure.auth {
             SiriTelemetry.intent("startListening", outcome: "auth", started: started)
-            return .result(dialog: "Open Omi and sign in first.")
+            return .result(dialog: "Open cutstone record and sign in first.")
         } catch {
             SiriTelemetry.intent("startListening", outcome: SiriTelemetry.outcome(error), started: started)
-            return .result(dialog: "Open Omi to start listening.")
+            return .result(dialog: "Open cutstone record to start listening.")
         }
     }
 }
 
 @available(iOS 16.0, *)
 struct StopOmiListeningIntent: AppIntent {
-    static var title: LocalizedStringResource = "Stop listening with Omi"
+    static var title: LocalizedStringResource = "Stop listening with cutstone record"
     static var openAppWhenRun: Bool = true
     func perform() async throws -> some IntentResult & ProvidesDialog {
         let started = Date()
@@ -649,16 +649,16 @@ struct StopOmiListeningIntent: AppIntent {
             try requireSignedInSiriSession()
             try await SiriBridge.shared.setListening(false)
             SiriTelemetry.intent("stopListening", outcome: "ok", started: started)
-            return .result(dialog: "Omi stopped listening.")
+            return .result(dialog: "cutstone record stopped listening.")
         } catch let failure as SiriListeningFailure {
             SiriTelemetry.intent("stopListening", outcome: SiriTelemetry.outcome(failure), started: started)
             return .result(dialog: IntentDialog("\(failure.spokenDialog(starting: false))"))
         } catch SiriSession.Failure.auth {
             SiriTelemetry.intent("stopListening", outcome: "auth", started: started)
-            return .result(dialog: "Open Omi and sign in first.")
+            return .result(dialog: "Open cutstone record and sign in first.")
         } catch {
             SiriTelemetry.intent("stopListening", outcome: SiriTelemetry.outcome(error), started: started)
-            return .result(dialog: "Open Omi to stop listening.")
+            return .result(dialog: "Open cutstone record to stop listening.")
         }
     }
 }
@@ -666,7 +666,7 @@ struct StopOmiListeningIntent: AppIntent {
 /// UI donations carry only an opaque ID; no memory text, task title or transcript.
 @available(iOS 26.0, *)
 struct OmiUiActivityIntent: AppIntent {
-    static var title: LocalizedStringResource = "Continue in Omi"
+    static var title: LocalizedStringResource = "Continue in cutstone record"
     static var supportedModes: IntentModes = .foreground(.immediate)
     @Parameter(title: "Item type") var kind: String
     @Parameter(title: "Item ID") var id: String
@@ -707,11 +707,11 @@ struct OmiAppShortcuts: AppShortcutsProvider {
             "Ask a question in \(.applicationName)",
             "Ask \(.applicationName) something",
             "I have a question for \(.applicationName)"
-        ], shortTitle: "Ask Omi", systemImageName: "bubble.left.and.text.bubble.right")
+        ], shortTitle: "Ask cutstone record", systemImageName: "bubble.left.and.text.bubble.right")
         AppShortcut(intent: OpenOmiChatActionIntent(), phrases: [
             "Open \(.applicationName) chat",
             "Open chat in \(.applicationName)"
-        ], shortTitle: "Open Omi chat", systemImageName: "bubble.left.and.bubble.right")
+        ], shortTitle: "Open cutstone record chat", systemImageName: "bubble.left.and.bubble.right")
         AppShortcut(intent: RememberIntent(), phrases: [
             "Remember something in \(.applicationName)",
             "Tell \(.applicationName) to remember",

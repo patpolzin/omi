@@ -1795,10 +1795,10 @@ class CaptureController extends ChangeNotifier
       return null;
     }
 
-    // Check codec compatibility for custom STT - fallback to default if incompatible.
-    // On-device allowance never falls back to a billed Omi socket (S17).
+    // Custom STT falls back to Omi on a codec it cannot decode, but never from an on-device allowance (S17).
     CustomSttConfig? effectiveConfig = decision.customSttConfig;
-    if (effectiveConfig != null && !TranscriptSocketServiceFactory.isCodecSupportedForCustomStt(codec)) {
+    if (effectiveConfig != null &&
+        !TranscriptSocketServiceFactory.isCodecSupportedForCustomStt(codec, live: effectiveConfig.isLive)) {
       if (TranscriptSocketServiceFactory.shouldBlockUnsupportedCodecFallback(
         codec,
         effectiveConfig,
@@ -2654,7 +2654,7 @@ class CaptureController extends ChangeNotifier
 
   bool get _nativeOmiRawAudioAllowed {
     final config = _preferences.customSttConfig;
-    return !config.isEnabled || config.sendRawAudioToOmi;
+    return config.isEnabled ? config.sendRawAudioToOmi : LocalSttCustody.managedSpeechAllowed;
   }
 
   bool get _shouldEnableNativeBackgroundStreaming =>

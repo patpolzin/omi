@@ -92,10 +92,25 @@ class _ReviewPageState extends State<ReviewPage> {
           if (items.isNotEmpty)
             Padding(
               padding: const EdgeInsetsDirectional.only(end: OmiSpacing.md),
+              // The day's count on a small gem pill.
               child: Center(
-                child: Text(
-                  l10n.reviewRemaining(provider.remainingToday),
-                  style: OmiType.footnote.copyWith(color: OmiColors.textSecondary),
+                child: DecoratedBox(
+                  decoration: OmiGem.decoration(),
+                  child: DecoratedBox(
+                    position: DecorationPosition.foreground,
+                    decoration: OmiGem.gloss(),
+                    child: Padding(
+                      padding: const EdgeInsets.symmetric(horizontal: 12, vertical: 5),
+                      child: Text(
+                        l10n.reviewRemaining(provider.remainingToday),
+                        style: OmiType.footnote.copyWith(
+                          color: OmiGem.foreground,
+                          fontWeight: FontWeight.w600,
+                          shadows: OmiGem.textShadow,
+                        ),
+                      ),
+                    ),
+                  ),
                 ),
               ),
             ),

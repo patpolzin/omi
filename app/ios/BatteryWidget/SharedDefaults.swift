@@ -1,7 +1,7 @@
 import Foundation
 
 /// App Group identifier shared between the main app and the widget extension.
-let appGroupIdentifier = "group.com.friend-app-with-wearable.ios12"
+let appGroupIdentifier = "group.com.patrickpolzin.cutstone.record"
 
 /// Keys used to store device battery data in the shared UserDefaults.
 enum BatteryWidgetKeys {
@@ -27,7 +27,7 @@ struct DeviceBatteryInfo {
     /// Reads the latest device battery info from the shared App Group UserDefaults.
     static func fromSharedDefaults() -> DeviceBatteryInfo {
         let defaults = UserDefaults(suiteName: appGroupIdentifier)
-        let name = defaults?.string(forKey: BatteryWidgetKeys.deviceName) ?? "Omi"
+        let name = defaults?.string(forKey: BatteryWidgetKeys.deviceName) ?? "cutstone record"
         let battery = defaults?.integer(forKey: BatteryWidgetKeys.batteryLevel) ?? -1
         let type = defaults?.string(forKey: BatteryWidgetKeys.deviceType) ?? "omi"
         let connected = defaults?.bool(forKey: BatteryWidgetKeys.isConnected) ?? false

@@ -245,7 +245,7 @@ class OmiBleForegroundService : Service() {
 
             startStabilityTimer(addr)
             bleManager.startRssiKeepAlive(addr)
-            updateNotification("Connected to Omi")
+            updateNotification("Connected to cutstone record")
         }
 
         override fun onGattDisconnected(address: String, gattHash: Int, status: Int) {
@@ -524,7 +524,7 @@ class OmiBleForegroundService : Service() {
             managed.currentGattHash = gatt.hashCode()
             managed.connectionStartTime = System.currentTimeMillis()
             managed.currentAttemptEstablished = false
-            updateNotification("Connecting to Omi...")
+            updateNotification("Connecting to cutstone record...")
         }
     }
 
@@ -576,7 +576,7 @@ class OmiBleForegroundService : Service() {
         managed.currentAttemptEstablished = true
         discardUnmeasuredAudioOutage(addr)
         healthSessions.start(addr, System.currentTimeMillis(), DeviceHealthPersistence.build(this))
-        updateNotification("Connected to Omi")
+        updateNotification("Connected to cutstone record")
         notifyReadyForConnectedGatt(addr)
     }
 
@@ -898,7 +898,7 @@ class OmiBleForegroundService : Service() {
         // a process kill with the screen locked, or a CompanionDeviceService callback. An uncaught throw
         // silently kills the whole process ("app just disappears"). Stop cleanly instead of crashing.
         try {
-            startForeground(NOTIFICATION_ID, buildNotification("Connecting to Omi..."))
+            startForeground(NOTIFICATION_ID, buildNotification("Connecting to cutstone record..."))
         } catch (e: Exception) {
             Log.e(TAG, "startForeground failed; stopping service instead of crashing", e)
             stopSelf()
@@ -1313,10 +1313,10 @@ class OmiBleForegroundService : Service() {
     private fun createNotificationChannel() {
         val channel = NotificationChannel(
             CHANNEL_ID,
-            "Omi BLE Connection",
+            "cutstone record BLE Connection",
             NotificationManager.IMPORTANCE_LOW
         ).apply {
-            description = "Shows Omi device connection status"
+            description = "Shows cutstone record device connection status"
             setShowBadge(false)
         }
         getSystemService(NotificationManager::class.java).createNotificationChannel(channel)
@@ -1329,7 +1329,7 @@ class OmiBleForegroundService : Service() {
         } else null
 
         return NotificationCompat.Builder(this, CHANNEL_ID)
-            .setContentTitle("Omi")
+            .setContentTitle("cutstone record")
             .setContentText(contentText)
             .setSmallIcon(applicationInfo.icon)
             .setPriority(NotificationCompat.PRIORITY_LOW)

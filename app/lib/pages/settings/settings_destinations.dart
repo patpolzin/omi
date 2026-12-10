@@ -42,6 +42,7 @@ import 'package:omi/pages/settings/voice_settings_page.dart';
 import 'package:omi/ui/ui.dart';
 import 'package:omi/utils/other/temp.dart';
 import 'package:omi/utils/platform/platform_manager.dart';
+import 'package:omi/env/no_paywall.dart';
 
 /// Opens [destination] from Settings (a row or a search result).
 ///
@@ -72,6 +73,7 @@ Future<void> openSettingsDestination(BuildContext context, SettingsDestination d
     case SettingsDestination.planAndUsage:
       await routeToPage(context, const UsagePage());
     case SettingsDestination.upgrade:
+      if (NoPaywall.enabled) return;
       PlatformManager.instance.analytics.track('Settings Upgrade Row Tapped');
       final usage = context.read<UsageProvider>();
       if (usage.subscription?.trialEligible == true && usage.subscription?.subscription.plan.isPaid != true) {

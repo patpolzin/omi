@@ -1,5 +1,11 @@
 # Mobile on-device overflow
 
+A build with `OMI_ON_DEVICE_FIRST` on (the default; see `lib/env/on_device_first.dart`) opens
+this gate without the remote flag and starts the transcriber enabled. On such a build every
+recording admitted from pendant storage or a native batch file is phone-only, and a recording
+made during a live session waits for that session's verdict before the runner may take it
+(`LocalSttCustody.backgroundMayTranscribe`).
+
 Everything, including the enhanced iOS freemium provider, is behind the default-off
 `mobile-on-device-overflow` gate. A debug build can override it with
 `--dart-define=OMI_ON_DEVICE_OVERFLOW=true`. No remote flag is changed by the app.
@@ -35,6 +41,13 @@ before loading the shared WAL index. Workers have an eight-minute time budget
 and retain audio for retry if stopped. Both OS schedulers are best effort. “As you talk” works from finalized
 WAL/native batch files, so its latency includes the existing file rotation
 boundary (native pendant batches currently rotate at 15 minutes).
+
+Bee (AAC) and Friend (LC3) audio decodes on the phone: LC3 in Dart, AAC through the
+platform decoder, which only the buffered speech socket and this runner can await.
+On an on-device-first build the live route is the phone's own recognizer, so live audio
+is never held back for a later run: `shouldKeepAudioLocal` stays false and the native
+writers record no overflow copy. The runner takes stored and batch recordings, a
+Friend batch file (`lc3_fs1030`) among them.
 
 Foundation Models availability is checked at runtime. Fresh sessions summarize
 bounded UTF-8 chunks, then reduce notes to the projection limits. A local summary

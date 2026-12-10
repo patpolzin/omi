@@ -68,7 +68,7 @@ class LeaveFlowStepScaffold extends StatelessWidget {
       child: GestureDetector(
         onTap: () => FocusScope.of(context).unfocus(),
         child: Scaffold(
-          backgroundColor: OmiColors.surface0,
+          backgroundColor: Colors.transparent,
           appBar: AppBar(
             leading: OmiBackButton(onPressed: canPop ? null : () {}),
             title: _StepIndicator(step: step, count: stepCount),

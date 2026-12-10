@@ -17,6 +17,8 @@ import 'package:omi/services/on_device/on_device_projection.dart';
 import 'package:omi/services/on_device/on_device_provenance.dart';
 import 'package:omi/services/on_device/on_device_settings.dart';
 import 'package:omi/services/on_device/on_device_transcription_controller.dart';
+import 'package:omi/services/on_device/on_device_tuning.dart';
+import 'package:omi/services/on_device/phone_power_source.dart';
 import 'package:omi/services/wals/local_wal_sync.dart';
 import 'package:omi/services/wals/wal.dart';
 import 'package:omi/services/wals/wal_interfaces.dart';
@@ -481,5 +483,104 @@ void main() {
     expect(onDeviceTranscriptHash([segment(' hello ')]), onDeviceTranscriptHash([segment('hello')]));
     expect(onDeviceTranscriptHash([segment('hello')]), isNot(onDeviceTranscriptHash([segment('hello', user: true)])));
     expect(onDeviceTranscriptHash([]), 'e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855');
+  });
+
+  group('a recording that cannot be transcribed', () {
+    late Wal silent;
+    late Wal spoken;
+    late OnDeviceTranscriptionController controller;
+    late OnDeviceRunner runner;
+    late List<ServerConversation> rows;
+    late DateTime now;
+    var silentAttempts = 0;
+
+    Future<void> audio(String name, int sample, {bool truncated = false}) async {
+      final builder = BytesBuilder();
+      for (var i = 0; i < 100; i++) {
+        builder.add((ByteData(4)..setUint32(0, 320, Endian.little)).buffer.asUint8List());
+        builder.add(Uint8List(320)..fillRange(0, 320, sample));
+      }
+      if (truncated) builder.add([5, 0]);
+      await File('${directory.path}/$name').writeAsBytes(builder.takeBytes());
+    }
+
+    Wal phoneOnly(String name, int start) => Wal(
+        timerStart: start,
+        codec: BleAudioCodec.pcm16,
+        seconds: 1,
+        status: WalStatus.miss,
+        storage: WalStorage.disk,
+        filePath: name,
+        onDeviceOnly: true);
+
+    setUp(() async {
+      await audio('spoken.bin', 1);
+      silent = phoneOnly('silent.bin', 1700000000);
+      spoken = phoneOnly('spoken.bin', 1700000100);
+      final sync = LocalWalSyncImpl(_Listener(), persistWals: (_) async {});
+      sync.testWals = [silent, spoken];
+      controller = OnDeviceTranscriptionController(
+          model: FakeOnDeviceModel(), power: FakePhonePowerSource(const PhonePowerState(isCharging: true)));
+      controller.debugActivate(settings: const OnDeviceSettings(enabled: true, keepEverythingOnDevice: true));
+      rows = [];
+      now = DateTime(2026, 12, 10, 12);
+      silentAttempts = 0;
+      runner = OnDeviceRunner(
+          sync: sync,
+          controller: controller,
+          publish: rows.add,
+          now: () => now,
+          transcribeChunk: (bytes, language) async {
+            final speech = bytes.skip(44).any((byte) => byte != 0);
+            if (!speech) silentAttempts++;
+            return OnDeviceBatchResult(
+                engine: 'synthetic',
+                text: speech ? 'Spoken words.' : '',
+                words: speech ? const [OnDeviceWord('Spoken words.', 0, 1)] : const []);
+          });
+    });
+
+    tearDown(() {
+      runner.dispose();
+      controller.dispose();
+    });
+
+    test('with no speech in it does not block the one behind it and keeps its audio', () async {
+      await audio('silent.bin', 0);
+
+      await runner.run();
+
+      expect(rows.map((row) => row.id), ['ondevice-${spoken.id}']);
+      expect(silentAttempts, 1);
+      expect(silent.status, WalStatus.miss);
+      expect(File('${directory.path}/silent.bin').existsSync(), isTrue);
+      expect(controller.lastRunFailed, isTrue, reason: 'the reader is told one recording was not transcribed');
+      expect(runner.lastError, isNull, reason: 'an immediate background retry would only repeat the work');
+    });
+
+    test('is tried again only after the retry interval, or when the reader asks', () async {
+      await audio('silent.bin', 0);
+      await runner.run();
+
+      await runner.run();
+      expect(silentAttempts, 1, reason: 'not on every 30-second tick');
+
+      now = now.add(OnDeviceTuning.unusableRecordingRetry);
+      await runner.run();
+      expect(silentAttempts, 2);
+
+      await runner.run(transcribeNow: true);
+      expect(silentAttempts, 3, reason: 'Retry on the failure banner');
+    });
+
+    test('with unreadable frames does not block the one behind it', () async {
+      await audio('silent.bin', 0, truncated: true);
+
+      await runner.run();
+
+      expect(rows.map((row) => row.id), ['ondevice-${spoken.id}']);
+      expect(silent.status, WalStatus.miss);
+      expect(controller.lastRunFailed, isTrue);
+    });
   });
 }

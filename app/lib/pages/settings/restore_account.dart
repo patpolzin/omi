@@ -84,7 +84,7 @@ class _RestoreAccountState extends State<RestoreAccount> {
   Widget build(BuildContext context) {
     final remaining = widget.status.restoreDaysRemainingAt(DateTime.now());
     return Scaffold(
-      backgroundColor: OmiColors.surface0,
+      backgroundColor: Colors.transparent,
       body: SafeArea(
         child: Padding(
           padding: const EdgeInsets.all(OmiSpacing.xl),
@@ -198,7 +198,7 @@ class _AccountDeletionGateState extends State<AccountDeletionGate> {
             );
           }
           return Scaffold(
-            backgroundColor: OmiColors.surface0,
+            backgroundColor: Colors.transparent,
             body: snapshot.connectionState != ConnectionState.done
                 ? const OmiLoadingState()
                 : OmiErrorState(

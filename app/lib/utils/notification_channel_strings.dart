@@ -30,14 +30,14 @@ class NotificationChannelStrings {
 
   /// Display name of the main Omi notification channel.
   static String get omiChannelName {
-    if (_isJapanese) return 'Omi の通知';
-    return 'Omi Notifications';
+    if (_isJapanese) return 'cutstone record の通知';
+    return 'cutstone record notifications';
   }
 
   /// Description of the main Omi notification channel.
   static String get omiChannelDescription {
-    if (_isJapanese) return 'Omi の通知チャンネル';
-    return 'Notification channel for Omi';
+    if (_isJapanese) return 'cutstone record の通知チャンネル';
+    return 'Notification channel for cutstone record';
   }
 
   /// Display name of the foreground-transcription notification channel.

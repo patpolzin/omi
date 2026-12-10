@@ -4,6 +4,7 @@
 ///
 /// | Need | Use |
 /// |---|---|
+/// | Stone page, glass card, gem action, tab underline, icon tile, the mark | `OmiBackdrop`, `OmiGlass`, `OmiGem`, `OmiAccentBar`, `OmiIconTile`, `OmiMark` (see `components/omi_stone.dart`) |
 /// | Colour, type, radius, spacing, motion, haptics | `OmiColors`, `OmiType`, `OmiRadius`, `OmiSpacing`, `OmiMotion.of(context)`, `OmiHaptics` |
 /// | A pushed page | `Scaffold(appBar: AppBar(leading: const OmiBackButton(), title: Text(...)))` — the theme gives the black bar, centred 17pt title, white icons |
 /// | Leaving a modal (sheet, full-screen dialog, viewer) | trailing `OmiCloseButton` |
@@ -47,6 +48,7 @@ export 'components/omi_search_field.dart';
 export 'components/omi_settings.dart';
 export 'components/omi_sheet.dart';
 export 'components/omi_spinner.dart';
+export 'components/omi_stone.dart';
 export 'feedback/omi_clipboard.dart';
 export 'feedback/omi_dialogs.dart';
 export 'feedback/omi_feedback.dart';

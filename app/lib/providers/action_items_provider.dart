@@ -1038,7 +1038,7 @@ class ActionItemsProvider extends ChangeNotifier {
 
         final calendarItemId = await service.addReminder(
           title: item.description,
-          notes: 'From Omi',
+          notes: 'From cutstone record',
           dueDate: item.dueAt,
         );
 

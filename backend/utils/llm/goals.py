@@ -82,7 +82,7 @@ def _get_goal_context(uid: str, goal_title: str) -> Dict[str, str]:
         if recent_messages:
             chat_lines: List[str] = []
             for msg in reversed(recent_messages):  # Chronological order
-                sender = "User" if msg.get('sender') == 'human' else "Omi"
+                sender = "User" if msg.get('sender') == 'human' else "memo"
                 # get('text', '') only defaults an ABSENT key; a stored message with text=None would
                 # make None[:200] raise, and the broad except below then drops the entire chat block
                 # from the goal-advice prompt. The memory block below already guards with if m.get(...).

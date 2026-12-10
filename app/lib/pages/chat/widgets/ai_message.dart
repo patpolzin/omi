@@ -605,31 +605,35 @@ class _NormalMessageWidgetState extends State<NormalMessageWidget> {
         //         ),
         //       )
         //     : const SizedBox.shrink(),
+        // memo's reply sits on a glass card.
         widget.messageText.isEmpty
             ? const SizedBox.shrink()
             : Padding(
-                padding: const EdgeInsets.symmetric(horizontal: 4, vertical: 8),
-                child: Builder(
-                  builder: (context) {
-                    String? selectedText;
-                    return SelectionArea(
-                      onSelectionChanged: (SelectedContent? selectedContent) {
-                        selectedText = selectedContent?.plainText;
-                      },
-                      contextMenuBuilder: (context, selectableRegionState) {
-                        return omiSelectionMenuBuilder(context, selectableRegionState, (text) {
-                          widget.onAskOmi?.call(text);
-                        }, selectedText: selectedText);
-                      },
-                      // Force full available width: SelectionArea + MarkdownBody
-                      // otherwise size to the text's minimum intrinsic width, which
-                      // collapses the message to ~1 word per line on iOS.
-                      child: SizedBox(
-                        width: double.infinity,
-                        child: getMarkdownWidget(context, widget.messageText, onAskOmi: widget.onAskOmi),
-                      ),
-                    );
-                  },
+                padding: const EdgeInsets.symmetric(vertical: 6),
+                child: OmiGlass(
+                  padding: const EdgeInsets.fromLTRB(16, 12, 16, 12),
+                  child: Builder(
+                    builder: (context) {
+                      String? selectedText;
+                      return SelectionArea(
+                        onSelectionChanged: (SelectedContent? selectedContent) {
+                          selectedText = selectedContent?.plainText;
+                        },
+                        contextMenuBuilder: (context, selectableRegionState) {
+                          return omiSelectionMenuBuilder(context, selectableRegionState, (text) {
+                            widget.onAskOmi?.call(text);
+                          }, selectedText: selectedText);
+                        },
+                        // Force full available width: SelectionArea + MarkdownBody
+                        // otherwise size to the text's minimum intrinsic width, which
+                        // collapses the message to ~1 word per line on iOS.
+                        child: SizedBox(
+                          width: double.infinity,
+                          child: getMarkdownWidget(context, widget.messageText, onAskOmi: widget.onAskOmi),
+                        ),
+                      );
+                    },
+                  ),
                 ),
               ),
         if (widget.showTypingIndicator && widget.messageText.isNotEmpty && widget.showThinkingAfterText)

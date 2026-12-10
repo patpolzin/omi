@@ -126,7 +126,7 @@ void main() {
       await tester.pump(const Duration(milliseconds: 250));
       expect(find.byType(RecordingListItem), findsOneWidget);
       expect(find.text('Planning the weekend'), findsOneWidget);
-      if (processing) expect(find.text('Uploaded · processing on Omi'), findsOneWidget);
+      if (processing) expect(find.text('Uploaded · processing on cutstone record'), findsOneWidget);
       expect(tester.takeException(), isNull);
       const output = String.fromEnvironment('CUSTODY_RENDER_OUTPUT');
       if (output.isNotEmpty) {

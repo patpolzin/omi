@@ -4,12 +4,13 @@ import 'package:flutter/services.dart';
 /// Omi colour tokens resolve to the selected light or dark appearance.
 ///
 /// Surfaces step up from the page: surface0 is the page, surface1 holds cards and sheets,
-/// surface2 holds controls on cards, and surface3 is the selected or pressed fill. The dark
-/// palette retains the original iOS dark greys exactly. The light palette uses the iOS grouped
-/// background (#F2F2F7), white cards, and neutral light greys.
+/// surface2 holds controls on cards, and surface3 is the selected or pressed fill. Dark mode is
+/// cleft slate and light mode is limestone; pages that sit on stone use `OmiBackdrop`, and cards
+/// on them use the glass tokens so the stone shows at the edges.
 ///
-/// Accents and primary actions are neutral: white on black in dark mode, black on white in light mode.
-/// Status colours use the corresponding iOS light and dark system variants.
+/// The accent is the turquoise of the cutstone record gem, shaded per appearance so text and
+/// controls in it keep at least 6:1 on the page; [lapis] is the gem's blue, the second stop of
+/// every accent gradient. Status colours use the corresponding iOS light and dark system variants.
 ///
 /// `AppStyles` and `ResponsiveHelper` predate these tokens. Do not add new uses of them.
 ///
@@ -17,7 +18,8 @@ import 'package:flutter/services.dart';
 @immutable
 class OmiPalette {
   const OmiPalette(
-      {required this.surface0,
+      {required this.brightness,
+      required this.surface0,
       required this.surface1,
       required this.surface2,
       required this.surface3,
@@ -37,7 +39,14 @@ class OmiPalette {
       required this.successSurface,
       required this.warning,
       required this.danger,
-      required this.dangerSurface});
+      required this.dangerSurface,
+      required this.lapis,
+      required this.glassFill,
+      required this.glassEdge,
+      required this.glassEdgeLow,
+      required this.glassShadow});
+
+  final Brightness brightness;
 
   final Color surface0;
   final Color surface1;
@@ -63,52 +72,77 @@ class OmiPalette {
   final Color danger;
   final Color dangerSurface;
 
+  /// The gem's lapis blue: the far stop of accent gradients (tab underline, speaker 2).
+  final Color lapis;
+
+  /// A card on stone: mostly opaque, so text reads, with the stone faint at the edges.
+  final Color glassFill;
+
+  /// The lit top edge of a glass card, and the shadowed bottom edge.
+  final Color glassEdge;
+  final Color glassEdgeLow;
+  final Color glassShadow;
+
+  bool get isDark => brightness == Brightness.dark;
+
   static const dark = OmiPalette(
-    surface0: Color(0xFF000000),
-    surface1: Color(0xFF1C1C1E),
-    surface2: Color(0xFF2C2C2E),
-    surface3: Color(0xFF3A3A3C),
-    chipSurface: Color(0xFF2C2C2E),
-    messageSurface: Color(0xFF1C1C1E),
-    categorySurface: Color(0xFF35343B),
-    conversationCard: Color(0xFF1F1F25),
-    sourceBadgeSurface: Color(0xFF2A2A31),
-    border: Color(0xFF3C3C43),
+    brightness: Brightness.dark,
+    surface0: Color(0xFF0B0C0E),
+    surface1: Color(0xFF17191C),
+    surface2: Color(0xFF23262A),
+    surface3: Color(0xFF31353A),
+    chipSurface: Color(0xFF23262A),
+    messageSurface: Color(0xFF17191C),
+    categorySurface: Color(0xFF2A2E33),
+    conversationCard: Color(0xFF15171A),
+    sourceBadgeSurface: Color(0xFF22262B),
+    border: Color(0xFF34383E),
     textPrimary: Color(0xFFFFFFFF),
-    textSecondary: Color(0xFFAEAEB2),
-    textTertiary: Color(0xFF8E8E93),
-    textDisabled: Color(0xFF636366),
-    accent: Color(0xFFFFFFFF),
-    onAccent: Color(0xFF000000),
+    textSecondary: Color(0xFFB4B7BC),
+    textTertiary: Color(0xFF8E9298),
+    textDisabled: Color(0xFF62666C),
+    accent: Color(0xFF3EDBD0), // gem turquoise, 12:1 on slate
+    onAccent: Color(0xFF03201E),
     success: Color(0xFF30D158),
     successSurface: Color(0x2630D158),
     warning: Color(0xFFFF9F0A),
     danger: Color(0xFFFF453A),
     dangerSurface: Color(0x26FF453A),
+    lapis: Color(0xFF4A66F0),
+    glassFill: Color(0xE0141619),
+    glassEdge: Color(0x47FFFFFF),
+    glassEdgeLow: Color(0x14FFFFFF),
+    glassShadow: Color(0x99000000),
   );
 
   static const light = OmiPalette(
-    surface0: Color(0xFFF2F2F7),
-    surface1: Color(0xFFFFFFFF),
-    surface2: Color(0xFFE5E5EA),
-    surface3: Color(0xFFD1D1D6),
-    chipSurface: Color(0xFFE5E5EA),
-    messageSurface: Color(0xFFE5E5EA),
-    categorySurface: Color(0xFFF2F2F7),
-    conversationCard: Color(0xFFFFFFFF),
-    sourceBadgeSurface: Color(0xFFE5E5EA),
-    border: Color(0xFFC6C6C8),
+    brightness: Brightness.light,
+    surface0: Color(0xFFEDE9E2),
+    surface1: Color(0xFFFAF8F4),
+    surface2: Color(0xFFE5E0D7),
+    surface3: Color(0xFFD5CFC4),
+    chipSurface: Color(0xFFE0DAD0),
+    messageSurface: Color(0xFFE5E0D7),
+    categorySurface: Color(0xFFEDE9E2),
+    conversationCard: Color(0xFFFAF8F4),
+    sourceBadgeSurface: Color(0xFFE5E0D7),
+    border: Color(0xFFCFC8BC),
     textPrimary: Color(0xFF000000),
     textSecondary: Color(0x993C3C43),
-    textTertiary: Color(0xFF636366),
-    textDisabled: Color(0xFFAEAEB2),
-    accent: Color(0xFF000000),
+    textTertiary: Color(0xFF5F6166),
+    textDisabled: Color(0xFFA9A69F),
+    accent: Color(0xFF08605B), // gem turquoise, deepened to 6:1 on limestone
     onAccent: Color(0xFFFFFFFF),
     success: Color(0xFF34C759),
     successSurface: Color(0x2634C759),
     warning: Color(0xFFFF9500),
     danger: Color(0xFFFF3B30),
     dangerSurface: Color(0x26FF3B30),
+    lapis: Color(0xFF2A3DA8),
+    glassFill: Color(0xEBFBFAF7),
+    glassEdge: Color(0xFFFFFFFF),
+    glassEdgeLow: Color(0x29000000),
+    glassShadow: Color(0x33000000),
   );
 }
 
@@ -140,6 +174,12 @@ abstract final class OmiColors {
   static Color get warning => active.warning;
   static Color get danger => active.danger;
   static Color get dangerSurface => active.dangerSurface;
+  static Color get lapis => active.lapis;
+  static Color get glassFill => active.glassFill;
+  static Color get glassEdge => active.glassEdge;
+  static Color get glassEdgeLow => active.glassEdgeLow;
+  static Color get glassShadow => active.glassShadow;
+  static bool get isDark => active.isDark;
 }
 
 /// Omi's type ramp, modelled on iOS text styles so that sizes land where the app's text already

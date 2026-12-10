@@ -195,6 +195,7 @@ def test_every_degrade_counts_even_after_the_process_log_fired(monkeypatch, fall
 
 def test_gemini_embed_query_degrade_records_fallback_telemetry(monkeypatch, fallback_counter):
     _gateway_mode(monkeypatch)
+    monkeypatch.setenv('GEMINI_API_KEY', 'test-gemini-key-not-real')
 
     def handler(_request: httpx.Request) -> httpx.Response:
         return httpx.Response(200, json={'embedding': {'values': [0.6]}})

@@ -69,8 +69,10 @@ class _ReviewEntryCardState extends State<ReviewEntryCard> with WidgetsBindingOb
         excludeSemantics: true,
         child: Material(
           key: const Key('review_entry_card'),
-          color: OmiColors.surface1,
-          borderRadius: OmiRadius.lgAll,
+          color: OmiColors.glassFill,
+          shape: RoundedRectangleBorder(borderRadius: OmiRadius.lgAll, side: BorderSide(color: OmiColors.glassEdgeLow)),
+          shadowColor: OmiColors.glassShadow,
+          elevation: 6,
           child: InkWell(
             borderRadius: OmiRadius.lgAll,
             onTap: () => routeToPage(context, const ReviewPage()),

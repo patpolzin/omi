@@ -1,5 +1,6 @@
 import 'package:flutter/material.dart';
 
+import 'package:omi/ui/omi_routes.dart';
 import 'package:omi/pages/apps/widgets/omi_web_page.dart';
 import 'package:omi/utils/l10n_extensions.dart';
 import 'package:omi/utils/platform/platform_manager.dart';
@@ -17,7 +18,7 @@ Future<void> openOmiShop(BuildContext context, {required String source}) async {
   final title = context.l10n.getOmiDevice;
   // Presented as a sheet that slides up, with Close rather than Back: it is a detour, not a step.
   await Navigator.of(context).push(
-    MaterialPageRoute<void>(
+    omiPageRoute<void>(
       fullscreenDialog: true,
       builder: (_) => OmiWebPage(title: title, url: omiShopUrl(source), showClose: true),
     ),

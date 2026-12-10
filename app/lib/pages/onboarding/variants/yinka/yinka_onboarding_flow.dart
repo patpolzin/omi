@@ -24,6 +24,7 @@ import 'package:omi/utils/device.dart';
 import 'package:omi/utils/l10n_extensions.dart';
 import 'package:omi/utils/other/temp.dart';
 import 'package:omi/utils/platform/platform_manager.dart';
+import 'package:omi/env/no_paywall.dart';
 
 /// Yinka's first-run onboarding (PR #21445) as the `yinka` arm of `onboarding-variant`: Name →
 /// Permissions → Language → Connect Omi → the activation (a first real conversation, its summary
@@ -132,6 +133,7 @@ class _YinkaOnboardingFlowState extends State<YinkaOnboardingFlow> {
   /// The paywall inside the activation, between the celebration and the rating ask: the paywall
   /// experiment's arm when the reader is in one; control keeps the onboarding sheet.
   Future<void> _showPaywall() async {
+    if (NoPaywall.enabled) return;
     _paywallShown = true;
     unawaited(context.read<UsageProvider>().fetchSubscription());
     if (await PaywallRouter.openVariant(context, source: 'onboarding')) return;
@@ -198,7 +200,7 @@ class _YinkaOnboardingFlowState extends State<YinkaOnboardingFlow> {
       child: GestureDetector(
         onTap: () => FocusScope.of(context).unfocus(),
         child: Scaffold(
-          backgroundColor: OmiColors.surface0,
+          backgroundColor: Colors.transparent,
           body: OnboardingStepLayout(
             reserveHeader: _index == kConnectOmiPage,
             onBack: previous == null ? null : _goBack,

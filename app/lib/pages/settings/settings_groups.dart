@@ -154,7 +154,7 @@ class _RecordingGroupPageState extends State<RecordingGroupPage> with _GroupRows
   final _prefs = SharedPreferencesUtil();
 
   String _transcriptionValue() {
-    return _prefs.useCustomStt ? SttProviderConfig.get(_prefs.customSttConfig.provider).displayName : 'Omi';
+    return _prefs.useCustomStt ? SttProviderConfig.get(_prefs.customSttConfig.provider).displayName : 'cutstone record';
   }
 
   String _voiceResponseModeLabel(int mode) {
@@ -424,7 +424,9 @@ class _HelpAboutGroupPageState extends State<HelpAboutGroupPage> with _GroupRows
   }
 
   Future<void> _copyVersionInfo() async {
-    final versionPart = _buildNumber != null ? 'Omi AI ${_version ?? ""} ($_buildNumber)' : 'Omi AI ${_version ?? ""}';
+    final versionPart = _buildNumber != null
+        ? 'cutstone record ${_version ?? ""} ($_buildNumber)'
+        : 'cutstone record ${_version ?? ""}';
     final devicePart = _shortDeviceInfo ?? context.l10n.unknownDevice;
     await OmiClipboard.copy(context, '$versionPart — $devicePart');
   }

@@ -16,6 +16,7 @@ import 'on_device_segment_upload.dart';
 import 'on_device_segment_snapshot.dart';
 import 'package:omi/services/experiments/client_refactor_flags.dart';
 import 'package:omi/env/env.dart';
+import 'package:omi/env/on_device_first.dart';
 import 'package:omi/services/on_device/on_device_engine.dart';
 import 'package:omi/services/on_device/on_device_projection.dart';
 import 'package:omi/services/on_device/on_device_provenance.dart';
@@ -25,13 +26,20 @@ import 'package:omi/services/sockets/on_device_whisper_provider.dart';
 import 'package:omi/services/freemium_transcription_service.dart';
 import 'package:omi/services/wals/local_wal_sync.dart';
 import 'package:omi/services/wals/wal.dart';
+import 'package:omi/backend/schema/bt_device/bt_device.dart';
+import 'package:omi/utils/audio/aac/adts.dart';
 import 'package:omi/utils/audio/audio_transcoder.dart';
 
 /// Read only complete frames. Malformed custody is an error, never a partial success.
-Stream<List<Uint8List>> readOnDeviceChunks(File file, int framesPerSecond) async* {
+///
+/// A chunk holds [OnDeviceTuning.decodeChunkSeconds] of audio: counted in frames at [framesPerSecond], or, for a
+/// codec whose frames state their own length, measured with [frameSeconds].
+Stream<List<Uint8List>> readOnDeviceChunks(File file, int framesPerSecond,
+    {double Function(Uint8List frame)? frameSeconds}) async* {
   if (framesPerSecond <= 0) throw const FormatException('Invalid frame rate');
   final handle = await file.open();
   final frames = <Uint8List>[];
+  var seconds = 0.0;
   try {
     while (true) {
       final header = await handle.read(4);
@@ -41,8 +49,15 @@ Stream<List<Uint8List>> readOnDeviceChunks(File file, int framesPerSecond) async
       if (length == 0 || length > 1024 * 1024) throw const FormatException('Invalid WAL frame');
       final payload = await handle.read(length);
       if (payload.length != length) throw const FormatException('Truncated WAL payload');
+      final measured = frameSeconds?.call(payload);
+      if (measured != null && frames.isNotEmpty && seconds + measured > OnDeviceTuning.decodeChunkSeconds) {
+        yield List.of(frames);
+        frames.clear();
+        seconds = 0;
+      }
       frames.add(payload);
-      if (frames.length == framesPerSecond * OnDeviceTuning.decodeChunkSeconds) {
+      seconds += measured ?? 0;
+      if (measured == null && frames.length == framesPerSecond * OnDeviceTuning.decodeChunkSeconds) {
         yield List.of(frames);
         frames.clear();
       }
@@ -53,7 +68,17 @@ Stream<List<Uint8List>> readOnDeviceChunks(File file, int framesPerSecond) async
   }
 }
 
+double _aacSeconds(Uint8List frame) =>
+    AdtsFrame.parse(frame)?.seconds ?? (throw const FormatException('Invalid AAC frame'));
+
 class PreparedContinuationDisabled implements Exception {}
+
+/// A recording the transcriber cannot turn into a transcript: no speech, unreadable frames, or more
+/// text than one upload takes. Its audio stays on the phone, and the recordings behind it go on.
+class OnDeviceRecordingUnusable implements Exception {
+  const OnDeviceRecordingUnusable(this.reason);
+  final String reason;
+}
 
 /// Owns only finalized phone-only WALs. The WAL generation fences every asynchronous publish.
 class OnDeviceRunner with WidgetsBindingObserver {
@@ -63,13 +88,19 @@ class OnDeviceRunner with WidgetsBindingObserver {
       required this.publish,
       this.transcribeChunk,
       this.send,
-      this.cloudBaseUrl});
+      this.cloudBaseUrl,
+      DateTime Function()? now})
+      : _now = now ?? DateTime.now;
   final LocalWalSyncImpl sync;
   final OnDeviceTranscriptionController controller;
   final void Function(ServerConversation) publish;
   final Future<OnDeviceBatchResult> Function(Uint8List, String)? transcribeChunk;
   final ApiSend? send;
   final String? cloudBaseUrl;
+  final DateTime Function() _now;
+
+  /// When each unusable recording may next be tried. Kept in memory: a restart tries each once more.
+  final _retryAt = <String, DateTime>{};
   Timer? _timer;
   bool _busy = false;
   Completer<void>? _runDone;
@@ -144,13 +175,7 @@ class OnDeviceRunner with WidgetsBindingObserver {
         controller.recordProvenance(row.id, OnDeviceProvenance.fromConversation(row)!);
         if (_published.add(row.id)) publish(row);
       }
-      final pending = all
-          .where((w) =>
-              w.onDeviceOnly &&
-              w.storage == WalStorage.disk &&
-              w.status == WalStatus.miss &&
-              w.onDeviceConversation == null)
-          .toList();
+      final pending = sync.onDeviceRunnerPending(all);
       pendingSeconds = pending.fold(0, (sum, w) => sum + w.seconds);
       controller.setPendingSeconds(pendingSeconds);
       if (!controller.settings.enabled) return;
@@ -163,17 +188,31 @@ class OnDeviceRunner with WidgetsBindingObserver {
       final hasModel = controller.model.status.isInstalled;
       final resumePrepared = !hasModel && await ClientRefactorFlags.chunkUploads();
       if (!hasModel && !(resumePrepared && pending.any((w) => w.onDevicePreparedUpload != null))) return;
+      final now = _now();
+      bool waits(Wal wal) => !transcribeNow && (_retryAt[wal.id]?.isAfter(now) ?? false);
+      if (pending.isNotEmpty && pending.every(waits)) return;
       final decision =
           await controller.evaluate(pendingAudio: Duration(seconds: pendingSeconds), transcribeNow: transcribeNow);
       if (!decision.shouldRun) return;
       controller.markRunFailure(false);
       controller.markRun(running: true);
+      var unusable = false;
       for (final wal in pending) {
         if (!hasModel && (!resumePrepared || wal.onDevicePreparedUpload == null)) continue;
         if (_cancelled || generation != sync.sessionGeneration) return;
-        await _process(wal, generation);
+        if (waits(wal)) continue;
+        try {
+          await _process(wal, generation);
+          _retryAt.remove(wal.id);
+        } on OnDeviceRecordingUnusable {
+          unusable = true;
+          _retryAt[wal.id] = now.add(OnDeviceTuning.unusableRecordingRetry);
+        }
       }
+      // An unusable recording is reported to the reader, not to the scheduler: running again at once
+      // would only repeat the same work.
       lastError = null;
+      if (unusable) controller.markRunFailure(true);
     } catch (error) {
       // Keep original bytes and retry from them. No transcript content in error logs.
       if (_cancelled || (error is PlatformException && error.code == 'CANCELLED')) {
@@ -193,7 +232,7 @@ class OnDeviceRunner with WidgetsBindingObserver {
 
   Future<void> _process(Wal wal, int generation) async {
     final path = await Wal.getFilePath(wal.filePath);
-    if (path == null) throw StateError('Missing WAL path');
+    if (path == null) throw const OnDeviceRecordingUnusable('missing_file');
     final chunked = await ClientRefactorFlags.chunkUploads();
     if (_cancelled || generation != sync.sessionGeneration) return;
     if (!chunked && wal.onDevicePreparedUpload != null) {
@@ -218,18 +257,23 @@ class OnDeviceRunner with WidgetsBindingObserver {
       if (model == null) throw StateError('Whisper model unavailable');
       whisper = OnDeviceWhisperProvider(modelPath: model, language: language, onDeviceOverflowEnabled: true);
     }
+    // AAC frames state their own length; every other codec here has a fixed frame rate.
+    final aac = wal.codec == BleAudioCodec.aac;
+    final fps = wal.codec.getFramesPerSecond();
     final transcoder = wal.codec.isOpusSupported()
         ? OpusToWavTranscoder(sampleRate: wal.sampleRate, channels: wal.channel)
-        : PcmToWavTranscoder(sampleRate: wal.sampleRate, channels: wal.channel);
+        : aac || wal.codec == BleAudioCodec.lc3FS1030
+            ? AudioTranscoderFactory.createToWav(sourceCodec: wal.codec, sampleRate: wal.sampleRate)
+            : PcmToWavTranscoder(sampleRate: wal.sampleRate, channels: wal.channel);
     final segments = prepared?.segments ?? <TranscriptSegment>[];
     var offset = prepared?.duration ?? 0.0;
     var engine = prepared?.engine ?? 'whisper_tiny';
     if (prepared == null) {
       try {
-        await for (final frames in readOnDeviceChunks(File(path), wal.codec.getFramesPerSecond())) {
+        await for (final frames in readOnDeviceChunks(File(path), fps, frameSeconds: aac ? _aacSeconds : null)) {
           if (_cancelled || generation != sync.sessionGeneration) return;
-          final wav = transcoder.transcodeFrames(frames);
-          final duration = frames.length / wal.codec.getFramesPerSecond();
+          final wav = await transcoder.decodeFrames(frames);
+          final duration = aac ? frames.fold(0.0, (sum, f) => sum + _aacSeconds(f)) : frames.length / fps;
           List<OnDeviceWord> words;
           if (Platform.isIOS || transcribeChunk != null) {
             final result = transcribeChunk != null
@@ -261,13 +305,17 @@ class OnDeviceRunner with WidgetsBindingObserver {
           offset += duration;
           controller.setProgress(wal.seconds > 0 ? (offset / wal.seconds).clamp(0, 1) : 0);
         }
+      } on FormatException {
+        throw const OnDeviceRecordingUnusable('unreadable_audio');
+      } on ArgumentError {
+        throw const OnDeviceRecordingUnusable('unreadable_audio');
       } finally {
         whisper?.dispose();
       }
     }
-    if (segments.isEmpty) throw StateError('No speech recognized; audio retained');
+    if (segments.isEmpty) throw const OnDeviceRecordingUnusable('no_speech');
     // refactor: superseded by on_device_segment_upload when clients_from_segments_chunks=serve
-    if (!chunked && segments.length > 500) throw StateError('Transcript exceeds ingestion limit; audio retained');
+    if (!chunked && segments.length > 500) throw const OnDeviceRecordingUnusable('transcript_too_long');
     if (_cancelled || generation != sync.sessionGeneration) return;
     final started = DateTime.fromMillisecondsSinceEpoch(wal.timerStart * 1000, isUtc: true);
     final finished = started.add(Duration(milliseconds: (offset * 1000).round()));
@@ -362,8 +410,10 @@ class OnDeviceRunner with WidgetsBindingObserver {
     json['on_device_provenance'] = {
       'engine': engine,
       'summary': summary.name,
-      'reason':
-          controller.settings.saveLiveHours ? OnDeviceReason.savingLiveHours.name : OnDeviceReason.liveHoursUsed.name
+      // On an on-device-first build the phone transcribes by choice, not because a limit was hit.
+      'reason': controller.settings.saveLiveHours || OnDeviceFirst.enabled
+          ? OnDeviceReason.savingLiveHours.name
+          : OnDeviceReason.liveHoursUsed.name
     };
     if (!await sync.persistOnDeviceConversation(wal, json, generation)) return;
     final stored = ServerConversation.fromJson(json);

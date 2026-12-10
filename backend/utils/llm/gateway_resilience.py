@@ -15,6 +15,7 @@ from collections.abc import Callable
 
 import httpx
 
+from config.private_llm import private_llm_settings
 from utils.metrics import LLM_GATEWAY_CIRCUIT_OPEN, LLM_GATEWAY_CLIENT_FIRST_BYTE_SECONDS
 
 GATEWAY_CONNECT_TIMEOUT_SECONDS_ENV = 'OMI_LLM_GATEWAY_CONNECT_TIMEOUT_SECONDS'
@@ -37,7 +38,7 @@ def gateway_transport_timeout() -> httpx.Timeout:
     """
 
     connect = _positive_float(GATEWAY_CONNECT_TIMEOUT_SECONDS_ENV, DEFAULT_GATEWAY_CONNECT_TIMEOUT_SECONDS)
-    first_byte = _positive_float(GATEWAY_FIRST_BYTE_TIMEOUT_SECONDS_ENV, DEFAULT_GATEWAY_FIRST_BYTE_TIMEOUT_SECONDS)
+    first_byte = gateway_first_byte_timeout_seconds()
     return httpx.Timeout(connect=connect, read=first_byte, write=first_byte, pool=connect)
 
 
@@ -46,7 +47,20 @@ def gateway_connect_timeout_seconds() -> float:
 
 
 def gateway_first_byte_timeout_seconds() -> float:
-    return _positive_float(GATEWAY_FIRST_BYTE_TIMEOUT_SECONDS_ENV, DEFAULT_GATEWAY_FIRST_BYTE_TIMEOUT_SECONDS)
+    return _positive_float(GATEWAY_FIRST_BYTE_TIMEOUT_SECONDS_ENV, _default_first_byte_timeout_seconds())
+
+
+def _default_first_byte_timeout_seconds() -> float:
+    """The default deadline; an explicit environment value still wins.
+
+    A private provider (Maple Proxy, a local model) answers more slowly than the
+    hosted models the 15s default was sized for, and a non-streamed answer sends no
+    byte until it is complete, so private mode uses the private request deadline.
+    """
+    settings = private_llm_settings()
+    if settings is not None:
+        return settings.request_timeout_seconds
+    return DEFAULT_GATEWAY_FIRST_BYTE_TIMEOUT_SECONDS
 
 
 def observe_gateway_first_byte(*, feature: str, started_at: float, outcome: str) -> None:

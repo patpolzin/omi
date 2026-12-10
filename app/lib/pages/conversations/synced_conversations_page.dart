@@ -16,9 +16,9 @@ class SyncedConversationsPage extends StatelessWidget {
     return Scaffold(
       appBar: AppBar(
         title: Text(context.l10n.processedConversations),
-        backgroundColor: OmiColors.surface0,
+        backgroundColor: Colors.transparent,
       ),
-      backgroundColor: OmiColors.surface0,
+      backgroundColor: Colors.transparent,
       body: Consumer<SyncProvider>(
         builder: (context, syncProvider, child) {
           return SingleChildScrollView(

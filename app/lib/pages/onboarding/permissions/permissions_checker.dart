@@ -48,7 +48,7 @@ class _PermissionsInterstitialPageState extends State<PermissionsInterstitialPag
   @override
   Widget build(BuildContext context) {
     return Scaffold(
-      backgroundColor: OmiColors.surface0,
+      backgroundColor: Colors.transparent,
       body: Column(
         children: [
           // Omi logo in the top area, biased toward bottom

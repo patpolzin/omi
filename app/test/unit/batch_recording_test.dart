@@ -74,6 +74,15 @@ void _runBatchRecordingInfoFromFileNameTests() {
       expect(info.timerStart, 1735689600);
     });
 
+    test('parses a Friend recording as LC3 with the frame size the writer recorded', () {
+      final info = BatchRecordingInfo.fromFileName('audio_omibatch_lc3_fs1030_16000_1_fs160_1735689600.bin');
+      expect(info, isNotNull);
+      expect(info!.codec, BleAudioCodec.lc3FS1030, reason: 'the codec name carries its own _fs token');
+      expect(info.frameSize, 160);
+      expect(info.sampleRate, 16000);
+      expect(info.secondsFromFrameCount(1000), 10);
+    });
+
     test('parses the limitless flash-drain marker (omibatchlimitless)', () {
       final info = BatchRecordingInfo.fromFileName(
         'audio_${limitlessBatchRecordingDevice}_opus_fs320_16000_1_fs320_1735689600.bin',

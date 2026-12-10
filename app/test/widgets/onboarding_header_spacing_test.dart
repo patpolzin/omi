@@ -44,7 +44,7 @@ void main() {
         );
         await tester.pumpAndSettle();
         final back = find.byKey(const Key('onboarding_back'));
-        final title = find.text('Let Omi get to know you');
+        final title = find.text('Let cutstone record get to know you');
         final scroll = find.byKey(const Key('introduction_scroll'));
         final headerBottom = tester.getRect(find.byType(OnboardingProgressDots)).bottom;
         expect(tester.getRect(title).top, greaterThanOrEqualTo(headerBottom));

@@ -134,12 +134,32 @@ class PurePollingSocket implements IPureSocket {
 
   int get _totalBufferBytes => _audioFrames.fold<int>(0, (sum, frame) => sum + frame.length);
 
-  Future<void> _flushBuffer() async {
+  /// Consecutive undecodable buffers after which the decoder itself is taken to be broken.
+  static const maxDecodeFailures = 3;
+  int _decodeFailures = 0;
+
+  /// Whether the audio left at disconnect holds at least a second, by the codec's own clock. Less
+  /// cannot hold a word, and audio with no clock keeps the size rule.
+  bool get _tailHoldsSpeech {
+    final transcoder = config.transcoder;
+    if (transcoder == null) return false;
+    var seconds = 0.0;
+    for (final frame in _audioFrames) {
+      seconds += transcoder.sourceSeconds(frame);
+      if (seconds >= 1) return true;
+    }
+    return false;
+  }
+
+  /// Sends the buffer to the recognizer once it reaches the flush size. [tail] is the flush at
+  /// disconnect: no later tick will come, so a shorter buffer goes too, or a session's last words
+  /// would be lost.
+  Future<void> _flushBuffer({bool tail = false}) async {
     if (_audioFrames.isEmpty || _status != PurePollingStatus.connected) {
       return;
     }
 
-    if (_totalBufferBytes < config.minBufferSizeBytes || _isProcessing) {
+    if (_isProcessing || _totalBufferBytes < config.minBufferSizeBytes && !(tail && _tailHoldsSpeech)) {
       return;
     }
 
@@ -170,11 +190,23 @@ class PurePollingSocket implements IPureSocket {
 
     if (config.transcoder != null) {
       try {
-        audioData = config.transcoder!.transcodeFrames(frames);
+        audioData = await config.transcoder!.decodeFrames(frames);
+        _decodeFailures = 0;
       } catch (e, trace) {
         Logger.debug("[Polling] Transcoding error: $e");
         _isProcessing = false;
-        onError(e, trace);
+        if (generation != _connectionGeneration) return;
+        // One buffer that cannot be decoded is skipped: the audio after it is still good, and the
+        // clock moves past it so later segments keep their place. A decoder that keeps failing is
+        // reported, which ends the session as before.
+        final skipped = frames.fold<double>(0, (sum, frame) => sum + config.transcoder!.sourceSeconds(frame));
+        _audioOffsetSeconds += skipped;
+        DebugLogManager.logWarning('polling_socket_decode_skipped', {
+          'service_id': config.serviceId ?? 'Polling',
+          'skipped_seconds': skipped,
+          'consecutive': _decodeFailures + 1,
+        });
+        if (++_decodeFailures >= maxDecodeFailures) onError(e, trace);
         return;
       }
     } else {
@@ -265,7 +297,7 @@ class PurePollingSocket implements IPureSocket {
     _bufferFlushTimer?.cancel();
 
     if (_audioFrames.isNotEmpty && !_isProcessing) {
-      await _flushBuffer();
+      await _flushBuffer(tail: true);
     }
 
     _connectionGeneration++;
@@ -281,6 +313,7 @@ class PurePollingSocket implements IPureSocket {
     _bufferFlushTimer?.cancel();
     _audioFrames.clear();
     _audioOffsetSeconds = 0;
+    _decodeFailures = 0;
     sttProvider.dispose();
   }
 

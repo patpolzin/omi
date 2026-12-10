@@ -18,15 +18,15 @@ final class SpotlightTests: XCTestCase {
         search.tap()
         let clear = search.buttons["Clear text"]
         if clear.exists { clear.tap() }
-        search.typeText("Spotlight Omi Probe Conversation")
+        search.typeText("Spotlight cutstone record Probe Conversation")
         Thread.sleep(forTimeInterval: 3)
         let result = spotlight.cells.matching(
             NSPredicate(format: "identifier CONTAINS %@ AND label CONTAINS %@ AND label CONTAINS %@",
-                        "ResultCell", "Spotlight Omi Probe Conversation", "Omi Dev")).firstMatch
+                        "ResultCell", "Spotlight cutstone record Probe Conversation", "cutstone record Dev")).firstMatch
         print("SPOTLIGHT_RESULTS_UI: \(spotlight.debugDescription)")
         XCTAssertTrue(result.waitForExistence(timeout: 20), "Synthetic conversation was not indexed in Spotlight")
         result.tap()
         let omi = XCUIApplication(bundleIdentifier: "com.omi.spotlightprobe")
-        XCTAssertTrue(omi.wait(for: .runningForeground, timeout: 15), "Spotlight did not foreground Omi")
+        XCTAssertTrue(omi.wait(for: .runningForeground, timeout: 15), "Spotlight did not foreground cutstone record")
     }
 }

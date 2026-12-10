@@ -1,6 +1,9 @@
 import 'package:flutter/cupertino.dart';
 import 'package:flutter/material.dart';
 
+import 'package:font_awesome_flutter/font_awesome_flutter.dart';
+
+import 'package:omi/ui/components/omi_stone.dart';
 import 'package:omi/ui/omi_tokens.dart';
 
 /// The on/off control for a setting. Neutral colours (INV-UI-1): on uses the palette accent.
@@ -99,7 +102,7 @@ class OmiSettingsGroup extends StatelessWidget {
   Widget build(BuildContext context) {
     final rows = <Widget>[];
     for (var i = 0; i < children.length; i++) {
-      if (i > 0) rows.add(Divider(height: 1, thickness: 1, color: OmiColors.border));
+      if (i > 0) rows.add(Divider(height: 1, thickness: 1, indent: OmiSpacing.md, color: OmiColors.border));
       rows.add(children[i]);
     }
     return Column(
@@ -107,9 +110,15 @@ class OmiSettingsGroup extends StatelessWidget {
       mainAxisSize: MainAxisSize.min,
       children: [
         if (header != null) OmiSectionHeader(header!, subtitle: headerSubtitle),
-        ClipRRect(
-          borderRadius: OmiRadius.lgAll,
-          child: Material(color: OmiColors.surface1, child: Column(mainAxisSize: MainAxisSize.min, children: rows)),
+        // A glass card on the stone; ink stays inside its rounded edge.
+        OmiGlass(
+          child: ClipRRect(
+            borderRadius: BorderRadius.circular(OmiStone.cardRadius),
+            child: Material(
+              type: MaterialType.transparency,
+              child: Column(mainAxisSize: MainAxisSize.min, children: rows),
+            ),
+          ),
         ),
         if (footer != null)
           Padding(
@@ -206,7 +215,11 @@ class OmiSettingsRow extends StatelessWidget {
           builder: (context, constraints) {
             return Row(
               children: [
-                if (leading != null) ...[
+                if (leading is Icon || leading is FaIcon) ...[
+                  // Icons sit on a small stone tile; an avatar or app logo stands on its own.
+                  OmiIconTile(size: 34, color: isDestructive ? OmiColors.danger : null, child: leading!),
+                  const SizedBox(width: OmiSpacing.sm),
+                ] else if (leading != null) ...[
                   IconTheme.merge(
                     data: IconThemeData(
                       size: 20,

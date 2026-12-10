@@ -51,6 +51,9 @@ PhoneMicSessionMode selectPhoneMicSessionMode({
 /// codec is detected from the `_pcm16_`/`_pcm8_` markers (otherwise opus), the
 /// frame size from `_fs<n>`, and the timestamp from the trailing segment
 /// (milliseconds are normalized to seconds). Kept pure so it can be unit tested.
+///
+/// A Friend pendant's codec is named `lc3_fs1030`, so its name holds two `_fs`
+/// tokens; the frame size is the one before the timestamp.
 class BatchRecordingInfo {
   /// Recording start time, unix seconds.
   final String marker;
@@ -81,7 +84,7 @@ class BatchRecordingInfo {
     if (ts == null) return null;
     final timerStart = ts > 100000000000 ? ts ~/ 1000 : ts; // ms -> s
 
-    final fsMatch = RegExp(r'_fs(\d+)').firstMatch(name);
+    final fsMatch = RegExp(r'_fs(\d+)_\d+\.bin$').firstMatch(name) ?? RegExp(r'_fs(\d+)').firstMatch(name);
     final frameSize = fsMatch != null ? int.parse(fsMatch.group(1)!) : 160;
 
     final srMatch = RegExp(r'_(\d+)_\d+_fs\d+_\d+\.bin$').firstMatch(name);
@@ -92,6 +95,8 @@ class BatchRecordingInfo {
       codec = BleAudioCodec.pcm16;
     } else if (name.contains('_pcm8_')) {
       codec = BleAudioCodec.pcm8;
+    } else if (name.contains('_lc3_fs1030_')) {
+      codec = BleAudioCodec.lc3FS1030;
     } else {
       codec = frameSize == 320 ? BleAudioCodec.opusFS320 : BleAudioCodec.opus;
     }

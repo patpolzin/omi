@@ -22,7 +22,7 @@ import 'package:omi/utils/constants.dart';
 const _explanation = 'Speaker labels may not match across the recordings in this conversation.';
 const _sheetTitle = 'About Speaker Labels';
 const _sheetBody =
-    'Omi could not tell the other voices apart across the recordings. Tap a speaker label to name who is speaking.';
+    'cutstone record could not tell the other voices apart across the recordings. Tap a speaker label to name who is speaking.';
 
 TranscriptSegment _seg(
   String id,

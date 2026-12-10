@@ -167,12 +167,12 @@ class _ReviewsListPageState extends State<ReviewsListPage> {
 
     return Scaffold(
       appBar: AppBar(
-        backgroundColor: OmiColors.surface0,
+        backgroundColor: Colors.transparent,
         elevation: 0,
         leading: const OmiBackButton(),
         title: Text(context.l10n.ratingsAndReviews, style: OmiType.callout.copyWith(fontWeight: FontWeight.w600)),
       ),
-      backgroundColor: OmiColors.surface0,
+      backgroundColor: Colors.transparent,
       body: SingleChildScrollView(
         child: Column(
           mainAxisSize: MainAxisSize.min,

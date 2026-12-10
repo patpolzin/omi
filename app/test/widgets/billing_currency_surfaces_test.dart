@@ -404,7 +404,7 @@ void main() {
       expect(find.textContaining('¥4,800'), findsWidgets);
       expect(find.textContaining('US\$'), findsNothing);
       await _capture(tester, '${locale}_jpy_manage');
-      await _tap(tester, find.widgetWithText(PlanOptionCard, 'Omi Pro · Monthly'));
+      await _tap(tester, find.widgetWithText(PlanOptionCard, 'cutstone record Pro · Monthly'));
       await tester.tap(find.byKey(const Key('plans_sheet_upgrade_button')));
       await tester.pump(const Duration(milliseconds: 400));
       expect(find.textContaining('¥4,800'), findsWidgets);

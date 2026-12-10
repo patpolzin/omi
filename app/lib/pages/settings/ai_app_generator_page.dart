@@ -80,7 +80,7 @@ class _AiAppGeneratorPageState extends State<_AiAppGeneratorPageView> {
     return GestureDetector(
       onTap: () => FocusScope.of(context).unfocus(),
       child: Scaffold(
-        backgroundColor: OmiColors.surface0,
+        backgroundColor: Colors.transparent,
         // Pushed page: one leading back.
         appBar: AppBar(
           leading: OmiBackButton(
@@ -437,7 +437,7 @@ class _AiAppGeneratorPageState extends State<_AiAppGeneratorPageView> {
 
   Widget _buildGeneratedAppView(AiAppGeneratorProvider provider) {
     return Scaffold(
-      backgroundColor: OmiColors.surface0,
+      backgroundColor: Colors.transparent,
       appBar: AppBar(
         // Back steps to the prompt (the page's PopScope clears the generated app).
         leading: const OmiBackButton(),

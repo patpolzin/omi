@@ -5,7 +5,7 @@
         "description": "Message shown after an expired authenticated session returns the user to sign-in"
     },
     "@@last_modified": "2024-12-26",
-    "appTitle": "Omi",
+    "appTitle": "cutstone record",
     "@appTitle": {
         "description": "The app title displayed in various places"
     },
@@ -167,7 +167,7 @@
     "@editPerson": {
         "description": "Title for edit person dialog"
     },
-    "createPersonHint": "Create a new person and train Omi to recognize their speech too!",
+    "createPersonHint": "Create a new person and train cutstone record to recognize their speech too!",
     "@createPersonHint": {
         "description": "Hint text for creating a person"
     },
@@ -221,7 +221,7 @@
     "@couldNotAccessFile": {
         "description": "Error when file access fails"
     },
-    "askOmi": "Ask Omi",
+    "askOmi": "Ask memo",
     "@askOmi": {
         "description": "Shortcut to ask Omi a question"
     },
@@ -359,7 +359,7 @@
     "@noMessagesYet": {
         "description": "Empty chat state message"
     },
-    "deletingMessages": "Deleting your messages from Omi's memory…",
+    "deletingMessages": "Deleting your messages from cutstone record's memory…",
     "@deletingMessages": {
         "description": "Loading text when clearing chat"
     },
@@ -399,7 +399,7 @@
     "@maxFilesLimit": {
         "description": "Max files upload warning"
     },
-    "chatWithOmi": "Chat with Omi",
+    "chatWithOmi": "Chat with memo",
     "@chatWithOmi": {
         "description": "Chat share subject"
     },
@@ -435,7 +435,7 @@
     "@unableToFetchApps": {
         "description": "Error when apps fail to load"
     },
-    "aboutOmi": "About Omi",
+    "aboutOmi": "About cutstone record",
     "@aboutOmi": {
         "description": "About page title"
     },
@@ -564,7 +564,7 @@
     "@autoSyncDescription": {
         "description": "Subtitle explaining the Auto-Sync toggle in device settings"
     },
-    "omiButtonActions": "Omi Button Actions",
+    "omiButtonActions": "cutstone record Button Actions",
     "@omiButtonActions": {
         "description": "Toggle in device settings that controls whether the mobile app responds to Omi button actions"
     },
@@ -591,7 +591,7 @@
     "@developerSettings": {
         "description": "Title for developer settings page"
     },
-    "getOmiForMac": "Get Omi for Mac",
+    "getOmiForMac": "Get cutstone record for Mac",
     "@getOmiForMac": {
         "description": "Mac app download link"
     },
@@ -699,7 +699,7 @@
     "@unpairAndForget": {
         "description": "Unpair and forget device button"
     },
-    "deviceDisconnectedMessage": "Your Omi has been disconnected 😔",
+    "deviceDisconnectedMessage": "Your cutstone record has been disconnected 😔",
     "@deviceDisconnectedMessage": {
         "description": "Message shown when device is disconnected"
     },
@@ -719,7 +719,7 @@
     "@deviceNotConnected": {
         "description": "Device not connected header"
     },
-    "connectDeviceMessage": "Connect your Omi device to access\ndevice settings and customization",
+    "connectDeviceMessage": "Connect your cutstone record device to access\ndevice settings and customization",
     "@connectDeviceMessage": {
         "description": "Message encouraging user to connect device"
     },
@@ -739,7 +739,7 @@
     "@v2Undetected": {
         "description": "Dialog title when the connected device has no SD-card offline sync"
     },
-    "v2UndetectedMessage": "Offline Sync needs a connected Omi device with SD-card storage. Your current device doesn't support it.",
+    "v2UndetectedMessage": "Offline Sync needs a connected cutstone record device with SD-card storage. Your current device doesn't support it.",
     "@v2UndetectedMessage": {
         "description": "Dialog message when the connected device has no SD-card offline sync"
     },
@@ -851,7 +851,7 @@
     "@conversationTimeout": {
         "description": "Conversation timeout feature name"
     },
-    "conversationTimeoutConfig": "How long Omi waits in silence before ending a conversation",
+    "conversationTimeoutConfig": "How long cutstone record waits in silence before ending a conversation",
     "@conversationTimeoutConfig": {
         "description": "Conversation timeout configuration subtitle"
     },
@@ -883,7 +883,7 @@
     "@docs": {
         "description": "Documentation button text"
     },
-    "yourOmiInsights": "Your Omi Insights",
+    "yourOmiInsights": "Your cutstone record Insights",
     "@yourOmiInsights": {
         "description": "Usage page title"
     },
@@ -907,7 +907,7 @@
     "@noActivityYet": {
         "description": "Empty state title"
     },
-    "startConversationToSeeInsights": "Start a conversation with Omi\nto see your usage insights here.",
+    "startConversationToSeeInsights": "Start a conversation with cutstone record\nto see your usage insights here.",
     "@startConversationToSeeInsights": {
         "description": "Empty state description"
     },
@@ -915,7 +915,7 @@
     "@listening": {
         "description": "Listening stat title"
     },
-    "listeningSubtitle": "Total time Omi has actively listened.",
+    "listeningSubtitle": "Total time cutstone record has actively listened.",
     "@listeningSubtitle": {
         "description": "Listening stat subtitle"
     },
@@ -935,7 +935,7 @@
     "@remembering": {
         "description": "Remembering stat title"
     },
-    "unlimitedPlan": "Omi Pro",
+    "unlimitedPlan": "cutstone record Pro",
     "@unlimitedPlan": {
         "description": "Plan name shown after a successful purchase; Omi Pro is a product name and is not translated"
     },
@@ -975,7 +975,7 @@
     "@upgrade": {
         "description": "Upgrade button"
     },
-    "upgradeToUnlimited": "Upgrade to Omi Pro",
+    "upgradeToUnlimited": "Upgrade to cutstone record Pro",
     "@upgradeToUnlimited": {
         "description": "Message shown on locked memory items"
     },
@@ -989,23 +989,23 @@
             }
         }
     },
-    "shareStatsMessage": "Sharing my Omi stats! (omi.me - your always-on AI assistant)",
+    "shareStatsMessage": "Sharing my cutstone record stats!",
     "@shareStatsMessage": {
         "description": "Share stats base message"
     },
-    "sharePeriodToday": "Today, Omi has:",
+    "sharePeriodToday": "Today, cutstone record has:",
     "@sharePeriodToday": {
         "description": "Share stats period: Today"
     },
-    "sharePeriodMonth": "This month, Omi has:",
+    "sharePeriodMonth": "This month, cutstone record has:",
     "@sharePeriodMonth": {
         "description": "Share stats period: Month"
     },
-    "sharePeriodYear": "This year, Omi has:",
+    "sharePeriodYear": "This year, cutstone record has:",
     "@sharePeriodYear": {
         "description": "Share stats period: Year"
     },
-    "sharePeriodAllTime": "So far, Omi has:",
+    "sharePeriodAllTime": "So far, cutstone record has:",
     "@sharePeriodAllTime": {
         "description": "Share stats period: All Time"
     },
@@ -1052,7 +1052,7 @@
     "debugLogs": "Debug Logs",
     "debugLogsAutoDelete": "Auto-deletes after 3 days.",
     "noLogFilesFound": "No log files found.",
-    "omiDebugLog": "Omi debug log",
+    "omiDebugLog": "cutstone record debug log",
     "logShared": "Log shared",
     "selectLogFile": "Select Log File",
     "shareLogs": "Share Logs",
@@ -1060,7 +1060,7 @@
     "exportStarted": "Export started. This may take a few seconds…",
     "exportAllData": "Export All Data",
     "exportDataDesc": "Export conversations to a JSON file",
-    "exportedConversations": "Exported Conversations from Omi",
+    "exportedConversations": "Exported Conversations from cutstone record",
     "exportShared": "Export shared",
     "deleteKnowledgeGraphTitle": "Delete Knowledge Graph?",
     "knowledgeGraphDeleted": "Knowledge Graph deleted",
@@ -1157,7 +1157,7 @@
     "customVocabularyTitle": "Custom Vocabulary",
     "addWords": "Add Words",
     "addWordsDesc": "Names, terms, or uncommon words",
-    "vocabularyHint": "Omi, Callie, OpenAI",
+    "vocabularyHint": "cutstone record, Callie, OpenAI",
     "connect": "Connect",
     "comingSoon": "Coming Soon",
     "integrationsFooter": "Connect your apps to view data and metrics in chat.",
@@ -1203,7 +1203,7 @@
             }
         }
     },
-    "authAccessMessage": "You'll need to authorize Omi to access your {appName} data. This will open your browser for authentication.",
+    "authAccessMessage": "You'll need to authorize cutstone record to access your {appName} data. This will open your browser for authentication.",
     "@authAccessMessage": {
         "placeholders": {
             "appName": {
@@ -1239,7 +1239,7 @@
     "permissionRevokedMessage": "Do you want us to remove all your existing recordings too?",
     "yes": "Yes",
     "editName": "Edit Name",
-    "howShouldOmiCallYou": "How should Omi call you?",
+    "howShouldOmiCallYou": "How should cutstone record call you?",
     "enterYourName": "Enter your name",
     "nameCannotBeEmpty": "Name cannot be empty",
     "nameUpdatedSuccessfully": "Name updated successfully!",
@@ -1293,7 +1293,7 @@
         }
     },
     "tellUsPrimaryLanguage": "Tell us your primary language",
-    "languageForTranscription": "Omi uses this language for transcription, summaries, and memories.",
+    "languageForTranscription": "cutstone record uses this language for transcription, summaries, and memories.",
     "singleLanguageModeInfo": "Single Language Mode is enabled. Translation is disabled for higher accuracy.",
     "searchLanguageHint": "Search language by name or code",
     "noLanguagesFound": "No languages found",
@@ -1423,7 +1423,7 @@
             }
         }
     },
-    "authorizeOmiForTasks": "You'll need to authorize Omi to create tasks in your {appName} account. This will open your browser for authentication.",
+    "authorizeOmiForTasks": "You'll need to authorize cutstone record to create tasks in your {appName} account. This will open your browser for authentication.",
     "@authorizeOmiForTasks": {
         "placeholders": {
             "appName": {
@@ -1454,9 +1454,9 @@
     "importConfiguration": "Import Configuration",
     "exportConfiguration": "Export configuration",
     "bringYourOwn": "Bring your own",
-    "payYourSttProvider": "Free in Omi. You pay your transcription provider directly.",
+    "payYourSttProvider": "Free in cutstone record. You pay your transcription provider directly.",
     "freeMinutesMonth": "300 free minutes/month included. Unlimited with ",
-    "omiUnlimited": "Omi Unlimited",
+    "omiUnlimited": "cutstone record Unlimited",
     "hostRequired": "Host is required",
     "validPortRequired": "Valid port is required",
     "validWebsocketUrlRequired": "Valid WebSocket URL is required (wss://)",
@@ -1514,7 +1514,7 @@
     "logs": "Logs",
     "logsCopied": "Logs copied",
     "noLogsYet": "No logs yet. Record something to see requests to your transcription provider.",
-    "deviceUsesCodec": "{device} records in a format this provider can't read ({reason}), so Omi's transcription will be used instead.",
+    "deviceUsesCodec": "{device} records in a format this provider can't read ({reason}), so cutstone record's transcription will be used instead.",
     "@deviceUsesCodec": {
         "description": "Warning about device codec compatibility",
         "placeholders": {
@@ -1526,7 +1526,7 @@
             }
         }
     },
-    "omiTranscription": "Omi Transcription",
+    "omiTranscription": "cutstone record Transcription",
     "instantSpeakerLabels": "Instant speaker labels",
     "languageTranslation": "100+ language translation",
     "autoLanguageDetection": "Auto language detection",
@@ -1604,7 +1604,7 @@
     "@enableBluetooth": {
         "description": "Title for dialog prompting user to enable Bluetooth"
     },
-    "bluetoothNeeded": "Omi needs Bluetooth to connect to your wearable. Please enable Bluetooth and try again.",
+    "bluetoothNeeded": "cutstone record needs Bluetooth to connect to your wearable. Please enable Bluetooth and try again.",
     "@bluetoothNeeded": {
         "description": "Explanation text for why Bluetooth is required"
     },
@@ -1624,7 +1624,7 @@
     "@backgroundActivity": {
         "description": "Title for background activity permission"
     },
-    "backgroundActivityDesc": "So Omi keeps capturing when the screen is off or you switch apps.",
+    "backgroundActivityDesc": "So cutstone record keeps capturing when the screen is off or you switch apps.",
     "@backgroundActivityDesc": {
         "description": "Description for background activity permission"
     },
@@ -1632,7 +1632,7 @@
     "@locationAccess": {
         "description": "Title for location access permission"
     },
-    "locationAccessDesc": "So Omi can note where your conversations happened.",
+    "locationAccessDesc": "So cutstone record can note where your conversations happened.",
     "@locationAccessDesc": {
         "description": "Description for location access permission"
     },
@@ -1640,7 +1640,7 @@
     "@notifications": {
         "description": "AppBar title for notifications settings page"
     },
-    "notificationsDesc": "So Omi can send you conversation summaries, task reminders and replies from your apps.",
+    "notificationsDesc": "So cutstone record can send you conversation summaries, task reminders and replies from your apps.",
     "@notificationsDesc": {
         "description": "Description for notifications permission"
     },
@@ -1663,7 +1663,7 @@
     "@backgroundLocationDeniedDesc": {
         "description": "Instructions to grant background location permission"
     },
-    "lovingOmi": "Loving Omi?",
+    "lovingOmi": "Loving cutstone record?",
     "@lovingOmi": {
         "description": "Title for the app review prompt"
     },
@@ -1739,7 +1739,7 @@
     "@tryAgain": {
         "description": "Button text to retry an action"
     },
-    "connectOmiOmiGlass": "Connect Omi / OmiGlass",
+    "connectOmiOmiGlass": "Connect cutstone record / cutstone record glass",
     "@connectOmiOmiGlass": {
         "description": "Button text to connect specific device models"
     },
@@ -1786,11 +1786,11 @@
     "@termsOfUse": {
         "description": "Link text for Terms of Use"
     },
-    "omiYourAiCompanion": "Omi – Your AI Companion",
+    "omiYourAiCompanion": "cutstone record – Your AI Companion",
     "@omiYourAiCompanion": {
         "description": "App title or branding on onboarding screen"
     },
-    "captureEveryMoment": "Omi records your conversations and writes\nthe summary and to-dos for you.",
+    "captureEveryMoment": "cutstone record records your conversations and writes\nthe summary and to-dos for you.",
     "@captureEveryMoment": {
         "description": "App value proposition or description"
     },
@@ -1806,7 +1806,7 @@
     "@microphonePermission": {
         "description": "Title for microphone permission section"
     },
-    "permissionGrantedNow": "Permission granted! Now:\n\nOpen the Omi app on your watch and tap \"Continue\" below",
+    "permissionGrantedNow": "Permission granted! Now:\n\nOpen the cutstone record app on your watch and tap \"Continue\" below",
     "@permissionGrantedNow": {
         "description": "Instructions after permission is granted"
     },
@@ -1822,7 +1822,7 @@
     "@needHelp": {
         "description": "Link to help dialog"
     },
-    "troubleshootingSteps": "Troubleshooting:\n\n1. Ensure Omi is installed on your watch\n2. Open the Omi app on your watch\n3. Look for the permission popup\n4. Tap \"Allow\" when prompted\n5. App on your watch will close - reopen it\n6. Come back and tap \"Continue\" on your iPhone",
+    "troubleshootingSteps": "Troubleshooting:\n\n1. Ensure cutstone record is installed on your watch\n2. Open the cutstone record app on your watch\n3. Look for the permission popup\n4. Tap \"Allow\" when prompted\n5. App on your watch will close - reopen it\n6. Come back and tap \"Continue\" on your iPhone",
     "@troubleshootingSteps": {
         "description": "Troubleshooting instructions for watch setup"
     },
@@ -1859,7 +1859,7 @@
     "@selectPrimaryLanguage": {
         "description": "Title for language selection dialog"
     },
-    "languageBenefits": "Omi uses this language for transcription, summaries, and memories.",
+    "languageBenefits": "cutstone record uses this language for transcription, summaries, and memories.",
     "@languageBenefits": {
         "description": "Explanation of why language selection matters"
     },
@@ -2056,7 +2056,7 @@
     "@addFirstMemory": {
         "description": "Button to add first memory"
     },
-    "clearMemoryTitle": "Clear Omi's Memory",
+    "clearMemoryTitle": "Clear cutstone record's Memory",
     "@clearMemoryTitle": {
         "description": "Dialog title for clearing memory"
     },
@@ -2068,7 +2068,7 @@
     "@clearMemoryButton": {
         "description": "Button text to confirm clearing all memories"
     },
-    "memoryClearedSuccess": "Omi's memory about you has been cleared",
+    "memoryClearedSuccess": "cutstone record's memory about you has been cleared",
     "@memoryClearedSuccess": {
         "description": "Snackbar success message"
     },
@@ -2277,7 +2277,7 @@
     "@translationNotice": {
         "description": "Title for dialog explaining that conversations are translated"
     },
-    "translationNoticeMessage": "Omi translates conversations into your primary language. Update it anytime in Settings → Profiles.",
+    "translationNoticeMessage": "cutstone record translates conversations into your primary language. Update it anytime in Settings → Profiles.",
     "@translationNoticeMessage": {
         "description": "Message explaining how translation works and where to change language settings"
     },
@@ -2526,7 +2526,7 @@
     "@privacyPolicyTitle": {
         "description": "Title for privacy policy page"
     },
-    "omiSttProvider": "Omi",
+    "omiSttProvider": "cutstone record",
     "@omiSttProvider": {
         "description": "Label for default Omi STT provider"
     },
@@ -2547,7 +2547,7 @@
     "@createKeyToGetStarted": {
         "description": "Hint to create first API key"
     },
-    "setWhenConversationsAutoEnd": "How long Omi waits in silence before ending a conversation",
+    "setWhenConversationsAutoEnd": "How long cutstone record waits in silence before ending a conversation",
     "@setWhenConversationsAutoEnd": {
         "description": "Description for conversation timeout setting"
     },
@@ -2793,7 +2793,7 @@
     "@checksForAudioFiles": {
         "description": "Step 1: Checking for audio files"
     },
-    "omiSyncsAudioFiles": "Omi then syncs the audio files with the server",
+    "omiSyncsAudioFiles": "cutstone record then syncs the audio files with the server",
     "@omiSyncsAudioFiles": {
         "description": "Step 2: Syncing audio files"
     },
@@ -2805,7 +2805,7 @@
     "@youreAllSet": {
         "description": "Completion message when onboarding is finished"
     },
-    "startUsingOmi": "Start Using Omi",
+    "startUsingOmi": "Start Using cutstone record",
     "@startUsingOmi": {
         "description": "Button to complete onboarding and start using the app"
     },
@@ -2922,7 +2922,7 @@
     "@showAll": {
         "description": "Button text to show all items"
     },
-    "noTasksForToday": "No tasks for today.\nAsk Omi for more tasks or create manually.",
+    "noTasksForToday": "No tasks for today.\nAsk memo for more tasks or create manually.",
     "@noTasksForToday": {
         "description": "Message shown when there are no tasks due today"
     },
@@ -3117,7 +3117,7 @@
     "@createNewApp": {
         "description": "Title for the create new app page"
     },
-    "buildSubmitCustomOmiApp": "Build and submit your custom Omi app",
+    "buildSubmitCustomOmiApp": "Build and submit your custom cutstone record app",
     "@buildSubmitCustomOmiApp": {
         "description": "Subtitle describing the purpose of the create app page"
     },
@@ -3177,7 +3177,7 @@
     "@makeMyAppPublic": {
         "description": "Checkbox label for making app publicly available"
     },
-    "submitAppTermsAgreement": "By submitting this app, I agree to the Omi AI Terms of Service and Privacy Policy",
+    "submitAppTermsAgreement": "By submitting this app, I agree to the cutstone record AI Terms of Service and Privacy Policy",
     "@submitAppTermsAgreement": {
         "description": "Terms and conditions agreement checkbox text"
     },
@@ -3233,7 +3233,7 @@
     "@dataAccessNotice": {
         "description": "Dialog title warning about app data access"
     },
-    "dataAccessWarning": "This app will access your data. Omi AI is not responsible for how your data is used, modified, or deleted by this app",
+    "dataAccessWarning": "This app will access your data. cutstone record AI is not responsible for how your data is used, modified, or deleted by this app",
     "@dataAccessWarning": {
         "description": "Warning message about app data access in confirmation dialog"
     },
@@ -3693,11 +3693,11 @@
     "@pro": {
         "description": "Badge label for pro/unlimited users"
     },
-    "upgradeToPro": "Upgrade to Omi Pro",
+    "upgradeToPro": "Upgrade to cutstone record Pro",
     "@upgradeToPro": {
         "description": "Subscription banner button text"
     },
-    "getOmiDevice": "Get Omi Device",
+    "getOmiDevice": "Get cutstone record Device",
     "@getOmiDevice": {
         "description": "Widget title for device promotion"
     },
@@ -3784,7 +3784,7 @@
     "@makeAllMemoriesPublic": {
         "description": "Action to make all memories public"
     },
-    "permanentlyRemoveAllMemories": "Permanently remove all memories from Omi",
+    "permanentlyRemoveAllMemories": "Permanently remove all memories from cutstone record",
     "@permanentlyRemoveAllMemories": {
         "description": "Description for deleting all memories"
     },
@@ -3796,7 +3796,7 @@
     "@allMemoriesAreNowPublic": {
         "description": "Success message after making all memories public"
     },
-    "clearOmisMemory": "Clear Omi's Memory",
+    "clearOmisMemory": "Clear cutstone record's Memory",
     "@clearOmisMemory": {
         "description": "Confirmation dialog title for clearing all memories"
     },
@@ -3809,11 +3809,11 @@
             }
         }
     },
-    "omisMemoryCleared": "Omi's memory about you has been cleared",
+    "omisMemoryCleared": "cutstone record's memory about you has been cleared",
     "@omisMemoryCleared": {
         "description": "Success message after clearing all memories"
     },
-    "welcomeToOmi": "Welcome to Omi",
+    "welcomeToOmi": "Welcome to cutstone record",
     "@welcomeToOmi": {
         "description": "Welcome message on auth screen"
     },
@@ -3872,7 +3872,7 @@
     "tryDifferentSearchTerm": "Try a different search term",
     "pleaseEnterYourName": "Please enter your name",
     "nameMustBeAtLeast2Characters": "Name must be at least 2 characters",
-    "tellUsHowYouWouldLikeToBeAddressed": "Tell us how you'd like to be addressed. This helps personalize your Omi experience.",
+    "tellUsHowYouWouldLikeToBeAddressed": "Tell us how you'd like to be addressed. This helps personalize your cutstone record experience.",
     "charactersCount": "{count} characters",
     "@charactersCount": {
         "placeholders": {
@@ -3883,13 +3883,13 @@
     },
     "microphoneAccess": "Microphone Access",
     "recordAudioConversations": "Record audio conversations",
-    "microphoneAccessDescription": "Omi needs microphone access to record your conversations and provide transcriptions.",
+    "microphoneAccessDescription": "cutstone record needs microphone access to record your conversations and provide transcriptions.",
     "screenRecording": "Screen Recording",
     "captureSystemAudioFromMeetings": "Capture system audio from meetings",
-    "screenRecordingDescription": "Omi needs screen recording permission to capture system audio from your browser-based meetings.",
+    "screenRecordingDescription": "cutstone record needs screen recording permission to capture system audio from your browser-based meetings.",
     "accessibility": "Accessibility",
     "detectBrowserBasedMeetings": "Detect browser-based meetings",
-    "accessibilityDescription": "Omi needs accessibility permission to detect when you join Zoom, Meet, or Teams meetings in your browser.",
+    "accessibilityDescription": "cutstone record needs accessibility permission to detect when you join Zoom, Meet, or Teams meetings in your browser.",
     "pleaseWait": "Please wait…",
     "joinTheCommunity": "Join the community!",
     "loadingProfile": "Loading profile…",
@@ -3900,12 +3900,12 @@
     "setYourName": "Set Your Name",
     "changeYourName": "Change Your Name",
     "voiceAndPeople": "Voice & People",
-    "teachOmiYourVoice": "Teach Omi your voice",
-    "tellOmiWhoSaidIt": "Tell Omi who said it 🗣️",
+    "teachOmiYourVoice": "Teach cutstone record your voice",
+    "tellOmiWhoSaidIt": "Tell cutstone record who said it 🗣️",
     "payment": "Payment",
     "addOrChangeYourPaymentMethod": "Add or change your payment method",
     "preferences": "Preferences",
-    "helpImproveOmiBySharing": "Help improve Omi by sharing anonymized analytics data",
+    "helpImproveOmiBySharing": "Help improve cutstone record by sharing anonymized analytics data",
     "deleteAccount": "Delete Account",
     "deleteYourAccountAndAllData": "Delete your account and all data",
     "clearLogs": "Clear logs",
@@ -3913,7 +3913,7 @@
     "exportConversations": "Export Conversations",
     "exportAllConversationsToJson": "Export all your conversations to a JSON file.",
     "conversationsExportStarted": "Conversations Export Started. This may take a few seconds, please wait.",
-    "mcpDescription": "To connect Omi with other applications to read, search, and manage your memories and conversations. Create a key to get started.",
+    "mcpDescription": "To connect cutstone record with other applications to read, search, and manage your memories and conversations. Create a key to get started.",
     "apiKeys": "API Keys",
     "errorLabel": "Error: {error}",
     "@errorLabel": {
@@ -3931,7 +3931,7 @@
     "triggersWhenAudioBytesReceived": "Triggers when audio bytes are received.",
     "everyXSeconds": "Every x seconds",
     "triggersWhenDaySummaryGenerated": "Triggers when day summary is generated.",
-    "tryLatestExperimentalFeatures": "Try the latest experimental features from Omi Team.",
+    "tryLatestExperimentalFeatures": "Try the latest experimental features from cutstone record Team.",
     "transcriptionServiceDiagnosticStatus": "Transcription service diagnostic status",
     "enableDetailedDiagnosticMessages": "Enable detailed diagnostic messages from the transcription service",
     "autoCreateAndTagNewSpeakers": "Auto-create and tag new speakers",
@@ -3967,7 +3967,7 @@
             }
         }
     },
-    "letOmiChooseAutomatically": "Let Omi choose the best app automatically",
+    "letOmiChooseAutomatically": "Let cutstone record choose the best app automatically",
     "deleteConversationConfirmation": "Delete this conversation? This can't be undone.",
     "conversationDeleted": "Conversation deleted",
     "generatingLink": "Generating link…",
@@ -4106,7 +4106,7 @@
             }
         }
     },
-    "translatedByOmi": "translated by Omi",
+    "translatedByOmi": "translated by cutstone record",
     "@translatedByOmi": {
         "description": "Credit line for translations"
     },
@@ -4222,7 +4222,7 @@
     "@customVocabularyHeader": {
         "description": "Custom vocabulary section header"
     },
-    "addWordsDescription": "Add words that Omi should recognize during transcription.",
+    "addWordsDescription": "Add words that cutstone record should recognize during transcription.",
     "@addWordsDescription": {
         "description": "Custom vocabulary description"
     },
@@ -4275,7 +4275,7 @@
     "exportConversationsDescription": "Export conversations to JSON",
     "exportingConversations": "Exporting conversations…",
     "deleteKnowledgeGraphQuestion": "Delete Knowledge Graph?",
-    "connectOmiWithAI": "Connect Omi with AI assistants",
+    "connectOmiWithAI": "Connect cutstone record with AI assistants",
     "noAPIKeys": "No API keys. Create one to get started.",
     "autoCreateWhenDetected": "Auto-create when name detected",
     "trackPersonalGoals": "Track personal goals on homepage",
@@ -4295,7 +4295,7 @@
     "@holdOnPreparingForm": {
         "description": "Loading message while preparing form"
     },
-    "bySubmittingYouAgreeToOmi": "By submitting, you agree to Omi ",
+    "bySubmittingYouAgreeToOmi": "By submitting, you agree to cutstone record ",
     "@bySubmittingYouAgreeToOmi": {
         "description": "Text before Terms & Privacy Policy link"
     },
@@ -4503,7 +4503,7 @@
     "@issueActivatingApp": {
         "description": "Dialog description for activation error"
     },
-    "dataAccessNoticeDescription": "This app will access your data. Omi AI is not responsible for how your data is used, modified, or deleted by this app",
+    "dataAccessNoticeDescription": "This app will access your data. cutstone record AI is not responsible for how your data is used, modified, or deleted by this app",
     "@dataAccessNoticeDescription": {
         "description": "Description for data access notice dialog"
     },
@@ -4635,15 +4635,15 @@
             }
         }
     },
-    "omiApiKeys": "Omi API Keys",
+    "omiApiKeys": "cutstone record API Keys",
     "@omiApiKeys": {
         "description": "Dialog title for API keys info"
     },
-    "apiKeysDescription": "API Keys are used for authentication when your app communicates with the Omi server. They allow your application to create memories and access other Omi services securely.",
+    "apiKeysDescription": "API Keys are used for authentication when your app communicates with the cutstone record server. They allow your application to create memories and access other cutstone record services securely.",
     "@apiKeysDescription": {
         "description": "Description of what API keys are used for"
     },
-    "aboutOmiApiKeys": "About Omi API Keys",
+    "aboutOmiApiKeys": "About cutstone record API Keys",
     "@aboutOmiApiKeys": {
         "description": "Tooltip for API keys info button"
     },
@@ -4974,7 +4974,7 @@
             }
         }
     },
-    "omiTraining": "Omi Training",
+    "omiTraining": "cutstone record Training",
     "@omiTraining": {
         "description": "Title for the Omi Training page/section"
     },
@@ -4982,7 +4982,7 @@
     "@trainingDataProgram": {
         "description": "Label for training data program"
     },
-    "getOmiUnlimitedFree": "Get Omi Pro for free by contributing your data to train AI models.",
+    "getOmiUnlimitedFree": "Get cutstone record Pro for free by contributing your data to train AI models.",
     "@getOmiUnlimitedFree": {
         "description": "Description for getting Omi Pro free by contributing data"
     },
@@ -4990,7 +4990,7 @@
     "@trainingDataBullets": {
         "description": "Bullet points explaining training data program benefits"
     },
-    "learnMoreAtOmiTraining": "Learn more at omi.me/training",
+    "learnMoreAtOmiTraining": "Learn more…",
     "@learnMoreAtOmiTraining": {
         "description": "Link text to learn more about training"
     },
@@ -5172,7 +5172,7 @@
     "@unlimitedConversations": {
         "description": "Feature: unlimited conversations"
     },
-    "askOmiAnything": "Ask Omi anything about your life",
+    "askOmiAnything": "Ask memo anything about your life",
     "@askOmiAnything": {
         "description": "Feature: ask Omi anything"
     },
@@ -5389,7 +5389,7 @@
     "@minutes": {
         "description": "Unit label for minutes"
     },
-    "omiHas": "Omi has:",
+    "omiHas": "cutstone record has:",
     "@omiHas": {
         "description": "Fallback text for share stats when period is unknown"
     },
@@ -5863,7 +5863,7 @@
     "@additionalSpeechSampleRemoved": {
         "description": "Confirmation message when an additional speech sample is deleted"
     },
-    "consentDataMessage": "By continuing, your conversations, recordings, and personal information will be securely stored on our servers. Your audio recordings and transcripts are processed by third-party AI services — Deepgram for transcription and OpenAI for analysis — to provide you with AI-powered insights and enable all app features.",
+    "consentDataMessage": "By continuing, you agree that your conversations, recordings and personal information are stored securely on your cutstone record server. Recordings are transcribed on your phone, so your audio stays on your device unless you turn on cloud transcription in Settings. memo reads your transcripts through Maple AI, a private and encrypted AI service, to write summaries, find tasks and answer your questions.",
     "@consentDataMessage": {
         "description": "Consent message explaining how user data will be stored and used"
     },
@@ -5879,9 +5879,13 @@
     "@enableApps": {
         "description": "Menu item text to navigate to apps page and enable more chat apps"
     },
-    "omiAppName": "Omi",
+    "omiAppName": "cutstone record",
     "@omiAppName": {
         "description": "The Omi app/assistant name shown in chat app selection"
+    },
+    "assistantName": "memo",
+    "@assistantName": {
+        "description": "The AI assistant's name in chat, always lowercase"
     },
     "showMore": "show more ↓",
     "@showMore": {
@@ -5911,19 +5915,19 @@
     "@checkingAppleWatch": {
         "description": "Loading text while checking Apple Watch status"
     },
-    "installOmiOnAppleWatch": "Install Omi on your\nApple Watch",
+    "installOmiOnAppleWatch": "Install cutstone record on your\nApple Watch",
     "@installOmiOnAppleWatch": {
         "description": "Title prompting user to install Omi on Apple Watch"
     },
-    "installOmiOnAppleWatchDescription": "To use your Apple Watch with Omi, you need to install the Omi app on your watch first.",
+    "installOmiOnAppleWatchDescription": "To use your Apple Watch with cutstone record, you need to install the cutstone record app on your watch first.",
     "@installOmiOnAppleWatchDescription": {
         "description": "Description explaining need to install Omi app on watch"
     },
-    "openOmiOnAppleWatch": "Open Omi on your\nApple Watch",
+    "openOmiOnAppleWatch": "Open cutstone record on your\nApple Watch",
     "@openOmiOnAppleWatch": {
         "description": "Title prompting user to open Omi on Apple Watch"
     },
-    "openOmiOnAppleWatchDescription": "The Omi app is installed on your Apple Watch. Open it and tap Start to begin.",
+    "openOmiOnAppleWatchDescription": "The cutstone record app is installed on your Apple Watch. Open it and tap Start to begin.",
     "@openOmiOnAppleWatchDescription": {
         "description": "Description explaining Omi is installed and user should open it"
     },
@@ -5935,7 +5939,7 @@
     "@iveInstalledAndOpenedTheApp": {
         "description": "Button text confirming user has installed and opened the app"
     },
-    "unableToOpenWatchApp": "Unable to open Apple Watch app. Please manually open the Watch app on your Apple Watch and install Omi from the \"Available Apps\" section.",
+    "unableToOpenWatchApp": "Unable to open Apple Watch app. Please manually open the Watch app on your Apple Watch and install cutstone record from the \"Available Apps\" section.",
     "@unableToOpenWatchApp": {
         "description": "Error message when Watch app cannot be opened automatically"
     },
@@ -5943,7 +5947,7 @@
     "@appleWatchConnectedSuccessfully": {
         "description": "Success message when Apple Watch connects"
     },
-    "appleWatchNotReachable": "Apple Watch still not reachable. Please make sure the Omi app is open on your watch.",
+    "appleWatchNotReachable": "Apple Watch still not reachable. Please make sure the cutstone record app is open on your watch.",
     "@appleWatchNotReachable": {
         "description": "Error message when Apple Watch is not reachable"
     },
@@ -6057,7 +6061,7 @@
     "@noSummary": {
         "description": "Message when no summary is available"
     },
-    "updateOmiFirmware": "Update Omi firmware",
+    "updateOmiFirmware": "Update cutstone record firmware",
     "@updateOmiFirmware": {
         "description": "Button text to update Omi device firmware"
     },
@@ -6069,7 +6073,7 @@
     "@welcomeBackSimple": {
         "description": "Simple welcome message without user name"
     },
-    "addVocabularyDescription": "Add words that Omi should recognize during transcription.",
+    "addVocabularyDescription": "Add words that cutstone record should recognize during transcription.",
     "@addVocabularyDescription": {
         "description": "Description for custom vocabulary section"
     },
@@ -6302,7 +6306,7 @@
     "@wrappedNoDataAvailable": {
         "description": "Shown when wrapped result is null"
     },
-    "wrappedOmiLifeRecap": "Omi Life Recap",
+    "wrappedOmiLifeRecap": "cutstone record Life Recap",
     "@wrappedOmiLifeRecap": {
         "description": "Subtitle on the intro card"
     },
@@ -6310,7 +6314,7 @@
     "@wrappedSwipeUpToBegin": {
         "description": "Instruction text on intro card"
     },
-    "wrappedShareText": "My 2025, remembered by Omi ✨ omi.me/wrapped",
+    "wrappedShareText": "My 2025, remembered by cutstone record ✨",
     "@wrappedShareText": {
         "description": "Text shared when sharing wrapped images"
     },
@@ -6338,7 +6342,7 @@
     "@wrappedMy2025": {
         "description": "Title text for shareable image"
     },
-    "wrappedRememberedByOmi": "remembered by Omi",
+    "wrappedRememberedByOmi": "remembered by cutstone record",
     "@wrappedRememberedByOmi": {
         "description": "Subtitle text for shareable image"
     },
@@ -6622,7 +6626,7 @@
     "@notificationFrequency": {
         "description": "Section header for notification frequency settings"
     },
-    "controlNotificationFrequency": "Control how often Omi sends you proactive notifications.",
+    "controlNotificationFrequency": "Control how often cutstone record sends you proactive notifications.",
     "@controlNotificationFrequency": {
         "description": "Description for notification frequency control"
     },
@@ -6654,7 +6658,7 @@
     "@dailyScoreExplanation": {
         "description": "Explanation of how daily score is calculated"
     },
-    "notificationFrequencyDescription": "Control how often Omi sends you proactive notifications and reminders.",
+    "notificationFrequencyDescription": "Control how often cutstone record sends you proactive notifications and reminders.",
     "@notificationFrequencyDescription": {
         "description": "Description text for notification frequency section"
     },
@@ -6924,7 +6928,7 @@
     "@noRecordings": {
         "description": "Empty state title when there are no recordings"
     },
-    "audioFromOmiWillAppearHere": "Audio from your Omi device will appear here",
+    "audioFromOmiWillAppearHere": "Audio from your cutstone record device will appear here",
     "@audioFromOmiWillAppearHere": {
         "description": "Empty state description for recordings"
     },
@@ -7104,7 +7108,7 @@
     "@batteryUsageHigher": {
         "description": "Warning about battery usage"
     },
-    "considerOmiCloud": "Consider using Omi Cloud for better performance.",
+    "considerOmiCloud": "Consider using cutstone record Cloud for better performance.",
     "@considerOmiCloud": {
         "description": "Suggestion to use cloud transcription"
     },
@@ -7331,7 +7335,7 @@
             }
         }
     },
-    "omiTranscriptionOptimized": "Omi's live transcription is built for real-time conversations and labels who said what.",
+    "omiTranscriptionOptimized": "cutstone record's live transcription is built for real-time conversations and labels who said what.",
     "@omiTranscriptionOptimized": {
         "description": "Description of Omi transcription features"
     },
@@ -7453,7 +7457,7 @@
     "@writeReviewOptional": {
         "description": "Hint text for review input field"
     },
-    "setupQuestionsIntro": "Help us improve Omi by answering a few questions.  🫶 💜",
+    "setupQuestionsIntro": "Help us improve cutstone record by answering a few questions.  🫶 💜",
     "@setupQuestionsIntro": {
         "description": "Intro text for setup questions page"
     },
@@ -7461,7 +7465,7 @@
     "@setupQuestionProfession": {
         "description": "Question about profession"
     },
-    "setupQuestionUsage": "2. Where do you plan to use your Omi?",
+    "setupQuestionUsage": "2. Where do you plan to use your cutstone record?",
     "@setupQuestionUsage": {
         "description": "Question about Omi usage location"
     },
@@ -8107,8 +8111,8 @@
         "description": "Title for low battery notification"
     },
     "lowBatteryAlertBody": "Your battery is at {level}%. Time for a recharge! 🔋",
-    "batteryFullyChargedTitle": "Omi is fully charged",
-    "batteryFullyChargedBody": "Your Omi device is fully charged. Feel free to unplug!",
+    "batteryFullyChargedTitle": "cutstone record is fully charged",
+    "batteryFullyChargedBody": "Your cutstone record device is fully charged. Feel free to unplug!",
     "@lowBatteryAlertBody": {
         "description": "Body text for low battery notification",
         "placeholders": {
@@ -8117,11 +8121,11 @@
             }
         }
     },
-    "deviceDisconnectedNotificationTitle": "Your Omi Device Disconnected",
+    "deviceDisconnectedNotificationTitle": "Your cutstone record Device Disconnected",
     "@deviceDisconnectedNotificationTitle": {
         "description": "Title for device disconnected notification"
     },
-    "deviceDisconnectedNotificationBody": "Please reconnect to continue using your Omi.",
+    "deviceDisconnectedNotificationBody": "Please reconnect to continue using your cutstone record.",
     "@deviceDisconnectedNotificationBody": {
         "description": "Body text for device disconnected notification"
     },
@@ -8129,7 +8133,7 @@
     "@firmwareUpdateAvailable": {
         "description": "Title for firmware update available dialog"
     },
-    "firmwareUpdateAvailableDescription": "A new firmware update ({version}) is available for your Omi device. Would you like to update now?",
+    "firmwareUpdateAvailableDescription": "A new firmware update ({version}) is available for your cutstone record device. Would you like to update now?",
     "@firmwareUpdateAvailableDescription": {
         "description": "Description for firmware update dialog with version parameter",
         "placeholders": {
@@ -8184,7 +8188,7 @@
     "@almostDone": {
         "description": "Migration is almost complete"
     },
-    "omiSays": "Omi says",
+    "omiSays": "memo says",
     "@omiSays": {
         "description": "Notification title for omi app messages"
     },
@@ -8523,7 +8527,7 @@
     "@nextButton": {
         "description": "Button text to proceed to next step"
     },
-    "connectOmiDevice": "Connect Omi Device",
+    "connectOmiDevice": "Connect cutstone record Device",
     "@connectOmiDevice": {
         "description": "Button text to connect Omi device"
     },
@@ -8564,7 +8568,7 @@
     "@transcriptionJsonPlaceholder": {
         "description": "JSON configuration placeholder hint text in transcription settings"
     },
-    "transcriptionSourceOmi": "Omi",
+    "transcriptionSourceOmi": "cutstone record",
     "@transcriptionSourceOmi": {
         "description": "Tab title for Omi transcription source option"
     },
@@ -8606,7 +8610,7 @@
             }
         }
     },
-    "actionItemReminderTitle": "Omi Reminder",
+    "actionItemReminderTitle": "cutstone record Reminder",
     "@actionItemReminderTitle": {
         "description": "Title for action item reminder notifications"
     },
@@ -8650,7 +8654,7 @@
     "@onboardingComplete": {
         "description": "Onboarding step title for completion"
     },
-    "onboardingWelcomeToOmi": "Welcome to Omi",
+    "onboardingWelcomeToOmi": "Welcome to cutstone record",
     "@onboardingWelcomeToOmi": {
         "description": "Onboarding step description for sign in"
     },
@@ -9426,7 +9430,7 @@
     "pairNewDevice": "Pair new device",
     "dontSeeYourDevice": "Don't see your device?",
     "reportAnIssue": "Report an Issue",
-    "pairingTitleOmi": "Turn On Omi",
+    "pairingTitleOmi": "Turn On cutstone record",
     "@pairingTitleOmi": {
         "description": "Pairing title for Omi device"
     },
@@ -9434,7 +9438,7 @@
     "@pairingDescOmi": {
         "description": "Pairing description for Omi device"
     },
-    "pairingTitleOmiDevkit": "Put Omi DevKit in Pairing Mode",
+    "pairingTitleOmiDevkit": "Put cutstone record DevKit in Pairing Mode",
     "@pairingTitleOmiDevkit": {
         "description": "Pairing title for Omi DevKit"
     },
@@ -9442,7 +9446,7 @@
     "@pairingDescOmiDevkit": {
         "description": "Pairing description for Omi DevKit"
     },
-    "pairingTitleOmiGlass": "Turn On Omi Glass",
+    "pairingTitleOmiGlass": "Turn On cutstone record Glass",
     "@pairingTitleOmiGlass": {
         "description": "Pairing title for Omi Glass"
     },
@@ -9494,7 +9498,7 @@
     "@pairingTitleAppleWatch": {
         "description": "Pairing title for Apple Watch"
     },
-    "pairingDescAppleWatch": "Install and open the Omi app on your Apple Watch, then tap Connect in the app.",
+    "pairingDescAppleWatch": "Install and open the cutstone record app on your Apple Watch, then tap Connect in the app.",
     "@pairingDescAppleWatch": {
         "description": "Pairing description for Apple Watch"
     },
@@ -9588,7 +9592,7 @@
     "@onboardingWhatIKnowAboutYouTitle": {
         "description": "Title for onboarding step that previews the memory graph"
     },
-    "onboardingWhatIKnowAboutYouDescription": "This map updates as Omi learns from your conversations.",
+    "onboardingWhatIKnowAboutYouDescription": "This map updates as cutstone record learns from your conversations.",
     "@onboardingWhatIKnowAboutYouDescription": {
         "description": "Description for onboarding memory graph preview step"
     },
@@ -9642,7 +9646,7 @@
         "description": "Confirmation dialog message for cleaning today task deadlines"
     },
     "tasksOverdue": "Overdue",
-    "phoneCallsWithOmi": "Phone Calls with Omi",
+    "phoneCallsWithOmi": "Phone Calls with cutstone record",
     "phoneCallsSubtitle": "Make calls with real-time transcription",
     "phoneSetupStep1Title": "Verify your phone number",
     "phoneSetupStep1Subtitle": "We'll call you to confirm it's yours",
@@ -9747,11 +9751,11 @@
     "@showTasksOnHomepage": {
         "description": "Description for show tasks toggle in developer settings"
     },
-    "phoneCallsUnlimitedOnly": "Phone Calls via Omi",
+    "phoneCallsUnlimitedOnly": "Phone Calls via cutstone record",
     "@phoneCallsUnlimitedOnly": {
         "description": "Title for the phone calls upsell sheet shown to non-unlimited users"
     },
-    "phoneCallsUpsellSubtitle": "Make calls through Omi and get real-time transcription, automatic summaries, and more. Available exclusively for Unlimited plan subscribers.",
+    "phoneCallsUpsellSubtitle": "Make calls through cutstone record and get real-time transcription, automatic summaries, and more. Available exclusively for Unlimited plan subscribers.",
     "@phoneCallsUpsellSubtitle": {
         "description": "Subtitle explaining phone calls feature on upsell sheet"
     },
@@ -9868,7 +9872,7 @@
     "fairUse3Day": "3-Day Rolling",
     "fairUseWeekly": "Weekly Rolling",
     "fairUseAboutTitle": "About Fair Use",
-    "fairUseAboutBody": "Omi is designed for personal conversations, meetings, and live interactions. Usage is measured by time spent speaking, not time connected. If your usage is far above normal personal use, you'll get a warning first. Continued heavy use can slow down or limit transcription.",
+    "fairUseAboutBody": "cutstone record is designed for personal conversations, meetings, and live interactions. Usage is measured by time spent speaking, not time connected. If your usage is far above normal personal use, you'll get a warning first. Continued heavy use can slow down or limit transcription.",
     "fairUseCaseRefCopied": "{caseRef} copied",
     "@fairUseCaseRefCopied": {
         "description": "Snackbar message when case reference is copied to clipboard",
@@ -9910,7 +9914,7 @@
         }
     },
     "improveConnectionTitle": "Improve Connection",
-    "improveConnectionContent": "We've improved how Omi stays connected to your device. To activate this, please go to the Device Info page, tap \"Disconnect Device\", and then pair your device again.",
+    "improveConnectionContent": "We've improved how cutstone record stays connected to your device. To activate this, please go to the Device Info page, tap \"Disconnect Device\", and then pair your device again.",
     "improveConnectionAction": "Got It",
     "clockSkewWarning": "Your device clock is off by ~{minutes} min. Check your date & time settings.",
     "@clockSkewWarning": {
@@ -9920,7 +9924,7 @@
             }
         }
     },
-    "omisStorage": "Omi's Storage",
+    "omisStorage": "cutstone record's Storage",
     "@omisStorage": {
         "description": "Label for device storage tier in sync pipeline"
     },
@@ -9973,7 +9977,7 @@
     "@cancelSyncQuestion": {
         "description": "Title for cancel sync confirmation dialog"
     },
-    "phoneStorageDesc": "When Omi reconnects, recordings are automatically transferred to your phone as a temporary holding area before uploading.",
+    "phoneStorageDesc": "When cutstone record reconnects, recordings are automatically transferred to your phone as a temporary holding area before uploading.",
     "@phoneStorageDesc": {
         "description": "Description of phone storage in sync info sheet"
     },
@@ -10009,11 +10013,11 @@
     "@permissionEnable": {
         "description": "Action text to enable a permission"
     },
-    "permissionsPageDescription": "Omi uses these to connect to your device, record audio, keep working in the background, send reminders, and note where conversations happened.",
+    "permissionsPageDescription": "cutstone record uses these to connect to your device, record audio, keep working in the background, send reminders, and note where conversations happened.",
     "@permissionsPageDescription": {
         "description": "Description text shown at the bottom of the permissions page"
     },
-    "permissionsRequiredDescription": "Omi needs a few permissions to work properly. Please grant them to continue.",
+    "permissionsRequiredDescription": "cutstone record needs a few permissions to work properly. Please grant them to continue.",
     "@permissionsRequiredDescription": {
         "description": "Description for the permissions interstitial screen"
     },
@@ -10146,7 +10150,7 @@
     "@feedbackTitleFoundAlternative": {
         "description": "Feedback title when cancel reason is found alternative"
     },
-    "feedbackTitleNotUsing": "What would make you use Omi more?",
+    "feedbackTitleNotUsing": "What would make you use cutstone record more?",
     "@feedbackTitleNotUsing": {
         "description": "Feedback title when cancel reason is not using enough"
     },
@@ -10170,7 +10174,7 @@
     "@feedbackSubtitleFoundAlternative": {
         "description": "Feedback subtitle for found alternative"
     },
-    "feedbackSubtitleNotUsing": "We want to make Omi more useful for you.",
+    "feedbackSubtitleNotUsing": "We want to make cutstone record more useful for you.",
     "@feedbackSubtitleNotUsing": {
         "description": "Feedback subtitle for not using enough"
     },
@@ -10358,23 +10362,23 @@
         }
     },
     "tasksMarkComplete": "Marked as complete",
-    "appleHealthManageNote": "Omi accesses Apple Health through Apple's HealthKit framework. You can revoke access anytime in iOS Settings.",
+    "appleHealthManageNote": "cutstone record accesses Apple Health through Apple's HealthKit framework. You can revoke access anytime in iOS Settings.",
     "appleHealthConnectCta": "Connect to Apple Health",
     "appleHealthDisconnectCta": "Disconnect Apple Health",
     "appleHealthConnectedBadge": "Connected",
     "appleHealthFeatureChatTitle": "Chat about your health",
-    "appleHealthFeatureChatDesc": "Ask Omi about your steps, sleep, heart rate, and workouts.",
+    "appleHealthFeatureChatDesc": "Ask memo about your steps, sleep, heart rate, and workouts.",
     "appleHealthFeatureReadOnlyTitle": "Read-only access",
-    "appleHealthFeatureReadOnlyDesc": "Omi never writes to Apple Health or modifies your data.",
+    "appleHealthFeatureReadOnlyDesc": "cutstone record never writes to Apple Health or modifies your data.",
     "appleHealthFeatureSecureTitle": "Secure sync",
-    "appleHealthFeatureSecureDesc": "Your Apple Health data syncs privately to your Omi account.",
+    "appleHealthFeatureSecureDesc": "Your Apple Health data syncs privately to your cutstone record account.",
     "appleHealthDeniedTitle": "Apple Health access denied",
-    "appleHealthDeniedBody": "Omi doesn't have permission to read your Apple Health data. Enable it in iOS Settings → Privacy & Security → Health → Omi.",
+    "appleHealthDeniedBody": "cutstone record doesn't have permission to read your Apple Health data. Enable it in iOS Settings → Privacy & Security → Health → cutstone record.",
     "deleteFlowReasonTitle": "Why are you leaving?",
     "@deleteFlowReasonTitle": {
         "description": "Title on delete-account flow reason step"
     },
-    "deleteFlowReasonSubtitle": "Your feedback helps us improve Omi for everyone.",
+    "deleteFlowReasonSubtitle": "Your feedback helps us improve cutstone record for everyone.",
     "@deleteFlowReasonSubtitle": {
         "description": "Subtitle on delete-account flow reason step"
     },
@@ -10406,7 +10410,7 @@
     "@deleteReasonOther": {
         "description": "Delete reason option"
     },
-    "deletePauseInsteadTitle": "Pause Omi Instead?",
+    "deletePauseInsteadTitle": "Pause cutstone record Instead?",
     "@deletePauseInsteadTitle": {
         "description": "Interstitial offered when the delete reason is taking a break or technical issues"
     },
@@ -10426,7 +10430,7 @@
     "@deletePauseReturnLine": {
         "description": "Pause v1 keeps the session and does not change billing"
     },
-    "pauseOmiButton": "Pause Omi",
+    "pauseOmiButton": "Pause cutstone record",
     "@pauseOmiButton": {
         "description": "Primary action of the pause-instead interstitial"
     },
@@ -10438,7 +10442,7 @@
     "@deleteFlowFeedbackTitle": {
         "description": "Title on delete-account flow feedback step"
     },
-    "deleteFlowFeedbackSubtitle": "What would have made Omi work for you?",
+    "deleteFlowFeedbackSubtitle": "What would have made cutstone record work for you?",
     "@deleteFlowFeedbackSubtitle": {
         "description": "Subtitle on delete-account flow feedback step"
     },
@@ -10644,12 +10648,12 @@
             }
         }
     },
-    "chatQuotaSubtitle": "AI chat messages used with Omi this month.",
-    "chatQuotaExceededReply": "You've hit your monthly limit. Upgrade to keep chatting with Omi without restrictions.",
+    "chatQuotaSubtitle": "AI chat messages used with memo this month.",
+    "chatQuotaExceededReply": "You've hit your monthly limit. Upgrade to keep chatting with memo without restrictions.",
     "@chatQuotaExceededReply": {
         "description": "AI reply message shown when user exceeds chat quota"
     },
-    "voiceResponseAudio": "Speak Omi responses aloud",
+    "voiceResponseAudio": "Speak cutstone record responses aloud",
     "@voiceResponseAudio": {
         "description": "Voice response audio feature title"
     },
@@ -10689,7 +10693,7 @@
     "@voiceMode": {
         "description": "iOS home screen quick action: opens chat in voice mode"
     },
-    "quickActionAskOmi": "Ask Omi Anything",
+    "quickActionAskOmi": "Ask memo Anything",
     "@quickActionAskOmi": {
         "description": "iOS home screen quick action: opens chat page"
     },
@@ -10829,9 +10833,9 @@
     "syncStatusFileUnavailable": "File unavailable",
     "noRecordingsYet": "No recordings yet",
     "syncInProgress": "Sync in progress",
-    "syncStatusUploaded": "Uploaded · processing on Omi",
+    "syncStatusUploaded": "Uploaded · processing on cutstone record",
     "deleteWhileProcessingTitle": "Still Processing",
-    "deleteWhileProcessingMessage": "This recording is uploaded but Omi is still creating the conversation. If you delete it now and processing fails, it can't be recovered. Delete anyway?",
+    "deleteWhileProcessingMessage": "This recording is uploaded but cutstone record is still creating the conversation. If you delete it now and processing fails, it can't be recovered. Delete anyway?",
     "syncCardAllBackedUp": "All recordings synced",
     "syncCardReadyCount": "{count, plural, =1{1 recording ready to sync} other{{count} recordings ready to sync}}",
     "@syncCardReadyCount": {
@@ -10842,7 +10846,7 @@
             }
         }
     },
-    "syncCardProcessing": "Processing on Omi…",
+    "syncCardProcessing": "Processing on cutstone record…",
     "syncCardWaitingInternet": "Waiting for internet",
     "syncCardNeedsAttention": "{count} recording{count, plural, =1{} other{s}} need attention",
     "@syncCardNeedsAttention": {
@@ -10853,11 +10857,11 @@
             }
         }
     },
-    "syncFlowIntro": "Recordings are transferred from your device to this phone and stored locally, then uploaded to Omi's server where they're transcribed and turned into conversations.",
+    "syncFlowIntro": "Recordings are transferred from your device to this phone and stored locally, then uploaded to cutstone record's server where they're transcribed and turned into conversations.",
     "syncStepUpload": "Sync",
-    "syncStepUploadDesc": "Your recording is sent to Omi's server",
+    "syncStepUploadDesc": "Your recording is sent to cutstone record's server",
     "syncStepProcess": "Transcribe",
-    "syncStepProcessDesc": "Omi turns the audio into a conversation",
+    "syncStepProcessDesc": "cutstone record turns the audio into a conversation",
     "syncStepBackedUp": "Conversation ready",
     "syncStepBackedUpDesc": "Find it under Conversations",
     "syncFailureFootnote": "If processing fails, your recording is retried automatically on the next sync.",
@@ -10865,7 +10869,7 @@
     "@syncStatusConversationCreated": {
         "description": "Row subtitle on the sync page for a fully synced recording: emphasises that processing succeeded and a conversation now exists."
     },
-    "syncCardUploadingTitle": "Uploading to Omi",
+    "syncCardUploadingTitle": "Uploading to cutstone record",
     "@syncCardUploadingTitle": {
         "description": "Top status card: phase title when uploading audio batches to Omi (sub-line shows X of Y)"
     },
@@ -10922,7 +10926,7 @@
     "@syncCardThrottlePaused": {
         "description": "Offline Sync cooldown after a temporary request throttle; syncing resumes automatically, recording is unaffected."
     },
-    "syncCardBackendBusy": "Omi servers are busy — your recordings will sync once capacity returns",
+    "syncCardBackendBusy": "cutstone record servers are busy — your recordings will sync once capacity returns",
     "@syncCardBackendBusy": {
         "description": "Status card line when the backend stale-guard has flagged queued jobs (i.e. workers are saturated, not the user being rate-limited). Distinct from the 429 fair-use case."
     },
@@ -10937,11 +10941,11 @@
     "@backgroundModeTitle": {
         "description": "Title for the background connection mode toggle in device settings (Android only)"
     },
-    "backgroundModeDescription": "Keep your Omi recording even when the app is fully closed.",
+    "backgroundModeDescription": "Keep your cutstone record recording even when the app is fully closed.",
     "@backgroundModeDescription": {
         "description": "Subtitle explaining the background mode toggle"
     },
-    "backgroundModeUnavailable": "Background Mode is not available because no compatible device is connected. Connect an Omi, OpenGlass, or Friend Pendant device to use this feature.",
+    "backgroundModeUnavailable": "Background Mode is not available because no compatible device is connected. Connect an cutstone record, OpenGlass, or Friend Pendant device to use this feature.",
     "@backgroundModeUnavailable": {
         "description": "Warning shown in Background Mode sheet when no device with a native BLE audio route is connected"
     },
@@ -10950,11 +10954,11 @@
     "recapRegenerateFailed": "Couldn't regenerate the recap. Try again later.",
     "recapRegenerateCooldown": "Please wait a few seconds before regenerating again.",
     "recapRegenerateNoConversations": "No conversations to summarize for this day.",
-    "syncCustomSttWarningTitle": "Sync uses Omi transcription",
+    "syncCustomSttWarningTitle": "Sync uses cutstone record transcription",
     "@syncCustomSttWarningTitle": {
         "description": "Title of the dialog shown when a third-party (custom) STT user manually syncs offline recordings"
     },
-    "syncCustomSttWarningMessage": "You use your own transcription provider. Syncing these recordings transcribes them on Omi's servers instead, and they count toward your plan's transcription limit.",
+    "syncCustomSttWarningMessage": "You use your own transcription provider. Syncing these recordings transcribes them on cutstone record's servers instead, and they count toward your plan's transcription limit.",
     "@syncCustomSttWarningMessage": {
         "description": "Body warning that syncing transcribes on Omi servers and counts toward the plan limit"
     },
@@ -10966,7 +10970,7 @@
     "@transcribeLaterDescription": {
         "description": "Subtitle explaining the transcribe-later mode toggle"
     },
-    "transcribeLaterNote": "Works with the phone microphone and Omi or Limitless wearables. Audio stays on your phone until you choose to upload it.",
+    "transcribeLaterNote": "Works with the phone microphone and cutstone record or Limitless wearables. Audio stays on your phone until you choose to upload it.",
     "@transcribeLaterNote": {
         "description": "Caveat note shown in the Transcribe Later sheet"
     },
@@ -11026,11 +11030,11 @@
     "@memoryProvenanceAndroid": {
         "description": "Provenance label for an Android capture device"
     },
-    "deviceTutorial": "How to Use Your Omi",
+    "deviceTutorial": "How to Use Your cutstone record",
     "@deviceTutorial": {
         "description": "Row label that opens the interactive Omi device tutorial (Settings and the connected-device page)"
     },
-    "deviceOnboardingTranscriptionTitle": "Speak Into Your Omi",
+    "deviceOnboardingTranscriptionTitle": "Speak Into Your cutstone record",
     "@deviceOnboardingTranscriptionTitle": {
         "description": "Tutorial step 1 title — prompts the user to speak into the Omi device for the live-transcription demo"
     },
@@ -11046,7 +11050,7 @@
     "@deviceOnboardingStartSpeaking": {
         "description": "Tutorial step 1 placeholder in the live transcript area before any speech is detected"
     },
-    "deviceOnboardingAskQuestionTitle": "Ask Omi a Question",
+    "deviceOnboardingAskQuestionTitle": "Ask memo a Question",
     "@deviceOnboardingAskQuestionTitle": {
         "description": "Tutorial step 2 title — prompts the user to ask Omi a voice question with a single button press"
     },
@@ -11130,7 +11134,7 @@
     "@deviceOnboardingSingleTapHint": {
         "description": "Tutorial step 4 hint shown when the user single-taps instead of double-tapping"
     },
-    "deviceOnboardingTryDoubleTap": "Try it now! Double tap your Omi",
+    "deviceOnboardingTryDoubleTap": "Try it now! Double tap your cutstone record",
     "@deviceOnboardingTryDoubleTap": {
         "description": "Tutorial step 4 prompt encouraging the user to double-tap the device"
     },
@@ -11142,7 +11146,7 @@
     "@deviceOnboardingFinish": {
         "description": "Onboarding tutorial final button label to complete the tutorial"
     },
-    "deviceOnboardingIntroTitle": "Get to Know Your Omi",
+    "deviceOnboardingIntroTitle": "Get to Know Your cutstone record",
     "@deviceOnboardingIntroTitle": {
         "description": "Onboarding intro screen title shown before the device tutorial steps"
     },
@@ -11192,15 +11196,15 @@
     },
     "pendantStorageAlmostFull": "Pendant storage is almost full — keep the app open to sync.",
     "connectRayBanMeta": "Connect Ray-Ban Meta",
-    "raybanMetaSetupDescription": "Use your Ray-Ban Meta glasses as your Omi capture device for conversations and visual context. Omi will open the Meta AI app to link your glasses.",
+    "raybanMetaSetupDescription": "Use your Ray-Ban Meta glasses as your cutstone record capture device for conversations and visual context. cutstone record will open the Meta AI app to link your glasses.",
     "raybanMetaOpenMetaAI": "Connect through Meta AI",
     "raybanMetaWaitingForMetaAI": "Finish connecting in the Meta AI app, then come back here.",
     "raybanMetaCheckAgain": "Check Again",
     "raybanMetaAllowCamera": "Allow Camera on Glasses",
-    "raybanMetaCameraExplanation": "Omi uses your glasses camera to add photos to your conversations. You can skip this and use audio only.",
+    "raybanMetaCameraExplanation": "cutstone record uses your glasses camera to add photos to your conversations. You can skip this and use audio only.",
     "raybanMetaSkipForNow": "Skip for Now",
     "raybanMetaAudioOnlyTitle": "Ray-Ban Meta audio-only mode",
-    "raybanMetaAudioOnlyExplanation": "This version of Omi can use your glasses microphone over Bluetooth. Photo capture needs the Meta developer build of Omi.",
+    "raybanMetaAudioOnlyExplanation": "This version of cutstone record can use your glasses microphone over Bluetooth. Photo capture needs the Meta developer build of cutstone record.",
     "raybanMetaMusicPauseNote": "Music on your phone pauses while the glasses microphone is in use.",
     "raybanMetaContinue": "Continue",
     "raybanMetaCapturePhoto": "Capture Photo",
@@ -11475,7 +11479,7 @@
     "@rayBanMetaMicPickerTitle": {
         "description": "Title for the Bluetooth microphone picker used to connect Ray-Ban Meta glasses"
     },
-    "rayBanMetaMicPickerDescription": "Select the Bluetooth microphone for your glasses. Music pauses while Omi uses it.",
+    "rayBanMetaMicPickerDescription": "Select the Bluetooth microphone for your glasses. Music pauses while cutstone record uses it.",
     "@rayBanMetaMicPickerDescription": {
         "description": "Explains how to choose the glasses microphone and the Bluetooth HFP music tradeoff"
     },
@@ -11491,7 +11495,7 @@
     "@rayBanMetaMicPickerConnectError": {
         "description": "Error shown when the selected Bluetooth HFP microphone cannot connect"
     },
-    "syncStatusTooOld": "Too old to sync — Omi can't accept it",
+    "syncStatusTooOld": "Too old to sync — cutstone record can't accept it",
     "planSheetChooseYourPlan": "Choose the plan that fits you.",
     "@planSheetChooseYourPlan": {
         "description": "Plans sheet subtitle prompting a free user to pick a paid plan"
@@ -11533,7 +11537,7 @@
             }
         }
     },
-    "freemiumLimitsIntro": "Omi is free, but freemium has limits that affect your experience:",
+    "freemiumLimitsIntro": "cutstone record is free, but freemium has limits that affect your experience:",
     "@freemiumLimitsIntro": {
         "description": "Intro line above the list of free-tier limitations"
     },
@@ -11545,7 +11549,7 @@
     "@downgradeToFreemiumAction": {
         "description": "Button that moves the user from a paid plan to the free tier"
     },
-    "getFreeUnlimitedAccess": "Get Omi Pro Free",
+    "getFreeUnlimitedAccess": "Get cutstone record Pro Free",
     "@getFreeUnlimitedAccess": {
         "description": "Title of the training-data opt-in card offering free Omi Pro"
     },
@@ -11561,7 +11565,7 @@
     "@accountCutoverUpdateRequiredTitle": {
         "description": "Title for account cutover force-upgrade blocking screen"
     },
-    "accountCutoverUpdateRequiredMessage": "Install the latest Omi app to continue after account migration.",
+    "accountCutoverUpdateRequiredMessage": "Install the latest cutstone record app to continue after account migration.",
     "@accountCutoverUpdateRequiredMessage": {
         "description": "Body for account cutover force-upgrade blocking screen"
     },
@@ -11594,11 +11598,11 @@
     "@askAboutThisConversation": {
         "description": "Tooltip for Ask button on conversation detail"
     },
-    "sendRawAudioToOmi": "Send raw audio to Omi",
+    "sendRawAudioToOmi": "Send raw audio to cutstone record",
     "@sendRawAudioToOmi": {
         "description": "Toggle label controlling whether Custom STT raw audio is also sent to Omi"
     },
-    "sendRawAudioToOmiDescription": "Turn off to prevent raw audio from being sent to Omi. Transcripts and data needed by cloud features may still be sent to Omi.",
+    "sendRawAudioToOmiDescription": "Turn off to prevent raw audio from being sent to cutstone record. Transcripts and data needed by cloud features may still be sent to cutstone record.",
     "@sendRawAudioToOmiDescription": {
         "description": "Explains that disabling raw audio forwarding preserves transcript-based cloud features"
     },
@@ -11618,7 +11622,7 @@
     "@appDisabledWebhookFailures": {
         "description": "Explains that an app was auto-disabled because its webhook endpoint kept failing"
     },
-    "appDisabledGeneric": "It was disabled by Omi.",
+    "appDisabledGeneric": "It was disabled by cutstone record.",
     "@appDisabledGeneric": {
         "description": "Explains that an app was disabled for a reason other than webhook failures"
     },
@@ -11775,7 +11779,7 @@
     "@speechToTextUnavailableDesc": {
         "description": "Error dialog body when neither the server transcriber nor on-device speech recognition is available for the speech profile recording"
     },
-    "speechProfileEnrollmentPrompt": "So Omi knows which voice is yours — talk for about 5 seconds about anything.",
+    "speechProfileEnrollmentPrompt": "So cutstone record knows which voice is yours — talk for about 5 seconds about anything.",
     "@speechProfileEnrollmentPrompt": {
         "description": "First-run onboarding instruction: why Omi needs a short voice sample and the approximate duration."
     },
@@ -11804,7 +11808,7 @@
         "description": "Accessible name for the memories graph button"
     },
     "guidedVoiceExperience": "{part, select, unavailable{Voice transcription is unavailable right now. Type your answer instead.} type{Type Your Answer Instead} typing{Your answer} heard{Here's what I heard} transcribing{Got it, transcribing…} confirm{Use This Answer} answer{Save Answer} retry{Try Speaking Again} title{Here's what I'll remember} question{What should I focus on this week?} fallback{I’ll use these to help you.} thinking{Thinking about your answers…} failed{We couldn't transcribe that answer. You can type it instead or try speaking again.} engine{The microphone couldn't start. Try again or type your answer instead.} retryTranscription{Retry transcription} namePrompt{My name is ___, and I usually ___.} other{}}",
-    "voiceIntroduction": "{part, select, title{Let Omi get to know you} intro{Finish four short sentences out loud. This helps Omi recognize your voice and remember what matters to you. Share only what you want.} hint{Say the whole sentence and finish it in your own words.} name{My name is ___, and I spend most of my time ___.} work{Right now, I am working on ___.} enjoy{Outside of that, I really enjoy ___.} food{My favorite food is ___.} remember{Something I would like help remembering is ___.} day{A good day for me includes ___.} another{Try Another Prompt} start{Start Speaking} skipPrompt{Skip Question} captured{Voice sample captured} silence{Take your time. Speak toward your phone microphone.} audio{Audio detected} review{Here is what I heard} reviewHint{Uncheck anything you don't want saved.} saveVoice{Save Voice Profile} savingVoice{Saving your voice profile…} savedVoice{Voice profile saved} voiceLater{Set Up My Voice Later} keep{Save Selected Answers} without{Continue Without Saving Answers} savedMemories{Your memories are saved} short{We need a little more audio. Add one more sentence; your earlier answers are safe.} addSample{Add Another Sentence} uploadError{Your voice profile could not be saved. Retry with the same recording, or set it up later.} memoryError{Some answers could not be saved. Saved items are safe; retry to save the rest.} transcriptionError{We could not transcribe that answer. Try again, keep speaking, or skip this question.} noMemories{You can tell Omi more about yourself whenever you like.} voiceOnlyHint{You can skip any personal prompt and talk about something else.} goalPrompt{Right now my number one goal is to ___.} savedGoal{Your goal is saved} goalError{Your goal could not be saved. Retry to save the same goal without duplicating it. Any memories already saved are safe.} goalLong{Shorten your goal to 500 characters or fewer, then try again.} voiceUnavailable{Voice setup is temporarily unavailable. Saved answers are safe. Retry, or continue and set up your voice later.} saveFinish{Save and Finish} retryRemaining{Retry Remaining} saveHint{Saves your voice profile and checked answers.} savedAll{Your introduction is saved.} continueSaved{Continue With What Is Saved} reviewAnswers{Review Answers} originalGoal{Use Original Wording} savingAnswers{Saving your answers…} other{}}",
+    "voiceIntroduction": "{part, select, title{Let cutstone record get to know you} intro{Finish four short sentences out loud. This helps cutstone record recognize your voice and remember what matters to you. Share only what you want.} hint{Say the whole sentence and finish it in your own words.} name{My name is ___, and I spend most of my time ___.} work{Right now, I am working on ___.} enjoy{Outside of that, I really enjoy ___.} food{My favorite food is ___.} remember{Something I would like help remembering is ___.} day{A good day for me includes ___.} another{Try Another Prompt} start{Start Speaking} skipPrompt{Skip Question} captured{Voice sample captured} silence{Take your time. Speak toward your phone microphone.} audio{Audio detected} review{Here is what I heard} reviewHint{Uncheck anything you don't want saved.} saveVoice{Save Voice Profile} savingVoice{Saving your voice profile…} savedVoice{Voice profile saved} voiceLater{Set Up My Voice Later} keep{Save Selected Answers} without{Continue Without Saving Answers} savedMemories{Your memories are saved} short{We need a little more audio. Add one more sentence; your earlier answers are safe.} addSample{Add Another Sentence} uploadError{Your voice profile could not be saved. Retry with the same recording, or set it up later.} memoryError{Some answers could not be saved. Saved items are safe; retry to save the rest.} transcriptionError{We could not transcribe that answer. Try again, keep speaking, or skip this question.} noMemories{You can tell cutstone record more about yourself whenever you like.} voiceOnlyHint{You can skip any personal prompt and talk about something else.} goalPrompt{Right now my number one goal is to ___.} savedGoal{Your goal is saved} goalError{Your goal could not be saved. Retry to save the same goal without duplicating it. Any memories already saved are safe.} goalLong{Shorten your goal to 500 characters or fewer, then try again.} voiceUnavailable{Voice setup is temporarily unavailable. Saved answers are safe. Retry, or continue and set up your voice later.} saveFinish{Save and Finish} retryRemaining{Retry Remaining} saveHint{Saves your voice profile and checked answers.} savedAll{Your introduction is saved.} continueSaved{Continue With What Is Saved} reviewAnswers{Review Answers} originalGoal{Use Original Wording} savingAnswers{Saving your answers…} other{}}",
     "@voiceIntroduction": {
         "description": "Guided voice introduction copy. English source fallback pending translation review.",
         "placeholders": {
@@ -12204,13 +12208,13 @@
     "phoneContactsAccessTitle": "Allow Contacts Access",
     "phoneSelectCountryTitle": "Select Country",
     "phoneNoVerifiedNumbersTitle": "No Verified Numbers",
-    "phoneNoVerifiedNumbersMessage": "Verify your number to make calls through Omi.",
+    "phoneNoVerifiedNumbersMessage": "Verify your number to make calls through cutstone record.",
     "phoneDeleteNumberFailed": "Couldn't delete this number",
     "forgetDeviceConfirmTitle": "Forget Device?",
     "@forgetDeviceConfirmTitle": {
         "description": "Title of the confirmation before forgetting a paired device"
     },
-    "forgetDeviceConfirmMessage": "Omi will stop connecting to this device.",
+    "forgetDeviceConfirmMessage": "cutstone record will stop connecting to this device.",
     "@forgetDeviceConfirmMessage": {
         "description": "Consequence of forgetting a paired device"
     },
@@ -12235,7 +12239,7 @@
             }
         }
     },
-    "diagnosticsExportTitle": "Omi Device Diagnostics",
+    "diagnosticsExportTitle": "cutstone record Device Diagnostics",
     "@diagnosticsExportTitle": {
         "description": "Title and subject of the shared device diagnostics file"
     },
@@ -12364,7 +12368,7 @@
     "flashCustomFirmware": "Flash Custom Firmware",
     "flashCustomFirmwareDescription": "Flash custom firmware builds",
     "selectFirmwareZip": "Select firmware ZIP file",
-    "customFirmwareWarning": "Flashing custom firmware can brick your device. Make sure this is a valid Omi firmware build. Do not disconnect during the update.",
+    "customFirmwareWarning": "Flashing custom firmware can brick your device. Make sure this is a valid cutstone record firmware build. Do not disconnect during the update.",
     "firmwareFlashed": "Firmware flashed",
     "deviceWillRestart": "Your device will restart.",
     "exportFailedTryAgain": "Export failed. Please try again.",
@@ -12425,7 +12429,7 @@
             }
         }
     },
-    "onboardingCompleteMessage": "Keep Omi running for a couple of days. Your conversations, memories, and to-dos will start filling in.",
+    "onboardingCompleteMessage": "Keep cutstone record running for a couple of days. Your conversations, memories, and to-dos will start filling in.",
     "@onboardingCompleteMessage": {
         "description": "Completion screen at the end of first-run onboarding"
     },
@@ -12463,7 +12467,7 @@
             }
         }
     },
-    "updateOmiGlassFirmware": "Update OmiGlass Firmware",
+    "updateOmiGlassFirmware": "Update cutstone record glass Firmware",
     "@updateOmiGlassFirmware": {
         "description": "Card on the capture screen opening the OmiGlass update"
     },
@@ -12587,15 +12591,15 @@
     "@appNotFoundOrRemoved": {
         "description": "Toast when a link opens an app that was removed from the store"
     },
-    "startupFailedTitle": "Omi couldn’t start",
+    "startupFailedTitle": "cutstone record couldn’t start",
     "@startupFailedTitle": {
         "description": "Title of the screen shown when the app fails to launch"
     },
-    "startupFailedMessage": "Something went wrong while Omi was starting. Check your connection, then try again.",
+    "startupFailedMessage": "Something went wrong while cutstone record was starting. Check your connection, then try again.",
     "@startupFailedMessage": {
         "description": "Launch failure screen, runtime failure"
     },
-    "startupFailedConfigMessage": "This build of Omi has a configuration problem. It is not a problem with your device. Contact support and include the details below.",
+    "startupFailedConfigMessage": "This build of cutstone record has a configuration problem. It is not a problem with your device. Contact support and include the details below.",
     "@startupFailedConfigMessage": {
         "description": "Launch failure screen, rejected build configuration"
     },
@@ -12624,7 +12628,7 @@
             }
         }
     },
-    "appDataAccessMessage": "{appName} will receive your conversations, memories and recordings on its developer's server. Omi isn't responsible for how that data is used there.",
+    "appDataAccessMessage": "{appName} will receive your conversations, memories and recordings on its developer's server. cutstone record isn't responsible for how that data is used there.",
     "@appDataAccessMessage": {
         "description": "Body of the consent dialog before enabling an app that works outside Omi: what leaves Omi and where it goes",
         "placeholders": {
@@ -12712,7 +12716,7 @@
     "@chatOfflineHint": {
         "description": "Shown above the chat composer while the phone is offline; Send is disabled"
     },
-    "chatReplyFailed": "Omi couldn't reply. Check your connection and try again.",
+    "chatReplyFailed": "memo couldn't reply. Check your connection and try again.",
     "@chatReplyFailed": {
         "description": "Shown in place of a chat reply that failed, next to Try Again"
     },
@@ -13027,7 +13031,7 @@
     "@helpAndAbout": {
         "description": "Settings group: feedback, help center, what's new and the app version"
     },
-    "speakerTagPromptTitle": "Help Omi recognize voices",
+    "speakerTagPromptTitle": "Help cutstone record recognize voices",
     "@speakerTagPromptTitle": {
         "description": "Card title asking the user to label speakers from recent conversations"
     },
@@ -13088,11 +13092,11 @@
     "@speakerTagPromptSaveVoicesTitle": {
         "description": "Label of an on/off switch to remember voices of people the user names"
     },
-    "speakerTagPromptSaveVoicesBody": "Omi keeps a short voice sample so it can recognize them next time. You can change this anytime in Settings.",
+    "speakerTagPromptSaveVoicesBody": "cutstone record keeps a short voice sample so it can recognize them next time. You can change this anytime in Settings.",
     "@speakerTagPromptSaveVoicesBody": {
         "description": "Explanation under the remember-voices switch"
     },
-    "speakerTagPromptThanks": "Thanks! Omi will get better at recognizing voices.",
+    "speakerTagPromptThanks": "Thanks! cutstone record will get better at recognizing voices.",
     "@speakerTagPromptThanks": {
         "description": "Shown after answering all speaker questions"
     },
@@ -13112,11 +13116,11 @@
     "@voiceSettingsAskToTag": {
         "description": "Settings switch label for periodic speaker tagging prompts"
     },
-    "voiceSettingsAskToTagSubtitle": "Once in a while, Omi asks who was speaking in your recent conversations",
+    "voiceSettingsAskToTagSubtitle": "Once in a while, cutstone record asks who was speaking in your recent conversations",
     "@voiceSettingsAskToTagSubtitle": {
         "description": "Settings switch explanation for periodic speaker tagging prompts"
     },
-    "voiceSettingsSaveOthersSubtitle": "When you name someone, Omi keeps a short voice sample so it can recognize them next time",
+    "voiceSettingsSaveOthersSubtitle": "When you name someone, cutstone record keeps a short voice sample so it can recognize them next time",
     "@voiceSettingsSaveOthersSubtitle": {
         "description": "Settings switch explanation for remembering voices of people the user names"
     },
@@ -13194,7 +13198,7 @@
     "@pendantIsListeningTitle": {
         "description": "Sheet title shown when the user taps the phone record button while the pendant is recording."
     },
-    "oneSourceAtATime": "Omi records from one source at a time.",
+    "oneSourceAtATime": "cutstone record records from one source at a time.",
     "@oneSourceAtATime": {
         "description": "Explanation line under the 'Your pendant is listening' sheet title."
     },
@@ -13226,7 +13230,7 @@
     "@openCall": {
         "description": "Accessibility hint on the live card during a call; tapping opens the call screen."
     },
-    "captureRecoveryBannerTitle": "Omi isn't sending audio",
+    "captureRecoveryBannerTitle": "cutstone record isn't sending audio",
     "@captureRecoveryBannerTitle": {
         "description": "Capture banner title: the pendant's audio stopped reaching the app; the Reconnect button sits below"
     },
@@ -13247,7 +13251,7 @@
     "@captureBannerRetrySync": {
         "description": "Banner button that retries the pending transfer (phone-storage episodes)"
     },
-    "captureWedgeBleExplanation": "The Bluetooth link to your Omi stalled, so audio isn't reaching the app. Omi keeps recording on the device and will sync once the link recovers. Retrying reconnects the link; if it keeps failing, check your device in Settings > Device.",
+    "captureWedgeBleExplanation": "The Bluetooth link to your cutstone record stalled, so audio isn't reaching the app. cutstone record keeps recording on the device and will sync once the link recovers. Retrying reconnects the link; if it keeps failing, check your device in Settings > Device.",
     "@captureWedgeBleExplanation": {
         "description": "Details sheet body for a BLE-health capture recovery episode: what stalled, that audio is safe, and what retry does."
     },
@@ -13259,11 +13263,11 @@
     "@captureNoAudioDetail": {
         "description": "Detail line under the no-audio-from-pendant warning: the link is fine, the audio is not flowing."
     },
-    "captureIngressNeedsReconnect": "Audio isn't reaching the app — reconnect your Omi",
+    "captureIngressNeedsReconnect": "Audio isn't reaching the app — reconnect your cutstone record",
     "@captureIngressNeedsReconnect": {
         "description": "Capture recovery banner title for an ingress_recovery_failed episode: automatic recovery is exhausted, so the reader must manually reconnect the device. Not a retry affordance and not an in-progress claim."
     },
-    "captureIngressNeedsReconnectExplanation": "The app stopped receiving audio from your Omi and could not restore the connection automatically. Disconnect and reconnect the device — from device settings, or by powering it off and on. Any audio saved on the device will sync later.",
+    "captureIngressNeedsReconnectExplanation": "The app stopped receiving audio from your cutstone record and could not restore the connection automatically. Disconnect and reconnect the device — from device settings, or by powering it off and on. Any audio saved on the device will sync later.",
     "@captureIngressNeedsReconnectExplanation": {
         "description": "Details sheet body for an ingress_recovery_failed capture episode: automatic recovery is exhausted; the manual fix is disconnect/reconnect. Sync-later wording is scoped to audio actually saved on the device."
     },
@@ -13275,11 +13279,11 @@
     "@captureMicInUseElsewhere": {
         "description": "Home live capture card, line 2 after the timer when the OS or another app (a call, another audio app) took the microphone and capture is paused."
     },
-    "captureMicInterruptedDetail": "A call or another app took the microphone, so Omi can't hear right now. Omi resumes on its own when the microphone is free. Everything recorded before this is safe.",
+    "captureMicInterruptedDetail": "A call or another app took the microphone, so cutstone record can't hear right now. cutstone record resumes on its own when the microphone is free. Everything recorded before this is safe.",
     "@captureMicInterruptedDetail": {
         "description": "Details sheet opened from the Home live capture card when a call or another app took the microphone. Explains the pause and that it resumes by itself."
     },
-    "captureCustomSttUnreachableDetail": "Your custom speech-to-text service can't be reached. Omi keeps your audio on this phone and sends it when the service is back. Nothing is lost.",
+    "captureCustomSttUnreachableDetail": "Your custom speech-to-text service can't be reached. cutstone record keeps your audio on this phone and sends it when the service is back. Nothing is lost.",
     "@captureCustomSttUnreachableDetail": {
         "description": "Details sheet opened from the Home live capture card when the user's custom speech-to-text endpoint cannot be reached; audio is buffered on the phone."
     },
@@ -13304,13 +13308,13 @@
             }
         }
     },
-    "deviceOnboardingVoiceReplyTitle": "Hear Omi's Answers",
+    "deviceOnboardingVoiceReplyTitle": "Hear memo's Answers",
     "deviceOnboardingVoiceReplySample": "I've got it. Your next meeting starts in twenty minutes.",
     "deviceOnboardingAllSetTitle": "You're All Set",
     "deviceOnboardingAllSetSubtitle": "Tap a row to review or change it.",
     "deviceOnboardingAllSetSinglePressBadge": "1×",
     "deviceOnboardingAllSetDoublePressBadge": "2×",
-    "deviceOnboardingVoiceReplySubtitle": "When you ask with the button, Omi can read its answer out loud.",
+    "deviceOnboardingVoiceReplySubtitle": "When you ask with the button, memo can read its answer out loud.",
     "@deviceOnboardingVoiceReplySubtitle": {
         "description": "Teaching subtitle for the voice reply onboarding step"
     },
@@ -13351,11 +13355,11 @@
     "@deviceOnboardingVoiceReplyAlwaysDescription": {
         "description": "Description of the Always voice response mode"
     },
-    "deviceOnboardingVoiceReplyStatusOff": "Omi will stay silent. Answers still appear in the app.",
+    "deviceOnboardingVoiceReplyStatusOff": "memo will stay silent. Answers still appear in the app.",
     "@deviceOnboardingVoiceReplyStatusOff": {
         "description": "Output consequence when voice responses are off"
     },
-    "deviceOnboardingVoiceReplyStatusHeadphonesConnected": "{device} connected. Omi will speak here.",
+    "deviceOnboardingVoiceReplyStatusHeadphonesConnected": "{device} connected. memo will speak here.",
     "@deviceOnboardingVoiceReplyStatusHeadphonesConnected": {
         "description": "Output consequence for Headphones only mode with connected headphones",
         "placeholders": {
@@ -13364,7 +13368,7 @@
             }
         }
     },
-    "deviceOnboardingVoiceReplyStatusHeadphonesDisconnected": "No headphones connected. Omi stays silent until you connect some.",
+    "deviceOnboardingVoiceReplyStatusHeadphonesDisconnected": "No headphones connected. memo stays silent until you connect some.",
     "@deviceOnboardingVoiceReplyStatusHeadphonesDisconnected": {
         "description": "Output consequence for Headphones only mode without connected headphones"
     },
@@ -13484,7 +13488,7 @@
     "@voiceQuestionNoSpeech": {
         "description": "Shown in chat when a pendant voice question contains no detectable speech."
     },
-    "siriIndexSetting": "Use Omi with Siri & Apple Intelligence",
+    "siriIndexSetting": "Use cutstone record with Siri & Apple Intelligence",
     "siriIndexSettingDescription": "Allow Siri to find your conversations, memories, and tasks on this device. Turning this off removes them from Apple search.",
     "sendToSupport": "Send to support",
     "@sendToSupport": {
@@ -13703,7 +13707,7 @@
     "@askSuggestOwe": {
         "description": "Ask suggestion"
     },
-    "askSuggestNotice": "What did Omi notice?",
+    "askSuggestNotice": "What did cutstone record notice?",
     "@askSuggestNotice": {
         "description": "Ask suggestion"
     },
@@ -13719,7 +13723,7 @@
     "@startFresh": {
         "description": "Ask: under New chat"
     },
-    "noPastChats": "Your chats with Omi show up here.",
+    "noPastChats": "Your chats with memo show up here.",
     "@noPastChats": {
         "description": "Ask: Past chats when there are none"
     },
@@ -13735,7 +13739,7 @@
     "@deleteChat": {
         "description": "Ask: the confirm button"
     },
-    "appsAskWith": "Ask Omi with",
+    "appsAskWith": "Ask memo with",
     "@appsAskWith": {
         "description": "Apps: group of chat apps"
     },
@@ -13882,7 +13886,7 @@
     "@confidenceSheetTitle": {
         "description": "Title of the sheet that explains how sure Omi is about a person's voice (Title Case)."
     },
-    "confidenceSummaryConfirmed": "Omi recognizes {name}'s voice, and you've confirmed it.",
+    "confidenceSummaryConfirmed": "cutstone record recognizes {name}'s voice, and you've confirmed it.",
     "@confidenceSummaryConfirmed": {
         "description": "Sheet summary for a Confirmed person.",
         "placeholders": {
@@ -13891,7 +13895,7 @@
             }
         }
     },
-    "confidenceSummaryLikely": "Omi usually recognizes {name}'s voice, but you've only confirmed it a few times.",
+    "confidenceSummaryLikely": "cutstone record usually recognizes {name}'s voice, but you've only confirmed it a few times.",
     "@confidenceSummaryLikely": {
         "description": "Sheet summary for a Likely person.",
         "placeholders": {
@@ -13900,7 +13904,7 @@
             }
         }
     },
-    "confidenceSummaryUnverified": "You haven't labeled or confirmed {name} yet, so Omi isn't sure it knows their voice.",
+    "confidenceSummaryUnverified": "You haven't labeled or confirmed {name} yet, so cutstone record isn't sure it knows their voice.",
     "@confidenceSummaryUnverified": {
         "description": "Sheet summary for an Unverified person: the user never labeled or confirmed them.",
         "placeholders": {
@@ -14011,7 +14015,7 @@
     "@confidenceToReachConfirmed": {
         "description": "Section header in the confidence sheet: what would raise this person to Confirmed (Title Case)."
     },
-    "confidenceNextVoice": "Omi also needs a voice sample of {name}. Label them with Remember voices on.",
+    "confidenceNextVoice": "cutstone record also needs a voice sample of {name}. Label them with Remember voices on.",
     "@confidenceNextVoice": {
         "description": "What the user can do to reach Confirmed when a voice sample is missing. 'Remember voices' refers to the setting 'Remember voices of people you name'.",
         "placeholders": {
@@ -14090,7 +14094,7 @@
             }
         }
     },
-    "deletePinnedPersonMessage": "{name} is pinned. Their voice samples are removed, Omi stops recognizing them, and past transcripts show them as an unnamed speaker. This can't be undone.",
+    "deletePinnedPersonMessage": "{name} is pinned. Their voice samples are removed, cutstone record stops recognizing them, and past transcripts show them as an unnamed speaker. This can't be undone.",
     "@deletePinnedPersonMessage": {
         "description": "Dialog message when deleting a pinned person.",
         "placeholders": {
@@ -14116,7 +14120,7 @@
     "@cleanUpEllipsis": {
         "description": "Menu item that reviews people Omi is unsure about for deletion (Title Case, one-character ellipsis because it opens a review)."
     },
-    "cleanUpUnsureCount": "{count, plural, =1{1 person Omi is unsure about} other{{count} people Omi is unsure about}}",
+    "cleanUpUnsureCount": "{count, plural, =1{1 person cutstone record is unsure about} other{{count} people cutstone record is unsure about}}",
     "@cleanUpUnsureCount": {
         "description": "Banner title and menu subtitle: how many people have Unverified confidence.",
         "placeholders": {
@@ -14137,7 +14141,7 @@
     "@cleanUpTitle": {
         "description": "Title of the page that reviews unsure people before deleting them (Title Case)."
     },
-    "cleanUpLead": "{count, plural, =1{Omi is unsure about this person. Untick them to keep them.} other{Omi is unsure about these {count} people. Most are names misheard from transcripts. Untick anyone you want to keep.}}",
+    "cleanUpLead": "{count, plural, =1{cutstone record is unsure about this person. Untick them to keep them.} other{cutstone record is unsure about these {count} people. Most are names misheard from transcripts. Untick anyone you want to keep.}}",
     "@cleanUpLead": {
         "description": "Explanation at the top of the clean-up review.",
         "placeholders": {
@@ -14172,7 +14176,7 @@
     "@cleanUpNothingTitle": {
         "description": "Empty state title when no one is unsure (Title Case)."
     },
-    "cleanUpNothingMessage": "Omi isn't unsure about anyone right now.",
+    "cleanUpNothingMessage": "cutstone record isn't unsure about anyone right now.",
     "@cleanUpNothingMessage": {
         "description": "Empty state message when no one is unsure."
     },
@@ -14200,7 +14204,7 @@
     "@restoreAction": {
         "description": "Button that undoes Not a Person for a voice so Omi may ask about it again (Title Case)."
     },
-    "voiceRestoredToast": "Omi may ask about this voice again",
+    "voiceRestoredToast": "cutstone record may ask about this voice again",
     "@voiceRestoredToast": {
         "description": "Toast after restoring an ignored voice."
     },
@@ -14249,7 +14253,7 @@
             }
         }
     },
-    "speakerTagPromptHintIdentify": "Your answer helps Omi recognize this voice next time.",
+    "speakerTagPromptHintIdentify": "Your answer helps cutstone record recognize this voice next time.",
     "@speakerTagPromptHintIdentify": {
         "description": "Hint at the bottom of the 'Who is this?' card."
     },
@@ -14270,7 +14274,7 @@
     "@speakerTagPromptSavedAsYou": {
         "description": "Answered state of the voice card after the user said the voice is theirs."
     },
-    "speakerTagPromptIgnoredNote": "Omi won't ask about this voice again",
+    "speakerTagPromptIgnoredNote": "cutstone record won't ask about this voice again",
     "@speakerTagPromptIgnoredNote": {
         "description": "Answered state after Not a Person."
     },
@@ -14346,7 +14350,7 @@
             }
         }
     },
-    "siriShortcutsSetupHint": "Turn on Omi in Shortcuts → Siri. Say “{askPhrase}” or “{questionPhrase},” then speak your question.",
+    "siriShortcutsSetupHint": "Turn on cutstone record in Shortcuts → Siri. Say “{askPhrase}” or “{questionPhrase},” then speak your question.",
     "@siriShortcutsSetupHint": {
         "description": "Guidance for enabling Ask Omi in the iOS Shortcuts app; askPhrase/questionPhrase are literal English Siri phrases",
         "placeholders": {
@@ -14371,7 +14375,7 @@
     "@updateAvailableTitle": {
         "description": "Title of the pop-up that offers a newer version of the app"
     },
-    "updateAvailableMessage": "A new version of Omi is ready, with fixes and improvements.",
+    "updateAvailableMessage": "A new version of cutstone record is ready, with fixes and improvements.",
     "@updateAvailableMessage": {
         "description": "Message of the pop-up that offers a newer version of the app"
     },
@@ -14379,11 +14383,11 @@
     "@updateRequiredTitle": {
         "description": "Title of the pop-up when this app version is no longer supported and must be updated"
     },
-    "updateRequiredMessage": "This version of Omi is no longer supported. Update to keep recording and syncing.",
+    "updateRequiredMessage": "This version of cutstone record is no longer supported. Update to keep recording and syncing.",
     "@updateRequiredMessage": {
         "description": "Message of the pop-up when this app version is no longer supported and must be updated"
     },
-    "exportingAllData": "Exporting your data… Keep Omi open; large accounts can take several minutes.",
+    "exportingAllData": "Exporting your data… Keep cutstone record open; large accounts can take several minutes.",
     "@exportingAllData": {
         "description": "Data export progress sheet - status text while the account export downloads"
     },
@@ -14438,7 +14442,7 @@
             }
         }
     },
-    "speakerLabelVoiceDetail": "{state, select, learned{Omi will recognize {name} next time.} pending{This takes a few seconds.} disabled{Turn on saving voices in Settings so Omi can recognize {name}.} other{Omi needs more clear speech from {name} and will keep trying.}}",
+    "speakerLabelVoiceDetail": "{state, select, learned{cutstone record will recognize {name} next time.} pending{This takes a few seconds.} disabled{Turn on saving voices in Settings so cutstone record can recognize {name}.} other{cutstone record needs more clear speech from {name} and will keep trying.}}",
     "@speakerLabelVoiceDetail": {
         "description": "One sentence under speakerLabelVoiceStatus; name is the tagged person",
         "placeholders": {
@@ -14459,7 +14463,7 @@
             }
         }
     },
-    "speakerLabelText": "{part, select, likely{Likely} soundsLike{Sounds like {name}} notPerson{Not {name}} alsoTitle{Is this also {name}?} alsoBody{Omi found the same voice in earlier conversations.} confirmed{You confirmed this label} other{Review}}",
+    "speakerLabelText": "{part, select, likely{Likely} soundsLike{Sounds like {name}} notPerson{Not {name}} alsoTitle{Is this also {name}?} alsoBody{cutstone record found the same voice in earlier conversations.} confirmed{You confirmed this label} other{Review}}",
     "@speakerLabelText": {
         "description": "Short speaker-label texts: likely badge, sounds-like question, reject button, earlier-voice card title and body, confirmed check label, and the Review button (other)",
         "placeholders": {
@@ -14480,7 +14484,7 @@
             }
         }
     },
-    "findDeviceNoneTitle": "No Omi Found",
+    "findDeviceNoneTitle": "No cutstone record Found",
     "@findDeviceNoneTitle": {
         "description": "Title of the find-device screen after a scan ended with nothing found (Title Case)."
     },
@@ -14620,7 +14624,7 @@
     "@readChatRepliesAloudDescription": {
         "description": "Toggle helper text explaining replies are only spoken when Voice response mode allows it"
     },
-    "voicePreviewSample": "Hi, I'm Omi. This is my voice.",
+    "voicePreviewSample": "Hi, I'm cutstone record. This is my voice.",
     "@voicePreviewSample": {
         "description": "Sample text synthesized when previewing an assistant voice"
     },
@@ -14680,7 +14684,7 @@
     "@unresolvedSpeakersTitle": {
         "description": "Title of the sheet explaining unresolved speaker labels"
     },
-    "unresolvedSpeakersMessage": "Omi could not tell the other voices apart across the recordings. Tap a speaker label to name who is speaking.",
+    "unresolvedSpeakersMessage": "cutstone record could not tell the other voices apart across the recordings. Tap a speaker label to name who is speaking.",
     "@unresolvedSpeakersMessage": {
         "description": "Body of the About Speaker Labels sheet"
     },
@@ -14720,11 +14724,11 @@
     "@accountDeletionInProgressSignInAgain": {
         "description": "Shown on the sign-in screen after the backend refused every request because the account's deletion is still in progress"
     },
-    "onboardingSetupTitle": "Setting up your Omi",
+    "onboardingSetupTitle": "Setting up your cutstone record",
     "@onboardingSetupTitle": {
         "description": "Onboarding setup page title"
     },
-    "onboardingSetupSubtitle": "Give Omi a moment to personalize",
+    "onboardingSetupSubtitle": "Give cutstone record a moment to personalize",
     "@onboardingSetupSubtitle": {
         "description": "Onboarding setup page subtitle"
     },
@@ -14748,7 +14752,7 @@
     "@onboardingSetupStepPersonalize": {
         "description": "Onboarding setup checklist step"
     },
-    "onboardingRatingPromptTitle": "Are you enjoying Omi?",
+    "onboardingRatingPromptTitle": "Are you enjoying cutstone record?",
     "@onboardingRatingPromptTitle": {
         "description": "Store rating pre-prompt title shown on the onboarding setup page"
     },
@@ -14945,7 +14949,7 @@
     "@reviewCaughtUpTitle": {
         "description": "Empty state title"
     },
-    "reviewCaughtUpBody": "Omi will ask here only when it needs you.",
+    "reviewCaughtUpBody": "cutstone record will ask here only when it needs you.",
     "@reviewCaughtUpBody": {
         "description": "Empty state body"
     },
@@ -14965,11 +14969,11 @@
     "@reviewChangeRemoved": {
         "description": "Reversible retirement or dismissal in an applied change; Undo restores the item"
     },
-    "reviewChangesIntro": "What Omi changed on its own in the last 30 days. Undo anything that looks wrong.",
+    "reviewChangesIntro": "What cutstone record changed on its own in the last 30 days. Undo anything that looks wrong.",
     "@reviewChangesIntro": {
         "description": "Intro line on Recent Changes"
     },
-    "reviewChangeUndone": "Undone. Omi won’t redo this on its own.",
+    "reviewChangeUndone": "Undone. cutstone record won’t redo this on its own.",
     "@reviewChangeUndone": {
         "description": "Shown under a change the user undid"
     },
@@ -14985,7 +14989,7 @@
     "@reviewNoChangesTitle": {
         "description": "Empty state title"
     },
-    "reviewNoChangesBody": "When Omi tidies your notes, the changes appear here.",
+    "reviewNoChangesBody": "When cutstone record tidies your notes, the changes appear here.",
     "@reviewNoChangesBody": {
         "description": "Empty state body"
     },
@@ -15060,7 +15064,7 @@
     "@reviewShowMore": {
         "description": "Button (Title Case)"
     },
-    "entityKeptCurrent": "Kept current by Omi",
+    "entityKeptCurrent": "Kept current by cutstone record",
     "@entityKeptCurrent": {
         "description": "Footnote under a summary the app maintains"
     },
@@ -15072,11 +15076,11 @@
     "@entityCorrectionTitle": {
         "description": "Sheet title for correcting a person, organization or project page"
     },
-    "entityCorrectionHint": "Tell Omi what to fix",
+    "entityCorrectionHint": "Tell cutstone record what to fix",
     "@entityCorrectionHint": {
         "description": "Text field hint"
     },
-    "entityCorrectionSaved": "Thanks. Omi will fix it.",
+    "entityCorrectionSaved": "Thanks. cutstone record will fix it.",
     "@entityCorrectionSaved": {
         "description": "Confirmation toast"
     },
@@ -15126,7 +15130,7 @@
             }
         }
     },
-    "entityWhatOmiKnows": "What Omi knows",
+    "entityWhatOmiKnows": "What cutstone record knows",
     "@entityWhatOmiKnows": {
         "description": "Section label: facts with their sources"
     },
@@ -15247,7 +15251,7 @@
     "@dreamReportLearnedWords": {
         "description": "Section label for names and terms the agent added to the user's vocabulary."
     },
-    "dreamReportFeedback": "Reported to the Omi team",
+    "dreamReportFeedback": "Reported to the cutstone record team",
     "@dreamReportFeedback": {
         "description": "Section label for anonymous diagnostics sent to developers. 'Omi' is a product name."
     },
@@ -15326,7 +15330,7 @@
     "@chatAppsMessage": {
         "description": "Noun used in the copy confirmation, e.g. 'Message copied'"
     },
-    "chatAppsReadOnlyBanner": "Read-only. Reply to Omi in {app}.",
+    "chatAppsReadOnlyBanner": "Read-only. Reply to memo in {app}.",
     "chatAppsWaitlistConfirmed": "Thanks. WhatsApp will show up here when it's ready.",
     "chatAppsUseTelegramForNow": "Use Telegram for Now",
     "@chatAppsProblemFailed": {
@@ -15365,19 +15369,19 @@
     "@chatAppsNotifyMe": {
         "description": "Button/chip: ask to be told when WhatsApp is available"
     },
-    "chatAppsConnectTelegramMessage": "Omi will open Telegram with a private link that's only for you.",
+    "chatAppsConnectTelegramMessage": "memo will open Telegram with a private link that's only for you.",
     "chatAppsOpenMessages": "Open Messages",
     "chatAppsDisconnectTitle": "Disconnect {app}?",
     "@chatAppsRefreshFailed": {
         "description": "Notice when a refresh failed but earlier data is still shown"
     },
     "chatAppsPrivateMemoriesSubtitle": "Health, money, and anything you marked private stay out of chat apps.",
-    "chatAppsConnectIMessageMessage": "Send Omi one message from the number you want to use. The code in it links that number to your account.",
-    "chatAppsWhatsAppMessage": "We're working on bringing Omi to WhatsApp. It will show up here when it's ready.",
+    "chatAppsConnectIMessageMessage": "Send memo one message from the number you want to use. The code in it links that number to your account.",
+    "chatAppsWhatsAppMessage": "We're working on bringing memo to WhatsApp. It will show up here when it's ready.",
     "@chatAppsHeroMessage": {
         "description": "Description under the Chat apps heading"
     },
-    "chatAppsNoChatsMessage": "Chats you have with Omi in {app} show up here.",
+    "chatAppsNoChatsMessage": "Chats you have with memo in {app} show up here.",
     "@chatAppsWhatsAppMessage": {
         "description": "Description on the WhatsApp sheet"
     },
@@ -15391,7 +15395,7 @@
     "@chatAppsIMessageSubtitle": {
         "description": "iMessage row subtitle before connecting"
     },
-    "chatAppsDisconnectMessage": "Omi will stop replying in {app} and delete the chat history it keeps for it. Messages already in {app} stay there.",
+    "chatAppsDisconnectMessage": "memo will stop replying in {app} and delete the chat history it keeps for it. Messages already in {app} stay there.",
     "chatAppsReadOnlyFooter": "These chats are read-only here. Reply in {app}.",
     "@chatAppsWhatsAppTitle": {
         "description": "Heading of the WhatsApp sheet"
@@ -15399,7 +15403,7 @@
     "@chatAppsProblemUnavailable": {
         "description": "Error when the server refuses to start linking"
     },
-    "chatAppsAddToContacts": "Add Omi to Contacts",
+    "chatAppsAddToContacts": "Add memo to Contacts",
     "@chatAppsWaitlistConfirmed": {
         "description": "Confirmation after tapping Notify Me"
     },
@@ -15418,7 +15422,7 @@
     "@chatAppsGetNewCode": {
         "description": "Button to create a new one-time code"
     },
-    "chatAppsProPerkContext": "Omi remembers context across every app",
+    "chatAppsProPerkContext": "memo remembers context across every app",
     "@chatAppsWaitingTitle": {
         "description": "Heading while waiting for the person's text to arrive"
     },
@@ -15507,7 +15511,7 @@
         "description": "Description while waiting"
     },
     "chatAppsLoadFailedTitle": "Couldn't load chat apps",
-    "chatAppsInsights": "Insights from Omi",
+    "chatAppsInsights": "Insights from memo",
     "@chatAppsIsConnected": {
         "description": "Success banner title after linking; app is Telegram or iMessage",
         "placeholders": {
@@ -15533,9 +15537,9 @@
     "@chatAppsMoreComing": {
         "description": "Footnote under the list of chat apps"
     },
-    "chatAppsProPerkText": "Text Omi from Telegram and iMessage",
-    "chatAppsVoiceNotesSubtitle": "Send a voice note and Omi will answer it.",
-    "chatAppsPartOfPro": "Chat apps are part of Omi Pro",
+    "chatAppsProPerkText": "Text memo from Telegram and iMessage",
+    "chatAppsVoiceNotesSubtitle": "Send a voice note and memo will answer it.",
+    "chatAppsPartOfPro": "Chat apps are part of cutstone record Pro",
     "chatAppsMessagesApp": "Messages",
     "@chatAppsShowInApp": {
         "description": "Switch title"
@@ -15544,7 +15548,7 @@
     "@chatAppsPrivateMemories": {
         "description": "Setting title"
     },
-    "chatAppsHeroMessage": "Ask about your day, save memories, and manage tasks from Telegram or iMessage. Your chats stay in the app you use, and Omi remembers what you talked about everywhere.",
+    "chatAppsHeroMessage": "Ask about your day, save memories, and manage tasks from Telegram or iMessage. Your chats stay in the app you use, and cutstone record remembers what you talked about everywhere.",
     "@chatAppsProblemRateLimited": {
         "description": "Error when the person tried too often"
     },
@@ -15552,16 +15556,16 @@
     "chatAppsChannelsTitle": "Chat apps",
     "chatAppsDoesAnswer": "Answers questions about your conversations and memories",
     "chatAppsChannelChats": "{app} chats",
-    "chatAppsIncludedWithPro": "INCLUDED WITH OMI PRO",
+    "chatAppsIncludedWithPro": "INCLUDED WITH cutstone record PRO",
     "chatAppsLink": "Link",
     "@chatAppsDoesSave": {
         "description": "Capability bullet"
     },
     "chatAppsNeverMessagesOthers": "Never messages other people for you",
     "chatAppsNotConnectedTitle": "Not connected",
-    "chatAppsTelegramPrivacyNote": "Your chats with Omi are also stored by Telegram. Omi only answers you, never other people, and you can disconnect anytime.",
+    "chatAppsTelegramPrivacyNote": "Your chats with memo are also stored by Telegram. memo only answers you, never other people, and you can disconnect anytime.",
     "chatAppsProblemOffline": "You're offline. Check your connection and try again.",
-    "chatAppsIMessageSubtitle": "Text Omi from your phone number",
+    "chatAppsIMessageSubtitle": "Text memo from your phone number",
     "@chatAppsReadOnlyFooter": {
         "description": "Footer under the chat list",
         "placeholders": {
@@ -15585,7 +15589,7 @@
     },
     "chatAppsPrivateMemories": "Keep private memories in the app",
     "chatAppsConnectTelegramTitle": "Connect Telegram",
-    "chatAppsInsightsSubtitle": "Let Omi send you a recap or an insight here.",
+    "chatAppsInsightsSubtitle": "Let memo send you a recap or an insight here.",
     "@chatAppsViewChats": {
         "description": "Row that opens the list of this chat app's chats"
     },
@@ -15599,7 +15603,7 @@
         }
     },
     "chatAppsTelegramWaiting": "Waiting for you to tap Start in Telegram…",
-    "chatAppsEntrySubtitle": "Talk to Omi from the apps you already use every day.",
+    "chatAppsEntrySubtitle": "Talk to memo from the apps you already use every day.",
     "chatAppsConnectedAs": "Connected as {handle}",
     "chatAppsProPerkSave": "Save memories and manage tasks right from the chat",
     "@chatAppsOpenApp": {
@@ -15611,9 +15615,9 @@
             }
         }
     },
-    "chatAppsConnectIMessageTitle": "Text Omi to connect",
-    "chatAppsWaitingMessage": "Send the message in Messages. This screen updates as soon as Omi gets it.",
-    "chatAppsShowInApp": "Show these chats in the Omi app",
+    "chatAppsConnectIMessageTitle": "Text memo to connect",
+    "chatAppsWaitingMessage": "Send the message in Messages. This screen updates as soon as memo gets it.",
+    "chatAppsShowInApp": "Show these chats in the cutstone record app",
     "@chatAppsDisconnectTitle": {
         "description": "Confirmation dialog title",
         "placeholders": {
@@ -15628,7 +15632,7 @@
         "description": "Shown before a Copy link button on the Telegram connect sheet"
     },
     "chatAppsNoMessages": "No messages",
-    "chatAppsHeroTitle": "Chat with Omi where you already chat",
+    "chatAppsHeroTitle": "Chat with memo where you already chat",
     "@chatAppsCodeExpiredTitle": {
         "description": "Heading when the one-time code expired"
     },
@@ -15647,15 +15651,15 @@
     },
     "chatAppsCodeExpiresIn": "Code expires in {time}",
     "chatAppsNotConnectedMessage": "This chat app was disconnected.",
-    "chatAppsRepliesOnlyNote": "Omi only replies to you. It never texts first.",
+    "chatAppsRepliesOnlyNote": "memo only replies to you. It never texts first.",
     "@chatAppsCodeNote": {
         "description": "Note about the one-time code"
     },
     "@chatAppsNeverMessagesOthers": {
         "description": "Capability bullet with a cross: something Omi never does"
     },
-    "chatAppsDisconnectFooter": "Disconnecting deletes the history Omi keeps for {app}.",
-    "chatAppsReplyThereAnytime": "Message Omi in {app} anytime.",
+    "chatAppsDisconnectFooter": "Disconnecting deletes the history memo keeps for {app}.",
+    "chatAppsReplyThereAnytime": "Message memo in {app} anytime.",
     "@chatAppsLocked": {
         "description": "Accessibility label for the lock icon on a chat app row for free users"
     },
@@ -15681,7 +15685,7 @@
     "@chatAppsProPerkText": {
         "description": "Pro benefit bullet"
     },
-    "chatAppsChannelFooter": "Your {app} chats stay in {app}. Omi still knows what you talked about in the app and your other chat apps.",
+    "chatAppsChannelFooter": "Your {app} chats stay in {app}. memo still knows what you talked about in the app and your other chat apps.",
     "chatAppsWhatsAppTitle": "WhatsApp is coming",
     "@chatAppsTryRemind": {
         "description": "Example request to send Omi"
@@ -15709,7 +15713,7 @@
     "@chatAppsConnectIMessageMessage": {
         "description": "Description on the iMessage connect sheet"
     },
-    "chatAppsWhatOmiDoes": "What Omi does in chat apps",
+    "chatAppsWhatOmiDoes": "What memo does in chat apps",
     "@chatAppsContactsApp": {
         "description": "Name of the system Contacts app"
     },
@@ -15763,7 +15767,7 @@
         "description": "Title of a tip"
     },
     "chatAppsWaitingTitle": "Waiting for your text",
-    "chatAppsEntryTitle": "Chat with Omi",
+    "chatAppsEntryTitle": "Chat with memo",
     "@chatAppsProPerkContext": {
         "description": "Pro benefit bullet"
     },
@@ -15780,7 +15784,7 @@
     "@chatAppsShowInAppOn": {
         "description": "Switch subtitle when on"
     },
-    "chatAppsShowInAppOn": "On: they appear in the Omi app as read-only chats.",
+    "chatAppsShowInAppOn": "On: they appear in the cutstone record app as read-only chats.",
     "chatAppsDisconnectChannel": "Disconnect {app}",
     "@chatAppsInsightsSubtitle": {
         "description": "Setting subtitle"
@@ -15788,9 +15792,9 @@
     "@chatAppsDoesAnswer": {
         "description": "Capability bullet"
     },
-    "chatAppsTelegramStepStart": "Tap Start in your chat with Omi",
-    "chatAppsLocked": "Requires Omi Pro",
-    "chatAppsIMessageBody": "Hi Omi, link code {code}",
+    "chatAppsTelegramStepStart": "Tap Start in your chat with memo",
+    "chatAppsLocked": "Requires cutstone record Pro",
+    "chatAppsIMessageBody": "Hi memo, link code {code}",
     "@chatAppsChatIn": {
         "description": "Fallback title for an untitled chat",
         "placeholders": {
@@ -15855,11 +15859,11 @@
         "description": "Heading of the Telegram connect sheet"
     },
     "chatAppsLinkExpired": "That link expired. Tap Open Telegram for a new one.",
-    "chatAppsIMessageTo": "To: Omi · {address}",
+    "chatAppsIMessageTo": "To: memo · {address}",
     "@chatAppsIncludedWithPro": {
         "description": "Small all-caps tag: chat apps come with the Omi Pro plan"
     },
-    "chatAppsOmiPro": "OMI PRO",
+    "chatAppsOmiPro": "cutstone record PRO",
     "reviewProposalCloseTask": "Mark “{task}” as done?",
     "@reviewProposalCloseTask": {
         "description": "Dream suggestion card: mark an open task as done",
@@ -15978,27 +15982,27 @@
     },
     "firstCaptureTitle": "How will you capture?",
     "firstCaptureDescription": "Choose how you want to capture your first conversation.",
-    "firstCaptureOmi": "I Have an Omi",
+    "firstCaptureOmi": "I Have an cutstone record",
     "firstCapturePhone": "This Phone",
     "firstCaptureWatch": "Apple Watch",
-    "firstCaptureConnectTitle": "Connect your Omi",
+    "firstCaptureConnectTitle": "Connect your cutstone record",
     "@firstCaptureConnectTitle": {
         "description": "Onboarding device step title"
     },
-    "firstCaptureConnectDescription": "Pair your Omi and it captures your conversations hands-free, all day.",
+    "firstCaptureConnectDescription": "Pair your cutstone record and it captures your conversations hands-free, all day.",
     "@firstCaptureConnectDescription": {
         "description": "Onboarding device step description"
     },
-    "firstCaptureConnect": "Connect my Omi",
+    "firstCaptureConnect": "Connect my cutstone record",
     "@firstCaptureConnect": {
         "description": "Onboarding device step primary button"
     },
-    "firstCaptureNoDevice": "I don't have an Omi yet",
+    "firstCaptureNoDevice": "I don't have an cutstone record yet",
     "@firstCaptureNoDevice": {
         "description": "Onboarding device step secondary button, opens the store"
     },
     "firstCaptureSkip": "Skip for Now",
-    "firstCapturePrompt": "Tell Omi what you're working on today, or what's on your mind. Talk for about 30 seconds.",
+    "firstCapturePrompt": "Tell cutstone record what you're working on today, or what's on your mind. Talk for about 30 seconds.",
     "firstCaptureKeepGoing": "Keep going… 30 seconds is ideal.",
     "firstCaptureReady": "You can finish now, or keep talking.",
     "firstCaptureStart": "Start Recording",
@@ -16008,27 +16012,27 @@
     "firstCaptureResult": "Your first conversation",
     "firstCaptureEmpty": "I didn't catch enough speech, try again with a few sentences",
     "watchCaptureTitle": "Record from your Apple Watch",
-    "watchCaptureOpen": "Open Omi on your Apple Watch.",
+    "watchCaptureOpen": "Open cutstone record on your Apple Watch.",
     "watchCaptureRecord": "Tap Record. Allow microphone access if asked.",
-    "watchCaptureSync": "Your recording syncs to Omi on this phone.",
+    "watchCaptureSync": "Your recording syncs to cutstone record on this phone.",
     "pairingBluetoothOff": "Turn on Bluetooth on your phone, then try again.",
-    "pairingBluetoothPermission": "Allow Bluetooth access for Omi in Settings, then try again.",
-    "pairingNearbyPermission": "Allow Nearby devices access for Omi in Settings, then try again.",
-    "pairingLocationPermission": "Allow location access for Omi in Settings so this phone can find your device, then try again.",
-    "pairingNotFoundOrDropped": "Couldn't reach your Omi. Make sure it's charged, close to your phone, and its light is blinking, then try again.",
-    "pairingBondRecovery": "Forget Omi in your phone’s Bluetooth settings, then try pairing again.",
+    "pairingBluetoothPermission": "Allow Bluetooth access for cutstone record in Settings, then try again.",
+    "pairingNearbyPermission": "Allow Nearby devices access for cutstone record in Settings, then try again.",
+    "pairingLocationPermission": "Allow location access for cutstone record in Settings so this phone can find your device, then try again.",
+    "pairingNotFoundOrDropped": "Couldn't reach your cutstone record. Make sure it's charged, close to your phone, and its light is blinking, then try again.",
+    "pairingBondRecovery": "Forget cutstone record in your phone’s Bluetooth settings, then try pairing again.",
     "pairingHowTo": "How to pair",
-    "firstCaptureWatchInstructions": "Open Omi on your Apple Watch and tap Record. Allow microphone access if asked. Your capture will sync to Omi on this phone.",
-    "firstCaptureWatchInstall": "In the Watch app on your iPhone, install Omi on your Apple Watch. Then open Omi on your watch and tap Record.",
-    "firstCaptureWatchPair": "Pair your Apple Watch with this iPhone using the Watch app, then install and open Omi on your watch.",
+    "firstCaptureWatchInstructions": "Open cutstone record on your Apple Watch and tap Record. Allow microphone access if asked. Your capture will sync to cutstone record on this phone.",
+    "firstCaptureWatchInstall": "In the Watch app on your iPhone, install cutstone record on your Apple Watch. Then open cutstone record on your watch and tap Record.",
+    "firstCaptureWatchPair": "Pair your Apple Watch with this iPhone using the Watch app, then install and open cutstone record on your watch.",
     "firstCaptureUnavailable": "Recording could not start. Check microphone access and your connection, then try again.",
     "firstCaptureDelayed": "Your recording is taking longer to process. You can check your conversations on Home or try again.",
     "firstCaptureEmptyTitle": "Let's try that again",
     "firstCaptureShortTitle": "Finish This Recording?",
-    "firstCaptureShortWarning": "A few more sentences help Omi understand you. About 30 seconds is ideal.",
+    "firstCaptureShortWarning": "A few more sentences help cutstone record understand you. About 30 seconds is ideal.",
     "firstCaptureCancelTitle": "Leave This Recording?",
-    "firstCaptureCancelWarning": "Going back stops this recording. Keep talking to give Omi a few more sentences.",
-    "firstCaptureSiriTip": "Tip: Enable Omi in Shortcuts → Siri.",
+    "firstCaptureCancelWarning": "Going back stops this recording. Keep talking to give cutstone record a few more sentences.",
+    "firstCaptureSiriTip": "Tip: Enable cutstone record in Shortcuts → Siri.",
     "paywallOutlineHeadline": "Never miss a word again.",
     "@paywallOutlineHeadline": {
         "description": "Headline of the Outline paywall variant (mobile paywall A/B test)"
@@ -16060,7 +16064,7 @@
             }
         }
     },
-    "paywallTrialBrand": "Omi Pro",
+    "paywallTrialBrand": "cutstone record Pro",
     "@paywallTrialBrand": {
         "description": "Paywall header: plan name"
     },
@@ -16141,7 +16145,7 @@
             }
         }
     },
-    "paywallTrialFreeDaysBody": "{days} days of Omi Pro, on us.",
+    "paywallTrialFreeDaysBody": "{days} days of cutstone record Pro, on us.",
     "@paywallTrialFreeDaysBody": {
         "description": "Paywall timeline row body",
         "placeholders": {
@@ -16167,7 +16171,7 @@
     "@paywallTrialFeatureModels": {
         "description": "Paywall feature row"
     },
-    "paywallTrialFeatureAsk": "Unlimited Ask Omi",
+    "paywallTrialFeatureAsk": "Unlimited Ask memo",
     "@paywallTrialFeatureAsk": {
         "description": "Paywall feature row"
     },
@@ -16201,7 +16205,7 @@
     "@paywallTrialCancelNote": {
         "description": "Paywall footnote"
     },
-    "paywallTrialStarted": "Your {days}-day free trial of Omi Pro has started.",
+    "paywallTrialStarted": "Your {days}-day free trial of cutstone record Pro has started.",
     "@paywallTrialStarted": {
         "description": "Toast after a trial checkout completes; days is the trial length",
         "placeholders": {
@@ -16235,7 +16239,7 @@
     "@syncCardSyncingTitle": {
         "description": "Offline Sync status card title while a sync runs and the amount of audio is not known yet."
     },
-    "syncStepDownloadingAmount": "Downloading from your Omi · {done} of {total}",
+    "syncStepDownloadingAmount": "Downloading from your cutstone record · {done} of {total}",
     "@syncStepDownloadingAmount": {
         "description": "Offline Sync status card subtitle: audio moved from the Omi device to the phone so far, as compact lengths.",
         "placeholders": {
@@ -16289,7 +16293,7 @@
             }
         }
     },
-    "syncStepLabelDownload": "Omi → phone",
+    "syncStepLabelDownload": "cutstone record → phone",
     "@syncStepLabelDownload": {
         "description": "Tiny label under the first of three Offline Sync progress segments: moving audio from the Omi device to the phone."
     },
@@ -16309,7 +16313,7 @@
     "@syncDetailsRightNow": {
         "description": "Section header in Sync details: where unsynced audio is at this moment."
     },
-    "syncDetailsYourOmi": "Your Omi",
+    "syncDetailsYourOmi": "Your cutstone record",
     "@syncDetailsYourOmi": {
         "description": "Sync details row label for the Omi device; the value is Connected or Disconnected."
     },
@@ -16317,7 +16321,7 @@
     "@syncDetailsTransferSpeed": {
         "description": "Sync details row label for the Bluetooth transfer speed, e.g. 50 KB/s."
     },
-    "syncDetailsWaitingOnOmi": "Waiting on your Omi",
+    "syncDetailsWaitingOnOmi": "Waiting on your cutstone record",
     "@syncDetailsWaitingOnOmi": {
         "description": "Sync details row label: audio still stored on the Omi device."
     },
@@ -16325,7 +16329,7 @@
     "@syncDetailsWaitingOnPhone": {
         "description": "Sync details row label: audio on the phone that has not been uploaded yet."
     },
-    "syncDetailsTranscribing": "Transcribing on Omi",
+    "syncDetailsTranscribing": "Transcribing on cutstone record",
     "@syncDetailsTranscribing": {
         "description": "Sync details row label: audio uploaded and still being transcribed by Omi."
     },
@@ -16345,7 +16349,7 @@
     "@syncDetailsCopy": {
         "description": "Sync details button that copies the diagnostics text to the clipboard."
     },
-    "chatAppsChannelPlanRequired": "Available on Omi Pro",
+    "chatAppsChannelPlanRequired": "Available on cutstone record Pro",
     "@chatAppsChannelPlanRequired": {
         "description": "Chat apps row subtitle when the channel (iMessage) needs the Omi Pro plan; the plan name is not translated"
     },
@@ -16397,11 +16401,11 @@
     "@onboardingActDemoTitle": {
         "description": "Activation slide illustration: example note title"
     },
-    "onboardingActDictateBody": "Say it your way. Omi handles the rest.",
+    "onboardingActDictateBody": "Say it your way. cutstone record handles the rest.",
     "@onboardingActDictateBody": {
         "description": "Activation: line under the dictation title"
     },
-    "onboardingActDictateBodyOmi": "Just talk. Your Omi is listening.",
+    "onboardingActDictateBodyOmi": "Just talk. Your cutstone record is listening.",
     "@onboardingActDictateBodyOmi": {
         "description": "Onboarding dictation subtitle when the words come from the connected Omi"
     },
@@ -16413,11 +16417,11 @@
     "@onboardingActDictateHint": {
         "description": "Activation: hint in the dictation bar next to the check button"
     },
-    "onboardingActDictateTitle": "Tell Omi about your day",
+    "onboardingActDictateTitle": "Tell cutstone record about your day",
     "@onboardingActDictateTitle": {
         "description": "Activation: dictation step title"
     },
-    "onboardingActIntro": "Let's try Omi.",
+    "onboardingActIntro": "Let's try cutstone record.",
     "@onboardingActIntro": {
         "description": "Activation: animated line before the demo slides"
     },
@@ -16429,19 +16433,19 @@
     "@onboardingActMicAllow": {
         "description": "Activation: button that shows the microphone system prompt"
     },
-    "onboardingActMicBody": "So Omi can hear you when you talk to it.",
+    "onboardingActMicBody": "So cutstone record can hear you when you talk to it.",
     "@onboardingActMicBody": {
         "description": "Activation: why the microphone is needed"
     },
-    "onboardingActMicFallbackBody": "Your Omi isn't sending audio yet. Use your phone for now.",
+    "onboardingActMicFallbackBody": "Your cutstone record isn't sending audio yet. Use your phone for now.",
     "@onboardingActMicFallbackBody": {
         "description": "Onboarding microphone ask when the connected Omi is not streaming"
     },
-    "onboardingActMicTitle": "Omi needs your microphone",
+    "onboardingActMicTitle": "cutstone record needs your microphone",
     "@onboardingActMicTitle": {
         "description": "Activation: microphone pre-permission title (phone users)"
     },
-    "onboardingActNoAudioOmi": "Can't hear your Omi. Make sure it's on and close by.",
+    "onboardingActNoAudioOmi": "Can't hear your cutstone record. Make sure it's on and close by.",
     "@onboardingActNoAudioOmi": {
         "description": "Onboarding dictation hint after a while with no words from the Omi"
     },
@@ -16457,11 +16461,11 @@
     "@onboardingActPhoneMic": {
         "description": "Activation: which microphone is listening (phone)"
     },
-    "onboardingActRateTitle": "Enjoying Omi so far?",
+    "onboardingActRateTitle": "Enjoying cutstone record so far?",
     "@onboardingActRateTitle": {
         "description": "Activation: rating ask on the congratulations screen"
     },
-    "onboardingActRemembers": "Omi remembers so you don't have to",
+    "onboardingActRemembers": "cutstone record remembers so you don't have to",
     "@onboardingActRemembers": {
         "description": "Line above the summary title at the end of the onboarding dictation"
     },
@@ -16469,7 +16473,7 @@
     "@onboardingActSavedToTasks": {
         "description": "Confirmation under the to-dos Omi found in onboarding"
     },
-    "onboardingActTasksLabel": "Omi caught your to-dos",
+    "onboardingActTasksLabel": "cutstone record caught your to-dos",
     "@onboardingActTasksLabel": {
         "description": "Activation: small label above the generated tasks"
     },
@@ -16481,15 +16485,15 @@
     "@onboardingActYourWords": {
         "description": "Activation: fallback label when no summary could be made"
     },
-    "onboardingConnectOmi": "Connect Omi",
+    "onboardingConnectOmi": "Connect cutstone record",
     "@onboardingConnectOmi": {
         "description": "Onboarding connect step title; Omi is the brand name of the wearable"
     },
-    "onboardingConnectTapToConnect": "Tap your Omi to connect.",
+    "onboardingConnectTapToConnect": "Tap your cutstone record to connect.",
     "@onboardingConnectTapToConnect": {
         "description": "Connect Omi onboarding step, under the title once an Omi is found nearby"
     },
-    "onboardingNoOmiYet": "Don't have your Omi yet?",
+    "onboardingNoOmiYet": "Don't have your cutstone record yet?",
     "@onboardingNoOmiYet": {
         "description": "Onboarding connect step: small prompt for people without their Omi device"
     },
@@ -16583,7 +16587,7 @@
     "@activityAttentionSemantics": {
         "description": "Bell accessibility label when its warning dot is lit for attention items"
     },
-    "connectAgentHeadline": "Use your Omi memory in ChatGPT and your AI agents",
+    "connectAgentHeadline": "Use your cutstone record memory in ChatGPT and your AI agents",
     "@connectAgentHeadline": {
         "description": "Headline at the top of the Connect an Agent screen"
     },
@@ -16599,7 +16603,7 @@
     "@connectAgentComputerAgents": {
         "description": "Section header for AI agents that run on their own computer (Grok Bot, Muse, Instinct)"
     },
-    "connectAgentComputerAgentsSubtitle": "Copy one prompt. Omi makes a key just for that agent and sends it securely.",
+    "connectAgentComputerAgentsSubtitle": "Copy one prompt. cutstone record makes a key just for that agent and sends it securely.",
     "@connectAgentComputerAgentsSubtitle": {
         "description": "Explains how agents with their own computer are connected"
     },
@@ -16640,15 +16644,15 @@
     "@connectChatGptSubtitle": {
         "description": "Subtitle of the Connect ChatGPT sheet"
     },
-    "connectChatGptStepOpen": "We open Omi in ChatGPT",
+    "connectChatGptStepOpen": "We open cutstone record in ChatGPT",
     "@connectChatGptStepOpen": {
         "description": "Step 1 title in the Connect ChatGPT sheet"
     },
-    "connectChatGptStepOpenBody": "ChatGPT opens straight to the Omi app page.",
+    "connectChatGptStepOpenBody": "ChatGPT opens straight to the cutstone record app page.",
     "@connectChatGptStepOpenBody": {
         "description": "Step 1 detail in the Connect ChatGPT sheet"
     },
-    "connectChatGptStepApprove": "Tap Connect, then sign in to Omi",
+    "connectChatGptStepApprove": "Tap Connect, then sign in to cutstone record",
     "@connectChatGptStepApprove": {
         "description": "Step 2 title in the Connect ChatGPT sheet"
     },
@@ -16656,7 +16660,7 @@
     "@connectChatGptStepApproveBody": {
         "description": "Step 2 detail in the Connect ChatGPT sheet"
     },
-    "connectChatGptStepReturn": "Come back to Omi",
+    "connectChatGptStepReturn": "Come back to cutstone record",
     "@connectChatGptStepReturn": {
         "description": "Step 3 title in the Connect ChatGPT sheet"
     },
@@ -16684,11 +16688,11 @@
     "@chatGptExampleMeetings": {
         "description": "Example question a person can ask ChatGPT about their Omi data"
     },
-    "chatGptExampleTasks": "Turn my open Omi tasks into a plan for this week.",
+    "chatGptExampleTasks": "Turn my open cutstone record tasks into a plan for this week.",
     "@chatGptExampleTasks": {
         "description": "Example question a person can ask ChatGPT about their Omi data"
     },
-    "chatGptExampleGoals": "What does Omi know about my goals?",
+    "chatGptExampleGoals": "What does cutstone record know about my goals?",
     "@chatGptExampleGoals": {
         "description": "Example question a person can ask ChatGPT about their Omi data"
     },
@@ -16700,7 +16704,7 @@
     "@disconnectChatGptQuestion": {
         "description": "Confirm dialog title before removing ChatGPT's access"
     },
-    "disconnectChatGptMessage": "ChatGPT will no longer be able to read your Omi memories, conversations, or tasks.",
+    "disconnectChatGptMessage": "ChatGPT will no longer be able to read your cutstone record memories, conversations, or tasks.",
     "@disconnectChatGptMessage": {
         "description": "Confirm dialog message before removing ChatGPT's access"
     },
@@ -16713,7 +16717,7 @@
             }
         }
     },
-    "connectAgentPromptSubtitle": "Paste one prompt. {name} sets up Omi on its own computer.",
+    "connectAgentPromptSubtitle": "Paste one prompt. {name} sets up cutstone record on its own computer.",
     "@connectAgentPromptSubtitle": {
         "description": "Subtitle of the sheet that connects an AI agent; name is the agent's product name",
         "placeholders": {
@@ -16722,7 +16726,7 @@
             }
         }
     },
-    "connectAgentGenericPromptSubtitle": "Paste one prompt. Your agent sets up Omi on its own computer.",
+    "connectAgentGenericPromptSubtitle": "Paste one prompt. Your agent sets up cutstone record on its own computer.",
     "@connectAgentGenericPromptSubtitle": {
         "description": "Subtitle of the sheet that connects an unnamed AI agent"
     },
@@ -16764,7 +16768,7 @@
             }
         }
     },
-    "connectAgentActiveBody": "{name} holds an Omi key. Revoke it to cut off access. You can connect again anytime.",
+    "connectAgentActiveBody": "{name} holds an cutstone record key. Revoke it to cut off access. You can connect again anytime.",
     "@connectAgentActiveBody": {
         "description": "Explains an agent's active key and how to remove it",
         "placeholders": {
@@ -16782,7 +16786,7 @@
             }
         }
     },
-    "revokeAgentKeyMessage": "{name} loses access to your Omi memory right away.",
+    "revokeAgentKeyMessage": "{name} loses access to your cutstone record memory right away.",
     "@revokeAgentKeyMessage": {
         "description": "Confirm dialog message before deleting an agent's Omi key",
         "placeholders": {
@@ -16795,7 +16799,7 @@
     "@askAboutConversation": {
         "description": "Menu item and sheet title for asking ChatGPT about a conversation"
     },
-    "askAboutConversationSubtitle": "Opens ChatGPT with your question ready. It looks the conversation up through Omi, so you don't paste the transcript.",
+    "askAboutConversationSubtitle": "Opens ChatGPT with your question ready. It looks the conversation up through cutstone record, so you don't paste the transcript.",
     "@askAboutConversationSubtitle": {
         "description": "Explains the ask-about-this-conversation sheet"
     },
@@ -16852,11 +16856,11 @@
     "@summaryNotSummarizedYet": {
         "description": "Title of the card shown on a conversation that has no summary yet."
     },
-    "summaryEmptyStateBody": "Omi can turn this conversation into an overview, key points and action items.",
+    "summaryEmptyStateBody": "cutstone record can turn this conversation into an overview, key points and action items.",
     "@summaryEmptyStateBody": {
         "description": "Body of the card shown on a conversation that has no summary yet. Omi is the product name; keep it untranslated."
     },
-    "summaryWithOmi": "Summarize with Omi",
+    "summaryWithOmi": "Summarize with cutstone record",
     "@summaryWithOmi": {
         "description": "Button that summarizes the conversation with Omi's built-in summary. Omi is the product name."
     },
@@ -16909,7 +16913,7 @@
     "@summaryUseForNewConversations": {
         "description": "Checkbox label in the summary template sheet: remember the chosen template (or Omi) as the default this device offers first."
     },
-    "summaryTemplatesLoadFailed": "Couldn't load your templates. Omi still works.",
+    "summaryTemplatesLoadFailed": "Couldn't load your templates. cutstone record still works.",
     "@summaryTemplatesLoadFailed": {
         "description": "Inline message when the user's summary templates could not be loaded; the built-in Omi summary still works."
     },
@@ -16939,7 +16943,7 @@
     "@summaryTemplateFailedBody": {
         "description": "Body when a summary template failed to produce a summary."
     },
-    "summaryWithOmiInstead": "Summarize with Omi Instead",
+    "summaryWithOmiInstead": "Summarize with cutstone record Instead",
     "@summaryWithOmiInstead": {
         "description": "Button that falls back to Omi's built-in summary after a template failed. Omi is the product name."
     },
@@ -16947,7 +16951,7 @@
     "@summaryBusyTitle": {
         "description": "Heading when the conversation is already being processed and a new summary cannot start."
     },
-    "summaryBusyBody": "Omi is already working on this conversation. The summary will appear here when it finishes.",
+    "summaryBusyBody": "cutstone record is already working on this conversation. The summary will appear here when it finishes.",
     "@summaryBusyBody": {
         "description": "Body when the conversation is already being processed. Omi is the product name."
     },
@@ -16983,7 +16987,7 @@
     "@onDeviceAtCapTitle": {
         "description": "Title of the sheet shown when this month's usage limit is reached"
     },
-    "onDeviceAtCapBody": "Omi is still recording. Choose how the rest of this month gets transcribed.",
+    "onDeviceAtCapBody": "cutstone record is still recording. Choose how the rest of this month gets transcribed.",
     "@onDeviceAtCapBody": {
         "description": "Body of the live-hours-used sheet"
     },
@@ -17008,7 +17012,7 @@
     "@onDeviceOptionChargingBody": {
         "description": "Explains the on-phone transcription option that runs while the phone charges"
     },
-    "onDeviceUpgradeBody": "Upgrade to Omi Pro for speaker separation and higher accuracy",
+    "onDeviceUpgradeBody": "Upgrade to cutstone record Pro for speaker separation and higher accuracy",
     "@onDeviceUpgradeBody": {
         "description": "Explains what upgrading the plan gives"
     },
@@ -17028,7 +17032,7 @@
             }
         }
     },
-    "onDeviceSetupBody": "Omi downloads a speech model once. After that, your recordings are turned into text right here, without counting toward your usage.",
+    "onDeviceSetupBody": "cutstone record downloads a speech model once. After that, your recordings are turned into text right here, without counting toward your usage.",
     "@onDeviceSetupBody": {
         "description": "Explains the one-time speech model download and that on-phone transcription does not count toward usage"
     },
@@ -17117,7 +17121,7 @@
     "@onDeviceScheduleTitle": {
         "description": "Screen title: choose when recordings are transcribed on the phone"
     },
-    "onDeviceScheduleHeadline": "When should Omi transcribe?",
+    "onDeviceScheduleHeadline": "When should cutstone record transcribe?",
     "@onDeviceScheduleHeadline": {
         "description": "Heading of the schedule screen"
     },
@@ -17158,7 +17162,7 @@
     "@onDeviceScheduleLive": {
         "description": "Schedule option: transcribe continuously while recording"
     },
-    "onDeviceScheduleLiveBody": "Transcribes regularly while Omi is open.",
+    "onDeviceScheduleLiveBody": "Transcribes regularly while cutstone record is open.",
     "@onDeviceScheduleLiveBody": {
         "description": "Explains the as-you-talk option"
     },
@@ -17184,7 +17188,7 @@
     "@onDeviceQueueChargingBody": {
         "description": "Banner text: waiting recordings get transcribed when the phone charges"
     },
-    "onDeviceQueueHoursBody": "Omi catches up every few hours. Recording continues as normal.",
+    "onDeviceQueueHoursBody": "cutstone record catches up every few hours. Recording continues as normal.",
     "@onDeviceQueueHoursBody": {
         "description": "Banner text for the every-few-hours schedule"
     },
@@ -17228,7 +17232,7 @@
     "@onDeviceTranscribedSummarizedOnIphone": {
         "description": "Provenance label: transcript and summary were made on the iPhone"
     },
-    "onDeviceSummarizedByCloud": "Summarized by Omi Cloud",
+    "onDeviceSummarizedByCloud": "Summarized by cutstone record Cloud",
     "@onDeviceSummarizedByCloud": {
         "description": "Provenance label: the summary was written by Omi's cloud service"
     },
@@ -17236,7 +17240,7 @@
     "@onDeviceWhyPhoneTitle": {
         "description": "Heading of an explanation box"
     },
-    "onDeviceWhyLiveHoursUsed": "You reached this month's limit, so Omi transcribed this on your phone.",
+    "onDeviceWhyLiveHoursUsed": "You reached this month's limit, so cutstone record transcribed this on your phone.",
     "@onDeviceWhyLiveHoursUsed": {
         "description": "Why a conversation was transcribed on the phone after the usage limit was reached"
     },
@@ -17252,23 +17256,23 @@
     "@onDeviceWhyNoSummary": {
         "description": "Explanation: no summary because the user keeps everything local"
     },
-    "onDeviceWhyCloudTitle": "Why Omi Cloud wrote this summary",
+    "onDeviceWhyCloudTitle": "Why cutstone record Cloud wrote this summary",
     "@onDeviceWhyCloudTitle": {
         "description": "Heading of an explanation box"
     },
-    "onDeviceWhyCloudIphone": "This iPhone can't summarize on its own (that needs an iPhone 15 Pro or later). The transcript was made on your phone, and only its text was sent to Omi to summarize. It doesn't count toward your usage.",
+    "onDeviceWhyCloudIphone": "This iPhone can't summarize on its own (that needs an iPhone 15 Pro or later). The transcript was made on your phone, and only its text was sent to cutstone record to summarize. It doesn't count toward your usage.",
     "@onDeviceWhyCloudIphone": {
         "description": "Why a summary used the cloud on an iPhone that cannot summarize on device; it does not count toward usage"
     },
-    "onDeviceWhyCloudPhone": "This phone can't summarize on its own. The transcript was made on your phone, and only its text was sent to Omi to summarize. It doesn't count toward your usage.",
+    "onDeviceWhyCloudPhone": "This phone can't summarize on its own. The transcript was made on your phone, and only its text was sent to cutstone record to summarize. It doesn't count toward your usage.",
     "@onDeviceWhyCloudPhone": {
         "description": "Why a summary used the cloud on a phone that cannot summarize on device; it does not count toward usage"
     },
-    "onDeviceRedoWithCloud": "Redo with Omi Cloud",
+    "onDeviceRedoWithCloud": "Redo with cutstone record Cloud",
     "@onDeviceRedoWithCloud": {
         "description": "Button: transcribe and summarize this conversation again in Omi's cloud"
     },
-    "onDeviceRedoHint": "Upgrade to Omi Pro for speaker separation and higher accuracy",
+    "onDeviceRedoHint": "Upgrade to cutstone record Pro for speaker separation and higher accuracy",
     "@onDeviceRedoHint": {
         "description": "Hint under the Redo with Omi Cloud button"
     },
@@ -17296,7 +17300,7 @@
     "@onDeviceSummariesOnIphone": {
         "description": "Value: summaries are made on the iPhone"
     },
-    "onDeviceSummariesCloud": "By Omi Cloud",
+    "onDeviceSummariesCloud": "By cutstone record Cloud",
     "@onDeviceSummariesCloud": {
         "description": "Value: summaries are made by Omi's cloud"
     },
@@ -17336,7 +17340,7 @@
     "@onDeviceFinishSetupTitle": {
         "description": "Banner title when recordings are waiting for the speech model"
     },
-    "onDeviceFinishSetupBody": "You've reached this month's limit. Omi is still recording and saving audio on your phone. Download the speech model and it will catch up.",
+    "onDeviceFinishSetupBody": "You've reached this month's limit. cutstone record is still recording and saving audio on your phone. Download the speech model and it will catch up.",
     "@onDeviceFinishSetupBody": {
         "description": "Explains recordings are waiting because the usage limit was reached"
     },
@@ -17437,7 +17441,7 @@
     "@heldAudioLiveTitle": {
         "description": "Title of the banner shown while a live recording continues after the monthly limit."
     },
-    "heldAudioLiveBody": "You've reached this month's limit. Omi keeps recording.",
+    "heldAudioLiveBody": "You've reached this month's limit. cutstone record keeps recording.",
     "@heldAudioLiveBody": {
         "description": "Body of the live-recording banner after the monthly limit."
     },
@@ -17544,7 +17548,7 @@
             }
         }
     },
-    "activityAttentionLinkStalledSubtitle": "Still recording on your Omi",
+    "activityAttentionLinkStalledSubtitle": "Still recording on your cutstone record",
     "@activityAttentionLinkStalledSubtitle": {
         "description": "Activity > Needs attention row subtitle when the Omi pendant's audio link stalled; the pendant keeps recording to its own storage"
     },
@@ -17626,7 +17630,7 @@
     "@episodeWrapUpNow": {
         "description": "Button that ends a live episode now and makes its full notes."
     },
-    "episodeWrapsUpHint": "Omi wraps this up when you move on",
+    "episodeWrapsUpHint": "cutstone record wraps this up when you move on",
     "@episodeWrapsUpHint": {
         "description": "Above the Wrap Up Now button: the episode also ends by itself when the user moves on."
     },
@@ -17660,7 +17664,7 @@
             }
         }
     },
-    "episodeAddingFromOmi": "adding {duration} from your Omi",
+    "episodeAddingFromOmi": "adding {duration} from your cutstone record",
     "@episodeAddingFromOmi": {
         "description": "Subtitle of a conversation row that offline sync is still filling in: how much audio from the Omi device is being added.",
         "placeholders": {
@@ -17739,7 +17743,7 @@
             }
         }
     },
-    "deviceOnboardingPressButtonTitle": "Press the button on your Omi",
+    "deviceOnboardingPressButtonTitle": "Press the button on your cutstone record",
     "@deviceOnboardingPressButtonTitle": {
         "description": "Device walkthrough, Ask Omi step: PressButtonTitle"
     },
@@ -17751,7 +17755,7 @@
     "@deviceOnboardingAskNowTitle": {
         "description": "Device walkthrough, Ask Omi step: AskNowTitle"
     },
-    "deviceOnboardingAskNowSubtitle": "Say it out loud. Omi is listening.",
+    "deviceOnboardingAskNowSubtitle": "Say it out loud. memo is listening.",
     "@deviceOnboardingAskNowSubtitle": {
         "description": "Device walkthrough, Ask Omi step: AskNowSubtitle"
     },
@@ -17768,7 +17772,7 @@
             }
         }
     },
-    "trialUpsellBody": "{days} days of Omi Pro, on us. We'll remind you before anything is charged. Cancel anytime.",
+    "trialUpsellBody": "{days} days of cutstone record Pro, on us. We'll remind you before anything is charged. Cancel anytime.",
     "@trialUpsellBody": {
         "description": "Pocket onboarding arm: trialUpsellBody",
         "placeholders": {
@@ -17795,7 +17799,7 @@
             }
         }
     },
-    "pairingPowerOnTitle": "Power on your Omi",
+    "pairingPowerOnTitle": "Power on your cutstone record",
     "@pairingPowerOnTitle": {
         "description": "Pocket onboarding arm: pairingPowerOnTitle"
     },
@@ -17803,7 +17807,7 @@
     "@pairingPowerOnSubtitle": {
         "description": "Pocket onboarding arm: pairingPowerOnSubtitle"
     },
-    "walkthroughBackgroundRecordingNote": "That's it. Omi will keep recording your conversations in the background.",
+    "walkthroughBackgroundRecordingNote": "That's it. cutstone record will keep recording your conversations in the background.",
     "@walkthroughBackgroundRecordingNote": {
         "description": "Pocket onboarding arm: walkthroughBackgroundRecordingNote"
     },
@@ -18036,7 +18040,7 @@
     "@deleteConfirmGraceSubtitle": {
         "description": "Confirmation subtitle when a backend restore window is available"
     },
-    "deletePauseConfirmation": "Omi is paused. Resume recording anytime.",
+    "deletePauseConfirmation": "cutstone record is paused. Resume recording anytime.",
     "@deletePauseConfirmation": {
         "description": "Brief confirmation after capture pause succeeds"
     },
@@ -18122,15 +18126,15 @@
     "@syncHealthAlerts": {
         "description": "Device Settings toggle title: stall alerts for the paired pendant"
     },
-    "syncHealthAlertsDescription": "Alert if Omi hasn't synced recordings for over a day",
+    "syncHealthAlertsDescription": "Alert if cutstone record hasn't synced recordings for over a day",
     "@syncHealthAlertsDescription": {
         "description": "Device Settings toggle subtitle under Sync Health Alerts"
     },
-    "syncStallAlertTitle": "Omi Not Syncing",
+    "syncStallAlertTitle": "cutstone record Not Syncing",
     "@syncStallAlertTitle": {
         "description": "Local notification title when the sync stall alert fires"
     },
-    "syncStallAlertBody": "No recordings have synced from your Omi in over {hours} hours. Open Omi to check your device connection.",
+    "syncStallAlertBody": "No recordings have synced from your cutstone record in over {hours} hours. Open cutstone record to check your device connection.",
     "@syncStallAlertBody": {
         "description": "Local notification body when the sync stall alert fires",
         "placeholders": {
@@ -18139,7 +18143,7 @@
             }
         }
     },
-    "activityAttentionSyncStalledTitle": "Omi isn't syncing",
+    "activityAttentionSyncStalledTitle": "cutstone record isn't syncing",
     "@activityAttentionSyncStalledTitle": {
         "description": "Needs attention row title: no sync activity at all for the stall threshold"
     },
@@ -18246,7 +18250,7 @@
             }
         }
     },
-    "chatAppsWaitingMessageIn": "Send the message in {app}. This screen updates as soon as Omi gets it.",
+    "chatAppsWaitingMessageIn": "Send the message in {app}. This screen updates as soon as memo gets it.",
     "@chatAppsWaitingMessageIn": {
         "description": "Waiting step after opening a chat app with the link code. app is a brand name such as WhatsApp.",
         "placeholders": {

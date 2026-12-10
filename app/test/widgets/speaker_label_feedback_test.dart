@@ -410,7 +410,7 @@ void main() {
         ),
       );
       expect(find.text('Voice learned'), findsOneWidget);
-      expect(find.text('Omi will recognize Maya next time.'), findsOneWidget);
+      expect(find.text('cutstone record will recognize Maya next time.'), findsOneWidget);
       expect(find.text('Found in 1 earlier conversation'), findsOneWidget);
       await tester.tap(find.byKey(const Key('speaker_tag_outcome_review')));
       expect(reviewed, 1);
@@ -424,7 +424,7 @@ void main() {
         ),
       );
       expect(find.text('Voice not learned yet'), findsOneWidget);
-      expect(find.text('Omi needs more clear speech from Maya and will keep trying.'), findsOneWidget);
+      expect(find.text('cutstone record needs more clear speech from Maya and will keep trying.'), findsOneWidget);
     });
   });
 

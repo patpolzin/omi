@@ -38,7 +38,7 @@ void main() {
     expect(sheet, findsOneWidget);
     expect(tester.widget<BottomSheet>(sheet).showDragHandle, isTrue);
     expect(find.text('Update available'), findsOneWidget);
-    expect(find.text('A new version of Omi is ready, with fixes and improvements.'), findsOneWidget);
+    expect(find.text('A new version of cutstone record is ready, with fixes and improvements.'), findsOneWidget);
     expect(find.textContaining('available-you'), findsNothing);
     expect(find.textContaining('Version'), findsNothing, reason: 'no version numbers');
     expect(tester.widget<OmiButton>(update).variant, OmiButtonVariant.primary);
@@ -70,8 +70,8 @@ void main() {
   testWidgets('a required update: Update only, no handle, and nothing closes it', (tester) async {
     await show(tester, required: true);
     expect(find.text('Update required'), findsOneWidget);
-    expect(
-        find.text('This version of Omi is no longer supported. Update to keep recording and syncing.'), findsOneWidget);
+    expect(find.text('This version of cutstone record is no longer supported. Update to keep recording and syncing.'),
+        findsOneWidget);
     expect(later, findsNothing);
     expect(tester.widget<BottomSheet>(sheet).showDragHandle, isFalse);
 

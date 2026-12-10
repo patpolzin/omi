@@ -78,7 +78,7 @@ class StartupFailureApp extends StatelessWidget {
     return MaterialApp(
       debugShowCheckedModeBanner: false,
       home: Scaffold(
-        backgroundColor: OmiColors.surface0,
+        backgroundColor: Colors.transparent,
         body: SafeArea(
           // Centred like the app's other error states: glyph, title, message, actions, and the raw
           // error behind a Details disclosure that support can ask for.

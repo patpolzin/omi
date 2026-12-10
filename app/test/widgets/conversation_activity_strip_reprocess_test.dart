@@ -83,7 +83,7 @@ void main() {
       await tester.pump();
       expect(detail.isReprocessingOpenConversation, isTrue);
       expect(find.byKey(const Key('conversation_activity_strip')), findsOneWidget);
-      expect(find.text('Summarizing with Omi…'), findsOneWidget);
+      expect(find.text('Summarizing with cutstone record…'), findsOneWidget);
     });
 
     testWidgets('stays silent for a reader reprocess while the Summary tab is visible', (tester) async {

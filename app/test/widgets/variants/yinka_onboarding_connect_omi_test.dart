@@ -94,7 +94,7 @@ void main() {
     final onboarding = _FakeOnboarding();
     await pump(tester, onboarding, onDone: (_) {});
 
-    expect(find.text('Connect Omi'), findsOneWidget);
+    expect(find.text('Connect cutstone record'), findsOneWidget);
     await tester.pump(const Duration(milliseconds: 500));
     expect(onboarding.scans, 0, reason: 'no Bluetooth guidance may cover the arrival');
     await tester.pump(const Duration(seconds: 2)); // The search rings never settle.
@@ -148,7 +148,7 @@ void main() {
     await tester.pump(const Duration(seconds: 2)); // The search rings never settle.
 
     expect(find.text('Omi'), findsOneWidget);
-    expect(find.text('Tap your Omi to connect.'), findsOneWidget);
+    expect(find.text('Tap your cutstone record to connect.'), findsOneWidget);
   });
 
   testWidgets('leaving stops the search and clears "nothing found" for the in-app pairing page', (tester) async {

@@ -2,7 +2,7 @@
     "@@locale": "tl",
     "sessionExpiredSignInAgain": "Nag-expire ang session — mag-sign in ulit.",
     "@@last_modified": "2024-12-26",
-    "appTitle": "Omi",
+    "appTitle": "cutstone record",
     "@appTitle": {
         "description": "The app title displayed in various places"
     },
@@ -158,7 +158,7 @@
     "@editPerson": {
         "description": "Title for edit person dialog"
     },
-    "createPersonHint": "Lumikha ng bagong tao at turuan ang Omi na kilalanin ang kanilang pagsasalita!",
+    "createPersonHint": "Lumikha ng bagong tao at turuan ang cutstone record na kilalanin ang kanilang pagsasalita!",
     "@createPersonHint": {
         "description": "Hint text for creating a person"
     },
@@ -212,7 +212,7 @@
     "@couldNotAccessFile": {
         "description": "Error when file access fails"
     },
-    "askOmi": "Tanungin ang Omi",
+    "askOmi": "Tanungin ang memo",
     "@askOmi": {
         "description": "Shortcut to ask Omi a question"
     },
@@ -350,7 +350,7 @@
     "@noMessagesYet": {
         "description": "Empty chat state message"
     },
-    "deletingMessages": "Inaalis ang iyong mga mensahe mula sa memorya ni Omi…",
+    "deletingMessages": "Inaalis ang iyong mga mensahe mula sa memorya ni cutstone record…",
     "@deletingMessages": {
         "description": "Loading text when clearing chat"
     },
@@ -390,7 +390,7 @@
     "@maxFilesLimit": {
         "description": "Max files upload warning"
     },
-    "chatWithOmi": "Makipag-chat sa Omi",
+    "chatWithOmi": "Makipag-chat sa memo",
     "@chatWithOmi": {
         "description": "Chat share subject"
     },
@@ -426,7 +426,7 @@
     "@unableToFetchApps": {
         "description": "Error when apps fail to load"
     },
-    "aboutOmi": "Tungkol sa Omi",
+    "aboutOmi": "Tungkol sa cutstone record",
     "@aboutOmi": {
         "description": "About page title"
     },
@@ -549,7 +549,7 @@
     "offlineSync": "Offline Sync",
     "autoSync": "Awtomatikong pag-sync",
     "autoSyncDescription": "Awtomatikong i-sync ang mga offline na recording kapag nakakonekta ang iyong device",
-    "omiButtonActions": "Mga aksyon ng button ng Omi",
+    "omiButtonActions": "Mga aksyon ng button ng cutstone record",
     "@offlineSync": {
         "description": "Page title for offline sync"
     },
@@ -573,7 +573,7 @@
     "@developerSettings": {
         "description": "Title for developer settings page"
     },
-    "getOmiForMac": "Kunin ang Omi para sa Mac",
+    "getOmiForMac": "Kunin ang cutstone record para sa Mac",
     "@getOmiForMac": {
         "description": "Mac app download link"
     },
@@ -681,7 +681,7 @@
     "@unpairAndForget": {
         "description": "Unpair and forget device button"
     },
-    "deviceDisconnectedMessage": "Ang iyong Omi ay nawawalan ng koneksyon 😔",
+    "deviceDisconnectedMessage": "Ang iyong cutstone record ay nawawalan ng koneksyon 😔",
     "@deviceDisconnectedMessage": {
         "description": "Message shown when device is disconnected"
     },
@@ -701,7 +701,7 @@
     "@deviceNotConnected": {
         "description": "Device not connected header"
     },
-    "connectDeviceMessage": "Ikonekta ang iyong Omi device upang ma-access\nang device settings at pag-customize",
+    "connectDeviceMessage": "Ikonekta ang iyong cutstone record device upang ma-access\nang device settings at pag-customize",
     "@connectDeviceMessage": {
         "description": "Message encouraging user to connect device"
     },
@@ -833,7 +833,7 @@
     "@conversationTimeout": {
         "description": "Conversation timeout feature name"
     },
-    "conversationTimeoutConfig": "Gaano katagal maghihintay ang Omi sa katahimikan bago tapusin ang conversation",
+    "conversationTimeoutConfig": "Gaano katagal maghihintay ang cutstone record sa katahimikan bago tapusin ang conversation",
     "@conversationTimeoutConfig": {
         "description": "Conversation timeout configuration subtitle"
     },
@@ -865,7 +865,7 @@
     "@docs": {
         "description": "Documentation button text"
     },
-    "yourOmiInsights": "Ang Iyong Omi Insights",
+    "yourOmiInsights": "Ang Iyong cutstone record Insights",
     "@yourOmiInsights": {
         "description": "Usage page title"
     },
@@ -889,7 +889,7 @@
     "@noActivityYet": {
         "description": "Empty state title"
     },
-    "startConversationToSeeInsights": "Magsimula ng pag-uusap sa Omi\nupang makita ang iyong usage insights dito.",
+    "startConversationToSeeInsights": "Magsimula ng pag-uusap sa cutstone record\nupang makita ang iyong usage insights dito.",
     "@startConversationToSeeInsights": {
         "description": "Empty state description"
     },
@@ -897,7 +897,7 @@
     "@listening": {
         "description": "Listening stat title"
     },
-    "listeningSubtitle": "Kabuuang oras na aktibong nakinig ang Omi.",
+    "listeningSubtitle": "Kabuuang oras na aktibong nakinig ang cutstone record.",
     "@listeningSubtitle": {
         "description": "Listening stat subtitle"
     },
@@ -917,7 +917,7 @@
     "@remembering": {
         "description": "Remembering stat title"
     },
-    "unlimitedPlan": "Omi Pro",
+    "unlimitedPlan": "cutstone record Pro",
     "@unlimitedPlan": {
         "description": "Unlimited plan name"
     },
@@ -957,7 +957,7 @@
     "@upgrade": {
         "description": "Upgrade button"
     },
-    "upgradeToUnlimited": "Mag-upgrade sa Omi Pro",
+    "upgradeToUnlimited": "Mag-upgrade sa cutstone record Pro",
     "@upgradeToUnlimited": {
         "description": "Message shown on locked memory items"
     },
@@ -971,23 +971,23 @@
             }
         }
     },
-    "shareStatsMessage": "Nagbabahagi ng aking Omi stats! (omi.me - ang iyong palaging-bukas na AI assistant)",
+    "shareStatsMessage": "Nagbabahagi ng aking cutstone record stats!",
     "@shareStatsMessage": {
         "description": "Share stats base message"
     },
-    "sharePeriodToday": "Ngayon, Omi ay:",
+    "sharePeriodToday": "Ngayon, cutstone record ay:",
     "@sharePeriodToday": {
         "description": "Share stats period: Today"
     },
-    "sharePeriodMonth": "Sa buwan na ito, Omi ay:",
+    "sharePeriodMonth": "Sa buwan na ito, cutstone record ay:",
     "@sharePeriodMonth": {
         "description": "Share stats period: Month"
     },
-    "sharePeriodYear": "Sa taon na ito, Omi ay:",
+    "sharePeriodYear": "Sa taon na ito, cutstone record ay:",
     "@sharePeriodYear": {
         "description": "Share stats period: Year"
     },
-    "sharePeriodAllTime": "Sa ngayon, Omi ay:",
+    "sharePeriodAllTime": "Sa ngayon, cutstone record ay:",
     "@sharePeriodAllTime": {
         "description": "Share stats period: All Time"
     },
@@ -1034,7 +1034,7 @@
     "debugLogs": "Debug Logs",
     "debugLogsAutoDelete": "Awtomatikong buburahin pagkatapos ng 3 araw.",
     "noLogFilesFound": "Walang log files na nahanap.",
-    "omiDebugLog": "Omi debug log",
+    "omiDebugLog": "cutstone record debug log",
     "logShared": "Log ay na-share",
     "selectLogFile": "Piliin ang Log File",
     "shareLogs": "Ibahagi ang Logs",
@@ -1042,7 +1042,7 @@
     "exportStarted": "Nagsimula ang pag-export. Maaaring tumagal ng ilang segundo…",
     "exportAllData": "I-export ang Lahat ng Data",
     "exportDataDesc": "I-export ang mga pag-uusap sa isang JSON file",
-    "exportedConversations": "Mga Exported Conversations mula sa Omi",
+    "exportedConversations": "Mga Exported Conversations mula sa cutstone record",
     "exportShared": "Export ay na-share",
     "deleteKnowledgeGraphTitle": "Tanggalin ang Knowledge Graph?",
     "knowledgeGraphDeleted": "Knowledge Graph ay natanggal",
@@ -1139,7 +1139,7 @@
     "customVocabularyTitle": "Custom na Bokabularyo",
     "addWords": "Magdagdag ng Mga Salita",
     "addWordsDesc": "Mga pangalan, termino, o hindi karaniwang mga salita",
-    "vocabularyHint": "Omi, Callie, OpenAI",
+    "vocabularyHint": "cutstone record, Callie, OpenAI",
     "connect": "Ikonekta",
     "comingSoon": "Paparating Na",
     "integrationsFooter": "Ikonekta ang iyong mga app upang makita ang data at metrics sa chat.",
@@ -1185,7 +1185,7 @@
             }
         }
     },
-    "authAccessMessage": "Kailangan mong i-authorize ang Omi upang ma-access ang iyong {appName} data. Ito ay magbubukas ng iyong browser para sa pag-authenticate.",
+    "authAccessMessage": "Kailangan mong i-authorize ang cutstone record upang ma-access ang iyong {appName} data. Ito ay magbubukas ng iyong browser para sa pag-authenticate.",
     "@authAccessMessage": {
         "placeholders": {
             "appName": {
@@ -1221,7 +1221,7 @@
     "permissionRevokedMessage": "Gusto mo ba na i-remove namin ang lahat ng iyong mga recordings?",
     "yes": "Oo",
     "editName": "I-edit ang Pangalan",
-    "howShouldOmiCallYou": "Paano ka dapat tawagan ng Omi?",
+    "howShouldOmiCallYou": "Paano ka dapat tawagan ng cutstone record?",
     "enterYourName": "Ilagay ang iyong pangalan",
     "nameCannotBeEmpty": "Ang pangalan ay hindi maaaring walang laman",
     "nameUpdatedSuccessfully": "Ang pangalan ay na-update na!",
@@ -1275,7 +1275,7 @@
         }
     },
     "tellUsPrimaryLanguage": "Sabihin sa amin ang iyong pangunahing wika",
-    "languageForTranscription": "Ginagamit ng Omi ang wikang ito para sa transcription, buod, at alaala.",
+    "languageForTranscription": "Ginagamit ng cutstone record ang wikang ito para sa transcription, buod, at alaala.",
     "singleLanguageModeInfo": "Ang Single Language Mode ay pinagana na. Ang pagsasalin ay hindi pinagana para sa mas mataas na accuracy.",
     "searchLanguageHint": "Maghanap ng wika ayon sa pangalan o code",
     "noLanguagesFound": "Walang mga wikang nahanap",
@@ -1405,7 +1405,7 @@
             }
         }
     },
-    "authorizeOmiForTasks": "Kakailanganin mong pahintulutan ang Omi na lumikha ng mga task sa iyong {appName} account. Ito ay magbubukas ng iyong browser para sa authentication.",
+    "authorizeOmiForTasks": "Kakailanganin mong pahintulutan ang cutstone record na lumikha ng mga task sa iyong {appName} account. Ito ay magbubukas ng iyong browser para sa authentication.",
     "@authorizeOmiForTasks": {
         "placeholders": {
             "appName": {
@@ -1436,9 +1436,9 @@
     "importConfiguration": "I-import ang Configuration",
     "exportConfiguration": "I-export ang configuration",
     "bringYourOwn": "Dalhin ang iyong sarili",
-    "payYourSttProvider": "Libre sa Omi. Direkta mong binabayaran ang iyong transcription provider.",
+    "payYourSttProvider": "Libre sa cutstone record. Direkta mong binabayaran ang iyong transcription provider.",
     "freeMinutesMonth": "300 libreng minuto/buwan kasama. Unlimited sa ",
-    "omiUnlimited": "Omi Unlimited",
+    "omiUnlimited": "cutstone record Unlimited",
     "hostRequired": "Ang Host ay kinakailangan",
     "validPortRequired": "Ang Valid port ay kinakailangan",
     "validWebsocketUrlRequired": "Ang Valid WebSocket URL ay kinakailangan (wss://)",
@@ -1496,7 +1496,7 @@
     "logs": "Mga Log",
     "logsCopied": "Ang mga log ay nakopya",
     "noLogsYet": "Wala pang log. Mag-record ng isang bagay para makita ang mga request sa iyong transcription provider.",
-    "deviceUsesCodec": "Ang {device} ay nagre-record sa format na hindi mabasa ng provider na ito ({reason}), kaya gagamitin ang transcription ng Omi.",
+    "deviceUsesCodec": "Ang {device} ay nagre-record sa format na hindi mabasa ng provider na ito ({reason}), kaya gagamitin ang transcription ng cutstone record.",
     "@deviceUsesCodec": {
         "description": "Warning about device codec compatibility",
         "placeholders": {
@@ -1508,7 +1508,7 @@
             }
         }
     },
-    "omiTranscription": "Omi Transcription",
+    "omiTranscription": "cutstone record Transcription",
     "instantSpeakerLabels": "Instant speaker labels",
     "languageTranslation": "100+ language translation",
     "autoLanguageDetection": "Auto language detection",
@@ -1586,7 +1586,7 @@
     "@enableBluetooth": {
         "description": "Title for dialog prompting user to enable Bluetooth"
     },
-    "bluetoothNeeded": "Ang Omi ay kailangan ng Bluetooth upang kumonekta sa iyong wearable. Mangyaring paganahin ang Bluetooth at subukan muli.",
+    "bluetoothNeeded": "Ang cutstone record ay kailangan ng Bluetooth upang kumonekta sa iyong wearable. Mangyaring paganahin ang Bluetooth at subukan muli.",
     "@bluetoothNeeded": {
         "description": "Explanation text for why Bluetooth is required"
     },
@@ -1606,7 +1606,7 @@
     "@backgroundActivity": {
         "description": "Title for background activity permission"
     },
-    "backgroundActivityDesc": "Para patuloy na mag-record ang Omi kapag naka-off ang screen o lumipat ka ng app.",
+    "backgroundActivityDesc": "Para patuloy na mag-record ang cutstone record kapag naka-off ang screen o lumipat ka ng app.",
     "@backgroundActivityDesc": {
         "description": "Description for background activity permission"
     },
@@ -1614,7 +1614,7 @@
     "@locationAccess": {
         "description": "Title for location access permission"
     },
-    "locationAccessDesc": "Para maitala ng Omi kung saan nangyari ang iyong mga usapan.",
+    "locationAccessDesc": "Para maitala ng cutstone record kung saan nangyari ang iyong mga usapan.",
     "@locationAccessDesc": {
         "description": "Description for location access permission"
     },
@@ -1622,7 +1622,7 @@
     "@notifications": {
         "description": "AppBar title for notifications settings page"
     },
-    "notificationsDesc": "Para makapagpadala ang Omi ng mga buod ng usapan, paalala sa gawain at sagot mula sa iyong mga app.",
+    "notificationsDesc": "Para makapagpadala ang cutstone record ng mga buod ng usapan, paalala sa gawain at sagot mula sa iyong mga app.",
     "@notificationsDesc": {
         "description": "Description for notifications permission"
     },
@@ -1645,7 +1645,7 @@
     "@backgroundLocationDeniedDesc": {
         "description": "Instructions to grant background location permission"
     },
-    "lovingOmi": "Gusto mo ba ang Omi?",
+    "lovingOmi": "Gusto mo ba ang cutstone record?",
     "@lovingOmi": {
         "description": "Title for the app review prompt"
     },
@@ -1653,7 +1653,7 @@
     "@maybeLater": {
         "description": "Button text to defer action"
     },
-    "speechProfileIntro": "Ang Omi ay kailangan matuto ng iyong mga layunin at iyong boses. Makakabago ka nito mamaya.",
+    "speechProfileIntro": "Ang cutstone record ay kailangan matuto ng iyong mga layunin at iyong boses. Makakabago ka nito mamaya.",
     "@speechProfileIntro": {
         "description": "Introduction text for speech profile setup"
     },
@@ -1718,7 +1718,7 @@
     "@tryAgain": {
         "description": "Button text to retry an action"
     },
-    "connectOmiOmiGlass": "Kumonekta sa Omi / OmiGlass",
+    "connectOmiOmiGlass": "Kumonekta sa cutstone record / cutstone record glass",
     "@connectOmiOmiGlass": {
         "description": "Button text to connect specific device models"
     },
@@ -1765,11 +1765,11 @@
     "@termsOfUse": {
         "description": "Link text for Terms of Use"
     },
-    "omiYourAiCompanion": "Omi – Ang Iyong AI Companion",
+    "omiYourAiCompanion": "cutstone record – Ang Iyong AI Companion",
     "@omiYourAiCompanion": {
         "description": "App title or branding on onboarding screen"
     },
-    "captureEveryMoment": "Nire-record ng Omi ang iyong mga conversation at isinusulat\nang buod at to-do para sa iyo.",
+    "captureEveryMoment": "Nire-record ng cutstone record ang iyong mga conversation at isinusulat\nang buod at to-do para sa iyo.",
     "@captureEveryMoment": {
         "description": "App value proposition or description"
     },
@@ -1785,7 +1785,7 @@
     "@microphonePermission": {
         "description": "Title for microphone permission section"
     },
-    "permissionGrantedNow": "Ang pahintulot ay nabigyan na! Ngayon:\n\nBuksan ang Omi app sa iyong watch at tapin ang \"Continue\" sa ibaba",
+    "permissionGrantedNow": "Ang pahintulot ay nabigyan na! Ngayon:\n\nBuksan ang cutstone record app sa iyong watch at tapin ang \"Continue\" sa ibaba",
     "@permissionGrantedNow": {
         "description": "Instructions after permission is granted"
     },
@@ -1801,7 +1801,7 @@
     "@needHelp": {
         "description": "Link to help dialog"
     },
-    "troubleshootingSteps": "Troubleshooting:\n\n1. Masiguro na ang Omi ay naka-install sa iyong watch\n2. Buksan ang Omi app sa iyong watch\n3. Hanapin ang permission popup\n4. Tapin ang \"Allow\" kapag hiniling\n5. Ang app sa iyong watch ay magsasara - buksan ito muli\n6. Bumalik at tapin ang \"Continue\" sa iyong iPhone",
+    "troubleshootingSteps": "Troubleshooting:\n\n1. Masiguro na ang cutstone record ay naka-install sa iyong watch\n2. Buksan ang cutstone record app sa iyong watch\n3. Hanapin ang permission popup\n4. Tapin ang \"Allow\" kapag hiniling\n5. Ang app sa iyong watch ay magsasara - buksan ito muli\n6. Bumalik at tapin ang \"Continue\" sa iyong iPhone",
     "@troubleshootingSteps": {
         "description": "Troubleshooting instructions for watch setup"
     },
@@ -1838,7 +1838,7 @@
     "@selectPrimaryLanguage": {
         "description": "Title for language selection dialog"
     },
-    "languageBenefits": "Ginagamit ng Omi ang wikang ito para sa transcription, buod, at alaala.",
+    "languageBenefits": "Ginagamit ng cutstone record ang wikang ito para sa transcription, buod, at alaala.",
     "@languageBenefits": {
         "description": "Explanation of why language selection matters"
     },
@@ -2027,7 +2027,7 @@
     "@addFirstMemory": {
         "description": "Button to add first memory"
     },
-    "clearMemoryTitle": "I-clear ang Alaala ng Omi",
+    "clearMemoryTitle": "I-clear ang Alaala ng cutstone record",
     "@clearMemoryTitle": {
         "description": "Dialog title for clearing memory"
     },
@@ -2039,7 +2039,7 @@
     "@clearMemoryButton": {
         "description": "Button text to confirm clearing all memories"
     },
-    "memoryClearedSuccess": "Ang alaala ng Omi tungkol sa iyo ay na-clear na",
+    "memoryClearedSuccess": "Ang alaala ng cutstone record tungkol sa iyo ay na-clear na",
     "@memoryClearedSuccess": {
         "description": "Snackbar success message"
     },
@@ -2236,7 +2236,7 @@
     "@translationNotice": {
         "description": "Title for dialog explaining that conversations are translated"
     },
-    "translationNoticeMessage": "Ang Omi ay nagsasalin ng mga pag-usap sa iyong pangunahing wika. I-update ito anumang oras sa Settings → Profiles.",
+    "translationNoticeMessage": "Ang cutstone record ay nagsasalin ng mga pag-usap sa iyong pangunahing wika. I-update ito anumang oras sa Settings → Profiles.",
     "@translationNoticeMessage": {
         "description": "Message explaining how translation works and where to change language settings"
     },
@@ -2485,7 +2485,7 @@
     "@privacyPolicyTitle": {
         "description": "Title for privacy policy page"
     },
-    "omiSttProvider": "Omi",
+    "omiSttProvider": "cutstone record",
     "@omiSttProvider": {
         "description": "Label for default Omi STT provider"
     },
@@ -2506,7 +2506,7 @@
     "@createKeyToGetStarted": {
         "description": "Hint to create first API key"
     },
-    "setWhenConversationsAutoEnd": "Gaano katagal maghihintay ang Omi sa katahimikan bago tapusin ang conversation",
+    "setWhenConversationsAutoEnd": "Gaano katagal maghihintay ang cutstone record sa katahimikan bago tapusin ang conversation",
     "@setWhenConversationsAutoEnd": {
         "description": "Description for conversation timeout setting"
     },
@@ -2752,7 +2752,7 @@
     "@checksForAudioFiles": {
         "description": "Step 1: Checking for audio files"
     },
-    "omiSyncsAudioFiles": "Ang Omi ay nag-sync pagkatapos ng mga audio file sa server",
+    "omiSyncsAudioFiles": "Ang cutstone record ay nag-sync pagkatapos ng mga audio file sa server",
     "@omiSyncsAudioFiles": {
         "description": "Step 2: Syncing audio files"
     },
@@ -2764,7 +2764,7 @@
     "@youreAllSet": {
         "description": "Completion message when onboarding is finished"
     },
-    "startUsingOmi": "Magsimulang Gumamit ng Omi",
+    "startUsingOmi": "Magsimulang Gumamit ng cutstone record",
     "@startUsingOmi": {
         "description": "Button to complete onboarding and start using the app"
     },
@@ -2881,7 +2881,7 @@
     "@showAll": {
         "description": "Button text to show all items"
     },
-    "noTasksForToday": "Walang mga gawain para sa araw na ito.\nTanungin ang Omi para sa higit pang mga gawain o lumikha nang manu-mano.",
+    "noTasksForToday": "Walang mga gawain para sa araw na ito.\nTanungin ang memo para sa higit pang mga gawain o lumikha nang manu-mano.",
     "@noTasksForToday": {
         "description": "Message shown when there are no tasks due today"
     },
@@ -3076,7 +3076,7 @@
     "@createNewApp": {
         "description": "Title for the create new app page"
     },
-    "buildSubmitCustomOmiApp": "Bumuo at magpadala ng iyong custom na Omi app",
+    "buildSubmitCustomOmiApp": "Bumuo at magpadala ng iyong custom na cutstone record app",
     "@buildSubmitCustomOmiApp": {
         "description": "Subtitle describing the purpose of the create app page"
     },
@@ -3136,7 +3136,7 @@
     "@makeMyAppPublic": {
         "description": "Checkbox label for making app publicly available"
     },
-    "submitAppTermsAgreement": "Sa pag-submit ng app na ito, sumasang-ayon ako sa Omi AI Terms of Service at Privacy Policy",
+    "submitAppTermsAgreement": "Sa pag-submit ng app na ito, sumasang-ayon ako sa cutstone record AI Terms of Service at Privacy Policy",
     "@submitAppTermsAgreement": {
         "description": "Terms and conditions agreement checkbox text"
     },
@@ -3192,7 +3192,7 @@
     "@dataAccessNotice": {
         "description": "Dialog title warning about app data access"
     },
-    "dataAccessWarning": "Ang app na ito ay makakapag-access sa iyong data. Ang Omi AI ay hindi responsable sa kung paano ang iyong data ay ginagamit, binabago, o bina-delete ng app na ito",
+    "dataAccessWarning": "Ang app na ito ay makakapag-access sa iyong data. Ang cutstone record AI ay hindi responsable sa kung paano ang iyong data ay ginagamit, binabago, o bina-delete ng app na ito",
     "@dataAccessWarning": {
         "description": "Warning message about app data access in confirmation dialog"
     },
@@ -3652,11 +3652,11 @@
     "@pro": {
         "description": "Badge label for pro/unlimited users"
     },
-    "upgradeToPro": "Mag-upgrade sa Omi Pro",
+    "upgradeToPro": "Mag-upgrade sa cutstone record Pro",
     "@upgradeToPro": {
         "description": "Subscription banner button text"
     },
-    "getOmiDevice": "Kumuha ng Omi Device",
+    "getOmiDevice": "Kumuha ng cutstone record Device",
     "@getOmiDevice": {
         "description": "Widget title for device promotion"
     },
@@ -3743,7 +3743,7 @@
     "@makeAllMemoriesPublic": {
         "description": "Action to make all memories public"
     },
-    "permanentlyRemoveAllMemories": "Permanenteng alisin ang lahat ng memories mula sa Omi",
+    "permanentlyRemoveAllMemories": "Permanenteng alisin ang lahat ng memories mula sa cutstone record",
     "@permanentlyRemoveAllMemories": {
         "description": "Description for deleting all memories"
     },
@@ -3755,7 +3755,7 @@
     "@allMemoriesAreNowPublic": {
         "description": "Success message after making all memories public"
     },
-    "clearOmisMemory": "Burahin ang Memory ng Omi",
+    "clearOmisMemory": "Burahin ang Memory ng cutstone record",
     "@clearOmisMemory": {
         "description": "Confirmation dialog title for clearing all memories"
     },
@@ -3768,11 +3768,11 @@
             }
         }
     },
-    "omisMemoryCleared": "Ang memory ng Omi tungkol sa iyo ay nabura na",
+    "omisMemoryCleared": "Ang memory ng cutstone record tungkol sa iyo ay nabura na",
     "@omisMemoryCleared": {
         "description": "Success message after clearing all memories"
     },
-    "welcomeToOmi": "Maligayang pagdating sa Omi",
+    "welcomeToOmi": "Maligayang pagdating sa cutstone record",
     "@welcomeToOmi": {
         "description": "Welcome message on auth screen"
     },
@@ -3831,7 +3831,7 @@
     "tryDifferentSearchTerm": "Subukan ang ibang search term",
     "pleaseEnterYourName": "Mangyaring ilagay ang iyong pangalan",
     "nameMustBeAtLeast2Characters": "Ang pangalan ay dapat na hindi bababa sa 2 characters",
-    "tellUsHowYouWouldLikeToBeAddressed": "Sabihin sa amin kung paano ka nais tawagan. Ito ay tumutulong na i-personalize ang iyong Omi experience.",
+    "tellUsHowYouWouldLikeToBeAddressed": "Sabihin sa amin kung paano ka nais tawagan. Ito ay tumutulong na i-personalize ang iyong cutstone record experience.",
     "charactersCount": "{count} characters",
     "@charactersCount": {
         "placeholders": {
@@ -3842,13 +3842,13 @@
     },
     "microphoneAccess": "Microphone Access",
     "recordAudioConversations": "I-record ang audio conversations",
-    "microphoneAccessDescription": "Kailangan ng Omi ang microphone access upang i-record ang iyong mga conversation at magbigay ng mga transcription.",
+    "microphoneAccessDescription": "Kailangan ng cutstone record ang microphone access upang i-record ang iyong mga conversation at magbigay ng mga transcription.",
     "screenRecording": "Screen Recording",
     "captureSystemAudioFromMeetings": "Kunin ang system audio mula sa mga meeting",
-    "screenRecordingDescription": "Kailangan ng Omi ng screen recording permission upang kunin ang system audio mula sa iyong browser-based na mga meeting.",
+    "screenRecordingDescription": "Kailangan ng cutstone record ng screen recording permission upang kunin ang system audio mula sa iyong browser-based na mga meeting.",
     "accessibility": "Accessibility",
     "detectBrowserBasedMeetings": "Tukuyin ang browser-based na mga meeting",
-    "accessibilityDescription": "Kailangan ng Omi ng accessibility permission upang matukoy kung kailan ka sumali sa Zoom, Meet, o Teams meetings sa iyong browser.",
+    "accessibilityDescription": "Kailangan ng cutstone record ng accessibility permission upang matukoy kung kailan ka sumali sa Zoom, Meet, o Teams meetings sa iyong browser.",
     "pleaseWait": "Mangyaring maghintay…",
     "joinTheCommunity": "Sumali sa komunidad!",
     "loadingProfile": "Nag-load ng profile…",
@@ -3859,12 +3859,12 @@
     "setYourName": "Itakda ang Iyong Pangalan",
     "changeYourName": "Baguhin ang Iyong Pangalan",
     "voiceAndPeople": "Boses & Tao",
-    "teachOmiYourVoice": "Turuan ang Omi ng iyong boses",
-    "tellOmiWhoSaidIt": "Sabihin sa Omi kung sino ang nagsabi nito 🗣️",
+    "teachOmiYourVoice": "Turuan ang cutstone record ng iyong boses",
+    "tellOmiWhoSaidIt": "Sabihin sa cutstone record kung sino ang nagsabi nito 🗣️",
     "payment": "Pagbabayad",
     "addOrChangeYourPaymentMethod": "Magdagdag o baguhin ang iyong payment method",
     "preferences": "Mga Kagustuhan",
-    "helpImproveOmiBySharing": "Tumulong na mapabuti ang Omi sa pamamagitan ng pagbabahagi ng anonymized analytics data",
+    "helpImproveOmiBySharing": "Tumulong na mapabuti ang cutstone record sa pamamagitan ng pagbabahagi ng anonymized analytics data",
     "deleteAccount": "Burahin ang Account",
     "deleteYourAccountAndAllData": "Burahin ang iyong account at lahat ng data",
     "clearLogs": "I-clear ang logs",
@@ -3872,7 +3872,7 @@
     "exportConversations": "I-export ang Mga Conversation",
     "exportAllConversationsToJson": "I-export ang lahat ng iyong mga conversation sa isang JSON file.",
     "conversationsExportStarted": "Nagsimula na ang Conversations Export. Ito ay maaaring tumagal ng ilang segundo, mangyaring maghintay.",
-    "mcpDescription": "Upang ikonekta ang Omi sa ibang mga aplikasyon upang basahin, maghanap, at pamahalaan ang iyong mga memory at conversation. Lumikha ng isang key upang magsimula.",
+    "mcpDescription": "Upang ikonekta ang cutstone record sa ibang mga aplikasyon upang basahin, maghanap, at pamahalaan ang iyong mga memory at conversation. Lumikha ng isang key upang magsimula.",
     "apiKeys": "API Keys",
     "errorLabel": "Error: {error}",
     "@errorLabel": {
@@ -3890,7 +3890,7 @@
     "triggersWhenAudioBytesReceived": "Nag-trigger kapag ang audio bytes ay natanggap.",
     "everyXSeconds": "Bawat x segundo",
     "triggersWhenDaySummaryGenerated": "Nag-trigger kapag ang day summary ay nabuo.",
-    "tryLatestExperimentalFeatures": "Subukan ang pinakabagong experimental features mula sa Omi Team.",
+    "tryLatestExperimentalFeatures": "Subukan ang pinakabagong experimental features mula sa cutstone record Team.",
     "transcriptionServiceDiagnosticStatus": "Transcription service diagnostic status",
     "enableDetailedDiagnosticMessages": "Paganahin ang detailed diagnostic messages mula sa transcription service",
     "autoCreateAndTagNewSpeakers": "Auto-create at mag-tag ng bagong mga speaker",
@@ -3926,7 +3926,7 @@
             }
         }
     },
-    "letOmiChooseAutomatically": "Hayaan ang Omi na pumili ng pinakamahusay na app nang awtomatiko",
+    "letOmiChooseAutomatically": "Hayaan ang cutstone record na pumili ng pinakamahusay na app nang awtomatiko",
     "deleteConversationConfirmation": "I-delete ang usapang ito? Hindi ito maaaring bawiin.",
     "conversationDeleted": "Conversation na nabura",
     "generatingLink": "Gumagawa ng link…",
@@ -4065,7 +4065,7 @@
             }
         }
     },
-    "translatedByOmi": "isinalin ng Omi",
+    "translatedByOmi": "isinalin ng cutstone record",
     "@translatedByOmi": {
         "description": "Credit line for translations"
     },
@@ -4181,7 +4181,7 @@
     "@customVocabularyHeader": {
         "description": "Custom vocabulary section header"
     },
-    "addWordsDescription": "Magdagdag ng mga salita na dapat kilalanin ng Omi sa panahon ng transcription.",
+    "addWordsDescription": "Magdagdag ng mga salita na dapat kilalanin ng cutstone record sa panahon ng transcription.",
     "@addWordsDescription": {
         "description": "Custom vocabulary description"
     },
@@ -4234,7 +4234,7 @@
     "exportConversationsDescription": "I-export ang mga conversation sa JSON",
     "exportingConversations": "Nag-export ng mga conversation…",
     "deleteKnowledgeGraphQuestion": "Burahin ang Knowledge Graph?",
-    "connectOmiWithAI": "Ikonekta ang Omi sa AI assistants",
+    "connectOmiWithAI": "Ikonekta ang cutstone record sa AI assistants",
     "noAPIKeys": "Walang API keys. Lumikha ng isa upang magsimula.",
     "autoCreateWhenDetected": "Auto-create kapag na-detect ang pangalan",
     "trackPersonalGoals": "Subaybayan ang personal na mga layunin sa homepage",
@@ -4254,7 +4254,7 @@
     "@holdOnPreparingForm": {
         "description": "Loading message while preparing form"
     },
-    "bySubmittingYouAgreeToOmi": "Sa pamamagitan ng pagpapadala, sumasang-ayon ka sa Omi ",
+    "bySubmittingYouAgreeToOmi": "Sa pamamagitan ng pagpapadala, sumasang-ayon ka sa cutstone record ",
     "@bySubmittingYouAgreeToOmi": {
         "description": "Text before Terms & Privacy Policy link"
     },
@@ -4462,7 +4462,7 @@
     "@issueActivatingApp": {
         "description": "Dialog description for activation error"
     },
-    "dataAccessNoticeDescription": "Ang app na ito ay mag-access sa iyong data. Ang Omi AI ay hindi responsable kung paano ginagamit, binabago, o binubura ang iyong data ng app na ito",
+    "dataAccessNoticeDescription": "Ang app na ito ay mag-access sa iyong data. Ang cutstone record AI ay hindi responsable kung paano ginagamit, binabago, o binubura ang iyong data ng app na ito",
     "@dataAccessNoticeDescription": {
         "description": "Description for data access notice dialog"
     },
@@ -4594,15 +4594,15 @@
             }
         }
     },
-    "omiApiKeys": "Omi API Keys",
+    "omiApiKeys": "cutstone record API Keys",
     "@omiApiKeys": {
         "description": "Dialog title for API keys info"
     },
-    "apiKeysDescription": "Ang API Keys ay ginagamit para sa authentication kapag ang iyong app ay nakikipag-ugnayan sa Omi server. Pinapayagan nila ang iyong application na lumikha ng mga memory at mag-access ng ibang Omi services nang secure.",
+    "apiKeysDescription": "Ang API Keys ay ginagamit para sa authentication kapag ang iyong app ay nakikipag-ugnayan sa cutstone record server. Pinapayagan nila ang iyong application na lumikha ng mga memory at mag-access ng ibang cutstone record services nang secure.",
     "@apiKeysDescription": {
         "description": "Description of what API keys are used for"
     },
-    "aboutOmiApiKeys": "Tungkol sa Omi API Keys",
+    "aboutOmiApiKeys": "Tungkol sa cutstone record API Keys",
     "@aboutOmiApiKeys": {
         "description": "Tooltip for API keys info button"
     },
@@ -4933,7 +4933,7 @@
             }
         }
     },
-    "omiTraining": "Omi Training",
+    "omiTraining": "cutstone record Training",
     "@omiTraining": {
         "description": "Title for the Omi Training page/section"
     },
@@ -4941,7 +4941,7 @@
     "@trainingDataProgram": {
         "description": "Label for training data program"
     },
-    "getOmiUnlimitedFree": "Makakuha ng Omi Pro nang libre sa pamamagitan ng pagbibigay ng iyong data upang magsanay sa AI models.",
+    "getOmiUnlimitedFree": "Makakuha ng cutstone record Pro nang libre sa pamamagitan ng pagbibigay ng iyong data upang magsanay sa AI models.",
     "@getOmiUnlimitedFree": {
         "description": "Description for getting Omi Unlimited free by contributing data"
     },
@@ -4949,7 +4949,7 @@
     "@trainingDataBullets": {
         "description": "Bullet points explaining training data program benefits"
     },
-    "learnMoreAtOmiTraining": "Matuto pa sa omi.me/training",
+    "learnMoreAtOmiTraining": "Matutunan ang higit pa…",
     "@learnMoreAtOmiTraining": {
         "description": "Link text to learn more about training"
     },
@@ -5096,7 +5096,7 @@
     "@unlimitedConversations": {
         "description": "Feature: unlimited conversations"
     },
-    "askOmiAnything": "Tanungin ang Omi tungkol sa kahit ano sa iyong buhay",
+    "askOmiAnything": "Tanungin ang memo tungkol sa kahit ano sa iyong buhay",
     "@askOmiAnything": {
         "description": "Feature: ask Omi anything"
     },
@@ -5309,7 +5309,7 @@
     "@minutes": {
         "description": "Unit label for minutes"
     },
-    "omiHas": "Mayroon ang Omi:",
+    "omiHas": "Mayroon ang cutstone record:",
     "@omiHas": {
         "description": "Fallback text for share stats when period is unknown"
     },
@@ -5783,7 +5783,7 @@
     "@additionalSpeechSampleRemoved": {
         "description": "Confirmation message when an additional speech sample is deleted"
     },
-    "consentDataMessage": "Sa pagpapatuloy, ang iyong mga pag-uusap, recording, at personal na impormasyon ay ligtas na maiimbak sa aming mga server. Ang iyong mga audio recording at transcript ay pinoproseso ng third-party na mga serbisyo ng AI (kabilang ang Deepgram para sa transcription at OpenAI para sa analysis) upang mabigyan ka ng AI-powered na mga insight at ma-enable ang lahat ng feature ng app.",
+    "consentDataMessage": "Sa pagpapatuloy, sumasang-ayon ka na ligtas na itatago ang iyong mga usapan, recording at personal na impormasyon sa iyong cutstone record server. Tina-transcribe ang mga recording sa iyong telepono, kaya nananatili ang iyong audio sa device mo maliban kung i-on mo ang cloud transcription sa Settings. Binabasa ng memo ang iyong mga transcript sa pamamagitan ng Maple AI, isang pribado at naka-encrypt na serbisyong AI, para magsulat ng mga buod, maghanap ng mga gawain at sagutin ang iyong mga tanong.",
     "@consentDataMessage": {
         "description": "Consent message explaining how user data will be stored and used"
     },
@@ -5799,7 +5799,8 @@
     "@enableApps": {
         "description": "Menu item text to navigate to apps page and enable more chat apps"
     },
-    "omiAppName": "Omi",
+    "omiAppName": "cutstone record",
+    "assistantName": "memo",
     "@omiAppName": {
         "description": "The Omi app/assistant name shown in chat app selection"
     },
@@ -5831,19 +5832,19 @@
     "@checkingAppleWatch": {
         "description": "Loading text while checking Apple Watch status"
     },
-    "installOmiOnAppleWatch": "I-install ang Omi sa iyong\nApple Watch",
+    "installOmiOnAppleWatch": "I-install ang cutstone record sa iyong\nApple Watch",
     "@installOmiOnAppleWatch": {
         "description": "Title prompting user to install Omi on Apple Watch"
     },
-    "installOmiOnAppleWatchDescription": "Upang gamitin ang iyong Apple Watch kasama ang Omi, kailangan mo munang i-install ang Omi app sa iyong watch.",
+    "installOmiOnAppleWatchDescription": "Upang gamitin ang iyong Apple Watch kasama ang cutstone record, kailangan mo munang i-install ang cutstone record app sa iyong watch.",
     "@installOmiOnAppleWatchDescription": {
         "description": "Description explaining need to install Omi app on watch"
     },
-    "openOmiOnAppleWatch": "Buksan ang Omi sa iyong\nApple Watch",
+    "openOmiOnAppleWatch": "Buksan ang cutstone record sa iyong\nApple Watch",
     "@openOmiOnAppleWatch": {
         "description": "Title prompting user to open Omi on Apple Watch"
     },
-    "openOmiOnAppleWatchDescription": "Ang Omi app ay naka-install na sa iyong Apple Watch. Buksan ito at i-tap ang Start upang magsimula.",
+    "openOmiOnAppleWatchDescription": "Ang cutstone record app ay naka-install na sa iyong Apple Watch. Buksan ito at i-tap ang Start upang magsimula.",
     "@openOmiOnAppleWatchDescription": {
         "description": "Description explaining Omi is installed and user should open it"
     },
@@ -5855,7 +5856,7 @@
     "@iveInstalledAndOpenedTheApp": {
         "description": "Button text confirming user has installed and opened the app"
     },
-    "unableToOpenWatchApp": "Hindi maaaring buksan ang Apple Watch app. Mangyaring manu-manong buksan ang Watch app sa iyong Apple Watch at i-install ang Omi mula sa \"Available Apps\" section.",
+    "unableToOpenWatchApp": "Hindi maaaring buksan ang Apple Watch app. Mangyaring manu-manong buksan ang Watch app sa iyong Apple Watch at i-install ang cutstone record mula sa \"Available Apps\" section.",
     "@unableToOpenWatchApp": {
         "description": "Error message when Watch app cannot be opened automatically"
     },
@@ -5863,7 +5864,7 @@
     "@appleWatchConnectedSuccessfully": {
         "description": "Success message when Apple Watch connects"
     },
-    "appleWatchNotReachable": "Apple Watch ay hindi pa rin reachable. Mangyaring tiyakin na ang Omi app ay bukas sa iyong watch.",
+    "appleWatchNotReachable": "Apple Watch ay hindi pa rin reachable. Mangyaring tiyakin na ang cutstone record app ay bukas sa iyong watch.",
     "@appleWatchNotReachable": {
         "description": "Error message when Apple Watch is not reachable"
     },
@@ -5977,7 +5978,7 @@
     "@noSummary": {
         "description": "Message when no summary is available"
     },
-    "updateOmiFirmware": "I-update ang Omi firmware",
+    "updateOmiFirmware": "I-update ang cutstone record firmware",
     "@updateOmiFirmware": {
         "description": "Button text to update Omi device firmware"
     },
@@ -5989,7 +5990,7 @@
     "@welcomeBackSimple": {
         "description": "Simple welcome message without user name"
     },
-    "addVocabularyDescription": "Magdagdag ng mga salita na dapat tanggapin ng Omi sa panahon ng transcription.",
+    "addVocabularyDescription": "Magdagdag ng mga salita na dapat tanggapin ng cutstone record sa panahon ng transcription.",
     "@addVocabularyDescription": {
         "description": "Description for custom vocabulary section"
     },
@@ -6222,7 +6223,7 @@
     "@wrappedNoDataAvailable": {
         "description": "Shown when wrapped result is null"
     },
-    "wrappedOmiLifeRecap": "Omi Life Recap",
+    "wrappedOmiLifeRecap": "cutstone record Life Recap",
     "@wrappedOmiLifeRecap": {
         "description": "Subtitle on the intro card"
     },
@@ -6230,7 +6231,7 @@
     "@wrappedSwipeUpToBegin": {
         "description": "Instruction text on intro card"
     },
-    "wrappedShareText": "Ang aking 2025, naalaala ng Omi ✨ omi.me/wrapped",
+    "wrappedShareText": "Ang aking 2025, naalaala ng cutstone record ✨",
     "@wrappedShareText": {
         "description": "Text shared when sharing wrapped images"
     },
@@ -6258,7 +6259,7 @@
     "@wrappedMy2025": {
         "description": "Title text for shareable image"
     },
-    "wrappedRememberedByOmi": "naalaala ng Omi",
+    "wrappedRememberedByOmi": "naalaala ng cutstone record",
     "@wrappedRememberedByOmi": {
         "description": "Subtitle text for shareable image"
     },
@@ -6542,7 +6543,7 @@
     "@notificationFrequency": {
         "description": "Section header for notification frequency settings"
     },
-    "controlNotificationFrequency": "Kontrolin kung gaano kadalas ang Omi na magpadala sa iyo ng proactive na mga notipikasyon.",
+    "controlNotificationFrequency": "Kontrolin kung gaano kadalas ang cutstone record na magpadala sa iyo ng proactive na mga notipikasyon.",
     "@controlNotificationFrequency": {
         "description": "Description for notification frequency control"
     },
@@ -6574,7 +6575,7 @@
     "@dailyScoreExplanation": {
         "description": "Explanation of how daily score is calculated"
     },
-    "notificationFrequencyDescription": "Kontrolin kung gaano kadalas ang Omi na magpadala sa iyo ng proactive na mga notipikasyon at mga reminder.",
+    "notificationFrequencyDescription": "Kontrolin kung gaano kadalas ang cutstone record na magpadala sa iyo ng proactive na mga notipikasyon at mga reminder.",
     "@notificationFrequencyDescription": {
         "description": "Description text for notification frequency section"
     },
@@ -6844,7 +6845,7 @@
     "@noRecordings": {
         "description": "Empty state title when there are no recordings"
     },
-    "audioFromOmiWillAppearHere": "Ang tunog mula sa iyong Omi device ay lilitaw dito",
+    "audioFromOmiWillAppearHere": "Ang tunog mula sa iyong cutstone record device ay lilitaw dito",
     "@audioFromOmiWillAppearHere": {
         "description": "Empty state description for recordings"
     },
@@ -7024,7 +7025,7 @@
     "@batteryUsageHigher": {
         "description": "Warning about battery usage"
     },
-    "considerOmiCloud": "Isaalang-alang ang paggamit ng Omi Cloud para sa mas magandang performance.",
+    "considerOmiCloud": "Isaalang-alang ang paggamit ng cutstone record Cloud para sa mas magandang performance.",
     "@considerOmiCloud": {
         "description": "Suggestion to use cloud transcription"
     },
@@ -7251,7 +7252,7 @@
             }
         }
     },
-    "omiTranscriptionOptimized": "Ang live transcription ng Omi ay ginawa para sa mga real-time na usapan at minamarkahan kung sino ang nagsabi ng ano.",
+    "omiTranscriptionOptimized": "Ang live transcription ng cutstone record ay ginawa para sa mga real-time na usapan at minamarkahan kung sino ang nagsabi ng ano.",
     "@omiTranscriptionOptimized": {
         "description": "Description of Omi transcription features"
     },
@@ -7373,7 +7374,7 @@
     "@writeReviewOptional": {
         "description": "Hint text for review input field"
     },
-    "setupQuestionsIntro": "Tulungan kaming mapabuti ang Omi sa pamamagitan ng pagsagot sa ilang mga tanong.  🫶 💜",
+    "setupQuestionsIntro": "Tulungan kaming mapabuti ang cutstone record sa pamamagitan ng pagsagot sa ilang mga tanong.  🫶 💜",
     "@setupQuestionsIntro": {
         "description": "Intro text for setup questions page"
     },
@@ -7381,7 +7382,7 @@
     "@setupQuestionProfession": {
         "description": "Question about profession"
     },
-    "setupQuestionUsage": "2. Saan mo plano na gamitin ang iyong Omi?",
+    "setupQuestionUsage": "2. Saan mo plano na gamitin ang iyong cutstone record?",
     "@setupQuestionUsage": {
         "description": "Question about Omi usage location"
     },
@@ -8027,8 +8028,8 @@
         "description": "Title for low battery notification"
     },
     "lowBatteryAlertBody": "Ang iyong baterya ay nasa {level}%. Panahon na para mag-recharge! 🔋",
-    "batteryFullyChargedTitle": "Naka-charge na ang Omi",
-    "batteryFullyChargedBody": "Ang iyong Omi device ay ganap nang na-charge. Maaari mo na itong i-unplug!",
+    "batteryFullyChargedTitle": "Naka-charge na ang cutstone record",
+    "batteryFullyChargedBody": "Ang iyong cutstone record device ay ganap nang na-charge. Maaari mo na itong i-unplug!",
     "@lowBatteryAlertBody": {
         "description": "Body text for low battery notification",
         "placeholders": {
@@ -8037,11 +8038,11 @@
             }
         }
     },
-    "deviceDisconnectedNotificationTitle": "Ang Iyong Omi Device ay Nadiskonekta",
+    "deviceDisconnectedNotificationTitle": "Ang Iyong cutstone record Device ay Nadiskonekta",
     "@deviceDisconnectedNotificationTitle": {
         "description": "Title for device disconnected notification"
     },
-    "deviceDisconnectedNotificationBody": "Mangyaring mag-reconnect upang magpatuloy ng paggamit ng iyong Omi.",
+    "deviceDisconnectedNotificationBody": "Mangyaring mag-reconnect upang magpatuloy ng paggamit ng iyong cutstone record.",
     "@deviceDisconnectedNotificationBody": {
         "description": "Body text for device disconnected notification"
     },
@@ -8049,7 +8050,7 @@
     "@firmwareUpdateAvailable": {
         "description": "Title for firmware update available dialog"
     },
-    "firmwareUpdateAvailableDescription": "Ang bagong firmware update ({version}) ay available para sa iyong Omi device. Gusto mo na bang mag-update ngayon?",
+    "firmwareUpdateAvailableDescription": "Ang bagong firmware update ({version}) ay available para sa iyong cutstone record device. Gusto mo na bang mag-update ngayon?",
     "@firmwareUpdateAvailableDescription": {
         "description": "Description for firmware update dialog with version parameter",
         "placeholders": {
@@ -8104,7 +8105,7 @@
     "@almostDone": {
         "description": "Migration is almost complete"
     },
-    "omiSays": "sinabi ni Omi",
+    "omiSays": "sinabi ni memo",
     "@omiSays": {
         "description": "Notification title for omi app messages"
     },
@@ -8443,7 +8444,7 @@
     "@nextButton": {
         "description": "Button text to proceed to next step"
     },
-    "connectOmiDevice": "I-connect ang Omi Device",
+    "connectOmiDevice": "I-connect ang cutstone record Device",
     "@connectOmiDevice": {
         "description": "Button text to connect Omi device"
     },
@@ -8484,7 +8485,7 @@
     "@transcriptionJsonPlaceholder": {
         "description": "JSON configuration placeholder hint text in transcription settings"
     },
-    "transcriptionSourceOmi": "Omi",
+    "transcriptionSourceOmi": "cutstone record",
     "@transcriptionSourceOmi": {
         "description": "Tab title for Omi transcription source option"
     },
@@ -8526,7 +8527,7 @@
             }
         }
     },
-    "actionItemReminderTitle": "Omi Reminder",
+    "actionItemReminderTitle": "cutstone record Reminder",
     "@actionItemReminderTitle": {
         "description": "Title for action item reminder notifications"
     },
@@ -8570,7 +8571,7 @@
     "@onboardingComplete": {
         "description": "Onboarding step title for completion"
     },
-    "onboardingWelcomeToOmi": "Maligayang Pagdating sa Omi",
+    "onboardingWelcomeToOmi": "Maligayang Pagdating sa cutstone record",
     "@onboardingWelcomeToOmi": {
         "description": "Onboarding step description for sign in"
     },
@@ -9343,7 +9344,7 @@
     "pairNewDevice": "I-pair ang bagong device",
     "dontSeeYourDevice": "Hindi mo makikita ang iyong device?",
     "reportAnIssue": "Mag-ulat ng isang isyu",
-    "pairingTitleOmi": "I-on ang Omi",
+    "pairingTitleOmi": "I-on ang cutstone record",
     "@pairingTitleOmi": {
         "description": "Pairing title for Omi device"
     },
@@ -9351,7 +9352,7 @@
     "@pairingDescOmi": {
         "description": "Pairing description for Omi device"
     },
-    "pairingTitleOmiDevkit": "Ilagay ang Omi DevKit sa Pairing Mode",
+    "pairingTitleOmiDevkit": "Ilagay ang cutstone record DevKit sa Pairing Mode",
     "@pairingTitleOmiDevkit": {
         "description": "Pairing title for Omi DevKit"
     },
@@ -9359,7 +9360,7 @@
     "@pairingDescOmiDevkit": {
         "description": "Pairing description for Omi DevKit"
     },
-    "pairingTitleOmiGlass": "I-on ang Omi Glass",
+    "pairingTitleOmiGlass": "I-on ang cutstone record Glass",
     "@pairingTitleOmiGlass": {
         "description": "Pairing title for Omi Glass"
     },
@@ -9411,7 +9412,7 @@
     "@pairingTitleAppleWatch": {
         "description": "Pairing title for Apple Watch"
     },
-    "pairingDescAppleWatch": "I-install at buksan ang Omi app sa iyong Apple Watch, pagkatapos ay i-tap ang Connect sa app.",
+    "pairingDescAppleWatch": "I-install at buksan ang cutstone record app sa iyong Apple Watch, pagkatapos ay i-tap ang Connect sa app.",
     "@pairingDescAppleWatch": {
         "description": "Pairing description for Apple Watch"
     },
@@ -9505,7 +9506,7 @@
     "@onboardingWhatIKnowAboutYouTitle": {
         "description": "Title for onboarding step that previews the memory graph"
     },
-    "onboardingWhatIKnowAboutYouDescription": "Ang map na ito ay nag-update habang natututo ang Omi mula sa iyong mga conversation.",
+    "onboardingWhatIKnowAboutYouDescription": "Ang map na ito ay nag-update habang natututo ang cutstone record mula sa iyong mga conversation.",
     "@onboardingWhatIKnowAboutYouDescription": {
         "description": "Description for onboarding memory graph preview step"
     },
@@ -9559,7 +9560,7 @@
         "description": "Confirmation dialog message for cleaning today task deadlines"
     },
     "tasksOverdue": "Overdue",
-    "phoneCallsWithOmi": "Phone Calls with Omi",
+    "phoneCallsWithOmi": "Phone Calls with cutstone record",
     "phoneCallsSubtitle": "Gumawa ng mga call na may real-time transcription",
     "phoneSetupStep1Title": "I-verify ang iyong phone number",
     "phoneSetupStep1Subtitle": "Tatawagin ka namin upang kumpirmahin na iyo ito",
@@ -9664,11 +9665,11 @@
     "@showTasksOnHomepage": {
         "description": "Description for show tasks toggle in developer settings"
     },
-    "phoneCallsUnlimitedOnly": "Phone Calls via Omi",
+    "phoneCallsUnlimitedOnly": "Phone Calls via cutstone record",
     "@phoneCallsUnlimitedOnly": {
         "description": "Title for the phone calls upsell sheet shown to non-unlimited users"
     },
-    "phoneCallsUpsellSubtitle": "Gumawa ng mga call sa pamamagitan ng Omi at makakuha ng real-time transcription, automatic summaries, at marami pang iba. Available exclusively para sa Unlimited plan subscribers.",
+    "phoneCallsUpsellSubtitle": "Gumawa ng mga call sa pamamagitan ng cutstone record at makakuha ng real-time transcription, automatic summaries, at marami pang iba. Available exclusively para sa Unlimited plan subscribers.",
     "@phoneCallsUpsellSubtitle": {
         "description": "Subtitle explaining phone calls feature on upsell sheet"
     },
@@ -9785,7 +9786,7 @@
     "fairUse3Day": "3-Day Rolling",
     "fairUseWeekly": "Weekly Rolling",
     "fairUseAboutTitle": "Tungkol sa Fair Use",
-    "fairUseAboutBody": "Dinisenyo ang Omi para sa personal na conversation, meeting, at live na interaksyon. Sinusukat ang paggamit base sa oras ng pagsasalita, hindi sa oras ng koneksyon. Kung lampas na lampas ang paggamit mo sa normal na personal na gamit, makakatanggap ka muna ng babala. Ang tuloy-tuloy na mabigat na paggamit ay maaaring magpabagal o maglimita sa transcription.",
+    "fairUseAboutBody": "Dinisenyo ang cutstone record para sa personal na conversation, meeting, at live na interaksyon. Sinusukat ang paggamit base sa oras ng pagsasalita, hindi sa oras ng koneksyon. Kung lampas na lampas ang paggamit mo sa normal na personal na gamit, makakatanggap ka muna ng babala. Ang tuloy-tuloy na mabigat na paggamit ay maaaring magpabagal o maglimita sa transcription.",
     "fairUseCaseRefCopied": "{caseRef} copied",
     "@fairUseCaseRefCopied": {
         "description": "Snackbar message when case reference is copied to clipboard",
@@ -9827,7 +9828,7 @@
         }
     },
     "improveConnectionTitle": "Pagbutihin ang Connection",
-    "improveConnectionContent": "Nag-improve kami ng kung paano ang Omi ay manatiling connected sa iyong device. Upang i-activate ito, mangyaring magpunta sa Device Info page, i-tap ang \"Disconnect Device\", at pagkatapos ay i-pair ang iyong device ulit.",
+    "improveConnectionContent": "Nag-improve kami ng kung paano ang cutstone record ay manatiling connected sa iyong device. Upang i-activate ito, mangyaring magpunta sa Device Info page, i-tap ang \"Disconnect Device\", at pagkatapos ay i-pair ang iyong device ulit.",
     "improveConnectionAction": "Nakaintindi",
     "clockSkewWarning": "Ang iyong device clock ay off ng ~{minutes} min. Tingnan ang iyong date & time settings.",
     "@clockSkewWarning": {
@@ -9837,7 +9838,7 @@
             }
         }
     },
-    "omisStorage": "Omi's Storage",
+    "omisStorage": "cutstone record's Storage",
     "@omisStorage": {
         "description": "Label for device storage tier in sync pipeline"
     },
@@ -9890,7 +9891,7 @@
     "@cancelSyncQuestion": {
         "description": "Title for cancel sync confirmation dialog"
     },
-    "phoneStorageDesc": "Kapag muling kumokonekta ang Omi, ang mga recording ay automatic na inilipat sa iyong phone bilang isang temporary holding area bago i-upload.",
+    "phoneStorageDesc": "Kapag muling kumokonekta ang cutstone record, ang mga recording ay automatic na inilipat sa iyong phone bilang isang temporary holding area bago i-upload.",
     "@phoneStorageDesc": {
         "description": "Description of phone storage in sync info sheet"
     },
@@ -9926,11 +9927,11 @@
     "@permissionEnable": {
         "description": "Action text to enable a permission"
     },
-    "permissionsPageDescription": "Ginagamit ito ng Omi para kumonekta sa iyong device, mag-record ng audio, manatiling gumagana sa background, magpadala ng reminder, at itala kung saan nangyari ang mga conversation.",
+    "permissionsPageDescription": "Ginagamit ito ng cutstone record para kumonekta sa iyong device, mag-record ng audio, manatiling gumagana sa background, magpadala ng reminder, at itala kung saan nangyari ang mga conversation.",
     "@permissionsPageDescription": {
         "description": "Description text shown at the bottom of the permissions page"
     },
-    "permissionsRequiredDescription": "Ang Omi ay nangangailangan ng ilang permissions upang gumana nang maayos. Mangyaring bigyan ang mga ito upang magpatuloy.",
+    "permissionsRequiredDescription": "Ang cutstone record ay nangangailangan ng ilang permissions upang gumana nang maayos. Mangyaring bigyan ang mga ito upang magpatuloy.",
     "@permissionsRequiredDescription": {
         "description": "Description for the permissions interstitial screen"
     },
@@ -10063,7 +10064,7 @@
     "@feedbackTitleFoundAlternative": {
         "description": "Feedback title when cancel reason is found alternative"
     },
-    "feedbackTitleNotUsing": "Ano ang gagawing mas maraming gamit ang Omi?",
+    "feedbackTitleNotUsing": "Ano ang gagawing mas maraming gamit ang cutstone record?",
     "@feedbackTitleNotUsing": {
         "description": "Feedback title when cancel reason is not using enough"
     },
@@ -10087,7 +10088,7 @@
     "@feedbackSubtitleFoundAlternative": {
         "description": "Feedback subtitle for found alternative"
     },
-    "feedbackSubtitleNotUsing": "Gusto naming gawing mas kapaki-pakinabang ang Omi para sa iyo.",
+    "feedbackSubtitleNotUsing": "Gusto naming gawing mas kapaki-pakinabang ang cutstone record para sa iyo.",
     "@feedbackSubtitleNotUsing": {
         "description": "Feedback subtitle for not using enough"
     },
@@ -10204,20 +10205,20 @@
     "tasksSelectAll": "Piliin lahat",
     "tasksDeleteSelected": "Burahin ang {count} gawain",
     "tasksMarkComplete": "Minarkahan bilang kumpleto",
-    "appleHealthManageNote": "Ina-access ng Omi ang Apple Health sa pamamagitan ng HealthKit framework ng Apple. Maaari mong bawiin ang access anumang oras sa iOS Settings.",
+    "appleHealthManageNote": "Ina-access ng cutstone record ang Apple Health sa pamamagitan ng HealthKit framework ng Apple. Maaari mong bawiin ang access anumang oras sa iOS Settings.",
     "appleHealthConnectCta": "Ikonekta sa Apple Health",
     "appleHealthDisconnectCta": "Idiskonekta ang Apple Health",
     "appleHealthConnectedBadge": "Nakakonekta",
     "appleHealthFeatureChatTitle": "Kumustahin ang iyong kalusugan",
-    "appleHealthFeatureChatDesc": "Tanungin ang Omi tungkol sa iyong hakbang, tulog, tibok ng puso, at mga ehersisyo.",
+    "appleHealthFeatureChatDesc": "Tanungin ang memo tungkol sa iyong hakbang, tulog, tibok ng puso, at mga ehersisyo.",
     "appleHealthFeatureReadOnlyTitle": "Access na pambasa lamang",
-    "appleHealthFeatureReadOnlyDesc": "Hindi kailanman nagsusulat ang Omi sa Apple Health o nagbabago ng iyong datos.",
+    "appleHealthFeatureReadOnlyDesc": "Hindi kailanman nagsusulat ang cutstone record sa Apple Health o nagbabago ng iyong datos.",
     "appleHealthFeatureSecureTitle": "Ligtas na sync",
-    "appleHealthFeatureSecureDesc": "Ang iyong datos sa Apple Health ay pribadong sinisync sa iyong Omi account.",
+    "appleHealthFeatureSecureDesc": "Ang iyong datos sa Apple Health ay pribadong sinisync sa iyong cutstone record account.",
     "appleHealthDeniedTitle": "Tinanggihan ang access sa Apple Health",
-    "appleHealthDeniedBody": "Walang pahintulot ang Omi na basahin ang iyong Apple Health data. I-enable ito sa iOS Settings → Privacy & Security → Health → Omi.",
+    "appleHealthDeniedBody": "Walang pahintulot ang cutstone record na basahin ang iyong Apple Health data. I-enable ito sa iOS Settings → Privacy & Security → Health → cutstone record.",
     "deleteFlowReasonTitle": "Bakit ka aalis?",
-    "deleteFlowReasonSubtitle": "Ang iyong feedback ay tumutulong sa amin na pagbutihin ang Omi para sa lahat.",
+    "deleteFlowReasonSubtitle": "Ang iyong feedback ay tumutulong sa amin na pagbutihin ang cutstone record para sa lahat.",
     "deleteReasonPrivacy": "Mga alalahanin sa privacy",
     "deleteReasonNotUsing": "Hindi sapat ang paggamit",
     "deleteReasonMissingFeatures": "Kulang sa mga feature na kailangan ko",
@@ -10225,15 +10226,15 @@
     "deleteReasonFoundAlternative": "Gumagamit ng iba",
     "deleteReasonTakingBreak": "Nagpapahinga lang",
     "deleteReasonOther": "Iba pa",
-    "deletePauseInsteadTitle": "I-pause na lang ang Omi?",
+    "deletePauseInsteadTitle": "I-pause na lang ang cutstone record?",
     "deletePauseInsteadSubtitle": "Itigil ang pagre-record at panatilihin ang lahat. Bumalik kahit kailan.",
     "deletePauseRecordingLine": "Hihinto ang pagre-record. Walang bagong mare-record habang wala ka.",
     "deletePauseKeepLine": "Mananatiling gaya ng dati ang iyong mga alaala, pag-uusap, at app.",
     "deletePauseReturnLine": "Mananatili kang naka-sign in. Ipagpatuloy ang pagre-record kahit kailan. Hindi magbabago ang subscription mo.",
-    "pauseOmiButton": "I-pause ang Omi",
+    "pauseOmiButton": "I-pause ang cutstone record",
     "continueDeletingButton": "Ituloy ang Pagtanggal",
     "deleteFlowFeedbackTitle": "Sabihin mo sa amin ang higit pa",
-    "deleteFlowFeedbackSubtitle": "Ano ang magiging dahilan para gumana ang Omi para sa iyo?",
+    "deleteFlowFeedbackSubtitle": "Ano ang magiging dahilan para gumana ang cutstone record para sa iyo?",
     "deleteFlowFeedbackHint": "Opsyonal — ang mga isip mo ay tumutulong sa amin na makabuo ng mas mahusay na produkto.",
     "deleteFlowConfirmTitle": "I-delete ang Iyong Account?",
     "deleteFlowConfirmSubtitle": "Hindi na ito maibabalik, kahit ng support.",
@@ -10282,13 +10283,13 @@
     "chatUsageCostNoLimit": "Chat: {used} nagamit ngayong buwan",
     "chatUsageMessages": "Chat: {used} / {limit} mensahe ngayong buwan",
     "chatUsageMessagesNoLimit": "Chat: {used} mensahe ngayong buwan",
-    "chatQuotaSubtitle": "AI chat messages used with Omi this month.",
-    "chatQuotaExceededReply": "Naabot mo na ang iyong buwanang limitasyon. Mag-upgrade para magpatuloy ng chat sa Omi nang walang limitasyon.",
+    "chatQuotaSubtitle": "AI chat messages used with memo this month.",
+    "chatQuotaExceededReply": "Naabot mo na ang iyong buwanang limitasyon. Mag-upgrade para magpatuloy ng chat sa memo nang walang limitasyon.",
     "batteryHistory": "Baterya",
     "day": "Araw",
     "noBatteryDataYet": "Wala pang datos ng baterya",
     "week": "Linggo",
-    "voiceResponseAudio": "Basahin nang malakas ang sagot ng Omi",
+    "voiceResponseAudio": "Basahin nang malakas ang sagot ng cutstone record",
     "voiceResponseMode": "Tugon sa boses",
     "voiceResponseModeTitle": "Kailan bibigkasin ang tugon",
     "voiceResponseOff": "Naka-off",
@@ -10300,7 +10301,7 @@
         "description": "Section header for memory knowledge graph on home page"
     },
     "voiceMode": "Voice Mode",
-    "quickActionAskOmi": "Tanungin si Omi ng kahit ano",
+    "quickActionAskOmi": "Tanungin si memo ng kahit ano",
     "record": "Mag-record",
     "stop": "Itigil",
     "recordWithPhoneMic": "Mag-record gamit ang mikropono ng telepono",
@@ -10334,28 +10335,28 @@
     "syncStatusWaiting": "Naghihintay na mag-sync",
     "syncStatusRetrying": "Hindi naproseso — sinusubukang muli",
     "syncStatusFailed": "Nabigo — i-tap ang Subukan Muli",
-    "syncStatusTooOld": "Masyadong luma para i-sync — hindi ito matatanggap ng Omi",
+    "syncStatusTooOld": "Masyadong luma para i-sync — hindi ito matatanggap ng cutstone record",
     "syncStatusFileUnavailable": "Hindi available ang file",
-    "syncStatusUploaded": "Na-upload · pinoproseso sa Omi",
+    "syncStatusUploaded": "Na-upload · pinoproseso sa cutstone record",
     "noRecordingsYet": "Wala pang mga recording",
     "syncInProgress": "Kasalukuyang nagsi-sync",
     "deleteWhileProcessingTitle": "Pinoproseso pa rin",
-    "deleteWhileProcessingMessage": "Na-upload na ang recording na ito ngunit ginagawa pa ng Omi ang usapan. Kung buburahin mo ito ngayon at mabigo ang pagproseso, hindi na ito mababawi. Burahin pa rin?",
+    "deleteWhileProcessingMessage": "Na-upload na ang recording na ito ngunit ginagawa pa ng cutstone record ang usapan. Kung buburahin mo ito ngayon at mabigo ang pagproseso, hindi na ito mababawi. Burahin pa rin?",
     "syncCardAllBackedUp": "Lahat ng recording ay na-sync na",
     "syncCardReadyCount": "{count, plural, one{1 recording ang handa nang i-sync} other{{count} na recording ang handa nang i-sync}}",
-    "syncCardProcessing": "Pinoproseso sa Omi…",
+    "syncCardProcessing": "Pinoproseso sa cutstone record…",
     "syncCardWaitingInternet": "Naghihintay ng internet",
     "syncCardNeedsAttention": "{count, plural, one{1 recording ang kailangang asikasuhin} other{{count} recording ang kailangang asikasuhin}}",
-    "syncFlowIntro": "Ang mga recording ay inililipat mula sa iyong device patungo sa telepono na ito at iniimbak nang lokal, pagkatapos ay ina-upload sa server ng Omi kung saan tina-transcribe ang mga ito at ginagawang mga pag-uusap.",
+    "syncFlowIntro": "Ang mga recording ay inililipat mula sa iyong device patungo sa telepono na ito at iniimbak nang lokal, pagkatapos ay ina-upload sa server ng cutstone record kung saan tina-transcribe ang mga ito at ginagawang mga pag-uusap.",
     "syncStepUpload": "I-sync",
-    "syncStepUploadDesc": "Ipinapadala ang iyong recording sa server ng Omi",
+    "syncStepUploadDesc": "Ipinapadala ang iyong recording sa server ng cutstone record",
     "syncStepProcess": "I-transcribe",
-    "syncStepProcessDesc": "Ginagawang conversation ng Omi ang audio",
+    "syncStepProcessDesc": "Ginagawang conversation ng cutstone record ang audio",
     "syncStepBackedUp": "Handa na ang conversation",
     "syncStepBackedUpDesc": "Hanapin sa ilalim ng Mga Conversation",
     "syncFailureFootnote": "Kung mabigo ang pagproseso, awtomatikong susubukan muli ang recording sa susunod na sync.",
     "syncStatusConversationCreated": "Nagawa ang usapan",
-    "syncCardUploadingTitle": "Ina-upload sa Omi",
+    "syncCardUploadingTitle": "Ina-upload sa cutstone record",
     "syncCardDownloadingTitle": "Dina-download mula sa iyong device",
     "syncStatusOnDevice": "Nasa iyong device",
     "syncStatusDownloadingFromDevice": "Dina-download mula sa iyong device",
@@ -10367,23 +10368,23 @@
     "syncProcessingBackgroundHint": "Magpapatuloy ito sa background — puwede mong iwan ang screen na ito.",
     "syncCardRateLimited": "Naabot na ang limitasyon ng patas na paggamit — awtomatikong magpapatuloy ang pag-sync",
     "syncCardThrottlePaused": "Pansamantalang naka-pause ang pag-sync — awtomatiko itong magpapatuloy",
-    "syncCardBackendBusy": "Abala ang mga server ng Omi — masi-sync ang iyong mga recording kapag may bakanteng kapasidad na muli",
+    "syncCardBackendBusy": "Abala ang mga server ng cutstone record — masi-sync ang iyong mga recording kapag may bakanteng kapasidad na muli",
     "unableToDetermineFirmwareVersion": "Hindi matukoy ang kasalukuyang bersyon ng firmware",
     "promoCode": "Promo code",
     "enterPromoCode": "Ilagay ang promo code",
     "invalidPromotionCode": "Hindi valid na promo code.",
     "backgroundModeTitle": "Background Mode",
-    "backgroundModeDescription": "Panatilihing nagre-record ang iyong Omi kahit na ganap nang sarado ang app.",
+    "backgroundModeDescription": "Panatilihing nagre-record ang iyong cutstone record kahit na ganap nang sarado ang app.",
     "regenerateRecap": "Buuin muli ang buod",
     "recapRegeneratedSnackbar": "Nabuo muli ang buod",
     "recapRegenerateFailed": "Hindi nagawang muling buuin ang buod. Subukang muli mamaya.",
     "recapRegenerateCooldown": "Mangyaring maghintay ng ilang segundo bago bumuo muli.",
     "recapRegenerateNoConversations": "Walang mga pag-uusap na ibubuod para sa araw na ito.",
-    "syncCustomSttWarningTitle": "Gumagamit ang pag-sync ng transcription ng Omi",
-    "syncCustomSttWarningMessage": "Gumagamit ka ng sarili mong transcription provider. Kapag in-sync ang mga recording na ito, ita-transcribe ang mga ito sa mga server ng Omi at mabibilang sa limitasyon ng transcription ng iyong plan.",
+    "syncCustomSttWarningTitle": "Gumagamit ang pag-sync ng transcription ng cutstone record",
+    "syncCustomSttWarningMessage": "Gumagamit ka ng sarili mong transcription provider. Kapag in-sync ang mga recording na ito, ita-transcribe ang mga ito sa mga server ng cutstone record at mabibilang sa limitasyon ng transcription ng iyong plan.",
     "transcribeLaterTitle": "I-transcribe Mamaya",
     "transcribeLaterDescription": "Mag-record ngayon, i-transcribe kapag gusto mo. Hanggang doon, nasa phone mo lang ang audio.",
-    "transcribeLaterNote": "Gumagana sa mikropono ng telepono at sa mga Omi at Limitless device. Mananatili ang audio sa iyong telepono hangga't hindi mo ito ina-upload.",
+    "transcribeLaterNote": "Gumagana sa mikropono ng telepono at sa mga cutstone record at Limitless device. Mananatili ang audio sa iyong telepono hangga't hindi mo ito ina-upload.",
     "transcribeLaterStorageFull": "Kapos na sa storage ang iyong telepono, kaya naka-pause ang pag-record. Magbakante ng espasyo o i-upload ang iyong mga recording, at awtomatiko itong magpapatuloy.",
     "unmute": "I-unmute",
     "newRecording": "Bagong recording",
@@ -10392,19 +10393,19 @@
     "captureModeLater": "Mamaya",
     "captureModeLiveDescription": "I-transcribe nang real time habang nagsasalita ka.",
     "captureModeLaterDescription": "I-save ang audio ngayon at i-transcribe kahit kailan mo gusto.",
-    "backgroundModeUnavailable": "Hindi available ang Background Mode dahil walang nakakonektang compatible na device. Magkonekta ng Omi, OpenGlass, o Friend Pendant device para magamit ang feature na ito.",
+    "backgroundModeUnavailable": "Hindi available ang Background Mode dahil walang nakakonektang compatible na device. Magkonekta ng cutstone record, OpenGlass, o Friend Pendant device para magamit ang feature na ito.",
     "memoryThisDevice": "Device na ito",
     "memoryThisIphone": "iPhone na ito",
     "memoryThisPhone": "Teleponong ito",
     "memoryProvenanceMac": "Mac",
     "memoryProvenanceIphone": "iPhone",
     "memoryProvenanceAndroid": "Android",
-    "deviceTutorial": "Paano Gamitin ang Omi",
-    "deviceOnboardingTranscriptionTitle": "Magsalita sa Iyong Omi",
+    "deviceTutorial": "Paano Gamitin ang cutstone record",
+    "deviceOnboardingTranscriptionTitle": "Magsalita sa Iyong cutstone record",
     "deviceOnboardingTranscriptionSubtitle": "Magsabi ng ilang salita at panoorin itong lumitaw nang real-time",
     "deviceOnboardingGoodJob": "Magaling!",
     "deviceOnboardingStartSpeaking": "Magsimulang magsalita…",
-    "deviceOnboardingAskQuestionTitle": "Magtanong sa Omi",
+    "deviceOnboardingAskQuestionTitle": "Magtanong sa memo",
     "deviceOnboardingAskQuestionSubtitle": "Pindutin ang button nang isang beses, sabihin ang iyong tanong, pagkatapos ay pindutin muli kapag tapos na",
     "deviceOnboardingProcessingQuestion": "Pinoproseso ang iyong tanong…",
     "deviceOnboardingListening": "Nakikinig…",
@@ -10425,10 +10426,10 @@
     "deviceOnboardingStarConversation": "I-star ang Kasalukuyang Usapan",
     "deviceOnboardingStarConversationDesc": "Markahan ang usapan bilang mahalaga",
     "deviceOnboardingSingleTapHint": "Isang tap lang iyon — subukang mag-tap nang dalawang beses nang mabilis!",
-    "deviceOnboardingTryDoubleTap": "Subukan mo ngayon! I-double tap ang iyong Omi",
+    "deviceOnboardingTryDoubleTap": "Subukan mo ngayon! I-double tap ang iyong cutstone record",
     "deviceOnboardingContinue": "Magpatuloy",
     "deviceOnboardingFinish": "Tapusin",
-    "deviceOnboardingIntroTitle": "Kilalanin ang Iyong Omi",
+    "deviceOnboardingIntroTitle": "Kilalanin ang Iyong cutstone record",
     "deviceOnboardingIntroSubtitle": "Subukan ang live transcription, magtanong, at ang double-tap shortcut.",
     "deviceOnboardingIntroDuration": "Mga 1 minuto",
     "quoteJumpToTime": "Pumunta sa {duration}",
@@ -10449,15 +10450,15 @@
     },
     "pendantStorageAlmostFull": "Halos puno na ang storage ng pendant — panatilihing bukas ang app para makapag-sync.",
     "connectRayBanMeta": "Ikonekta ang Ray-Ban Meta",
-    "raybanMetaSetupDescription": "Gamitin ang iyong Ray-Ban Meta glasses bilang iyong Omi capture device para sa mga conversation at visual na konteksto. Bubuksan ng Omi ang Meta AI app upang i-link ang iyong glasses.",
+    "raybanMetaSetupDescription": "Gamitin ang iyong Ray-Ban Meta glasses bilang iyong cutstone record capture device para sa mga conversation at visual na konteksto. Bubuksan ng cutstone record ang Meta AI app upang i-link ang iyong glasses.",
     "raybanMetaOpenMetaAI": "Kumonekta sa pamamagitan ng Meta AI",
     "raybanMetaWaitingForMetaAI": "Tapusin ang pagkonekta sa Meta AI app, pagkatapos ay bumalik dito.",
     "raybanMetaCheckAgain": "Tingnan Muli",
     "raybanMetaAllowCamera": "Payagan ang Camera sa Glasses",
-    "raybanMetaCameraExplanation": "Ginagamit ng Omi ang camera ng iyong glasses upang magdagdag ng mga larawan sa iyong mga conversation. Maaari mong laktawan ito at gumamit ng audio lamang.",
+    "raybanMetaCameraExplanation": "Ginagamit ng cutstone record ang camera ng iyong glasses upang magdagdag ng mga larawan sa iyong mga conversation. Maaari mong laktawan ito at gumamit ng audio lamang.",
     "raybanMetaSkipForNow": "Laktawan Muna",
     "raybanMetaAudioOnlyTitle": "Ray-Ban Meta audio-only mode",
-    "raybanMetaAudioOnlyExplanation": "Magagamit ng bersyong ito ng Omi ang mikropono ng iyong glasses sa pamamagitan ng Bluetooth. Kailangan ng Meta developer build ng Omi para sa photo capture.",
+    "raybanMetaAudioOnlyExplanation": "Magagamit ng bersyong ito ng cutstone record ang mikropono ng iyong glasses sa pamamagitan ng Bluetooth. Kailangan ng Meta developer build ng cutstone record para sa photo capture.",
     "raybanMetaMusicPauseNote": "Na-pause ang musika sa iyong telepono habang ginagamit ang mikropono ng glasses.",
     "raybanMetaContinue": "Magpatuloy",
     "raybanMetaCapturePhoto": "Kumuha ng Photo",
@@ -10482,7 +10483,7 @@
     "phoneMicOfflineFallbackMessage": "Walang koneksyon — nagre-record nang lokal. Ita-transcribe ito kapag online ka na ulit.",
     "dataEncryptedBanner": "Ang iyong data ay protektado bilang default gamit ang malakas na encryption, at ikaw ang kumokontrol kung paano ito iniimbak at ginagamit.",
     "rayBanMetaMicPickerTitle": "Piliin ang mikropono ng Ray-Ban Meta",
-    "rayBanMetaMicPickerDescription": "Piliin ang Bluetooth na mikropono ng salamin. Hihinto muna ang musika habang ginagamit ito ng Omi.",
+    "rayBanMetaMicPickerDescription": "Piliin ang Bluetooth na mikropono ng salamin. Hihinto muna ang musika habang ginagamit ito ng cutstone record.",
     "rayBanMetaMicPickerEmpty": "Walang nahanap na Bluetooth na mikropono. Ikonekta ang salamin sa Mga Setting ng iPhone, pagkatapos ay subukan muli.",
     "rayBanMetaMicPickerLoadError": "Hindi ma-load ang mga Bluetooth na mikropono. Tiyaking naka-on ang Bluetooth, pagkatapos ay subukan muli.",
     "rayBanMetaMicPickerConnectError": "Hindi makakonekta sa mikroponong iyon. Tiyaking nakakonekta ito sa Mga Setting ng iPhone.",
@@ -10542,30 +10543,30 @@
     "noDesktopAccess": "Hindi gumagana sa desktop",
     "annualBillingSummary": "{months} buwan / {price}",
     "monthsFreeBadge": "{count, plural, =1{1 buwang libre} other{{count} buwang libre}}",
-    "freemiumLimitsIntro": "Libre ang Omi, pero may mga limitasyon ang libreng bersyon na nakakaapekto sa iyong karanasan:",
+    "freemiumLimitsIntro": "Libre ang cutstone record, pero may mga limitasyon ang libreng bersyon na nakakaapekto sa iyong karanasan:",
     "downgradeLimitDelayNotRealTime": "5-7 segundong delay (hindi real-time)",
     "downgradeToFreemiumAction": "Lumipat sa libreng bersyon",
-    "getFreeUnlimitedAccess": "Kumuha ng Omi Pro nang libre",
+    "getFreeUnlimitedAccess": "Kumuha ng cutstone record Pro nang libre",
     "shareDataForTraining": "Magbahagi ng data para sa training",
     "yourRequestUnderReview": "Sinusuri ang iyong kahilingan",
     "pinAsBaseline": "I-pin bilang baseline",
     "unpinAsBaseline": "Alisin sa baseline",
     "baselineMemory": "Baseline na memorya",
     "accountCutoverUpdateRequiredTitle": "Pembaruan diperlukan",
-    "accountCutoverUpdateRequiredMessage": "Instal aplikasi Omi terbaru untuk melanjutkan setelah migrasi akun.",
+    "accountCutoverUpdateRequiredMessage": "Instal aplikasi cutstone record terbaru untuk melanjutkan setelah migrasi akun.",
     "accountCutoverMigrationInProgressTitle": "Migrasi sedang berlangsung",
     "accountCutoverMigrationInProgressMessage": "Akun Anda sedang dimigrasi. Fitur produk dijeda hingga migrasi selesai.",
     "accountCutoverMigrationRollbackMessage": "Akun Anda dalam pemeliharaan setelah rollback migrasi. Beberapa data yang lebih baru mungkin terisolasi.",
     "accountCutoverOpenStore": "Buka toko",
     "chatScopeAbout": "Tungkol sa: {title}",
     "askAboutThisConversation": "Itanong tungkol dito",
-    "sendRawAudioToOmi": "Ipadala ang raw na audio sa Omi",
-    "sendRawAudioToOmiDescription": "I-off para hindi maipadala ang raw na audio sa Omi. Maaari pa ring ipadala sa Omi ang mga transcript at data na kailangan ng mga cloud feature.",
+    "sendRawAudioToOmi": "Ipadala ang raw na audio sa cutstone record",
+    "sendRawAudioToOmiDescription": "I-off para hindi maipadala ang raw na audio sa cutstone record. Maaari pa ring ipadala sa cutstone record ang mga transcript at data na kailangan ng mga cloud feature.",
     "findDevice": "Hanapin",
     "diagnosticsShareFailed": "Hindi maibahagi ang diagnostics. Pakisubukan ulit.",
     "appDisabledTitle": "Naka-disable ang app na ito at hindi ito mai-install.",
     "appDisabledWebhookFailures": "Nabigo ang endpoint nito nang 72 oras na sunod-sunod, kaya itinigil ang mga paghahatid.",
-    "appDisabledGeneric": "I-nadisable ito ng Omi.",
+    "appDisabledGeneric": "I-nadisable ito ng cutstone record.",
     "appDisabledOwnerHint": "Ayusin muna ang endpoint — sinusuri muli ng pag-enable ang bawat naka-configure na URL.",
     "appReEnable": "I-enable muli",
     "appReEnableFailedTitle": "Hindi ma-enable muli",
@@ -10605,7 +10606,7 @@
         "description": "Filter option for retained memory history"
     },
     "tapPlusToStartRecording": "I-tap ang record button para magsimulang mag-record",
-    "speechProfileEnrollmentPrompt": "Para malaman ng Omi kung alin ang boses mo — magsalita tungkol sa kahit ano nang mga 5 segundo.",
+    "speechProfileEnrollmentPrompt": "Para malaman ng cutstone record kung alin ang boses mo — magsalita tungkol sa kahit ano nang mga 5 segundo.",
     "home": "Home",
     "failedToUpdateBaselineStatus": "Hindi ma-update ang alaalang ito. Subukan ulit.",
     "unstarConversation": "Alisin ang bituin sa pag-uusap",
@@ -10613,7 +10614,7 @@
     "filterByDate": "I-filter ayon sa petsa",
     "memoryGraph": "Graph ng mga alaala",
     "guidedVoiceExperience": "{part, select, unavailable{Voice transcription is unavailable right now. Type your answer instead.} type{Type Your Answer Instead} typing{Your answer} heard{Here's what I heard} transcribing{Got it, transcribing…} confirm{Use This Answer} answer{Save Answer} retry{Try Speaking Again} title{Here's what I'll remember} question{What should I focus on this week?} fallback{I’ll use these to help you.} thinking{Thinking about your answers…} failed{We couldn't transcribe that answer. You can type it instead or try speaking again.} engine{The microphone couldn't start. Try again or type your answer instead.} retryTranscription{Retry transcription} namePrompt{My name is ___, and I usually ___.} other{}}",
-    "voiceIntroduction": "{part, select, title{Let Omi get to know you} intro{Finish four short sentences out loud. This helps Omi recognize your voice and remember what matters to you. Share only what you want.} hint{Say the whole sentence and finish it in your own words.} name{My name is ___, and I spend most of my time ___.} work{Right now, I am working on ___.} enjoy{Outside of that, I really enjoy ___.} food{My favorite food is ___.} remember{Something I would like help remembering is ___.} day{A good day for me includes ___.} another{Try Another Prompt} start{Start Speaking} skipPrompt{Skip Question} captured{Voice sample captured} silence{Take your time. Speak toward your phone microphone.} audio{Audio detected} review{Here is what I heard} reviewHint{Uncheck anything you don't want saved.} saveVoice{Save Voice Profile} savingVoice{Saving your voice profile…} savedVoice{Voice profile saved} voiceLater{Set Up My Voice Later} keep{Save Selected Answers} without{Continue Without Saving Answers} savedMemories{Your memories are saved} short{We need a little more audio. Add one more sentence; your earlier answers are safe.} addSample{Add Another Sentence} uploadError{Your voice profile could not be saved. Retry with the same recording, or set it up later.} memoryError{Some answers could not be saved. Saved items are safe; retry to save the rest.} transcriptionError{We could not transcribe that answer. Try again, keep speaking, or skip this question.} noMemories{You can tell Omi more about yourself whenever you like.} voiceOnlyHint{You can skip any personal prompt and talk about something else.} goalPrompt{Right now my number one goal is to ___.} savedGoal{Your goal is saved} goalError{Your goal could not be saved. Retry to save the same goal without duplicating it. Any memories already saved are safe.} goalLong{Shorten your goal to 500 characters or fewer, then try again.} voiceUnavailable{Voice setup is temporarily unavailable. Saved answers are safe. Retry, or continue and set up your voice later.} saveFinish{Save and Finish} retryRemaining{Retry Remaining} saveHint{Saves your voice profile and checked answers.} savedAll{Your introduction is saved.} continueSaved{Continue With What Is Saved} reviewAnswers{Review Answers} originalGoal{Use Original Wording} savingAnswers{Saving your answers…} other{}}",
+    "voiceIntroduction": "{part, select, title{Let cutstone record get to know you} intro{Finish four short sentences out loud. This helps cutstone record recognize your voice and remember what matters to you. Share only what you want.} hint{Say the whole sentence and finish it in your own words.} name{My name is ___, and I spend most of my time ___.} work{Right now, I am working on ___.} enjoy{Outside of that, I really enjoy ___.} food{My favorite food is ___.} remember{Something I would like help remembering is ___.} day{A good day for me includes ___.} another{Try Another Prompt} start{Start Speaking} skipPrompt{Skip Question} captured{Voice sample captured} silence{Take your time. Speak toward your phone microphone.} audio{Audio detected} review{Here is what I heard} reviewHint{Uncheck anything you don't want saved.} saveVoice{Save Voice Profile} savingVoice{Saving your voice profile…} savedVoice{Voice profile saved} voiceLater{Set Up My Voice Later} keep{Save Selected Answers} without{Continue Without Saving Answers} savedMemories{Your memories are saved} short{We need a little more audio. Add one more sentence; your earlier answers are safe.} addSample{Add Another Sentence} uploadError{Your voice profile could not be saved. Retry with the same recording, or set it up later.} memoryError{Some answers could not be saved. Saved items are safe; retry to save the rest.} transcriptionError{We could not transcribe that answer. Try again, keep speaking, or skip this question.} noMemories{You can tell cutstone record more about yourself whenever you like.} voiceOnlyHint{You can skip any personal prompt and talk about something else.} goalPrompt{Right now my number one goal is to ___.} savedGoal{Your goal is saved} goalError{Your goal could not be saved. Retry to save the same goal without duplicating it. Any memories already saved are safe.} goalLong{Shorten your goal to 500 characters or fewer, then try again.} voiceUnavailable{Voice setup is temporarily unavailable. Saved answers are safe. Retry, or continue and set up your voice later.} saveFinish{Save and Finish} retryRemaining{Retry Remaining} saveHint{Saves your voice profile and checked answers.} savedAll{Your introduction is saved.} continueSaved{Continue With What Is Saved} reviewAnswers{Review Answers} originalGoal{Use Original Wording} savingAnswers{Saving your answers…} other{}}",
     "voiceRecognitionStatus": "{status, select, ready{Handa na ang boses para makilala} saved_sample_awaiting_embedding{Na-save ang sample; kailangan pa ng pagproseso ng boses} not_learned{Hindi pa natutunan ang boses} other{Hindi alam ang katayuan ng boses}}",
     "tagSpeakerIncludingLaterSpeech": "I-tag din ang susunod na pananalita ng speaker na ito",
     "updateSummaryWithNewNames": "I-update ang buod gamit ang mga bagong pangalan",
@@ -10706,15 +10707,15 @@
     "phoneContactsAccessTitle": "Payagan ang Access sa Contacts",
     "phoneSelectCountryTitle": "Pumili ng Bansa",
     "phoneNoVerifiedNumbersTitle": "Walang Na-verify na Numero",
-    "phoneNoVerifiedNumbersMessage": "I-verify ang iyong numero para tumawag gamit ang Omi.",
+    "phoneNoVerifiedNumbersMessage": "I-verify ang iyong numero para tumawag gamit ang cutstone record.",
     "phoneDeleteNumberFailed": "Hindi ma-delete ang numerong ito",
     "forgetDeviceConfirmTitle": "Kalimutan ang Device?",
-    "forgetDeviceConfirmMessage": "Hihinto ang Omi sa pagkonekta sa device na ito.",
+    "forgetDeviceConfirmMessage": "Hihinto ang cutstone record sa pagkonekta sa device na ito.",
     "deviceForgottenMessage": "Nakalimutan na ang device",
     "unpairDeviceConfirmTitle": "I-unpair ang Device?",
     "rollBack": "Ibalik",
     "dataRateKbps": "{rate} kbps",
-    "diagnosticsExportTitle": "Omi Device Diagnostics",
+    "diagnosticsExportTitle": "cutstone record Device Diagnostics",
     "diagnosticsFailBadge": "Nabigo",
     "diagnosticsReconnectedIn": "muling nakakonekta sa loob ng {duration}",
     "timeCompactDays": "{count}d",
@@ -10743,7 +10744,7 @@
     "flashCustomFirmware": "I-flash ang Custom na Firmware",
     "flashCustomFirmwareDescription": "Mag-flash ng custom na firmware build",
     "selectFirmwareZip": "Piliin ang ZIP file ng firmware",
-    "customFirmwareWarning": "Maaaring masira ang iyong device dahil sa custom na firmware. Tiyaking valid na Omi firmware build ito, at huwag idiskonekta habang nag-a-update.",
+    "customFirmwareWarning": "Maaaring masira ang iyong device dahil sa custom na firmware. Tiyaking valid na cutstone record firmware build ito, at huwag idiskonekta habang nag-a-update.",
     "firmwareFlashed": "Na-flash na ang firmware",
     "deviceWillRestart": "Magre-restart ang iyong device.",
     "exportFailedTryAgain": "Nabigo ang pag-export. Pakisubukang muli.",
@@ -10758,14 +10759,14 @@
     "permissionBlockedHint": "Naka-off sa Settings. Payagan ito doon para magamit ito.",
     "useDifferentAccount": "Gumamit ng Ibang Account",
     "onboardingStepOf": "Hakbang {current} sa {total}",
-    "onboardingCompleteMessage": "Hayaang tumakbo ang Omi nang ilang araw. Magsisimulang mapuno ang iyong mga conversation, alaala, at to-do.",
+    "onboardingCompleteMessage": "Hayaang tumakbo ang cutstone record nang ilang araw. Magsisimulang mapuno ang iyong mga conversation, alaala, at to-do.",
     "cantFindDeviceHint": "Hindi mahanap ang device mo? Tiyaking naka-on ito at malapit sa iyong telepono, saka mag-scan ulit.",
     "scanAgain": "Mag-scan Ulit",
     "howToPair": "Paano Mag-pair",
     "contactSupportAction": "Makipag-ugnayan sa Suporta",
     "deviceOfflineWakeHint": "Offline ang {deviceName}. Pindutin ang button nito para gisingin, saka subukang muli.",
     "batteryLevelSemantics": "Baterya {level}%",
-    "updateOmiGlassFirmware": "I-update ang Firmware ng OmiGlass",
+    "updateOmiGlassFirmware": "I-update ang Firmware ng cutstone record glass",
     "deviceConnecting": "Kumokonekta…",
     "recordOptionsTip": "Tip: i-tap ang arrow sa record button para mag-record ng tawag.",
     "firmwareUpdateFailedTitle": "Nabigo ang Update",
@@ -10791,15 +10792,15 @@
     "showPassword": "Ipakita ang password",
     "hidePassword": "Itago ang password",
     "appNotFoundOrRemoved": "Hindi na available ang app na ito",
-    "startupFailedTitle": "Hindi ma-start ang Omi",
-    "startupFailedMessage": "May naganap na problema habang nagsi-start ang Omi. Suriin ang iyong koneksyon, pagkatapos ay subukan muli.",
-    "startupFailedConfigMessage": "May problema sa configuration ang build na ito ng Omi. Hindi ito problema sa iyong device. Makipag-ugnayan sa suporta at isama ang mga detalye sa ibaba.",
+    "startupFailedTitle": "Hindi ma-start ang cutstone record",
+    "startupFailedMessage": "May naganap na problema habang nagsi-start ang cutstone record. Suriin ang iyong koneksyon, pagkatapos ay subukan muli.",
+    "startupFailedConfigMessage": "May problema sa configuration ang build na ito ng cutstone record. Hindi ito problema sa iyong device. Makipag-ugnayan sa suporta at isama ang mga detalye sa ibaba.",
     "discardRecordingTitle": "Itapon ang Recording?",
     "discardRecordingMessage": "Hindi pa na-save ang iyong voice sample. Kung aalis ka ngayon, ito ay itatapon.",
     "keepRecording": "Ipagpatuloy ang Pag-record",
     "view": "Tingnan",
     "appDataAccessTitle": "Payagan ang access ng {appName}?",
-    "appDataAccessMessage": "Matatanggap ng {appName} ang iyong mga usapan, alaala at recording sa server ng developer nito. Walang pananagutan ang Omi sa kung paano gagamitin doon ang data na iyon.",
+    "appDataAccessMessage": "Matatanggap ng {appName} ang iyong mga usapan, alaala at recording sa server ng developer nito. Walang pananagutan ang cutstone record sa kung paano gagamitin doon ang data na iyon.",
     "appDisabledNamed": "Na-disable ang {appName}",
     "appRatingCount": "{count, plural, =1{1 rating} other{{count} rating}}",
     "previewImageLabel": "Screenshot {index} ng {total}",
@@ -10812,7 +10813,7 @@
     "removeAttachment": "Alisin ang attachment",
     "chatRemoveSelectedText": "Alisin ang sinipi na teksto",
     "chatOfflineHint": "Offline ka. Kumonekta muli para makapagpadala ng mensahe.",
-    "chatReplyFailed": "Hindi nakasagot si Omi. Tingnan ang iyong koneksyon at subukang muli.",
+    "chatReplyFailed": "Hindi nakasagot si memo. Tingnan ang iyong koneksyon at subukang muli.",
     "disableAppNamed": "I-disable ang {appName}",
     "whatWentWrong": "Ano ang mali?",
     "selectAReason": "Pumili ng dahilan",
@@ -10878,7 +10879,7 @@
     "recordingAndTranscription": "Pagre-record at Transcription",
     "notificationsAndDisplay": "Mga Notipikasyon at Display",
     "helpAndAbout": "Tulong at Tungkol",
-    "speakerTagPromptTitle": "Tulungan ang Omi na makilala ang mga boses",
+    "speakerTagPromptTitle": "Tulungan ang cutstone record na makilala ang mga boses",
     "speakerTagPromptIsThisYou": "Ikaw ba ito?",
     "speakerTagPromptIsThisPerson": "Si {name} ba ito?",
     "speakerTagPromptWhoIsThis": "Sino ito?",
@@ -10890,14 +10891,14 @@
     "speakerTagPromptPlayClip": "I-play ang clip",
     "speakerTagPromptProgress": "{current} sa {total}",
     "speakerTagPromptSaveVoicesTitle": "Tandaan ang boses ng mga taong pinangalanan mo",
-    "speakerTagPromptSaveVoicesBody": "Nagtatago ang Omi ng maikling sample ng boses para makilala sila sa susunod. Mababago mo ito anumang oras sa Settings.",
-    "speakerTagPromptThanks": "Salamat! Mas gagaling ang Omi sa pagkilala ng mga boses.",
+    "speakerTagPromptSaveVoicesBody": "Nagtatago ang cutstone record ng maikling sample ng boses para makilala sila sa susunod. Mababago mo ito anumang oras sa Settings.",
+    "speakerTagPromptThanks": "Salamat! Mas gagaling ang cutstone record sa pagkilala ng mga boses.",
     "speakerTagPromptNameHint": "Pangalan nila",
     "speakerTagPromptClipUnavailable": "Hindi ma-play ang clip na ito",
     "speakerTagPromptAnswerFailed": "Hindi ito ma-save. Pakisubukang muli.",
     "voiceSettingsAskToTag": "Hilingin sa akin na i-tag ang mga boses",
-    "voiceSettingsAskToTagSubtitle": "Paminsan-minsan, itatanong ng Omi kung sino ang nagsasalita sa mga kamakailan mong pag-uusap",
-    "voiceSettingsSaveOthersSubtitle": "Kapag pinangalanan mo ang isang tao, nagtatago ang Omi ng maikling sample ng boses para makilala siya sa susunod",
+    "voiceSettingsAskToTagSubtitle": "Paminsan-minsan, itatanong ng cutstone record kung sino ang nagsasalita sa mga kamakailan mong pag-uusap",
+    "voiceSettingsSaveOthersSubtitle": "Kapag pinangalanan mo ang isang tao, nagtatago ang cutstone record ng maikling sample ng boses para makilala siya sa susunod",
     "leaveBlank": "Iwanang blangko",
     "mcpOAuthSetup": "Sa claude.ai, magdagdag ng custom connector at i-paste ang URL ng server. Kung hihingi ang Claude ng advanced na OAuth Client ID, gamitin ang halaga sa ibaba at iwanang blangko ang secret — huwag kailanman gamitin ang iyong MCP API key bilang OAuth secret.",
     "claudeCode": "Claude Code",
@@ -10912,7 +10913,7 @@
     "finish": "Tapusin",
     "pendantPausedResumesWhenYouFinish": "Naka-pause ang pendant · magpapatuloy pagkatapos mo",
     "pendantIsListeningTitle": "Nakikinig ang iyong pendant",
-    "oneSourceAtATime": "Isang source lang ang nire-record ng Omi sa bawat pagkakataon.",
+    "oneSourceAtATime": "Isang source lang ang nire-record ng cutstone record sa bawat pagkakataon.",
     "recordWithPhoneInstead": "Sa telepono na lang mag-record",
     "pendantPausesUntilYouFinish": "Naka-pause ang pendant hanggang matapos ka",
     "pendantPausesDuringCall": "Naka-pause ang pendant habang may tawag",
@@ -10920,32 +10921,32 @@
     "recordWith": "Mag-record gamit ang",
     "moreWaysToRecord": "Iba pang paraan ng pag-record",
     "openCall": "Buksan ang tawag",
-    "captureRecoveryBannerTitle": "Hindi nagpapadala ng audio ang Omi",
+    "captureRecoveryBannerTitle": "Hindi nagpapadala ng audio ang cutstone record",
     "phoneRecordingBlockedByPendantBatch": "Itigil ang Transcribe Later sa iyong pendant bago mag-record gamit ang telepono.",
     "captureNotTranscribing": "Hindi nagta-transcribe",
     "captureAudioSavedTranscribesLater": "Na-save ang audio, ita-transcribe mamaya",
     "captureBannerTryReconnect": "Subukang ikonekta muli",
     "captureBannerRetrySync": "Subukang i-sync muli",
-    "captureWedgeBleExplanation": "Nag-stall ang Bluetooth link sa iyong Omi, kaya hindi umaabot sa app ang audio. Patuloy na nagre-record ang Omi sa device at mag-si-sync kapag nakabawi ang link. Ang pag-subok muli ay muling nagkokonekta ng link; kung patuloy itong nabibigo, tingnan ang iyong device sa Mga Setting > Device.",
+    "captureWedgeBleExplanation": "Nag-stall ang Bluetooth link sa iyong cutstone record, kaya hindi umaabot sa app ang audio. Patuloy na nagre-record ang cutstone record sa device at mag-si-sync kapag nakabawi ang link. Ang pag-subok muli ay muling nagkokonekta ng link; kung patuloy itong nabibigo, tingnan ang iyong device sa Mga Setting > Device.",
     "captureConnecting": "Kumokonekta…",
     "captureNoAudioDetail": "Nakakonekta ang pendant, ngunit walang audio na umaabot sa iyong telepono",
-    "captureIngressNeedsReconnect": "Hindi naabot ng audio ang app — i-reconnect ang iyong Omi",
-    "captureIngressNeedsReconnectExplanation": "Hindi na makuha ng app ang audio mula sa Omi device at hindi nito mabawi ang koneksyon nang awtomatiko. I-disconnect at i-reconnect ang device — mula sa mga setting ng device, o sa pagpatay at pagbukas nito. Ang audio na naka-save sa device ay magsi-sync sa ibang pagkakataon.",
+    "captureIngressNeedsReconnect": "Hindi naabot ng audio ang app — i-reconnect ang iyong cutstone record",
+    "captureIngressNeedsReconnectExplanation": "Hindi na makuha ng app ang audio mula sa cutstone record device at hindi nito mabawi ang koneksyon nang awtomatiko. I-disconnect at i-reconnect ang device — mula sa mga setting ng device, o sa pagpatay at pagbukas nito. Ang audio na naka-save sa device ay magsi-sync sa ibang pagkakataon.",
     "captureStillRecording": "Nagre-record pa rin",
     "captureMicInUseElsewhere": "Ginagamit ng ibang app ang mic",
-    "captureMicInterruptedDetail": "Kinuha ng isang tawag o ibang app ang mikropono, kaya hindi nakakarinig ang Omi ngayon. Kusang magpapatuloy ang Omi kapag malaya na ang mikropono. Ligtas ang lahat ng na-record bago nito.",
-    "captureCustomSttUnreachableDetail": "Hindi maabot ang iyong custom na speech-to-text na serbisyo. Itinatabi ng Omi ang audio sa teleponong ito at ipapadala kapag bumalik ang serbisyo. Walang mawawala.",
+    "captureMicInterruptedDetail": "Kinuha ng isang tawag o ibang app ang mikropono, kaya hindi nakakarinig ang cutstone record ngayon. Kusang magpapatuloy ang cutstone record kapag malaya na ang mikropono. Ligtas ang lahat ng na-record bago nito.",
+    "captureCustomSttUnreachableDetail": "Hindi maabot ang iyong custom na speech-to-text na serbisyo. Itinatabi ng cutstone record ang audio sa teleponong ito at ipapadala kapag bumalik ang serbisyo. Walang mawawala.",
     "captureStarting": "Nagsisimula…",
     "capturePhoneStorageFull": "Puno na ang storage ng telepono",
     "captureStorageAlmostFull": "Halos puno na ang storage",
     "participantsSummaryUncounted": "{name} at iba pa",
-    "deviceOnboardingVoiceReplyTitle": "Pakinggan ang mga sagot ni Omi",
+    "deviceOnboardingVoiceReplyTitle": "Pakinggan ang mga sagot ni memo",
     "deviceOnboardingVoiceReplySample": "Nakuha ko. Magsisimula ang susunod mong meeting sa loob ng dalawampung minuto.",
     "deviceOnboardingAllSetTitle": "Handa Ka Na",
     "deviceOnboardingAllSetSubtitle": "I-tap ang isang row para suriin o baguhin ito.",
     "deviceOnboardingAllSetSinglePressBadge": "1×",
     "deviceOnboardingAllSetDoublePressBadge": "2×",
-    "deviceOnboardingVoiceReplySubtitle": "Kapag nagtanong ka gamit ang button, mababasa ng Omi ang sagot nito nang malakas.",
+    "deviceOnboardingVoiceReplySubtitle": "Kapag nagtanong ka gamit ang button, mababasa ng memo ang sagot nito nang malakas.",
     "deviceOnboardingVoiceReplyPreviewIdle": "Pakinggan ang iyong huling sagot",
     "deviceOnboardingVoiceReplyPreviewPlaying": "Pinapatugtog ang iyong huling sagot...",
     "deviceOnboardingVoiceReplyPreviewThroughDevice": "Sa pamamagitan ng {device}",
@@ -10954,9 +10955,9 @@
     "deviceOnboardingVoiceReplyOffDescription": "Mananatili sa screen ang mga sagot. Walang sinasabi.",
     "deviceOnboardingVoiceReplyHeadphonesDescription": "Pribado. Nagsasalita lamang sa pamamagitan ng AirPods, Bluetooth o wired headphones.",
     "deviceOnboardingVoiceReplyAlwaysDescription": "Ginagamit ang speaker ng telepono kapag walang nakakonektang headphone.",
-    "deviceOnboardingVoiceReplyStatusOff": "Omi mananatiling tahimik. Lumalabas pa rin ang mga sagot sa app.",
-    "deviceOnboardingVoiceReplyStatusHeadphonesConnected": "{device} konektado. Omi ang magsasalita dito.",
-    "deviceOnboardingVoiceReplyStatusHeadphonesDisconnected": "Walang nakakonektang headphone. Omi mananatiling tahimik hanggang sa kumonekta ka ng ilan.",
+    "deviceOnboardingVoiceReplyStatusOff": "memo mananatiling tahimik. Lumalabas pa rin ang mga sagot sa app.",
+    "deviceOnboardingVoiceReplyStatusHeadphonesConnected": "{device} konektado. memo ang magsasalita dito.",
+    "deviceOnboardingVoiceReplyStatusHeadphonesDisconnected": "Walang nakakonektang headphone. memo mananatiling tahimik hanggang sa kumonekta ka ng ilan.",
     "deviceOnboardingVoiceReplyStatusAlwaysHeadphones": "Nagpe-play sa pamamagitan ng {device}.",
     "deviceOnboardingVoiceReplyStatusAlwaysSpeaker": "Tumutugtog nang malakas sa pamamagitan ng speaker ng telepono.",
     "deviceOnboardingVoiceReplySettingsHint": "Maaari mo itong baguhin anumang oras sa {settings} › {voiceResponse}",
@@ -10983,7 +10984,7 @@
     "appearanceDark": "Madilim",
     "chatDiscardRecording": "Itapon",
     "voiceQuestionNoSpeech": "Hindi ko narinig iyon — subukan ulit",
-    "siriIndexSetting": "Use Omi with Siri & Apple Intelligence",
+    "siriIndexSetting": "Use cutstone record with Siri & Apple Intelligence",
     "siriIndexSettingDescription": "Allow Siri to find your conversations, memories, and tasks on this device. Turning this off removes them from Apple search.",
     "sendToSupport": "Send to support",
     "deviceDiagnosticsUploadDescription": "Review the diagnostics JSON below. It includes your device identifier, connection history, battery readings, firmware diagnostics, and BLE events. No audio or transcripts are included.",
@@ -11031,15 +11032,15 @@
     "whatDoYouWantToKnow": "Ano ang gusto mong malaman?",
     "askSuggestDecide": "Ano ang napagpasyahan ko ngayon?",
     "askSuggestOwe": "Ano pa ang utang ko sa mga tao?",
-    "askSuggestNotice": "Ano ang napansin ni Omi?",
+    "askSuggestNotice": "Ano ang napansin ni cutstone record?",
     "pastChats": "Mga nakaraang chat",
     "newChat": "Bagong chat",
     "startFresh": "Magsimula ulit",
-    "noPastChats": "Dito lumalabas ang mga chat mo kay Omi.",
+    "noPastChats": "Dito lumalabas ang mga chat mo kay memo.",
     "deleteChatQuestion": "Burahin ang chat na ito?",
     "deleteChatMessage": "Mawawala ito sa mga nakaraang chat nang tuluyan.",
     "deleteChat": "Burahin ang chat",
-    "appsAskWith": "Tanungin si Omi gamit ang",
+    "appsAskWith": "Tanungin si memo gamit ang",
     "conversationsTodayCount": "{count, plural, =0{Walang usapan ngayon.} =1{1 usapan ngayon.} other{{count} usapan ngayon.}}",
     "meetingScreenshotsTitle": "Ano ang nasa screen",
     "meetingScreenshotFallbackCaption": "Screenshot mula sa meeting na ito",
@@ -11067,9 +11068,9 @@
     "confidenceReasonNeedsVoice": "wala pang voice sample",
     "confidenceReasonNotHeard": "hindi pa naririnig",
     "confidenceSheetTitle": "Kumpiyansa",
-    "confidenceSummaryConfirmed": "Nakikilala ni Omi ang boses ni {name}, at kinumpirma mo ito.",
-    "confidenceSummaryLikely": "Karaniwang nakikilala ni Omi ang boses ni {name}, pero ilang beses mo pa lang itong nakumpirma.",
-    "confidenceSummaryUnverified": "Hindi mo pa na-label o nakukumpirma si {name}, kaya hindi sigurado si Omi kung kilala nito ang kanyang boses.",
+    "confidenceSummaryConfirmed": "Nakikilala ni cutstone record ang boses ni {name}, at kinumpirma mo ito.",
+    "confidenceSummaryLikely": "Karaniwang nakikilala ni cutstone record ang boses ni {name}, pero ilang beses mo pa lang itong nakumpirma.",
+    "confidenceSummaryUnverified": "Hindi mo pa na-label o nakukumpirma si {name}, kaya hindi sigurado si cutstone record kung kilala nito ang kanyang boses.",
     "confidenceEvidenceHeader": "Ebidensya",
     "evidenceManualLabels": "{count, plural, =1{Nilagyan mo ng label sa 1 usapan} other{Nilagyan mo ng label sa {count} usapan}}",
     "evidenceCardConfirms": "{count, plural, =1{Oo sa 1 mungkahi} other{Oo sa {count} mungkahi}}",
@@ -11088,7 +11089,7 @@
     "effectCountsAgainst": "Nakakasama",
     "effectNeeded": "Kailangan para maging Kumpirmado",
     "confidenceToReachConfirmed": "Para Maging Kumpirmado",
-    "confidenceNextVoice": "Kailangan din ni Omi ng sample ng boses ni {name}. Lagyan sila ng label habang naka-on ang Tandaan ang mga boses.",
+    "confidenceNextVoice": "Kailangan din ni cutstone record ng sample ng boses ni {name}. Lagyan sila ng label habang naka-on ang Tandaan ang mga boses.",
     "confidenceIsConfirmed": "Kumpirmado na si {name}. Wala ka nang kailangang gawin.",
     "confidenceFootnote": "Pinakamahalaga ang mga label at kumpirmasyon mula sa iyo. Kaunti lang ang bigat ng mga awtomatikong label hangga't hindi mo ito kinukumpirma.",
     "personWhyConfidence": "Bakit?",
@@ -11099,27 +11100,27 @@
     "personUnpinnedToast": "Na-unpin si {name}",
     "whyConfidenceMenu": "Bakit {level}?",
     "deletePersonNamedTitle": "I-delete si {name}?",
-    "deletePinnedPersonMessage": "Naka-pin si {name}. Made-delete ang mga sample ng boses nila, hindi na sila makikilala ni Omi, at lalabas silang hindi pinangalanang speaker sa mga lumang transcript. Hindi na ito maibabalik.",
+    "deletePinnedPersonMessage": "Naka-pin si {name}. Made-delete ang mga sample ng boses nila, hindi na sila makikilala ni cutstone record, at lalabas silang hindi pinangalanang speaker sa mga lumang transcript. Hindi na ito maibabalik.",
     "deleteNamedPerson": "I-delete si {name}",
     "selectPeople": "Pumili ng mga tao",
     "cleanUpEllipsis": "Linisin…",
-    "cleanUpUnsureCount": "{count, plural, =1{1 taong hindi sigurado si Omi} other{{count} taong hindi sigurado si Omi}}",
+    "cleanUpUnsureCount": "{count, plural, =1{1 taong hindi sigurado si cutstone record} other{{count} taong hindi sigurado si cutstone record}}",
     "cleanUpBannerBody": "Karamihan ay maling narinig na pangalan. Suriin at alisin ang mga hindi totoo.",
     "reviewAction": "Suriin",
     "cleanUpTitle": "Linisin",
-    "cleanUpLead": "{count, plural, =1{Hindi sigurado si Omi sa taong ito. Alisin ang check para panatilihin sila.} other{Hindi sigurado si Omi sa {count} taong ito. Karamihan ay mga pangalang maling narinig sa mga transcript. Alisin ang check ng sinumang gusto mong panatilihin.}}",
+    "cleanUpLead": "{count, plural, =1{Hindi sigurado si cutstone record sa taong ito. Alisin ang check para panatilihin sila.} other{Hindi sigurado si cutstone record sa {count} taong ito. Karamihan ay mga pangalang maling narinig sa mga transcript. Alisin ang check ng sinumang gusto mong panatilihin.}}",
     "cleanUpPinnedNote": "Hindi kailanman isinasama sa Paglilinis ang mga naka-pin na tao.",
     "deletePeopleCountAction": "{count, plural, =1{I-delete ang 1 tao} other{I-delete ang {count} tao}}",
     "peopleDeletedToast": "{count, plural, =1{Na-delete ang 1 tao} other{Na-delete ang {count} tao}}",
     "cleanUpNothingTitle": "Walang Lilinisin",
-    "cleanUpNothingMessage": "Sa ngayon, sigurado si Omi sa lahat.",
+    "cleanUpNothingMessage": "Sa ngayon, sigurado si cutstone record sa lahat.",
     "selectAllSkipsPinned": "Nilalaktawan ng Piliin Lahat ang mga naka-pin na tao. I-delete sila nang isa-isa mula sa page nila.",
     "pinnedNotSelectable": "Naka-pin, hindi mapipili",
     "ignoredVoicesTitle": "Mga Binalewalang Boses",
     "ignoredVoicesSubtitle": "TV, podcast, at iba pang boses na minarkahan mong Hindi Tao",
     "ignoredVoicesEmpty": "Walang binalewalang boses",
     "restoreAction": "Ibalik",
-    "voiceRestoredToast": "Maaaring magtanong ulit si Omi tungkol sa boses na ito",
+    "voiceRestoredToast": "Maaaring magtanong ulit si cutstone record tungkol sa boses na ito",
     "speakerTagPromptSomeoneElse": "Iba Pa…",
     "speakerTagPromptNotAPerson": "Hindi Tao",
     "speakerTagPromptNotSureAction": "Hindi Sigurado",
@@ -11130,11 +11131,11 @@
     "voiceMatchPossible": "Posibleng tugma",
     "voiceMatchWeak": "Mahinang tugma",
     "voiceMatchMeterLabel": "Tugma ng boses: {level}",
-    "speakerTagPromptHintIdentify": "Ang sagot mo ay tumutulong kay Omi na makilala ang boses na ito sa susunod.",
+    "speakerTagPromptHintIdentify": "Ang sagot mo ay tumutulong kay cutstone record na makilala ang boses na ito sa susunod.",
     "speakerTagPromptHintOwner": "Ang sagot mo ay para lang sa pinatugtog na bahagi.",
     "speakerTagPromptSavedAs": "Na-save bilang {name}",
     "speakerTagPromptSavedAsYou": "Na-save bilang ikaw",
-    "speakerTagPromptIgnoredNote": "Hindi na magtatanong si Omi tungkol sa boses na ito",
+    "speakerTagPromptIgnoredNote": "Hindi na magtatanong si cutstone record tungkol sa boses na ito",
     "speakerTagPromptLabeledToast": "Nilagyan ng label bilang {name}",
     "speakerTagPromptLabeledYouToast": "Nilagyan ng label bilang ikaw",
     "speakerTagPromptNotAPersonToast": "Minarkahang hindi tao",
@@ -11148,24 +11149,24 @@
     "collapseAction": "I-collapse",
     "speakerTagPromptNotMeAction": "Hindi ako",
     "confidenceNextLabels": "{count, plural, =1{I-label sila sa 1 pang usapan.} other{I-label sila sa {count} pang usapan.}}",
-    "siriShortcutsSetupHint": "I-on ang Omi sa Mga Shortcut → Siri. Sabihin ang “{askPhrase}” o “{questionPhrase}”, pagkatapos ay itanong ang tanong mo.",
+    "siriShortcutsSetupHint": "I-on ang cutstone record sa Mga Shortcut → Siri. Sabihin ang “{askPhrase}” o “{questionPhrase}”, pagkatapos ay itanong ang tanong mo.",
     "siriShortcutsSearchHint": " Maaari mo ring sabihin ang “{searchPhrase} for what I did today”.",
     "updateAvailableTitle": "May available na update",
-    "updateAvailableMessage": "Handa na ang bagong bersyon ng Omi, may mga ayos at pagpapahusay.",
+    "updateAvailableMessage": "Handa na ang bagong bersyon ng cutstone record, may mga ayos at pagpapahusay.",
     "updateRequiredTitle": "Kailangang mag-update",
-    "updateRequiredMessage": "Hindi na sinusuportahan ang bersyong ito ng Omi. Mag-update para patuloy na makapag-record at makapag-sync.",
-    "exportingAllData": "Ini-export ang iyong data… Panatilihing bukas ang Omi; ang malalaking account ay maaaring tumagal ng ilang minuto.",
+    "updateRequiredMessage": "Hindi na sinusuportahan ang bersyong ito ng cutstone record. Mag-update para patuloy na makapag-record at makapag-sync.",
+    "exportingAllData": "Ini-export ang iyong data… Panatilihing bukas ang cutstone record; ang malalaking account ay maaaring tumagal ng ilang minuto.",
     "transcriptSpeakerCount": "{count, plural, =1{1 nagsasalita} other{{count} nagsasalita}}",
     "autoRemoveSyncedCopiesTitle": "Awtomatikong Tanggalin ang mga Naka-sync na Kopya",
     "autoRemoveSyncedCopiesDays": "Binubura ang mga naka-sync na kopya pagkatapos ng {days} araw",
     "autoRemoveSyncedCopiesDescription": "Binubura ang mga lokal na kopya {days} araw pagkatapos mag-sync. Pinapanatili ang mga kopya sa cloud.",
     "speakerLabelLinesLabeled": "{count, plural, =1{Nilagyan ng label ang 1 linya} other{Nilagyan ng label ang {count} linya}}",
     "speakerLabelVoiceStatus": "{state, select, learned{Natutunan na ang boses} pending{Tinututunan ang boses…} disabled{Naka-off ang pag-save ng boses} other{Hindi pa natutunan ang boses}}",
-    "speakerLabelVoiceDetail": "{state, select, learned{Makikilala ni Omi si {name} sa susunod.} pending{Tatagal ito ng ilang segundo.} disabled{I-on ang pag-save ng mga boses sa Settings para makilala ni Omi si {name}.} other{Kailangan ni Omi ng mas malinaw na pananalita mula kay {name} at patuloy itong susubok.}}",
+    "speakerLabelVoiceDetail": "{state, select, learned{Makikilala ni cutstone record si {name} sa susunod.} pending{Tatagal ito ng ilang segundo.} disabled{I-on ang pag-save ng mga boses sa Settings para makilala ni cutstone record si {name}.} other{Kailangan ni cutstone record ng mas malinaw na pananalita mula kay {name} at patuloy itong susubok.}}",
     "speakerLabelEarlierMatches": "{count, plural, =1{Nakita sa 1 naunang usapan} other{Nakita sa {count} naunang usapan}}",
-    "speakerLabelText": "{part, select, likely{Posible} soundsLike{Parang si {name}} notPerson{Hindi si {name}} alsoTitle{Si {name} rin ba ito?} alsoBody{Nahanap ni Omi ang parehong boses sa mga naunang usapan.} confirmed{Kinumpirma mo ang label na ito} other{Suriin}}",
+    "speakerLabelText": "{part, select, likely{Posible} soundsLike{Parang si {name}} notPerson{Hindi si {name}} alsoTitle{Si {name} rin ba ito?} alsoBody{Nahanap ni cutstone record ang parehong boses sa mga naunang usapan.} confirmed{Kinumpirma mo ang label na ito} other{Suriin}}",
     "speakerLabelTalkTime": "{duration} ng boses na ito",
-    "findDeviceNoneTitle": "Walang Nahanap na Omi",
+    "findDeviceNoneTitle": "Walang Nahanap na cutstone record",
     "findDeviceNoneMessage": "I-on ito at hawakan malapit sa iyong telepono.",
     "startupFailedDetails": "Mga Detalye",
     "couldNotLoadApiKeys": "Hindi ma-load ang mga API key.",
@@ -11193,7 +11194,7 @@
     "voiceSharedAcrossDevices": "Ang napili mong boses ay ibinabahagi sa mobile at desktop.",
     "readChatRepliesAloud": "Basahin nang malakas ang mga sagot sa chat",
     "readChatRepliesAloudDescription": "Magsasalita lamang kapag pinapayagan ng Voice response.",
-    "voicePreviewSample": "Hi, ako si Omi. Ito ang boses ko.",
+    "voicePreviewSample": "Hi, ako si cutstone record. Ito ang boses ko.",
     "peopleStatsIncomplete": "Maaaring hindi kumpleto ang mga bilang.",
     "previousDay": "Nakaraang araw",
     "nextDay": "Susunod na araw",
@@ -11208,7 +11209,7 @@
     "unnamedSpeakerLabel": "Speaker",
     "unresolvedSpeakersNotice": "Maaaring hindi magtugma ang mga label ng speaker sa mga recording sa conversation na ito.",
     "unresolvedSpeakersTitle": "Tungkol sa mga Label ng Speaker",
-    "unresolvedSpeakersMessage": "Hindi maipagkaiba ng Omi ang ibang mga boses sa mga recording. I-tap ang label ng speaker para pangalanan kung sino ang nagsasalita.",
+    "unresolvedSpeakersMessage": "Hindi maipagkaiba ng cutstone record ang ibang mga boses sa mga recording. I-tap ang label ng speaker para pangalanan kung sino ang nagsasalita.",
     "nameSpeakerTitle": "Pangalanan ang Speaker",
     "playbackPreparingAudio": "Inihahanda ang Audio…",
     "playbackBackToCurrent": "Bumalik sa Kasalukuyan",
@@ -11220,14 +11221,14 @@
     "syncCardDownloadPercentSpeed": "{percent}% · {speed} KB/s",
     "showOnLockScreen": "Ipakita sa lock screen",
     "accountDeletionInProgressSignInAgain": "Binubura ang account na ito. Mag-sign in gamit ang ibang account, o maghintay ng ilang minuto at subukang muli.",
-    "onboardingSetupTitle": "Sine-set up ang iyong Omi",
-    "onboardingSetupSubtitle": "Bigyan ng sandali ang Omi para i-personalize",
+    "onboardingSetupTitle": "Sine-set up ang iyong cutstone record",
+    "onboardingSetupSubtitle": "Bigyan ng sandali ang cutstone record para i-personalize",
     "onboardingSetupStepWorkspace": "Inihahanda ang iyong workspace",
     "onboardingSetupStepLanguage": "Inaayos ang transcription para sa iyong wika",
     "onboardingSetupStepMemory": "Sine-set up ang iyong memory",
     "onboardingSetupStepDevices": "Kinokonekta ang iyong mga device",
     "onboardingSetupStepPersonalize": "Pini-personalize ang iyong karanasan",
-    "onboardingRatingPromptTitle": "Nag-e-enjoy ka ba sa Omi?",
+    "onboardingRatingPromptTitle": "Nag-e-enjoy ka ba sa cutstone record?",
     "onboardingRatingPromptYes": "Oo",
     "onboardingRatingPromptNo": "Hindi",
     "partialRecording": "Bahagyang pagrekord",
@@ -11270,17 +11271,17 @@
     "reviewSpellingCustom": "I-type",
     "reviewLoadFailed": "Hindi na-load ang mga tanong mo.",
     "reviewCaughtUpTitle": "Walang sasagutin",
-    "reviewCaughtUpBody": "Magtatanong lang ang Omi dito kapag kailangan ka niya.",
+    "reviewCaughtUpBody": "Magtatanong lang ang cutstone record dito kapag kailangan ka niya.",
     "reviewRecentChanges": "Mga Kamakailang Pagbabago",
     "reviewChangeAfter": "Pagkatapos",
     "reviewChangeBefore": "Bago",
     "reviewChangeRemoved": "Inalis sa aktibong listahan",
-    "reviewChangesIntro": "Ang mga binago ng Omi nang mag-isa sa nakalipas na 30 araw. I-undo ang anumang mukhang mali.",
-    "reviewChangeUndone": "Na-undo na. Hindi na ito uulitin ng Omi nang mag-isa.",
+    "reviewChangesIntro": "Ang mga binago ng cutstone record nang mag-isa sa nakalipas na 30 araw. I-undo ang anumang mukhang mali.",
+    "reviewChangeUndone": "Na-undo na. Hindi na ito uulitin ng cutstone record nang mag-isa.",
     "reviewChangeFailed": "Hindi na-update ang pagbabagong ito. Subukan ulit.",
     "reviewChangesLoadFailed": "Hindi na-load ang mga kamakailang pagbabago.",
     "reviewNoChangesTitle": "Wala pang pagbabago",
-    "reviewNoChangesBody": "Kapag inayos ng Omi ang mga tala mo, lalabas dito ang mga pagbabago.",
+    "reviewNoChangesBody": "Kapag inayos ng cutstone record ang mga tala mo, lalabas dito ang mga pagbabago.",
     "reviewChangesSectionTerms": "Mga pangalan at termino",
     "reviewChangesSectionTitles": "Mga pamagat at buod",
     "reviewChangesSectionOther": "Iba pang pagbabago",
@@ -11293,11 +11294,11 @@
     "reviewChangeViewTask": "Tingnan ang gawain",
     "reviewChangesUndoPartial": "Hindi ma-undo ang {failed} sa {total}. Subukang muli.",
     "reviewShowMore": "Magpakita Pa",
-    "entityKeptCurrent": "Pinananatiling napapanahon ng Omi",
+    "entityKeptCurrent": "Pinananatiling napapanahon ng cutstone record",
     "entityNotRight": "Mali ba?",
     "entityCorrectionTitle": "Ano ang mali?",
-    "entityCorrectionHint": "Sabihin sa Omi kung ano ang aayusin",
-    "entityCorrectionSaved": "Salamat. Aayusin ito ng Omi.",
+    "entityCorrectionHint": "Sabihin sa cutstone record kung ano ang aayusin",
+    "entityCorrectionSaved": "Salamat. Aayusin ito ng cutstone record.",
     "entityCorrectionFailed": "Hindi naipadala ang pagwawasto mo. Subukan ulit.",
     "entityLoadFailed": "Hindi na-load ang page na ito.",
     "entityProject": "Proyekto",
@@ -11307,7 +11308,7 @@
     "entityOpenThreads": "Mga bukas na usapin",
     "entityWaitingOn": "Naghihintay kay {name}",
     "entityDue": "Takdang petsa: {date}",
-    "entityWhatOmiKnows": "Ang alam ng Omi",
+    "entityWhatOmiKnows": "Ang alam ng cutstone record",
     "entityRecentConversations": "Mga kamakailang usapan",
     "tasksNoProject": "Walang proyekto",
     "tasksGroupByProject": "I-group ayon sa Proyekto",
@@ -11334,7 +11335,7 @@
     "dreamReportWouldAsk": "Itatanong sana sa iyo",
     "dreamReportWouldSuggestTasks": "Magmumungkahi sana ng mga gawain",
     "dreamReportLearnedWords": "Mga salitang natutunan",
-    "dreamReportFeedback": "Iniulat sa team ng Omi",
+    "dreamReportFeedback": "Iniulat sa team ng cutstone record",
     "dreamReportDeletedItem": "Naburang item",
     "dreamReportPasses": "{count} sa {limit} na pass ngayon",
     "dreamReportQueued": "{count, plural, =0{Walang pagbabagong naghihintay} =1{1 pagbabagong naghihintay} other{{count} pagbabagong naghihintay}}",
@@ -11347,7 +11348,7 @@
     "chatAppsProblemFailed": "May nangyaring mali. Subukan muli.",
     "chatAppsIsConnected": "Nakakonekta na ang {app}",
     "chatAppsRefreshFailed": "Hindi ma-refresh. Ipinapakita ang huling nakita namin.",
-    "chatAppsReadOnlyBanner": "Read-only. Sagutin si Omi sa {app}.",
+    "chatAppsReadOnlyBanner": "Read-only. Sagutin si memo sa {app}.",
     "chatAppsWaitlistConfirmed": "Salamat. Lalabas ang WhatsApp dito kapag handa na.",
     "chatAppsUseTelegramForNow": "Gamitin Muna ang Telegram",
     "chatAppsCouldNotOpen": "Hindi mabuksan ang {app}. Tiyaking naka-install ito at subukan muli.",
@@ -11356,18 +11357,18 @@
     "chatAppsOnTheList": "Nasa Listahan",
     "chatAppsNoChatsTitle": "Wala pang chat",
     "chatAppsInChannel": "Sa {app}",
-    "chatAppsConnectTelegramMessage": "Bubuksan ni Omi ang Telegram gamit ang pribadong link na para lang sa iyo.",
+    "chatAppsConnectTelegramMessage": "Bubuksan ni memo ang Telegram gamit ang pribadong link na para lang sa iyo.",
     "chatAppsOpenMessages": "Buksan ang Messages",
     "chatAppsDisconnectTitle": "I-disconnect ang {app}?",
     "chatAppsPrivateMemoriesSubtitle": "Ang kalusugan, pera, at anumang minarkahan mong pribado ay hindi isasama sa mga chat app.",
-    "chatAppsConnectIMessageMessage": "Magpadala kay Omi ng isang mensahe mula sa numerong gusto mong gamitin. Ang code sa mensahe ang magli-link sa numerong iyon sa account mo.",
-    "chatAppsWhatsAppMessage": "Pinagsisikapan naming dalhin si Omi sa WhatsApp. Lalabas ito rito kapag handa na.",
-    "chatAppsNoChatsMessage": "Lalabas dito ang mga chat mo kay Omi sa {app}.",
+    "chatAppsConnectIMessageMessage": "Magpadala kay memo ng isang mensahe mula sa numerong gusto mong gamitin. Ang code sa mensahe ang magli-link sa numerong iyon sa account mo.",
+    "chatAppsWhatsAppMessage": "Pinagsisikapan naming dalhin si memo sa WhatsApp. Lalabas ito rito kapag handa na.",
+    "chatAppsNoChatsMessage": "Lalabas dito ang mga chat mo kay memo sa {app}.",
     "chatAppsViewChats": "Tingnan ang mga Chat",
-    "chatAppsDisconnectMessage": "Titigil si Omi sa pagsagot sa {app} at buburahin ang chat history na itinatago nito para dito. Mananatili sa {app} ang mga mensaheng nandoon na.",
+    "chatAppsDisconnectMessage": "Titigil si memo sa pagsagot sa {app} at buburahin ang chat history na itinatago nito para dito. Mananatili sa {app} ang mga mensaheng nandoon na.",
     "chatAppsReadOnlyFooter": "Read-only ang mga chat na ito rito. Sumagot sa {app}.",
-    "chatAppsAddToContacts": "Idagdag si Omi sa Contacts",
-    "chatAppsProPerkContext": "Naaalala ni Omi ang konteksto sa bawat app",
+    "chatAppsAddToContacts": "Idagdag si memo sa Contacts",
+    "chatAppsProPerkContext": "Naaalala ni memo ang konteksto sa bawat app",
     "chatAppsWhatsAppMeantime": "Gumagana na ngayon ang Telegram at iMessage, na may parehong mga alaala at gawain.",
     "chatAppsComingLater": "Paparating pa lang",
     "chatAppsProblemRateLimited": "Masyadong maraming pagsubok. Maghintay ng isang minuto at subukan muli.",
@@ -11375,65 +11376,65 @@
     "chatAppsOpenApp": "Buksan ang {app}",
     "chatAppsTelegramSubtitle": "I-set up sa dalawang tap",
     "chatAppsLoadFailedTitle": "Hindi ma-load ang mga chat app",
-    "chatAppsInsights": "Mga insight mula kay Omi",
+    "chatAppsInsights": "Mga insight mula kay memo",
     "chatAppsShowInAppOff": "Naka-off: makikita mo lang ang mga ito sa {app}.",
-    "chatAppsProPerkText": "Mag-text kay Omi mula sa Telegram at iMessage",
-    "chatAppsVoiceNotesSubtitle": "Magpadala ng voice note at sasagutin ito ni Omi.",
-    "chatAppsPartOfPro": "Bahagi ng Omi Pro ang mga chat app",
+    "chatAppsProPerkText": "Mag-text kay memo mula sa Telegram at iMessage",
+    "chatAppsVoiceNotesSubtitle": "Magpadala ng voice note at sasagutin ito ni memo.",
+    "chatAppsPartOfPro": "Bahagi ng cutstone record Pro ang mga chat app",
     "chatAppsMessagesApp": "Messages",
     "chatAppsTelegramOtherDevice": "Nasa ibang device ang Telegram?",
-    "chatAppsHeroMessage": "Magtanong tungkol sa araw mo, mag-save ng mga alaala, at mamahala ng mga gawain mula sa Telegram o iMessage. Nananatili ang mga chat mo sa app na ginagamit mo, at naaalala ni Omi ang pinag-usapan ninyo saanman.",
+    "chatAppsHeroMessage": "Magtanong tungkol sa araw mo, mag-save ng mga alaala, at mamahala ng mga gawain mula sa Telegram o iMessage. Nananatili ang mga chat mo sa app na ginagamit mo, at naaalala ni cutstone record ang pinag-usapan ninyo saanman.",
     "chatAppsTryRemind": "Paalalahanan akong tawagan si Mama sa Linggo",
     "chatAppsChannelsTitle": "Mga chat app",
     "chatAppsDoesAnswer": "Sumasagot sa mga tanong tungkol sa mga usapan at alaala mo",
     "chatAppsChannelChats": "Mga chat sa {app}",
-    "chatAppsIncludedWithPro": "KASAMA SA OMI PRO",
+    "chatAppsIncludedWithPro": "KASAMA SA cutstone record PRO",
     "chatAppsLink": "Link",
     "chatAppsNeverMessagesOthers": "Hindi kailanman magme-message sa ibang tao para sa iyo",
     "chatAppsNotConnectedTitle": "Hindi nakakonekta",
-    "chatAppsTelegramPrivacyNote": "Naka-store din sa Telegram ang mga chat mo kay Omi. Sa iyo lang sumasagot si Omi, hindi sa ibang tao, at puwede kang mag-disconnect anumang oras.",
+    "chatAppsTelegramPrivacyNote": "Naka-store din sa Telegram ang mga chat mo kay memo. Sa iyo lang sumasagot si memo, hindi sa ibang tao, at puwede kang mag-disconnect anumang oras.",
     "chatAppsProblemOffline": "Offline ka. Tingnan ang koneksyon mo at subukan muli.",
-    "chatAppsIMessageSubtitle": "Mag-text kay Omi mula sa phone number mo",
+    "chatAppsIMessageSubtitle": "Mag-text kay memo mula sa phone number mo",
     "chatAppsPrivateMemories": "Panatilihin ang mga pribadong alaala sa app",
     "chatAppsConnectTelegramTitle": "Ikonekta ang Telegram",
-    "chatAppsInsightsSubtitle": "Hayaan si Omi na magpadala ng recap o insight dito.",
+    "chatAppsInsightsSubtitle": "Hayaan si memo na magpadala ng recap o insight dito.",
     "chatAppsTelegramWaiting": "Hinihintay kang i-tap ang Simulan sa Telegram…",
-    "chatAppsEntrySubtitle": "Makipag-usap kay Omi sa mga app na ginagamit mo araw-araw.",
+    "chatAppsEntrySubtitle": "Makipag-usap kay memo sa mga app na ginagamit mo araw-araw.",
     "chatAppsConnectedAs": "Nakakonekta bilang {handle}",
     "chatAppsProPerkSave": "Mag-save ng mga alaala at mamahala ng mga gawain mismo sa chat",
-    "chatAppsConnectIMessageTitle": "Mag-text kay Omi para kumonekta",
-    "chatAppsWaitingMessage": "Ipadala ang mensahe sa Messages. Mag-a-update ang screen na ito pagkatanggap ni Omi.",
-    "chatAppsShowInApp": "Ipakita ang mga chat na ito sa Omi app",
+    "chatAppsConnectIMessageTitle": "Mag-text kay memo para kumonekta",
+    "chatAppsWaitingMessage": "Ipadala ang mensahe sa Messages. Mag-a-update ang screen na ito pagkatanggap ni memo.",
+    "chatAppsShowInApp": "Ipakita ang mga chat na ito sa cutstone record app",
     "chatAppsCodeExpiredMessage": "Kumuha ng bagong code at ipadala ito mula sa Messages.",
     "chatAppsNoMessages": "Walang mensahe",
-    "chatAppsHeroTitle": "Makipag-chat kay Omi kung saan ka na nakikipag-chat",
+    "chatAppsHeroTitle": "Makipag-chat kay memo kung saan ka na nakikipag-chat",
     "chatAppsEntryRowSubtitle": "Telegram, iMessage, at iba pa",
     "chatAppsCodeExpiresIn": "Mag-e-expire ang code sa loob ng {time}",
     "chatAppsNotConnectedMessage": "Na-disconnect na ang chat app na ito.",
-    "chatAppsRepliesOnlyNote": "Sa iyo lang sumasagot si Omi. Hindi ito kailanman nauunang mag-text.",
-    "chatAppsDisconnectFooter": "Buburahin ng pag-disconnect ang history na itinatago ni Omi para sa {app}.",
-    "chatAppsReplyThereAnytime": "Mag-message kay Omi sa {app} anumang oras.",
+    "chatAppsRepliesOnlyNote": "Sa iyo lang sumasagot si memo. Hindi ito kailanman nauunang mag-text.",
+    "chatAppsDisconnectFooter": "Buburahin ng pag-disconnect ang history na itinatago ni memo para sa {app}.",
+    "chatAppsReplyThereAnytime": "Mag-message kay memo sa {app} anumang oras.",
     "chatAppsTryAsking": "Subukang magtanong",
     "chatAppsTelegramStepReturn": "Bumalik dito. Kukumpirmahin namin kung gumana.",
     "chatAppsDoesFiles": "Nagpapadala at tumatanggap ng mga file, litrato, at voice note",
     "chatAppsTryWeek": "Ibuod ang linggo ko sa tatlong linya",
-    "chatAppsChannelFooter": "Nananatili sa {app} ang mga {app} chat mo. Alam pa rin ni Omi ang pinag-usapan ninyo sa app at sa iba mo pang chat app.",
+    "chatAppsChannelFooter": "Nananatili sa {app} ang mga {app} chat mo. Alam pa rin ni memo ang pinag-usapan ninyo sa app at sa iba mo pang chat app.",
     "chatAppsWhatsAppTitle": "Paparating ang WhatsApp",
     "chatAppsCodeExpiredTitle": "Nag-expire na ang code na ito",
     "chatAppsProblemUnavailable": "Hindi pa available ang mga chat app para sa account mo.",
-    "chatAppsWhatOmiDoes": "Ang ginagawa ni Omi sa mga chat app",
+    "chatAppsWhatOmiDoes": "Ang ginagawa ni memo sa mga chat app",
     "chatAppsVoiceNotes": "Mga voice note",
     "chatAppsNotAvailableYet": "Hindi pa available",
     "chatAppsOpenMessagesAgain": "Buksan Muli ang Messages",
     "chatAppsConnectedOn": "Nakakonekta noong {date}",
     "chatAppsWaitingTitle": "Naghihintay sa text mo",
-    "chatAppsEntryTitle": "Makipag-chat kay Omi",
+    "chatAppsEntryTitle": "Makipag-chat kay memo",
     "chatAppsTelegramStepOpen": "I-tap ang Buksan ang Telegram sa ibaba",
-    "chatAppsShowInAppOn": "Naka-on: lalabas ang mga ito sa Omi app bilang read-only na chat.",
+    "chatAppsShowInAppOn": "Naka-on: lalabas ang mga ito sa cutstone record app bilang read-only na chat.",
     "chatAppsDisconnectChannel": "I-disconnect ang {app}",
-    "chatAppsTelegramStepStart": "I-tap ang Simulan sa chat mo kay Omi",
-    "chatAppsLocked": "Nangangailangan ng Omi Pro",
-    "chatAppsIMessageBody": "Hi Omi, link code {code}",
+    "chatAppsTelegramStepStart": "I-tap ang Simulan sa chat mo kay memo",
+    "chatAppsLocked": "Nangangailangan ng cutstone record Pro",
+    "chatAppsIMessageBody": "Hi memo, link code {code}",
     "chatAppsChatIn": "Chat sa {app}",
     "chatAppsContactsApp": "Contacts",
     "chatAppsCodeNote": "Isang beses lang gumagana ang code at mag-e-expire ito sa loob ng 10 minuto.",
@@ -11444,8 +11445,8 @@
     "chatAppsPrefilled": "Napunan na",
     "chatAppsTextThisTo": "Hindi nagbukas? I-text ito sa {address}",
     "chatAppsLinkExpired": "Nag-expire na ang link na iyon. I-tap ang Buksan ang Telegram para sa bago.",
-    "chatAppsIMessageTo": "Para kay: Omi · {address}",
-    "chatAppsOmiPro": "OMI PRO",
+    "chatAppsIMessageTo": "Para kay: memo · {address}",
+    "chatAppsOmiPro": "cutstone record PRO",
     "reviewProposalCloseTask": "Markahan ang “{task}” bilang tapos na?",
     "reviewProposalRetireTask": "Alisin ang gawaing “{task}”?",
     "reviewProposalMergePeople": "Iisang tao ba sina “{name}” at “{other}”?",
@@ -11470,15 +11471,15 @@
     "paywallPlans": "Plans",
     "firstCaptureTitle": "How will you capture?",
     "firstCaptureDescription": "Choose how you want to capture your first conversation.",
-    "firstCaptureOmi": "I Have an Omi",
+    "firstCaptureOmi": "I Have an cutstone record",
     "firstCapturePhone": "This Phone",
     "firstCaptureWatch": "Apple Watch",
-    "firstCaptureConnectTitle": "Ikonekta ang iyong Omi",
-    "firstCaptureConnectDescription": "Ipares ang iyong Omi at awtomatiko nitong kukuhain ang iyong mga pag-uusap nang walang gamit ang kamay, buong araw.",
-    "firstCaptureConnect": "Ikonekta ang aking Omi",
-    "firstCaptureNoDevice": "Wala pa akong Omi",
+    "firstCaptureConnectTitle": "Ikonekta ang iyong cutstone record",
+    "firstCaptureConnectDescription": "Ipares ang iyong cutstone record at awtomatiko nitong kukuhain ang iyong mga pag-uusap nang walang gamit ang kamay, buong araw.",
+    "firstCaptureConnect": "Ikonekta ang aking cutstone record",
+    "firstCaptureNoDevice": "Wala pa akong cutstone record",
     "firstCaptureSkip": "Skip for Now",
-    "firstCapturePrompt": "Tell Omi what you're working on today, or what's on your mind. Talk for about 30 seconds.",
+    "firstCapturePrompt": "Tell cutstone record what you're working on today, or what's on your mind. Talk for about 30 seconds.",
     "firstCaptureKeepGoing": "Keep going… 30 seconds is ideal.",
     "firstCaptureReady": "You can finish now, or keep talking.",
     "firstCaptureStart": "Start Recording",
@@ -11488,31 +11489,31 @@
     "firstCaptureResult": "Your first conversation",
     "firstCaptureEmpty": "I didn't catch enough speech, try again with a few sentences",
     "watchCaptureTitle": "Record from your Apple Watch",
-    "watchCaptureOpen": "Open Omi on your Apple Watch.",
+    "watchCaptureOpen": "Open cutstone record on your Apple Watch.",
     "watchCaptureRecord": "Tap Record. Allow microphone access if asked.",
-    "watchCaptureSync": "Your recording syncs to Omi on this phone.",
+    "watchCaptureSync": "Your recording syncs to cutstone record on this phone.",
     "pairingBluetoothOff": "Turn on Bluetooth on your phone, then try again.",
-    "pairingBluetoothPermission": "Allow Bluetooth access for Omi in Settings, then try again.",
-    "pairingNearbyPermission": "Allow Nearby devices access for Omi in Settings, then try again.",
-    "pairingLocationPermission": "Allow location access for Omi in Settings so this phone can find your device, then try again.",
-    "pairingNotFoundOrDropped": "Couldn't reach your Omi. Make sure it's charged, close to your phone, and its light is blinking, then try again.",
-    "pairingBondRecovery": "Forget Omi in your phone’s Bluetooth settings, then try pairing again.",
+    "pairingBluetoothPermission": "Allow Bluetooth access for cutstone record in Settings, then try again.",
+    "pairingNearbyPermission": "Allow Nearby devices access for cutstone record in Settings, then try again.",
+    "pairingLocationPermission": "Allow location access for cutstone record in Settings so this phone can find your device, then try again.",
+    "pairingNotFoundOrDropped": "Couldn't reach your cutstone record. Make sure it's charged, close to your phone, and its light is blinking, then try again.",
+    "pairingBondRecovery": "Forget cutstone record in your phone’s Bluetooth settings, then try pairing again.",
     "pairingHowTo": "How to pair",
-    "firstCaptureWatchInstructions": "Open Omi on your Apple Watch and tap Record. Allow microphone access if asked. Your capture will sync to Omi on this phone.",
-    "firstCaptureWatchInstall": "In the Watch app on your iPhone, install Omi on your Apple Watch. Then open Omi on your watch and tap Record.",
-    "firstCaptureWatchPair": "Pair your Apple Watch with this iPhone using the Watch app, then install and open Omi on your watch.",
+    "firstCaptureWatchInstructions": "Open cutstone record on your Apple Watch and tap Record. Allow microphone access if asked. Your capture will sync to cutstone record on this phone.",
+    "firstCaptureWatchInstall": "In the Watch app on your iPhone, install cutstone record on your Apple Watch. Then open cutstone record on your watch and tap Record.",
+    "firstCaptureWatchPair": "Pair your Apple Watch with this iPhone using the Watch app, then install and open cutstone record on your watch.",
     "firstCaptureUnavailable": "Recording could not start. Check microphone access and your connection, then try again.",
     "firstCaptureDelayed": "Your recording is taking longer to process. You can check your conversations on Home or try again.",
     "firstCaptureEmptyTitle": "Let's try that again",
     "firstCaptureShortTitle": "Finish This Recording?",
-    "firstCaptureShortWarning": "A few more sentences help Omi understand you. About 30 seconds is ideal.",
+    "firstCaptureShortWarning": "A few more sentences help cutstone record understand you. About 30 seconds is ideal.",
     "firstCaptureCancelTitle": "Leave This Recording?",
-    "firstCaptureCancelWarning": "Going back stops this recording. Keep talking to give Omi a few more sentences.",
-    "firstCaptureSiriTip": "Tip: Enable Omi in Shortcuts → Siri.",
+    "firstCaptureCancelWarning": "Going back stops this recording. Keep talking to give cutstone record a few more sentences.",
+    "firstCaptureSiriTip": "Tip: Enable cutstone record in Shortcuts → Siri.",
     "paywallOutlineHeadline": "Huwag nang palampasin ang kahit isang salita.",
     "billingRecurringPrice": "{price}{interval, select, year{/taon} other{/buwan}}",
     "billingTrialPrice": "{days} araw na libre, pagkatapos ay {price}{interval, select, year{/taon} other{/buwan}}",
-    "paywallTrialBrand": "Omi Pro",
+    "paywallTrialBrand": "cutstone record Pro",
     "paywallTrialHeadline": "Ganito gumagana ang iyong libreng trial.",
     "paywallTrialSlideSummariesTitle": "Walang limitasyong buod, mananatili magpakailanman",
     "paywallTrialSlideSummariesBody": "Bawat pag-uusap ay nagiging malinis na buod na may mga susunod na hakbang, para walang makaligtaan.",
@@ -11531,42 +11532,42 @@
     "paywallTrialTodayTitle": "Ngayon",
     "paywallTrialTodayBody": "Lahat ng nasa Pro ay naka-unlock.",
     "paywallTrialFreeDaysTitle": "+ {days} araw na libre",
-    "paywallTrialFreeDaysBody": "{days} araw ng Omi Pro, mula sa amin.",
+    "paywallTrialFreeDaysBody": "{days} araw ng cutstone record Pro, mula sa amin.",
     "paywallTrialInDaysTitle": "Sa loob ng {days} araw",
     "paywallTrialEndsBody": "Matatapos ang trial. Sisingilin ka maliban kung magkansela ka.",
     "paywallTrialFeatureModels": "Ang pinakabagong mga modelo ng AI",
-    "paywallTrialFeatureAsk": "Walang limitasyong Ask Omi",
+    "paywallTrialFeatureAsk": "Walang limitasyong Ask memo",
     "paywallTrialBilledMonthly": "Sisingilin buwan-buwan",
     "paywallTrialBilledYearly": "Sisingilin taun-taon",
     "paywallTrialSaveAmount": "Makatipid ng {amount}",
     "paywallTrialCta": "Simulan sa {price}",
     "paywallTrialCancelNote": "Magkansela anumang oras. Walang bayad, walang multa.",
-    "paywallTrialStarted": "Ang iyong {days}-araw na libreng pagsubok ng Omi Pro ay nagsimula na.",
+    "paywallTrialStarted": "Ang iyong {days}-araw na libreng pagsubok ng cutstone record Pro ay nagsimula na.",
     "paywallCancelAnytime": "Kanselahin anumang oras.",
     "connectAnAgent": "Ikonekta ang isang Agent",
     "connectAnAgentSubtitle": "Kumuha ng setup prompt para sa Claude, ChatGPT, Codex, o anumang agent",
     "syncCardSyncingAmount": "Sini-sync ang {amount} ng audio",
     "syncCardSyncingTitle": "Sini-sync ang mga recording mo",
-    "syncStepDownloadingAmount": "Dina-download mula sa Omi mo · {done} sa {total}",
+    "syncStepDownloadingAmount": "Dina-download mula sa cutstone record mo · {done} sa {total}",
     "syncStepUploadingAmount": "Ina-upload · {done} sa {total}",
     "syncCardTranscribingAmount": "Ginagawang mga usapan ang {amount}",
     "syncCardTranscribedOf": "{done} sa {total} tapos na · puwede mong iwan ang screen na ito",
     "syncCardReadyAmount": "{amount} handa nang i-sync",
-    "syncStepLabelDownload": "Omi → phone",
+    "syncStepLabelDownload": "cutstone record → phone",
     "syncStepLabelUpload": "Upload",
     "syncStepLabelTranscribe": "Transcribe",
     "syncDetailsTitle": "Mga detalye ng sync",
     "syncDetailsRightNow": "Ngayon",
-    "syncDetailsYourOmi": "Ang Omi mo",
+    "syncDetailsYourOmi": "Ang cutstone record mo",
     "syncDetailsTransferSpeed": "Bilis ng paglipat",
-    "syncDetailsWaitingOnOmi": "Naghihintay sa Omi mo",
+    "syncDetailsWaitingOnOmi": "Naghihintay sa cutstone record mo",
     "syncDetailsWaitingOnPhone": "Naghihintay sa phone na ito",
-    "syncDetailsTranscribing": "Tina-transcribe sa Omi",
+    "syncDetailsTranscribing": "Tina-transcribe sa cutstone record",
     "syncDetailsForSupport": "Para sa support",
     "syncDetailsAudioFiles": "Mga audio file",
     "syncDetailsServerJobs": "Mga server job (tapos / kabuuan)",
     "syncDetailsCopy": "Kopyahin ang mga detalye para sa support",
-    "chatAppsChannelPlanRequired": "Available sa Omi Pro",
+    "chatAppsChannelPlanRequired": "Available sa cutstone record Pro",
     "chatAppsAtCapacity": "Puno na ang {app}",
     "chatAppsJoinWaitlist": "Sumali sa waitlist",
     "chatAppsOnWaitlist": "Nasa waitlist ka na",
@@ -11576,30 +11577,30 @@
     "onboardingActDemoTask1": "Ipadala ang deck sa team bago mag-Biyernes",
     "onboardingActDemoTask2": "Bumili ng gatas pauwi",
     "onboardingActDemoTitle": "Lunch kasama si Sam",
-    "onboardingActDictateBody": "Sabihin mo sa sarili mong paraan. Ang Omi na ang bahala.",
-    "onboardingActDictateBodyOmi": "Magsalita ka lang. Nakikinig ang Omi mo.",
+    "onboardingActDictateBody": "Sabihin mo sa sarili mong paraan. Ang cutstone record na ang bahala.",
+    "onboardingActDictateBodyOmi": "Magsalita ka lang. Nakikinig ang cutstone record mo.",
     "onboardingActDictateExample": "Kakatapos ko lang mag-lunch kasama si Sam, lilipat na siya sa Lisbon sa Hunyo! Ipaalala mo sa akin na ipadala ang deck sa team bago mag-Biyernes, at bumili ng gatas pauwi.",
     "onboardingActDictateHint": "I-tap ang check kapag tapos ka na",
-    "onboardingActDictateTitle": "Ikuwento sa Omi ang araw mo",
-    "onboardingActIntro": "Subukan natin ang Omi.",
+    "onboardingActDictateTitle": "Ikuwento sa cutstone record ang araw mo",
+    "onboardingActIntro": "Subukan natin ang cutstone record.",
     "onboardingActJustNow": "Ngayon lang",
     "onboardingActMicAllow": "Payagan ang Mikropono",
-    "onboardingActMicBody": "Para marinig ka ng Omi kapag kinakausap mo ito.",
-    "onboardingActMicFallbackBody": "Hindi pa nagpapadala ng audio ang Omi mo. Gamitin muna ang iyong phone.",
-    "onboardingActMicTitle": "Kailangan ng Omi ang mikropono mo",
-    "onboardingActNoAudioOmi": "Hindi marinig ang Omi mo. Siguraduhing naka-on ito at malapit.",
+    "onboardingActMicBody": "Para marinig ka ng cutstone record kapag kinakausap mo ito.",
+    "onboardingActMicFallbackBody": "Hindi pa nagpapadala ng audio ang cutstone record mo. Gamitin muna ang iyong phone.",
+    "onboardingActMicTitle": "Kailangan ng cutstone record ang mikropono mo",
+    "onboardingActNoAudioOmi": "Hindi marinig ang cutstone record mo. Siguraduhing naka-on ito at malapit.",
     "onboardingActNoAudioPhone": "Hindi ka pa marinig. Subukang magsalita nang medyo malakas.",
     "onboardingActNotesLabel": "Ang araw mo, buod",
     "onboardingActPhoneMic": "Mikropono ng phone",
-    "onboardingActRateTitle": "Gusto mo ba ang Omi sa ngayon?",
-    "onboardingActRemembers": "Tinatandaan ng Omi para hindi mo na kailangan",
+    "onboardingActRateTitle": "Gusto mo ba ang cutstone record sa ngayon?",
+    "onboardingActRemembers": "Tinatandaan ng cutstone record para hindi mo na kailangan",
     "onboardingActSavedToTasks": "Na-save sa mga gawain mo",
-    "onboardingActTasksLabel": "Nahuli ng Omi ang mga gagawin mo",
+    "onboardingActTasksLabel": "Nahuli ng cutstone record ang mga gagawin mo",
     "onboardingActWriting": "Binubuod…",
     "onboardingActYourWords": "Ito ang sinabi mo",
-    "onboardingConnectOmi": "Ikonekta ang Omi",
-    "onboardingConnectTapToConnect": "I-tap ang iyong Omi para kumonekta.",
-    "onboardingNoOmiYet": "Wala ka pang Omi?",
+    "onboardingConnectOmi": "Ikonekta ang cutstone record",
+    "onboardingConnectTapToConnect": "I-tap ang iyong cutstone record para kumonekta.",
+    "onboardingNoOmiYet": "Wala ka pang cutstone record?",
     "onboardingOmiNotOrdered": "Hindi pa naka-order",
     "onboardingOmiOrdered": "Na-order ko na",
     "onboardingPermissionTapToFix": "I-tap para ayusin",
@@ -11620,11 +11621,11 @@
     "activityAttentionUploadRecordings": "{count, plural, =1{1 recording ang naghihintay} other{{count} na recording ang naghihintay}}",
     "attentionSummaryFailed": "Hindi ma-summarize ang usapang ito",
     "activityAttentionSemantics": "Aktibidad, kailangan ng pansin",
-    "connectAgentHeadline": "Gamitin ang iyong Omi memory sa ChatGPT at sa iyong mga AI agent",
+    "connectAgentHeadline": "Gamitin ang iyong cutstone record memory sa ChatGPT at sa iyong mga AI agent",
     "connectAgentIntro": "Ikonekta nang isang beses. Pagkatapos, tanungin sila tungkol sa iyong mga usapan, alaala, at gawain.",
     "connectAgentOneTap": "Isang Tap",
     "connectAgentComputerAgents": "Mga Agent na May Sariling Computer",
-    "connectAgentComputerAgentsSubtitle": "Kopyahin ang isang prompt. Gagawa ang Omi ng key para lang sa agent na iyon at ipapadala ito nang ligtas.",
+    "connectAgentComputerAgentsSubtitle": "Kopyahin ang isang prompt. Gagawa ang cutstone record ng key para lang sa agent na iyon at ipapadala ito nang ligtas.",
     "connectAgentOtherAgent": "Ibang Agent",
     "connectAgentKeyActive": "Aktibo ang key",
     "connectAgentLastUsed": "Huling ginamit {time}",
@@ -11633,25 +11634,25 @@
     "connectAgentActionFailed": "May nangyaring mali. Subukan muli.",
     "connectChatGptTitle": "Ikonekta ang ChatGPT",
     "connectChatGptSubtitle": "Mga 30 segundo lang. Aaprubahan mo ito sa loob ng ChatGPT, at gagana ito sa iyong phone at computer.",
-    "connectChatGptStepOpen": "Bubuksan namin ang Omi sa ChatGPT",
-    "connectChatGptStepOpenBody": "Direktang magbubukas ang ChatGPT sa page ng Omi app.",
-    "connectChatGptStepApprove": "I-tap ang \"Ikonekta\", pagkatapos ay mag-sign in sa Omi",
+    "connectChatGptStepOpen": "Bubuksan namin ang cutstone record sa ChatGPT",
+    "connectChatGptStepOpenBody": "Direktang magbubukas ang ChatGPT sa page ng cutstone record app.",
+    "connectChatGptStepApprove": "I-tap ang \"Ikonekta\", pagkatapos ay mag-sign in sa cutstone record",
     "connectChatGptStepApproveBody": "Gamitin ang parehong account na ginagamit mo rito.",
-    "connectChatGptStepReturn": "Bumalik sa Omi",
+    "connectChatGptStepReturn": "Bumalik sa cutstone record",
     "connectChatGptStepReturnBody": "Awtomatiko naming susuriin ang koneksyon.",
     "openChatGpt": "Buksan ang ChatGPT",
     "chatGptConnectedEverywhere": "Nakakonekta sa phone at computer",
     "tryAskingChatGpt": "Subukang Tanungin ang ChatGPT",
     "tryAskingChatGptFooter": "I-tap ang isa para buksan ang ChatGPT na nakasulat na ito.",
     "chatGptExampleMeetings": "Ano ang mga pinagkasunduan ko sa mga meeting kahapon?",
-    "chatGptExampleTasks": "Gawing plano para sa linggong ito ang mga bukas kong gawain sa Omi.",
-    "chatGptExampleGoals": "Ano ang alam ng Omi tungkol sa mga layunin ko?",
+    "chatGptExampleTasks": "Gawing plano para sa linggong ito ang mga bukas kong gawain sa cutstone record.",
+    "chatGptExampleGoals": "Ano ang alam ng cutstone record tungkol sa mga layunin ko?",
     "disconnectChatGpt": "Idiskonekta ang ChatGPT",
     "disconnectChatGptQuestion": "Idiskonekta ang ChatGPT?",
-    "disconnectChatGptMessage": "Hindi na mababasa ng ChatGPT ang iyong mga alaala, usapan, o gawain sa Omi.",
+    "disconnectChatGptMessage": "Hindi na mababasa ng ChatGPT ang iyong mga alaala, usapan, o gawain sa cutstone record.",
     "connectAgentNamed": "Ikonekta ang {name}",
-    "connectAgentPromptSubtitle": "Mag-paste ng isang prompt. Ise-set up ng {name} ang Omi sa sarili nitong computer.",
-    "connectAgentGenericPromptSubtitle": "Mag-paste ng isang prompt. Ise-set up ng iyong agent ang Omi sa sarili nitong computer.",
+    "connectAgentPromptSubtitle": "Mag-paste ng isang prompt. Ise-set up ng {name} ang cutstone record sa sarili nitong computer.",
+    "connectAgentGenericPromptSubtitle": "Mag-paste ng isang prompt. Ise-set up ng iyong agent ang cutstone record sa sarili nitong computer.",
     "connectAgentKeyCreated": "Nagawa ang key na “{name}”",
     "connectAgentKeyCreatedBody": "May one-time link ang prompt, hindi ang mismong key. Isang beses lang itong mabubuksan at mag-e-expire sa loob ng 1 oras. Puwede mong i-revoke ang key dito anumang oras.",
     "connectAgentPreparing": "Gumagawa ng key at secure na link…",
@@ -11659,11 +11660,11 @@
     "copyPrompt": "Kopyahin ang Prompt",
     "connectAgentNewLink": "Expired na ang Link? Gumawa ng Bago",
     "connectAgentActiveTitle": "Nakakonekta ang {name}",
-    "connectAgentActiveBody": "May Omi key ang {name}. I-revoke ito para putulin ang access. Puwede kang kumonekta ulit anumang oras.",
+    "connectAgentActiveBody": "May cutstone record key ang {name}. I-revoke ito para putulin ang access. Puwede kang kumonekta ulit anumang oras.",
     "revokeAgentKeyQuestion": "I-revoke ang Key ng {name}?",
-    "revokeAgentKeyMessage": "Agad na mawawalan ng access ang {name} sa iyong Omi memory.",
+    "revokeAgentKeyMessage": "Agad na mawawalan ng access ang {name} sa iyong cutstone record memory.",
     "askAboutConversation": "Magtanong Tungkol sa Usapang Ito",
-    "askAboutConversationSubtitle": "Bubuksan ang ChatGPT na handa na ang tanong mo. Hahanapin nito ang usapan sa pamamagitan ng Omi, kaya hindi mo na kailangang i-paste ang transcript.",
+    "askAboutConversationSubtitle": "Bubuksan ang ChatGPT na handa na ang tanong mo. Hahanapin nito ang usapan sa pamamagitan ng cutstone record, kaya hindi mo na kailangang i-paste ang transcript.",
     "askYourQuestion": "Ang iyong tanong",
     "askSuggestFollowUp": "Gumawa ng draft ng follow-up email mula sa usapang ito.",
     "askSuggestCommitments": "Ano ang mga ipinangako ko sa usapang ito?",
@@ -11676,8 +11677,8 @@
     "connectAgentWaiting": "Hinihintay na gamitin ng agent ang key nito",
     "connectAgentWaitingTitle": "Hindi pa nakakonekta ang {name}",
     "summaryNotSummarizedYet": "Hindi pa naibubuod",
-    "summaryEmptyStateBody": "Kayang gawing overview, mga pangunahing punto at action item ng Omi ang usapang ito.",
-    "summaryWithOmi": "I-summarize gamit ang Omi",
+    "summaryEmptyStateBody": "Kayang gawing overview, mga pangunahing punto at action item ng cutstone record ang usapang ito.",
+    "summaryWithOmi": "I-summarize gamit ang cutstone record",
     "summaryWithTemplate": "I-summarize gamit ang {name}",
     "summaryUseDifferentTemplate": "Gumamit ng ibang template",
     "summaryFromTheTranscript": "Mula sa transcript",
@@ -11689,14 +11690,14 @@
     "summaryBrowseTemplates": "Mag-browse ng mga template",
     "summaryCreateYourOwn": "Gumawa ng sarili mo",
     "summaryUseForNewConversations": "Gawin itong default ko",
-    "summaryTemplatesLoadFailed": "Hindi ma-load ang iyong mga template. Gumagana pa rin ang Omi.",
+    "summaryTemplatesLoadFailed": "Hindi ma-load ang iyong mga template. Gumagana pa rin ang cutstone record.",
     "summaryNoTemplatesYet": "Wala ka pang naidadagdag na template. Mag-browse ng ilan o gumawa ng sarili mo.",
     "summarySummarizingWith": "Ini-summarize gamit ang {name}…",
     "summaryTemplateFailedTitle": "Hindi natapos ng {name}",
     "summaryTemplateFailedBody": "Hindi nagbalik ng buod ang template para sa usapang ito.",
-    "summaryWithOmiInstead": "I-summarize na lang gamit ang Omi",
+    "summaryWithOmiInstead": "I-summarize na lang gamit ang cutstone record",
     "summaryBusyTitle": "Pinoproseso pa",
-    "summaryBusyBody": "Ginagawa na ng Omi ang usapang ito. Lalabas dito ang buod kapag tapos na.",
+    "summaryBusyBody": "Ginagawa na ng cutstone record ang usapang ito. Lalabas dito ang buod kapag tapos na.",
     "summaryCheckAgain": "Suriin muli",
     "summaryLimitTitle": "Naabot na ang limitasyon ng buod",
     "summaryLimitBody": "Ilang beses ka nang gumawa muli ng buod sa nakaraang oras. Subukan muli mamaya.",
@@ -11708,15 +11709,15 @@
     },
     "processingTakingLonger": "Ginagawa pa — mas matagal ito kaysa karaniwan.",
     "onDeviceAtCapTitle": "Naabot mo na ang limitasyon ngayong buwan",
-    "onDeviceAtCapBody": "Nagre-record pa rin ang Omi. Piliin kung paano ita-transcribe ang natitirang bahagi ng buwan.",
+    "onDeviceAtCapBody": "Nagre-record pa rin ang cutstone record. Piliin kung paano ita-transcribe ang natitirang bahagi ng buwan.",
     "onDeviceLiveHoursReturn": "Nare-reset ang paggamit mo sa {date}.",
     "onDeviceTranscribeOnPhone": "I-transcribe sa phone na ito",
     "onDeviceIncluded": "Kasama",
     "onDeviceOptionChargingBody": "Tumatakbo habang nagcha-charge ang telepono.",
-    "onDeviceUpgradeBody": "Mag-upgrade sa Omi Pro para sa paghihiwalay ng mga nagsasalita at mas mataas na katumpakan",
+    "onDeviceUpgradeBody": "Mag-upgrade sa cutstone record Pro para sa paghihiwalay ng mga nagsasalita at mas mataas na katumpakan",
     "onDeviceAtCapFooter": "Walang mawawala alinman ang piliin mo. Mababago mo ito sa Mga Setting › Transcription.",
     "onDeviceStepOf": "Hakbang {step} sa {total}",
-    "onDeviceSetupBody": "Nagda-download ang Omi ng speech model nang isang beses. Pagkatapos, nagiging text ang mga recording mo dito mismo, nang hindi binibilang sa paggamit mo.",
+    "onDeviceSetupBody": "Nagda-download ang cutstone record ng speech model nang isang beses. Pagkatapos, nagiging text ang mga recording mo dito mismo, nang hindi binibilang sa paggamit mo.",
     "onDeviceSpeechModel": "Speech model",
     "onDeviceMegabytes": "{size} MB",
     "onDeviceDownloadingWifi": "Nagda-download sa Wi-Fi · {percent}%",
@@ -11732,7 +11733,7 @@
     "onDeviceWifiOnly": "Mag-download lang sa Wi-Fi",
     "onDeviceDownloadModel": "I-download ang Speech Model",
     "onDeviceScheduleTitle": "Kailan Ita-transcribe",
-    "onDeviceScheduleHeadline": "Kailan dapat mag-transcribe ang Omi?",
+    "onDeviceScheduleHeadline": "Kailan dapat mag-transcribe ang cutstone record?",
     "onDeviceScheduleBody": "Maaari mo itong baguhin anumang oras.",
     "onDeviceScheduleCharging": "Habang nagcha-charge",
     "onDeviceScheduleChargingBody": "Lalabas ang mga transcript pagkatapos mong mag-charge, kadalasan magdamag.",
@@ -11741,11 +11742,11 @@
     "onDeviceScheduleHoursBody": "Humahabol nang paunti-unti habang naka-baterya, kaya bihirang mahuli ang mga transcript nang higit sa ilang oras.",
     "onDeviceBatteryPerDay": "Baterya: mga {percent}% bawat araw",
     "onDeviceScheduleLive": "Habang nagsasalita ka",
-    "onDeviceScheduleLiveBody": "Regular na nagtatranscribe habang bukas ang Omi.",
+    "onDeviceScheduleLiveBody": "Regular na nagtatranscribe habang bukas ang cutstone record.",
     "onDeviceBatteryPerHour": "Baterya: mga {percent}% bawat oras ng usapan",
     "onDeviceQueueWaiting": "{duration} na naghihintay ma-transcribe",
     "onDeviceQueueChargingBody": "Magiging handa ang mga ito pagkatapos mong i-charge ang phone mo. Tuloy ang pagre-record gaya ng dati.",
-    "onDeviceQueueHoursBody": "Humahabol ang Omi bawat ilang oras. Tuloy ang pagre-record gaya ng dati.",
+    "onDeviceQueueHoursBody": "Humahabol ang cutstone record bawat ilang oras. Tuloy ang pagre-record gaya ng dati.",
     "onDeviceQueueLowBatteryBody": "Naghihintay ng charger dahil mahina na ang baterya. Tuloy ang pagre-record gaya ng dati.",
     "onDeviceTranscribeNow": "I-transcribe Ngayon",
     "onDeviceUsesBattery": "Gumagamit ng baterya",
@@ -11756,24 +11757,24 @@
     "onDeviceTranscribedOnIphone": "Na-transcribe sa iPhone na ito",
     "onDeviceTranscribedOnPhone": "Na-transcribe sa phone na ito",
     "onDeviceTranscribedSummarizedOnIphone": "Na-transcribe at na-buod sa iPhone na ito",
-    "onDeviceSummarizedByCloud": "Binuod ng Omi Cloud",
+    "onDeviceSummarizedByCloud": "Binuod ng cutstone record Cloud",
     "onDeviceWhyPhoneTitle": "Bakit ito ginawa sa phone mo",
-    "onDeviceWhyLiveHoursUsed": "Naabot mo na ang limitasyon ngayong buwan, kaya ni-transcribe ito ng Omi sa telepono mo.",
+    "onDeviceWhyLiveHoursUsed": "Naabot mo na ang limitasyon ngayong buwan, kaya ni-transcribe ito ng cutstone record sa telepono mo.",
     "onDeviceWhySavingLiveHours": "Pinili mong mag-transcribe sa teleponong ito para makatipid sa paggamit.",
     "onDeviceWhySummaryOnPhone": "Sa iPhone na ito rin isinulat ang buod.",
     "onDeviceWhyNoSummary": "Itinatago mo ang lahat sa phone na ito, kaya walang buod.",
-    "onDeviceWhyCloudTitle": "Bakit Omi Cloud ang sumulat ng buod na ito",
-    "onDeviceWhyCloudIphone": "Hindi kayang mag-buod ng iPhone na ito nang mag-isa (kailangan nito ng iPhone 15 Pro o mas bago). Ginawa ang transcript sa phone mo, at ang text lang nito ang ipinadala sa Omi para ibuod. Hindi ito binibilang sa paggamit mo.",
-    "onDeviceWhyCloudPhone": "Hindi kayang mag-buod ng phone na ito nang mag-isa. Ginawa ang transcript sa phone mo, at ang text lang nito ang ipinadala sa Omi para ibuod. Hindi ito binibilang sa paggamit mo.",
-    "onDeviceRedoWithCloud": "Ulitin gamit ang Omi Cloud",
-    "onDeviceRedoHint": "Mag-upgrade sa Omi Pro para sa paghihiwalay ng mga nagsasalita at mas mataas na katumpakan",
+    "onDeviceWhyCloudTitle": "Bakit cutstone record Cloud ang sumulat ng buod na ito",
+    "onDeviceWhyCloudIphone": "Hindi kayang mag-buod ng iPhone na ito nang mag-isa (kailangan nito ng iPhone 15 Pro o mas bago). Ginawa ang transcript sa phone mo, at ang text lang nito ang ipinadala sa cutstone record para ibuod. Hindi ito binibilang sa paggamit mo.",
+    "onDeviceWhyCloudPhone": "Hindi kayang mag-buod ng phone na ito nang mag-isa. Ginawa ang transcript sa phone mo, at ang text lang nito ang ipinadala sa cutstone record para ibuod. Hindi ito binibilang sa paggamit mo.",
+    "onDeviceRedoWithCloud": "Ulitin gamit ang cutstone record Cloud",
+    "onDeviceRedoHint": "Mag-upgrade sa cutstone record Pro para sa paghihiwalay ng mga nagsasalita at mas mataas na katumpakan",
     "onDeviceKeepEverything": "Itago ang lahat sa phone na ito",
     "onDeviceKeepEverythingSubtitle": "Mga transcript lang, walang buod",
     "onDeviceAfterLiveHours": "Kapag naabot mo ang limitasyon",
     "onDeviceWhen": "Kailan",
     "onDeviceSummaries": "Mga buod",
     "onDeviceSummariesOnIphone": "Sa iPhone na ito",
-    "onDeviceSummariesCloud": "Sa Omi Cloud",
+    "onDeviceSummariesCloud": "Sa cutstone record Cloud",
     "onDeviceSaveLiveHours": "Palaging i-transcribe sa teleponong ito",
     "onDeviceSaveLiveHoursSubtitle": "Nakakatipid sa paggamit. Walang label ng nagsasalita.",
     "onDeviceOnThisPhone": "Sa phone na ito",
@@ -11783,7 +11784,7 @@
     "onDeviceRemoveModelMessage": "Maghihintay ang mga recording sa teleponong ito hanggang i-download mo itong muli o ma-reset ang paggamit mo.",
     "onDeviceRemove": "Alisin",
     "onDeviceFinishSetupTitle": "Tapusin ang setup para makita ang mga transcript mo",
-    "onDeviceFinishSetupBody": "Naabot mo na ang limitasyon ngayong buwan. Nagre-record at nagse-save pa rin ng audio ang Omi sa telepono mo. I-download ang speech model at huhabol ito.",
+    "onDeviceFinishSetupBody": "Naabot mo na ang limitasyon ngayong buwan. Nagre-record at nagse-save pa rin ng audio ang cutstone record sa telepono mo. I-download ang speech model at huhabol ito.",
     "onDeviceDownloadSize": "{size} na download",
     "onDeviceUnsupportedBody": "Hindi pa kayang patakbuhin ng teleponong ito ang speech model. Nananatiling naka-save ang audio hanggang ma-reset ang paggamit mo o mag-upgrade ka.",
     "onDeviceEntrySubtitle": "Kapag naabot mo ang limitasyon, i-transcribe sa teleponong ito",
@@ -11796,7 +11797,7 @@
     "heldAudioRecordingTitle": "Recording, {time}",
     "heldAudioRecordingSubtitle": "{duration} · Naghihintay na i-transcribe",
     "heldAudioLiveTitle": "Naka-pause ang cloud transcription",
-    "heldAudioLiveBody": "Naabot mo na ang limitasyon ngayong buwan. Patuloy na nagre-record ang Omi.",
+    "heldAudioLiveBody": "Naabot mo na ang limitasyon ngayong buwan. Patuloy na nagre-record ang cutstone record.",
     "heldAudioRecordedSinceLimit": "{minutes} min na naitala mula nang maabot ang limitasyon",
     "heldAudioTranscribesOn": "Ita-transcribe pagkatapos i-reset ang limitasyon sa {date}",
     "heldAudioWaiting": "{duration} naghihintay",
@@ -11814,7 +11815,7 @@
     "processingDeferred": "Naghihintay ng pagproseso",
     "processingCount": "{count, plural, =1{1 pag-uusap ang naghihintay} other{{count} pag-uusap ang naghihintay}}",
     "playbackPartialAudioSaved": "{saved} sa {total} ng audio ang na-save",
-    "activityAttentionLinkStalledSubtitle": "Patuloy na nagre-record ang Omi",
+    "activityAttentionLinkStalledSubtitle": "Patuloy na nagre-record ang cutstone record",
     "episodeNow": "Ngayon",
     "episodeLiveFor": "Live · {duration}",
     "episodeMomentsCount": "{count, plural, =1{1 sandali} other{{count} sandali}}",
@@ -11830,11 +11831,11 @@
     "captureChunksPending": "Mga nakabinbing chunk: {pending}",
     "episodeNotesSoon": "Lalabas ang mga tala pagkatapos ng unang ilang minuto ng usapan.",
     "episodeWrapUpNow": "Tapusin Ngayon",
-    "episodeWrapsUpHint": "Tatapusin ito ng Omi kapag lumipat ka na",
+    "episodeWrapsUpHint": "Tatapusin ito ng cutstone record kapag lumipat ka na",
     "episodeTaskCaptured": "Nakuhang gawain: {text}",
     "episodeReminderCaptured": "Nakuhang paalala: {text}",
     "episodeTaskSaved": "Na-save ang gawain: {text}",
-    "episodeAddingFromOmi": "nagdadagdag ng {duration} mula sa iyong Omi",
+    "episodeAddingFromOmi": "nagdadagdag ng {duration} mula sa iyong cutstone record",
     "episodeListeningNow": "Nakikinig ngayon",
     "deviceHeardToday": "Narinig ngayon",
     "deviceToSync": "i-sync pa",
@@ -11846,18 +11847,18 @@
     "deviceDisconnectedFor": "Nadiskonekta nang {duration}",
     "deviceControls": "Mga Kontrol",
     "homeBackgroundLine": "Gayundin: {items}",
-    "deviceOnboardingPressButtonTitle": "Pindutin ang button sa iyong Omi",
+    "deviceOnboardingPressButtonTitle": "Pindutin ang button sa iyong cutstone record",
     "deviceOnboardingPressButtonSubtitle": "Isang maikling pindot. Pagkatapos, magtanong ng kahit ano.",
     "deviceOnboardingAskNowTitle": "Itanong ang iyong tanong",
-    "deviceOnboardingAskNowSubtitle": "Sabihin nang malakas. Nakikinig si Omi.",
+    "deviceOnboardingAskNowSubtitle": "Sabihin nang malakas. Nakikinig si memo.",
     "deviceOnboardingPressAgainHint": "Tapos na? Pindutin muli ang button para ipadala.",
     "trialUpsellTitle": "Na-upgrade ka sa {days} araw na libre",
-    "trialUpsellBody": "{days} araw ng Omi Pro, libre mula sa amin. Paalalahanan ka namin bago masingil. Kanselahin anumang oras.",
+    "trialUpsellBody": "{days} araw ng cutstone record Pro, libre mula sa amin. Paalalahanan ka namin bago masingil. Kanselahin anumang oras.",
     "trialUpsellClaim": "Kunin ang {days}-araw na trial",
     "settingsUpgradeTrialSubtitle": "Simulan ang {days}-araw na libreng trial",
-    "pairingPowerOnTitle": "I-on ang iyong Omi",
+    "pairingPowerOnTitle": "I-on ang iyong cutstone record",
     "pairingPowerOnSubtitle": "Pindutin nang isang beses ang button at ilapit sa iyong phone.",
-    "walkthroughBackgroundRecordingNote": "Ayan na. Patuloy na irerekord ni Omi ang iyong mga usapan sa background.",
+    "walkthroughBackgroundRecordingNote": "Ayan na. Patuloy na irerekord ni cutstone record ang iyong mga usapan sa background.",
     "noThanks": "Hindi, salamat",
     "recapInTheBackground": "Sa background",
     "retentionOfferAccept": "Manatili nang may {percent}% diskwento",
@@ -11902,7 +11903,7 @@
     "homeNoiseFoldHide": "{count, plural, =1{Itago ang 1 maikling clip} other{Itago ang {count} maikling clip}}",
     "deleteLocalRecordingsWarning": "{count, plural, =1{Hindi pa naa-upload ang 1 recording. Kapag nag-delete ka ngayon, mawawala ito — panatilihing bukas ang app para matapos ang pag-upload.} other{Hindi pa naa-upload ang {count} recording. Kapag nag-delete ka ngayon, mawawala ang mga ito — panatilihing bukas ang app para matapos ang pag-upload.}}",
     "deleteConfirmGraceSubtitle": "Suriin kung ano ang mangyayari sa data mo bago ka umalis.",
-    "deletePauseConfirmation": "Naka-pause ang Omi. Ipagpatuloy ang pagre-record kahit kailan.",
+    "deletePauseConfirmation": "Naka-pause ang cutstone record. Ipagpatuloy ang pagre-record kahit kailan.",
     "deleteProcessingKept": "{count, plural, =1{Pinoproseso pa ang 1 recording. Itatago ito sa iyong account nang } other{Pinoproseso pa ang {count} recording. Itatago ang mga ito sa iyong account nang }}{days, plural, =1{1 araw.} other{{days} araw.}}",
     "deleteDataErasedAfterDays": "{days, plural, =1{Mabubura ang mga alaala at pag-uusap mo pagkalipas ng 1 araw.} other{Mabubura ang mga alaala at pag-uusap mo pagkalipas ng {days} araw.}}",
     "deleteAppsDisconnectImmediately": "Agad na madidiskonekta ang mga app at integration mo.",
@@ -11919,10 +11920,10 @@
     "deleteRestoreLessThanDayRemaining": "May natitira pang kulang sa isang araw para i-restore ang iyong account.",
     "deleteFinishNowTitle": "Tanggalin ang Iyong Account?",
     "syncHealthAlerts": "Mga alerto sa kalusugan ng sync",
-    "syncHealthAlertsDescription": "I-alerto kung hindi nag-sync ang Omi ng mga recording nang mahigit isang araw",
-    "syncStallAlertTitle": "Hindi nagri-sync ang Omi",
-    "syncStallAlertBody": "Walang recording mula sa iyong Omi na na-sync nang mahigit {hours} oras. Buksan ang Omi para tingnan ang koneksyon ng iyong device.",
-    "activityAttentionSyncStalledTitle": "Hindi nagri-sync ang Omi",
+    "syncHealthAlertsDescription": "I-alerto kung hindi nag-sync ang cutstone record ng mga recording nang mahigit isang araw",
+    "syncStallAlertTitle": "Hindi nagri-sync ang cutstone record",
+    "syncStallAlertBody": "Walang recording mula sa iyong cutstone record na na-sync nang mahigit {hours} oras. Buksan ang cutstone record para tingnan ang koneksyon ng iyong device.",
+    "activityAttentionSyncStalledTitle": "Hindi nagri-sync ang cutstone record",
     "activityAttentionSyncStalledSubtitle": "Walang naka-sync na recording nang mahigit {hours} oras",
     "dailyRecapsOnHome": "Daily Recaps sa Home",
     "dailyRecapsOnHomeDescription": "Ipakita ang pinakabagong recaps sa itaas ng Home.",
@@ -11941,7 +11942,7 @@
     "yearlySwitchUnavailable": "Hindi pa available ang taunang bayad para sa plan mo ngayon.",
     "yearlySwitchDoneTitle": "Taunan ka na",
     "yearlySwitchDoneBody": "{amount} ang siningil ngayon. Magre-renew sa {date}.",
-    "chatAppsWaitingMessageIn": "Ipadala ang mensahe sa {app}. Mag-a-update ang screen na ito pagkatanggap ni Omi.",
+    "chatAppsWaitingMessageIn": "Ipadala ang mensahe sa {app}. Mag-a-update ang screen na ito pagkatanggap ni memo.",
     "chatAppsCodeExpiredMessageIn": "Kumuha ng bagong code at ipadala ito mula sa {app}.",
     "episodeWritingNotes": "Isinusulat ang mga tala…",
     "episodeWritingNotesDetail": "Tinatapos muna ang transcript. Maaari kang umalis sa pahinang ito.",

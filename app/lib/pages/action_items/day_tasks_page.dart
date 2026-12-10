@@ -158,9 +158,9 @@ class _DayTasksPageState extends State<DayTasksPage> {
     final l10n = context.l10n;
     final dates = OmiDateFormat.of(context);
     return Scaffold(
-      backgroundColor: OmiColors.surface0,
+      backgroundColor: Colors.transparent,
       appBar: AppBar(
-        backgroundColor: OmiColors.surface0,
+        backgroundColor: Colors.transparent,
         elevation: 0,
         leading: Center(child: OmiBackButton.circled(fillColor: OmiColors.surface3)),
         title: Text('${l10n.tasks} · ${dates.dayHeader(_day)}', style: OmiType.headline),

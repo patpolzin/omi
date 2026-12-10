@@ -9,6 +9,7 @@ legacy behavior while a decision remains open.
 
 from __future__ import annotations
 
+from config.no_paywall import no_paywall
 import os
 import logging
 from copy import deepcopy
@@ -107,6 +108,8 @@ def allocation_limit(
     explicitly asks for the documented legacy runtime value.
     """
 
+    if no_paywall():
+        return None
     limit = get_plan_allocation(plan, allocation)['limit']
     kind = limit['kind']
     if kind == 'unlimited':

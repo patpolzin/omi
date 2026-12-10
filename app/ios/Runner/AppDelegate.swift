@@ -540,14 +540,14 @@ final class QuickActionsIconPatcher: NSObject {
     // so the WidgetKit extension can read it.
     let batteryWidgetChannel = FlutterMethodChannel(name: "com.omi.battery_widget", binaryMessenger: messenger)
     batteryWidgetChannel.setMethodCallHandler { (call, result) in
-      let defaults = UserDefaults(suiteName: "group.com.friend-app-with-wearable.ios12")
+      let defaults = UserDefaults(suiteName: "group.com.patrickpolzin.cutstone.record")
       guard let args = call.arguments as? [String: Any] else {
         result(FlutterMethodNotImplemented)
         return
       }
       switch call.method {
       case "updateBatteryInfo":
-        defaults.map { try? SafeDefaults.store(.string(args["deviceName"] as? String ?? "Omi"), forKey: "widget_device_name", in: $0) }
+        defaults.map { try? SafeDefaults.store(.string(args["deviceName"] as? String ?? "cutstone record"), forKey: "widget_device_name", in: $0) }
         defaults.map { try? SafeDefaults.store(.int(args["batteryLevel"] as? Int ?? -1), forKey: "widget_battery_level", in: $0) }
         defaults.map { try? SafeDefaults.store(.string(args["deviceType"] as? String ?? "omi"), forKey: "widget_device_type", in: $0) }
         defaults.map { try? SafeDefaults.store(.bool(args["isConnected"] as? Bool ?? false), forKey: "widget_is_connected", in: $0) }
@@ -619,7 +619,7 @@ final class QuickActionsIconPatcher: NSObject {
     let debugBuild = false
     #endif
     let displayName =
-      (Bundle.main.object(forInfoDictionaryKey: "CFBundleDisplayName") as? String) ?? "Omi"
+      (Bundle.main.object(forInfoDictionaryKey: "CFBundleDisplayName") as? String) ?? "cutstone record"
     let message = FlutterLaunchEngineGuard.unavailableNotice(
       debugBuild: debugBuild,
       bundleDisplayName: displayName

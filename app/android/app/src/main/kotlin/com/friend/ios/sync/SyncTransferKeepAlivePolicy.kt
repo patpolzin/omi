@@ -10,10 +10,10 @@ package com.friend.ios.sync
 internal object SyncTransferKeepAlivePolicy {
     const val METHOD_CHANNEL = "com.friend.ios/sync_transfer"
     const val NOTIFICATION_CHANNEL_ID = "omi_sync_transfer_channel"
-    const val NOTIFICATION_CHANNEL_NAME = "Omi Recording Sync"
+    const val NOTIFICATION_CHANNEL_NAME = "cutstone record Recording Sync"
     const val NOTIFICATION_ID = 2003 // BLE 2001, phone-mic 2002
     const val WAKE_LOCK_TAG = "omi:sync-transfer"
-    const val DEFAULT_NOTIFICATION_TITLE = "Omi"
+    const val DEFAULT_NOTIFICATION_TITLE = "cutstone record"
     const val DEFAULT_NOTIFICATION_TEXT = "Syncing recordings"
 
     fun resolveNotificationText(requested: String?): String {

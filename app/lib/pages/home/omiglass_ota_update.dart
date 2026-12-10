@@ -690,7 +690,7 @@ class _OmiGlassOtaUpdateState extends State<OmiGlassOtaUpdate> {
     return PopScope(
       canPop: !_isUpdating,
       child: Scaffold(
-        backgroundColor: OmiColors.surface0,
+        backgroundColor: Colors.transparent,
         appBar: AppBar(
           automaticallyImplyLeading: false,
           leading: _isUpdating ? null : const OmiBackButton(),

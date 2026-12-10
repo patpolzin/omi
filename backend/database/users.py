@@ -9,6 +9,7 @@ from utils.speakers.person_pool import (
     shadow_profile,
 )
 from config.firestore_read_levers import lever_enabled
+from config.no_paywall import no_paywall
 import uuid
 from database.fsr_read_cache import cache_writer, cached_read, memo, plane_id, ttl, user_snapshot, writing
 from datetime import datetime, timedelta, timezone
@@ -1857,7 +1858,35 @@ def _s4_subscription_read(uid: str, variant: str, fetch) -> Subscription:
     return subscription
 
 
+def _unmetered(subscription: Subscription) -> Subscription:
+    """The top plan with no limits, for a deployment that sells nothing ([no_paywall])."""
+    return subscription.model_copy(
+        update={
+            'plan': PlanType.unlimited_v2,
+            'status': SubscriptionStatus.active,
+            'limits': subscription.limits.model_copy(
+                update={
+                    'transcription_seconds': None,
+                    'words_transcribed': None,
+                    'insights_gained': None,
+                    'chat_questions_per_month': None,
+                    'chat_cost_usd_per_month': None,
+                }
+            ),
+            'cancel_at_period_end': False,
+            'deprecated': False,
+            'deprecation_message': None,
+        }
+    )
+
+
 def get_user_subscription(uid: str, *, firestore_client: Any | None = None, read_only: bool = False) -> Subscription:
+    if no_paywall():
+        return _unmetered(_get_user_subscription(uid, firestore_client=firestore_client, read_only=read_only))
+    return _get_user_subscription(uid, firestore_client=firestore_client, read_only=read_only)
+
+
+def _get_user_subscription(uid: str, *, firestore_client: Any | None = None, read_only: bool = False) -> Subscription:
     if not lever_enabled('subscription_cache', uid) and not lever_enabled('request_read_dedupe', uid):
         return _s4_get_user_subscription_uncached(uid, firestore_client=firestore_client, read_only=read_only)
     variant = f'subscription:{bool(read_only)}:{plane_id(firestore_client or db)}'
@@ -2052,6 +2081,8 @@ def get_user_valid_subscription(
         subscription = get_existing_user_subscription(uid, firestore_client=firestore_client)
         if subscription is None:
             subscription = get_default_basic_subscription()
+    if no_paywall():
+        return _unmetered(subscription)
 
     # Basic (free) plans are only valid if their status is active.
     if subscription.plan == PlanType.basic:

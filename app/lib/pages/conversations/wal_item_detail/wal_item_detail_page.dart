@@ -108,7 +108,7 @@ class _WalItemDetailPageState extends State<WalItemDetailPage> {
           const SizedBox(width: OmiSpacing.xxs),
         ],
       ),
-      backgroundColor: OmiColors.surface0,
+      backgroundColor: Colors.transparent,
       body: _needsTransfer ? _buildDeviceTransferUI() : _buildPlaybackUI(),
     );
   }

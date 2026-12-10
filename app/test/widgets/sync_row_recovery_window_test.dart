@@ -171,7 +171,7 @@ void main() {
   testWidgets('the row explains the rejection and offers no Retry', (tester) async {
     await pumpRow(tester, makeWal(WalStatus.outsideRecoveryWindow));
 
-    expect(find.text("Too old to sync — Omi can't accept it"), findsOneWidget);
+    expect(find.text("Too old to sync — cutstone record can't accept it"), findsOneWidget);
     expect(find.text('Try Again'), findsNothing);
     expect(find.text('Waiting to sync'), findsNothing);
   });
@@ -214,7 +214,7 @@ void main() {
         tester, makeWal(WalStatus.uploadRejected)..uploadRejectionReason = WalUploadRejection.invalidCaptureTime);
 
     expect(find.text('Invalid recording date'), findsOneWidget);
-    expect(find.text('Try Again'), findsNothing, reason: 'Omi owns automatic refusal recovery');
+    expect(find.text('Try Again'), findsNothing, reason: 'cutstone record owns automatic refusal recovery');
     expect(find.text('Delete'), findsOneWidget);
   });
 

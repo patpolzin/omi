@@ -35,7 +35,7 @@ class ReviewQuestionCard extends StatelessWidget {
     return Container(
       key: ValueKey('review_card_${item.itemId}'),
       margin: margin,
-      decoration: BoxDecoration(color: OmiColors.surface1, borderRadius: OmiRadius.xlAll),
+      decoration: OmiGlass.decoration().copyWith(border: Border.all(color: OmiColors.glassEdgeLow)),
       child: Column(
         crossAxisAlignment: CrossAxisAlignment.stretch,
         children: [

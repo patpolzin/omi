@@ -299,7 +299,7 @@ class DeviceToolsService: NSObject {
   }
 
   private func contactsPermissionFailure(status: CNAuthorizationStatus, message: String?) -> [String: Any] {
-    let detail = message ?? "Omi needs Contacts access to resolve names to phone numbers."
+    let detail = message ?? "cutstone record needs Contacts access to resolve names to phone numbers."
     guard status == .denied || status == .restricted else {
       return failure(reason: "authorization_denied", message: detail, permission: "contacts")
     }

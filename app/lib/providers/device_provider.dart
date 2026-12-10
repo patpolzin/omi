@@ -687,8 +687,8 @@ class DeviceProvider extends ChangeNotifier implements IDeviceServiceSubsciption
     final generation = _sessionGeneration;
     final ctx = globalNavigatorKey.currentContext;
     final presented = await NotificationService.instance.createNotification(
-      title: ctx?.l10n.batteryFullyChargedTitle ?? "Omi is fully charged",
-      body: ctx?.l10n.batteryFullyChargedBody ?? "Your Omi device is fully charged. Feel free to unplug!",
+      title: ctx?.l10n.batteryFullyChargedTitle ?? "cutstone record is fully charged",
+      body: ctx?.l10n.batteryFullyChargedBody ?? "Your cutstone record device is fully charged. Feel free to unplug!",
     );
     if (!_isCurrent(generation) || !presented) return;
     _fullyChargedAlert.markPresented(deviceId);

@@ -249,7 +249,7 @@ async def push_item(*, item: dict[str, Any]) -> None:
         outcome = await dispatch_notification_async(
             NotificationIntent(
                 user_id=uid,
-                title='Omi',
+                title='cutstone record',
                 body='You have a new update',
                 source=producer,
                 kind=NotificationKind.PROACTIVITY_V2,

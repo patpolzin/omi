@@ -93,6 +93,7 @@ class TestCacheKeyHashing:
 
 
 class TestGeminiKeyNotInUrl:
+    @patch.dict('os.environ', {'GEMINI_API_KEY': 'test-gemini-key-not-real'})
     @patch('utils.llm.clients.httpx.post')
     @patch('utils.llm.clients.get_byok_key', return_value=None)
     def test_gemini_embed_uses_header_not_url_param(self, mock_byok, mock_post):

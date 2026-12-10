@@ -50,7 +50,7 @@ void main() {
     addTearDown(flow.dispose);
     var skipped = false;
     await pump(tester, flow, skip: () => skipped = true);
-    expect(find.text('Let Omi get to know you'), findsOneWidget);
+    expect(find.text('Let cutstone record get to know you'), findsOneWidget);
     expect(io.audio, isNull);
     expect(find.textContaining('My name is'), findsOneWidget);
     // No subtext: the title and the sentence carry the step. One "1 of 4", no second progress bar.
@@ -99,7 +99,7 @@ void main() {
     await flow.skipPrompt();
     await tester.pumpAndSettle();
     expect(find.text('Here is what I heard'), findsOneWidget);
-    expect(find.text('Let Omi get to know you'), findsNothing, reason: 'review has one heading');
+    expect(find.text('Let cutstone record get to know you'), findsNothing, reason: 'review has one heading');
     expect(find.text("Uncheck anything you don't want saved."), findsOneWidget);
     expect(find.textContaining('Saves your voice profile'), findsNothing);
     expect(find.byType(TextFormField), findsOneWidget);

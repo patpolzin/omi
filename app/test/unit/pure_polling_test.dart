@@ -8,6 +8,7 @@ import 'package:omi/backend/preferences.dart';
 import 'package:omi/models/stt_result.dart';
 import 'package:omi/services/sockets/pure_polling.dart';
 import 'package:omi/services/sockets/pure_socket.dart';
+import 'package:omi/utils/audio/audio_transcoder.dart';
 
 void main() {
   setUp(() async {
@@ -144,6 +145,100 @@ void main() {
     // Newest audio survives; oldest was dropped.
     expect(provider.receivedCalls.last.last, 7);
   });
+
+  group('the audio left when a session ends', () {
+    // One second of 16 kHz PCM is 32000 bytes; the flush size here is far above what the tests send.
+    PurePollingSocket socketFor(_FakeSttProvider provider, _FakeListener listener) {
+      final socket = PurePollingSocket(
+          config: AudioPollingConfig(minBufferSizeBytes: 320000, transcoder: PcmToWavTranscoder()),
+          sttProvider: provider);
+      return socket..setListener(listener);
+    }
+
+    test('is transcribed on disconnect although it is below the flush size', () async {
+      final provider = _FakeSttProvider()
+        ..enqueueSuccess(SttTranscriptionResult(segments: [SttSegment(text: 'last words', start: 0, end: 1.5)]));
+      final listener = _FakeListener();
+      final socket = socketFor(provider, listener);
+      await socket.connect();
+
+      socket.send(Uint8List(48000));
+      await socket.flushNow();
+      expect(provider.receivedCalls, isEmpty, reason: 'a timer tick still waits for a full buffer');
+
+      await socket.disconnect();
+
+      expect(provider.receivedCalls, hasLength(1));
+      expect(listener.messages, hasLength(1));
+    });
+
+    test('is dropped when it is shorter than a second', () async {
+      final provider = _FakeSttProvider();
+      final socket = socketFor(provider, _FakeListener());
+      await socket.connect();
+
+      socket.send(Uint8List(8000));
+      await socket.disconnect();
+
+      expect(provider.receivedCalls, isEmpty);
+    });
+  });
+
+  group('a buffer that cannot be decoded', () {
+    test('is skipped, the clock moves past it and the socket stays up', () async {
+      final provider = _FakeSttProvider()
+        ..enqueueSuccess(SttTranscriptionResult(segments: [SttSegment(text: 'after', start: 2, end: 3)]));
+      final listener = _FakeListener();
+      final socket = PurePollingSocket(
+          config: AudioPollingConfig(minBufferSizeBytes: 1, transcoder: _FlakyPcmTranscoder(failures: 1)),
+          sttProvider: provider)
+        ..setListener(listener);
+      await socket.connect();
+
+      socket.send(Uint8List(64000));
+      await socket.flushNow();
+
+      expect(listener.errors, isEmpty, reason: 'one bad buffer must not tear the session down');
+      expect(socket.status, PureSocketStatus.connected);
+      expect(socket.bufferedBytes, 0);
+      expect(socket.audioOffset, 2, reason: 'later segments keep their place in the session');
+
+      socket.send(Uint8List(32000));
+      await socket.flushNow();
+
+      expect(provider.receivedCalls, hasLength(1));
+      expect(listener.messages, hasLength(1));
+    });
+
+    test('is reported once the decoder keeps failing', () async {
+      final listener = _FakeListener();
+      final socket = PurePollingSocket(
+          config: AudioPollingConfig(minBufferSizeBytes: 1, transcoder: _FlakyPcmTranscoder(failures: 99)),
+          sttProvider: _FakeSttProvider())
+        ..setListener(listener);
+      await socket.connect();
+
+      for (var attempt = 0; attempt < PurePollingSocket.maxDecodeFailures; attempt++) {
+        expect(listener.errors, isEmpty);
+        socket.send(Uint8List(32000));
+        await socket.flushNow();
+      }
+
+      expect(listener.errors, hasLength(1));
+    });
+  });
+}
+
+/// PCM whose first [failures] buffers cannot be decoded.
+class _FlakyPcmTranscoder extends PcmToWavTranscoder {
+  _FlakyPcmTranscoder({required this.failures});
+  int failures;
+
+  @override
+  Uint8List transcodeFrames(List<Uint8List> frames) {
+    if (failures-- > 0) throw const FormatException('bad frame');
+    return super.transcodeFrames(frames);
+  }
 }
 
 /// Never completes while [hang] is true; answers with a fixed segment once it is false.
