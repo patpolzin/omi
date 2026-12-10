@@ -162,7 +162,7 @@ class OnDeviceRunner with WidgetsBindingObserver {
         controller.recordProvenance(row.id, OnDeviceProvenance.fromConversation(row)!);
         if (_published.add(row.id)) publish(row);
       }
-      final pending = sync.onDeviceRunnerPending(all, overflowActive: controller.shouldKeepAudioLocal);
+      final pending = sync.onDeviceRunnerPending(all);
       pendingSeconds = pending.fold(0, (sum, w) => sum + w.seconds);
       controller.setPendingSeconds(pendingSeconds);
       if (!controller.settings.enabled) return;

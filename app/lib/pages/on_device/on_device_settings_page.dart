@@ -4,6 +4,7 @@ import 'package:flutter/material.dart';
 
 import 'package:provider/provider.dart';
 
+import 'package:omi/env/on_device_first.dart';
 import 'package:omi/models/local_recording.dart';
 import 'package:omi/models/plan_storefront.dart';
 import 'package:omi/pages/on_device/on_device_components.dart';
@@ -173,7 +174,7 @@ class OnDeviceSettingsView extends StatelessWidget {
                 const SizedBox(height: OmiSpacing.lg),
               ],
               OmiSettingsGroup(
-                header: l10n.onDeviceAfterLiveHours,
+                header: OnDeviceFirst.enabled ? null : l10n.onDeviceAfterLiveHours,
                 children: [
                   OmiSettingsRow.toggle(
                     key: const Key('on_device_settings_enabled'),
@@ -222,7 +223,7 @@ class OnDeviceSettingsView extends StatelessWidget {
                   ],
                 ],
               ),
-              if (showSaveUsage) ...[
+              if (showSaveUsage && !OnDeviceFirst.enabled) ...[
                 const SizedBox(height: OmiSpacing.lg),
                 OmiSettingsGroup(
                   children: [
@@ -326,7 +327,7 @@ class _OnDeviceSettingsEntryState extends State<OnDeviceSettingsEntry> {
                 key: const Key('on_device_settings_entry'),
                 leading: Icon(onDevicePhoneIcon),
                 title: l10n.onDeviceTranscription,
-                subtitle: l10n.onDeviceEntrySubtitle,
+                subtitle: OnDeviceFirst.enabled ? null : l10n.onDeviceEntrySubtitle,
                 value: _controller.settings.enabled ? l10n.on : l10n.off,
                 onTap: () => unawaited(routeToPage(context, const OnDeviceSettingsPage())),
                 showChevron: true,

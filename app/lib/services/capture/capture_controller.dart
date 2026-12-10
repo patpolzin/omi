@@ -2307,8 +2307,8 @@ class CaptureController extends ChangeNotifier
         }
 
         // Send WS. A local-preview socket may hold the frame until its verdict.
-        final keepLocal = OnDeviceTranscriptionController.instance.shouldKeepAudioLocal;
-        if (_socket?.state == SocketServiceState.connected && !LocalSttCustody.holdsBack(keepLocal, source != null)) {
+        if (_socket?.state == SocketServiceState.connected &&
+            !OnDeviceTranscriptionController.instance.shouldKeepAudioLocal) {
           _localPreview.routePendant(
             HeldPendantFrame(
                 blePayload ?? source?.getSocketPayload(snapshot) ?? snapshot, positionedFrame, walAccepted, _now()),

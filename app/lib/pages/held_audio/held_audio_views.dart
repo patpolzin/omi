@@ -4,6 +4,7 @@ import 'package:flutter/material.dart';
 
 import 'package:provider/provider.dart';
 
+import 'package:omi/env/on_device_first.dart';
 import 'package:omi/models/subscription.dart';
 import 'processing_backlog_view.dart';
 import 'package:omi/pages/on_device/on_device_setup_page.dart';
@@ -475,7 +476,7 @@ class HeldAudioUsageSection extends StatelessWidget {
         final paidPlan = paid ??
             (showSaveToggle ||
                 context.select<UsageProvider, bool>((p) => p.subscription?.subscription.plan.isPaid ?? false));
-        final showPhoneToggle = paidPlan && heldAudioPhoneEligible(resolved);
+        final showPhoneToggle = paidPlan && !OnDeviceFirst.enabled && heldAudioPhoneEligible(resolved);
         return Padding(
           padding: const EdgeInsets.only(top: OmiSpacing.sm),
           child: Column(

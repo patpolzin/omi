@@ -44,8 +44,10 @@ boundary (native pendant batches currently rotate at 15 minutes).
 
 Bee (AAC) and Friend (LC3) audio decodes on the phone: LC3 in Dart, AAC through the
 platform decoder, which only the buffered speech socket and this runner can await.
-Neither pendant leaves a recording on the phone, so their audio is transcribed live
-and is never held back for a later run.
+On an on-device-first build the live route is the phone's own recognizer, so live audio
+is never held back for a later run: `shouldKeepAudioLocal` stays false and the native
+writers record no overflow copy. The runner takes stored and batch recordings, a
+Friend batch file (`lc3_fs1030`) among them.
 
 Foundation Models availability is checked at runtime. Fresh sessions summarize
 bounded UTF-8 chunks, then reduce notes to the projection limits. A local summary

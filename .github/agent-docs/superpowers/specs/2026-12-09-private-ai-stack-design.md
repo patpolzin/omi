@@ -209,10 +209,13 @@ admits `lc3FS1030` on every route and `aac` on the buffered ones.
     cannot wait, so AAC stays unsupported there and the existing refusal applies.
   - `BleAudioCodec.getFramesPerSecond()` answers 100 for AAC, which is wrong (a 16 kHz
     frame lasts 64 ms). AAC time comes from the ADTS header instead.
-- **Live only.** Neither pendant stores audio, and the app keeps no phone copy of their
-  live audio (the safety WAL is Omi hardware only). So when the on-device controller
-  asks to keep audio local for the background transcriber, their frames stay on the
-  speech socket, which on an on-device-first build is the phone's own recognizer.
+- **Never held back.** On an on-device-first build the live route is already the phone,
+  so the on-device controller never keeps live audio for the background transcriber
+  (`shouldKeepAudioLocal` is false) and the native writers record no overflow copy. An
+  earlier draft held frames back whenever the phone kept a copy; review showed that the
+  native writer also records Friend, so a Friend conversation was transcribed twice.
+  Bee leaves no recording on the phone. Friend leaves one only in batch mode, as an
+  `lc3_fs1030` file that the background transcriber decodes.
 
 ### 5. Connectivity
 

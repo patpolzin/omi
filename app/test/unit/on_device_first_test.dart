@@ -99,12 +99,8 @@ Wal _phoneOnly({
   );
 }
 
-bool _mayTranscribe(Wal wal, {String? active, bool overflow = false}) => LocalSttCustody.backgroundMayTranscribe(
-      wal,
-      activeRecordingSessionId: active,
-      overflowActive: overflow,
-      nowSeconds: _now,
-    );
+bool _mayTranscribe(Wal wal, {String? active}) =>
+    LocalSttCustody.backgroundMayTranscribe(wal, activeRecordingSessionId: active, nowSeconds: _now);
 
 void main() {
   TestWidgetsFlutterBinding.ensureInitialized();
@@ -195,12 +191,21 @@ void main() {
   });
 
   group('raw audio custody', () {
-    test('live frames are held back for the background transcriber only when the phone keeps a copy', () {
-      expect(LocalSttCustody.holdsBack(true, true), isTrue);
-      expect(LocalSttCustody.holdsBack(true, false), isFalse, reason: 'a pendant with no phone copy keeps its socket');
-      expect(LocalSttCustody.holdsBack(false, true), isFalse);
+    test('live audio is never held back for the background transcriber', () async {
+      final controller = OnDeviceTranscriptionController(model: FakeOnDeviceModel(), power: FakePhonePowerSource())
+        ..updateEntitlement(atCap: true, paid: true);
+      await controller.ensureLoaded();
+      await controller.updateSettings(controller.settings.copyWith(saveLiveHours: true));
+
+      expect(controller.settings.enabled, isTrue);
+      expect(controller.shouldKeepAudioLocal, isFalse, reason: 'the live route is already the phone');
+      expect(SharedPreferencesUtil().getBool('onDeviceOverflowActive'), isFalse,
+          reason: 'the native writers must not record a second copy');
+      expect(SharedPreferencesUtil().getBool('onDeviceOverflowConfigured'), isTrue,
+          reason: 'the background worker still transcribes stored recordings');
+
       OnDeviceFirst.debugOverride = false;
-      expect(LocalSttCustody.holdsBack(true, false), isTrue, reason: 'unchanged with the switch off');
+      expect(controller.shouldKeepAudioLocal, isTrue, reason: 'unchanged with the switch off');
     });
 
     test('the managed speech service may receive raw audio only with the switch off', () {
@@ -298,11 +303,6 @@ void main() {
       expect(_mayTranscribe(recent), isFalse);
       expect(_mayTranscribe(old, active: 'rec-2'), isTrue);
       expect(_mayTranscribe(old), isTrue);
-    });
-
-    test('takes everything while overflow keeps audio off the live route', () {
-      final wal = _phoneOnly(recordingSessionId: 'rec-1', endedSecondsAgo: 5);
-      expect(_mayTranscribe(wal, active: 'rec-1', overflow: true), isTrue);
     });
 
     test('with the switch off owns every pending recording as before', () {

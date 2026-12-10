@@ -2,7 +2,7 @@ part of 'local_wal_sync.dart';
 
 extension PreparedSegmentCustody on LocalWalSyncImpl {
   /// Phone-only recordings the background transcriber may take now.
-  List<Wal> onDeviceRunnerPending(Iterable<Wal> wals, {required bool overflowActive}) {
+  List<Wal> onDeviceRunnerPending(Iterable<Wal> wals) {
     final nowSeconds = _now().millisecondsSinceEpoch ~/ 1000;
     return wals
         .where((w) =>
@@ -11,9 +11,7 @@ extension PreparedSegmentCustody on LocalWalSyncImpl {
             w.status == WalStatus.miss &&
             w.onDeviceConversation == null &&
             LocalSttCustody.backgroundMayTranscribe(w,
-                activeRecordingSessionId: _activeRecordingSessionId,
-                overflowActive: overflowActive,
-                nowSeconds: nowSeconds))
+                activeRecordingSessionId: _activeRecordingSessionId, nowSeconds: nowSeconds))
         .toList();
   }
 
