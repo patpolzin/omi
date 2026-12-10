@@ -141,6 +141,7 @@ def test_gemini_embed_query_keeps_byok_direct_path(monkeypatch):
 
 def test_gemini_embed_query_stays_direct_outside_gateway_mode(monkeypatch):
     _direct_mode(monkeypatch)
+    monkeypatch.setenv('GEMINI_API_KEY', 'test-gemini-key-not-real')
 
     def handler(_request: httpx.Request) -> httpx.Response:
         return httpx.Response(200, json={'embedding': {'values': [0.2]}})
@@ -155,6 +156,18 @@ def test_gemini_embed_query_stays_direct_outside_gateway_mode(monkeypatch):
         values = clients.gemini_embed_query('q')
 
     assert values == [0.2]
+
+
+def test_gemini_embed_query_sends_nothing_without_a_key(monkeypatch):
+    # The request carries the user's search text, and without a key Google can only refuse it.
+    _direct_mode(monkeypatch)
+    monkeypatch.delenv('GEMINI_API_KEY', raising=False)
+
+    with patch.object(clients, 'get_byok_key', MagicMock(return_value=None)), patch.object(
+        clients.httpx, 'post', MagicMock(side_effect=AssertionError('nothing may be sent'))
+    ):
+        with pytest.raises(RuntimeError, match='GEMINI_API_KEY'):
+            clients.gemini_embed_query('what was on my screen')
 
 
 def test_gateway_embeddings_helpers_post_to_the_embeddings_surface(monkeypatch):
@@ -349,6 +362,7 @@ def test_embed_query_still_raises_when_the_gateway_owns_the_route(monkeypatch):
 
 def test_gemini_embed_query_falls_back_to_direct_when_gateway_route_is_absent(monkeypatch):
     _gateway_mode(monkeypatch)
+    monkeypatch.setenv('GEMINI_API_KEY', 'test-gemini-key-not-real')
 
     def handler(_request: httpx.Request) -> httpx.Response:
         return httpx.Response(200, json={'embedding': {'values': [0.6]}})

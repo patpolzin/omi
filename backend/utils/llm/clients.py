@@ -1070,7 +1070,10 @@ def gemini_embed_query(text: str) -> List[float]:
             if not is_gateway_route_absent(e):
                 raise
             _warn_gateway_embeddings_route_absent('gemini_embed_query')
-    api_key = byok_key or os.environ.get('GEMINI_API_KEY', '')
+    api_key = byok_key or os.environ.get('GEMINI_API_KEY', '').strip()
+    if not api_key:
+        # The request carries the user's search text; without a key Google could only refuse it.
+        raise RuntimeError('GEMINI_API_KEY is not configured')
     url = 'https://generativelanguage.googleapis.com/v1beta/models/embedding-001:embedContent'
     payload = {
         'model': 'models/embedding-001',
