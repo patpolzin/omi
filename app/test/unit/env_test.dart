@@ -92,14 +92,30 @@ void main() {
       expect(AppEnvironmentProfile.forFlavor(productionFlavor: false), AppEnvironmentProfile.localDev);
     });
 
-    test('production iOS config keeps the production Google redirect client id', () {
-      final prodConfig = File('ios/Flutter/prodRelease.xcconfig').readAsStringSync();
+    test('production iOS config keeps cutstone record\'s Google redirect client id', () {
+      final plist = File('setup/cutstone-record-firebase/GoogleService-Info.plist').readAsStringSync();
+      final reversed =
+          RegExp(r'<key>REVERSED_CLIENT_ID</key>\s*<string>([^<]+)</string>').firstMatch(plist)!.group(1)!;
+      expect(reversed, 'com.googleusercontent.apps.325031285663-fn7ka00o0jntt57m88u4p654k8pj8cid');
 
-      expect(
-        prodConfig,
-        contains('GOOGLE_REVERSE_CLIENT_ID=com.googleusercontent.apps.208440318997-ukinsq3sijhcetkhr26ssqp1terbq7as'),
-      );
-      expect(prodConfig, isNot(contains('GOOGLE_REVERSE_CLIENT_ID=com.googleusercontent.apps.1031333818730-')));
+      for (final name in ['prodRelease', 'prodProfile', 'prodDebug']) {
+        final prodConfig = File('ios/Flutter/$name.xcconfig').readAsStringSync();
+        expect(prodConfig, contains('GOOGLE_REVERSE_CLIENT_ID=$reversed'), reason: name);
+        expect(prodConfig, isNot(contains('GOOGLE_REVERSE_CLIENT_ID=com.googleusercontent.apps.1031333818730-')),
+            reason: name);
+        expect(prodConfig, isNot(contains('GOOGLE_REVERSE_CLIENT_ID=com.googleusercontent.apps.208440318997-')),
+            reason: name);
+      }
+    });
+
+    test('production profile and cutstone record Firebase files name the same project', () {
+      expect(AppEnvironmentProfile.production.firebaseProjectId, 'cutstone-record');
+      final plist = File('setup/cutstone-record-firebase/GoogleService-Info.plist').readAsStringSync();
+      final options = File('setup/cutstone-record-firebase/firebase_options_prod.dart').readAsStringSync();
+      expect(plist, contains('<string>cutstone-record</string>'));
+      expect(plist, contains('<string>com.patrickpolzin.cutstone.record</string>'));
+      expect(options, contains("projectId: 'cutstone-record',"));
+      expect(options, contains("iosBundleId: 'com.patrickpolzin.cutstone.record',"));
     });
   });
 

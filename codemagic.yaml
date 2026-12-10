@@ -39,9 +39,9 @@ workflows:
 
       - name: Set up Firebase
         script: |
-          # Committed client config in setup/release-firebase/ (no secrets). Until your own
-          # Firebase project's files replace Omi's there, sign-in will not work.
-          bash scripts/install_release_firebase_config.sh
+          # Committed client config (no secrets): cutstone record's own Firebase project
+          # `cutstone-record`, from setup/cutstone-record-firebase/, over the shared files.
+          bash scripts/install_cutstone_record_firebase_config.sh
           cp ios/Config/Prod/GoogleService-Info.plist ios/Runner/GoogleService-Info.plist
           sh scripts/generate_ios_custom_config.sh ios/Config/Prod/GoogleService-Info.plist ios/Flutter/
 

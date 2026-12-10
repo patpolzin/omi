@@ -36,9 +36,14 @@ project for its database and file storage.
    `GoogleService-Info.plist`.
 4. Enable **Authentication** with the **Apple** and **Google** providers, and create a
    **Firestore** database.
-5. Send the plist to whoever maintains this fork, or follow `setup/release-firebase/README.md`:
-   it replaces the Omi files in `app/setup/release-firebase/` and the `GOOGLE_REVERSE_CLIENT_ID`
-   lines in `app/ios/Flutter/prod*.xcconfig`. The plist holds no secrets.
+5. Done for project `cutstone-record` (Dec 10, 2026). Its plist is
+   `app/setup/cutstone-record-firebase/GoogleService-Info.plist`, with the matching Dart options in
+   `firebase_options_prod.dart` beside it. The Codemagic workflow runs
+   `scripts/install_cutstone_record_firebase_config.sh`, which puts both over Omi's prod files from
+   `setup/release-firebase/` (left unchanged for Omi's own workflows). If you re-download the plist,
+   replace it there, update the Dart options, the `GOOGLE_REVERSE_CLIENT_ID` lines in
+   `app/ios/Flutter/prod*.xcconfig` and the production profile's `firebaseProjectId` in
+   `lib/env/environment_profile.dart`. The plist holds no secrets.
 
 The backend needs a service-account key for the same project; that key is a secret and never goes
 in this repository.

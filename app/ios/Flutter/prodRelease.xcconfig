@@ -3,8 +3,9 @@
 #include "Base.xcconfig"
 #include "Custom.xcconfig"
 // Keep production Google sign-in deterministic even when Custom.xcconfig is
-// regenerated locally for a beta or developer build.
-GOOGLE_REVERSE_CLIENT_ID=com.googleusercontent.apps.208440318997-ukinsq3sijhcetkhr26ssqp1terbq7as
+// regenerated locally. This is the REVERSED_CLIENT_ID of cutstone record's Firebase
+// project (setup/cutstone-record-firebase/GoogleService-Info.plist).
+GOOGLE_REVERSE_CLIENT_ID=com.googleusercontent.apps.325031285663-fn7ka00o0jntt57m88u4p654k8pj8cid
 
 ASSET_PREFIX=prod
 BUNDLE_NAME=cutstone record
