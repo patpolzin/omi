@@ -718,7 +718,7 @@ class MemoryGraphPageState extends State<MemoryGraphPage> with SingleTickerProvi
     }
 
     return Scaffold(
-      backgroundColor: OmiColors.surface0,
+      backgroundColor: Colors.transparent,
       extendBodyBehindAppBar: widget.showAppBar,
       appBar: widget.showAppBar
           ? AppBar(

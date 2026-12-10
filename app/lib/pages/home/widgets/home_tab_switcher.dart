@@ -68,12 +68,28 @@ class HomeTabSwitcher extends StatelessWidget {
           child: Align(
             alignment: Alignment.centerLeft,
             widthFactor: 1,
-            child: AnimatedDefaultTextStyle(
-              duration: const Duration(milliseconds: 180),
-              curve: Curves.easeOut,
-              style: OmiType.title2.copyWith(
-                  fontWeight: FontWeight.w700, color: isSelected ? OmiColors.textPrimary : OmiColors.textTertiary),
-              child: Text(label),
+            // The selected word sits on the gem's turquoise-to-lapis bar.
+            child: IntrinsicWidth(
+              child: Column(
+                mainAxisSize: MainAxisSize.min,
+                crossAxisAlignment: CrossAxisAlignment.stretch,
+                children: [
+                  AnimatedDefaultTextStyle(
+                    duration: const Duration(milliseconds: 180),
+                    curve: Curves.easeOut,
+                    style: OmiType.title2.copyWith(
+                        fontWeight: FontWeight.w700,
+                        color: isSelected ? OmiColors.textPrimary : OmiColors.textTertiary),
+                    child: Text(label),
+                  ),
+                  const SizedBox(height: OmiSpacing.xxs),
+                  AnimatedOpacity(
+                    duration: OmiMotion.of(context).quick,
+                    opacity: isSelected ? 1 : 0,
+                    child: const OmiAccentBar(),
+                  ),
+                ],
+              ),
             ),
           ),
         ),

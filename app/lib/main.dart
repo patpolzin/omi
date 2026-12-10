@@ -93,6 +93,7 @@ import 'package:omi/providers/user_provider.dart';
 import 'package:omi/providers/voice_recorder_provider.dart';
 import 'package:omi/providers/phone_call_provider.dart';
 import 'package:omi/services/auth_service.dart';
+import 'package:omi/ui/components/omi_stone.dart';
 import 'package:omi/ui/omi_theme.dart';
 import 'package:omi/ui/omi_tokens.dart';
 import 'package:omi/services/notifications.dart';
@@ -794,7 +795,7 @@ class _MyAppState extends State<MyApp> with WidgetsBindingObserver {
             home: TalkerWrapper(
               talker: Logger.instance.talker,
               options: const TalkerWrapperOptions(enableErrorAlerts: false, enableExceptionAlerts: false),
-              child: const AppShell(),
+              child: const OmiStonePage(child: AppShell()),
             ),
           ),
         );

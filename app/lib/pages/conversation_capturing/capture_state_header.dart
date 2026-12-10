@@ -49,7 +49,7 @@ class ConversationStateAppBar extends StatelessWidget implements PreferredSizeWi
     };
     return AppBar(
       automaticallyImplyLeading: false,
-      backgroundColor: OmiColors.surface0,
+      backgroundColor: Colors.transparent,
       centerTitle: true,
       leading: Center(child: OmiBackButton.circled(key: backKey)),
       title: !showStatus

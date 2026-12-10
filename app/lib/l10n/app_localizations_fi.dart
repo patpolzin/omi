@@ -4913,7 +4913,7 @@ class AppLocalizationsFi extends AppLocalizations {
 
   @override
   String get consentDataMessage =>
-      'Jatkamalla keskustelusi, tallenteet ja henkilötietosi tallennetaan turvallisesti palvelimillemme. Äänitallenteitasi ja transkriptioitasi käsittelevät kolmannen osapuolen tekoälypalvelut (mukaan lukien Deepgram transkriptiota ja OpenAI analyysiä varten) tarjotaksemme sinulle tekoälypohjaisia oivalluksia ja mahdollistaaksemme kaikki sovelluksen ominaisuudet.';
+      'Jatkamalla hyväksyt, että keskustelusi, tallenteesi ja henkilötietosi säilytetään turvallisesti cutstone record -palvelimellasi. Tallenteet litteroidaan puhelimessasi, joten äänesi pysyy laitteellasi, ellet ota pilvilitterointia käyttöön Asetuksissa. memo lukee litterointisi Maple AI:n kautta, joka on yksityinen ja salattu tekoälypalvelu, kirjoittaakseen yhteenvetoja, löytääkseen tehtäviä ja vastatakseen kysymyksiisi.';
 
   @override
   String get tasksEmptyStateMessage => 'Aloita keskustelu luodaksesi tehtävän.';

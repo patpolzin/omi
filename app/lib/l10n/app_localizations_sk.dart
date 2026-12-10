@@ -4903,7 +4903,7 @@ class AppLocalizationsSk extends AppLocalizations {
 
   @override
   String get consentDataMessage =>
-      'Pokračovaním budú vaše konverzácie, nahrávky a osobné údaje bezpečne uložené na našich serveroch. Vaše audio nahrávky a prepisy sú spracovávané AI službami tretích strán (vrátane Deepgram na prepis a OpenAI na analýzu), aby vám poskytli poznatky založené na AI a umožnili všetky funkcie aplikácie.';
+      'Pokračovaním súhlasíte s tým, že vaše konverzácie, nahrávky a osobné údaje budú bezpečne uložené na vašom serveri cutstone record. Nahrávky sa prepisujú vo vašom telefóne, takže zvuk zostáva vo vašom zariadení, pokiaľ v Nastaveniach nezapnete prepis v cloude. memo číta vaše prepisy prostredníctvom Maple AI, súkromnej a šifrovanej služby AI, aby písal zhrnutia, hľadal úlohy a odpovedal na vaše otázky.';
 
   @override
   String get tasksEmptyStateMessage => 'Začnite konverzáciu a vytvorte úlohu.';

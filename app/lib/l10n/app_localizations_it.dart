@@ -4941,7 +4941,7 @@ class AppLocalizationsIt extends AppLocalizations {
 
   @override
   String get consentDataMessage =>
-      'Continuando, le tue conversazioni, registrazioni e informazioni personali saranno archiviate in modo sicuro sui nostri server. Le tue registrazioni audio e trascrizioni vengono elaborate da servizi AI di terze parti (inclusi Deepgram per la trascrizione e OpenAI per l\'analisi) per fornirti approfondimenti basati sull\'AI e abilitare tutte le funzionalità dell\'app.';
+      'Continuando, accetti che le tue conversazioni, registrazioni e informazioni personali vengano archiviate in modo sicuro sul tuo server cutstone record. Le registrazioni vengono trascritte sul telefono, quindi l\'audio resta sul tuo dispositivo a meno che tu non attivi la trascrizione nel cloud nelle Impostazioni. memo legge le tue trascrizioni tramite Maple AI, un servizio di IA privato e crittografato, per scrivere riepiloghi, trovare attività e rispondere alle tue domande.';
 
   @override
   String get tasksEmptyStateMessage => 'Avvia una conversazione per creare un\'attività.';

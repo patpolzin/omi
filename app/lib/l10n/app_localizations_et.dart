@@ -4909,7 +4909,7 @@ class AppLocalizationsEt extends AppLocalizations {
 
   @override
   String get consentDataMessage =>
-      'Jätkates salvestatakse teie vestlused, salvestised ja isikuandmed turvaliselt meie serverites. Teie helisalvestisi ja transkriptsioone töötlevad kolmandate osapoolte AI-teenused (sealhulgas Deepgram transkriptsiooni ja OpenAI analüüsi jaoks), et pakkuda teile AI-põhiseid ülevaateid ja võimaldada kõiki rakenduse funktsioone.';
+      'Jätkates nõustud, et sinu vestlused, salvestised ja isikuandmed hoitakse turvaliselt sinu cutstone record serveris. Salvestised transkribeeritakse sinu telefonis, nii et heli jääb sinu seadmesse, kui sa ei lülita seadetes sisse pilvetranskriptsiooni. memo loeb sinu transkriptsioone Maple AI kaudu, mis on privaatne ja krüpteeritud tehisintellekti teenus, et kirjutada kokkuvõtteid, leida ülesandeid ja vastata sinu küsimustele.';
 
   @override
   String get tasksEmptyStateMessage => 'Ülesande loomiseks alusta vestlust.';

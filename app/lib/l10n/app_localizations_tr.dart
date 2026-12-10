@@ -4920,7 +4920,7 @@ class AppLocalizationsTr extends AppLocalizations {
 
   @override
   String get consentDataMessage =>
-      'Devam ederek, konuşmalarınız, kayıtlarınız ve kişisel bilgileriniz sunucularımızda güvenli bir şekilde saklanacaktır. Ses kayıtlarınız ve transkriptleriniz, size yapay zeka destekli içgörüler sağlamak ve tüm uygulama özelliklerini etkinleştirmek için üçüncü taraf yapay zeka hizmetleri (transkripsiyon için Deepgram ve analiz için OpenAI dahil) tarafından işlenir.';
+      'Devam ederek konuşmalarının, kayıtlarının ve kişisel bilgilerinin cutstone record sunucunda güvenle saklanmasını kabul etmiş olursun. Kayıtlar telefonunda yazıya dökülür; bu yüzden Ayarlar\'da bulut transkripsiyonunu açmadığın sürece sesin cihazında kalır. memo, özetler yazmak, görevleri bulmak ve sorularını yanıtlamak için transkriptlerini özel ve şifreli bir yapay zekâ hizmeti olan Maple AI üzerinden okur.';
 
   @override
   String get tasksEmptyStateMessage => 'Görev oluşturmak için bir konuşma başlatın.';

@@ -161,7 +161,7 @@ class LiveEpisodePageState extends State<LiveEpisodePage> with SingleTickerProvi
   Widget _legacyPage(BuildContext context, CaptureProvider provider) {
     final effectivelyMuted = provider.isPaused || provider.isCallActive;
     return Scaffold(
-      backgroundColor: OmiColors.surface0,
+      backgroundColor: Colors.transparent,
       appBar: CaptureWedgeAppBar(
         showStatus: effectivelyMuted || provider.pendantCaptureVerified,
         state: EpisodePresentation.displayState(provider),
@@ -212,12 +212,12 @@ class LiveEpisodePageState extends State<LiveEpisodePage> with SingleTickerProvi
     final now = episodes.now();
     return Scaffold(
       key: const Key('live_episode_page'),
-      backgroundColor: OmiColors.surface0,
+      backgroundColor: Colors.transparent,
       appBar: AppBar(
         automaticallyImplyLeading: false,
         // Pinned and opaque in the page's own colour: the tabs' content scrolls beneath the
         // header, never visibly under it, and no scrolled-under tint sets the bar apart.
-        backgroundColor: OmiColors.surface0,
+        backgroundColor: Colors.transparent,
         surfaceTintColor: Colors.transparent,
         scrolledUnderElevation: 0,
         leading: const Center(child: OmiBackButton.circled()),

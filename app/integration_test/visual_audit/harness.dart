@@ -164,7 +164,7 @@ class AuditRun {
           supportedLocales: const [Locale('en')],
           // The app's own theme at this revision; Android font metrics (Roboto).
           theme: _auditLight ? buildOmiTheme(brightness: Brightness.light) : _suite.theme(),
-          home: scaffold ? Scaffold(backgroundColor: _suite.hostBackground, body: page) : page,
+          home: OmiStonePage(child: scaffold ? Scaffold(backgroundColor: _suite.hostBackground, body: page) : page),
         ),
       ),
     ));

@@ -4918,7 +4918,7 @@ class AppLocalizationsBs extends AppLocalizations {
 
   @override
   String get consentDataMessage =>
-      'Nastavljanjem, vaši razgovori, snimke i lični podaci bit će sigurno pohranjeni na našim serverima. Vaši audio zapisi i transkripti se obrađuju od strane AI usluga trećih strana (uključujući Deepgram za transkripciju i OpenAI za analizu) kako bi vam pružili uvide pokretane vještačkom inteligencijom i omogućili sve funkcije aplikacije.';
+      'Nastavkom pristajete da se vaši razgovori, snimci i lični podaci sigurno čuvaju na vašem cutstone record serveru. Snimci se transkribuju na vašem telefonu, pa vaš zvuk ostaje na uređaju osim ako u Postavkama ne uključite transkripciju u oblaku. memo čita vaše transkripte putem Maple AI, privatne i šifrovane AI usluge, kako bi pisao sažetke, pronalazio zadatke i odgovarao na vaša pitanja.';
 
   @override
   String get tasksEmptyStateMessage => 'Započnite razgovor da kreirate zadatak.';

@@ -104,7 +104,7 @@ class _UserPeoplePageState extends State<UserPeoplePage> {
     final selected = visible.where((p) => !p.pinned && provider.selectedIds.contains(p.id)).toList();
     final allSelected = selectable.isNotEmpty && selectable.every(provider.selectedIds.contains);
     return Scaffold(
-      backgroundColor: OmiColors.surface0,
+      backgroundColor: Colors.transparent,
       appBar: AppBar(
         leading: selecting
             ? OmiIconButton(icon: const Icon(Icons.close), label: l10n.cancel, onPressed: provider.endSelection)

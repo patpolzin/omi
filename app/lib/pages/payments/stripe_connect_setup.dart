@@ -84,7 +84,7 @@ class _StripeConnectSetupState extends State<StripeConnectSetup> with SingleTick
             provider.stopStripePolling();
           },
           child: Scaffold(
-            backgroundColor: OmiColors.surface0,
+            backgroundColor: Colors.transparent,
             appBar: AppBar(leading: const OmiBackButton()),
             body: SafeArea(
               child: LayoutBuilder(

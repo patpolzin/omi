@@ -4950,7 +4950,7 @@ class AppLocalizationsDe extends AppLocalizations {
 
   @override
   String get consentDataMessage =>
-      'Durch Fortfahren werden Ihre Gespräche, Aufnahmen und persönlichen Daten sicher auf unseren Servern gespeichert. Ihre Audioaufnahmen und Transkripte werden von KI-Diensten Dritter verarbeitet (einschließlich Deepgram für die Transkription und OpenAI für die Analyse), um Ihnen KI-gestützte Erkenntnisse zu liefern und alle App-Funktionen zu ermöglichen.';
+      'Wenn du fortfährst, stimmst du zu, dass deine Gespräche, Aufnahmen und persönlichen Daten sicher auf deinem cutstone record-Server gespeichert werden. Aufnahmen werden auf deinem Telefon transkribiert, daher bleibt dein Audio auf deinem Gerät, sofern du in den Einstellungen nicht die Cloud-Transkription einschaltest. memo liest deine Transkripte über Maple AI, einen privaten und verschlüsselten KI-Dienst, um Zusammenfassungen zu schreiben, Aufgaben zu finden und deine Fragen zu beantworten.';
 
   @override
   String get tasksEmptyStateMessage => 'Starte ein Gespräch, um eine Aufgabe zu erstellen.';

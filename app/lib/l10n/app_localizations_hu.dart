@@ -4939,7 +4939,7 @@ class AppLocalizationsHu extends AppLocalizations {
 
   @override
   String get consentDataMessage =>
-      'A folytatással beszélgetéseit, felvételeit és személyes adatait biztonságosan tároljuk szervereinken. Hangfelvételeit és átiratait harmadik féltől származó AI szolgáltatások dolgozzák fel (beleértve a Deepgramot az átíráshoz és az OpenAI-t az elemzéshez), hogy AI-alapú betekintéseket nyújtsunk Önnek és az alkalmazás összes funkcióját biztosítsuk.';
+      'A folytatással elfogadod, hogy a beszélgetéseidet, felvételeidet és személyes adataidat biztonságosan tároljuk a cutstone record szervereden. A felvételek átírása a telefonodon történik, így a hangod a készülékeden marad, hacsak be nem kapcsolod a felhőalapú átírást a Beállításokban. A memo a Maple AI-n, egy privát és titkosított MI-szolgáltatáson keresztül olvassa az átiratokat, hogy összefoglalókat írjon, feladatokat találjon és válaszoljon a kérdéseidre.';
 
   @override
   String get tasksEmptyStateMessage => 'Feladat létrehozásához kezdj beszélgetést.';

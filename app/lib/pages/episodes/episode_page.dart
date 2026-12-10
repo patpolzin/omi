@@ -129,7 +129,7 @@ class EpisodePage extends StatelessWidget {
     ];
     return Scaffold(
       key: const Key('episode_page'),
-      backgroundColor: OmiColors.surface0,
+      backgroundColor: Colors.transparent,
       appBar: AppBar(leading: const OmiBackButton(), actions: [
         PullDownButton(
           itemBuilder: (_) => [

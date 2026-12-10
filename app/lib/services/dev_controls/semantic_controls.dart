@@ -32,6 +32,7 @@ import 'package:flutter/foundation.dart';
 import 'package:flutter/material.dart';
 import 'package:provider/provider.dart';
 
+import 'package:omi/ui/omi_routes.dart';
 import 'package:omi/app_globals.dart';
 import 'package:omi/backend/preferences.dart';
 import 'package:omi/env/env.dart';
@@ -420,7 +421,7 @@ class SemanticControls {
     final builder = _destinations[destination];
     final navigator = globalNavigatorKey.currentState;
     if (builder == null || navigator == null || !navigator.mounted) return false;
-    navigator.push(MaterialPageRoute(builder: builder));
+    navigator.push(omiPageRoute(builder: builder));
     return true;
   }
 

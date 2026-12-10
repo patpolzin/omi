@@ -113,7 +113,7 @@ class _DailySummaryDetailPageState extends State<DailySummaryDetailPage> with Si
   @override
   Widget build(BuildContext context) {
     return Scaffold(
-      backgroundColor: OmiColors.surface0,
+      backgroundColor: Colors.transparent,
       body: _isLoading
           ? const OmiLoadingState()
           : _summary == null
@@ -377,7 +377,7 @@ class _DailySummaryDetailPageState extends State<DailySummaryDetailPage> with Si
     return SliverAppBar(
       expandedHeight: 150,
       pinned: true,
-      backgroundColor: OmiColors.surface0,
+      backgroundColor: Colors.transparent,
       leading: Center(child: OmiBackButton.circled(fillColor: OmiColors.surface3)),
       actions: [
         OmiIconButton.filled(

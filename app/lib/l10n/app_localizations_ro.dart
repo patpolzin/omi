@@ -4939,7 +4939,7 @@ class AppLocalizationsRo extends AppLocalizations {
 
   @override
   String get consentDataMessage =>
-      'Continuând, conversațiile, înregistrările și informațiile dvs. personale vor fi stocate în siguranță pe serverele noastre. Înregistrările audio și transcrierile dvs. sunt procesate de servicii AI terțe (inclusiv Deepgram pentru transcriere și OpenAI pentru analiză) pentru a vă oferi informații bazate pe AI și a activa toate funcțiile aplicației.';
+      'Continuând, ești de acord ca conversațiile, înregistrările și informațiile tale personale să fie stocate în siguranță pe serverul tău cutstone record. Înregistrările sunt transcrise pe telefonul tău, deci sunetul rămâne pe dispozitiv dacă nu activezi transcrierea în cloud din Setări. memo îți citește transcrierile prin Maple AI, un serviciu AI privat și criptat, pentru a scrie rezumate, a găsi sarcini și a răspunde la întrebările tale.';
 
   @override
   String get tasksEmptyStateMessage => 'Începe o conversație pentru a crea o sarcină.';

@@ -4937,7 +4937,7 @@ class AppLocalizationsCa extends AppLocalizations {
 
   @override
   String get consentDataMessage =>
-      'Continuant, les vostres converses, enregistraments i informació personal s\'emmagatzemaran de manera segura als nostres servidors. Els vostres enregistraments d\'àudio i transcripcions són processats per serveis d\'IA de tercers (incloent Deepgram per a la transcripció i OpenAI per a l\'anàlisi) per proporcionar-vos informació impulsada per IA i habilitar totes les funcions de l\'aplicació.';
+      'Si continues, acceptes que les teves converses, gravacions i dades personals es desin de manera segura al teu servidor de cutstone record. Les gravacions es transcriuen al telèfon, de manera que l\'àudio es queda al dispositiu tret que activis la transcripció al núvol a Configuració. memo llegeix les teves transcripcions a través de Maple AI, un servei d\'IA privat i xifrat, per escriure resums, trobar tasques i respondre les teves preguntes.';
 
   @override
   String get tasksEmptyStateMessage => 'Inicia una conversa per crear una tasca.';

@@ -4919,7 +4919,7 @@ class AppLocalizationsPl extends AppLocalizations {
 
   @override
   String get consentDataMessage =>
-      'Kontynuując, Twoje rozmowy, nagrania i dane osobowe będą bezpiecznie przechowywane na naszych serwerach. Twoje nagrania audio i transkrypcje są przetwarzane przez zewnętrzne usługi AI (w tym Deepgram do transkrypcji i OpenAI do analizy), aby dostarczyć Ci wglądy oparte na AI i umożliwić wszystkie funkcje aplikacji.';
+      'Kontynuując, zgadzasz się, aby Twoje rozmowy, nagrania i dane osobowe były bezpiecznie przechowywane na Twoim serwerze cutstone record. Nagrania są transkrybowane na Twoim telefonie, więc dźwięk pozostaje na urządzeniu, chyba że włączysz transkrypcję w chmurze w Ustawieniach. memo czyta Twoje transkrypcje przez Maple AI, prywatną i szyfrowaną usługę AI, aby pisać podsumowania, znajdować zadania i odpowiadać na Twoje pytania.';
 
   @override
   String get tasksEmptyStateMessage => 'Rozpocznij rozmowę, aby utworzyć zadanie.';

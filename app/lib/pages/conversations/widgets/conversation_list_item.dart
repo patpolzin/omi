@@ -457,20 +457,22 @@ class _ConversationListItemState extends State<ConversationListItem> {
                           key: const ValueKey('conversation_card'),
                           duration: const Duration(milliseconds: 200),
                           width: double.maxFinite,
-                          decoration: BoxDecoration(
-                            color: isSelected
+                          // A glass card on the stone; the selected one glows turquoise.
+                          decoration: OmiGlass.decoration(
+                            glow: isSelected ? OmiColors.accent : null,
+                            fill: isSelected
                                 ? OmiColors.surface3
                                 : (isSelectionMode && !isEligible)
                                     ? OmiColors.surface2
-                                    : OmiColors.surface1,
-                            borderRadius: OmiRadius.xlAll,
-                            border: isSelected
-                                ? Border.all(color: OmiColors.accent, width: 2)
-                                : (isSelectionMode && !isEligible)
-                                    ? Border.all(color: OmiColors.border, width: 1)
                                     : null,
                           ),
-                          child: ClipRRect(borderRadius: OmiRadius.xlAll, child: _buildCardContent(context, onTap)),
+                          child: OmiGlassEdge(
+                            glow: isSelected ? OmiColors.accent : null,
+                            child: ClipRRect(
+                              borderRadius: BorderRadius.circular(OmiStone.cardRadius),
+                              child: _buildCardContent(context, onTap),
+                            ),
+                          ),
                         ),
                       ),
                     ),
@@ -582,11 +584,8 @@ class _ConversationListItemState extends State<ConversationListItem> {
               crossAxisAlignment: CrossAxisAlignment.start,
               children: [
                 if (!discarded)
-                  Container(
-                    width: 36,
-                    height: 36,
-                    decoration: BoxDecoration(color: OmiColors.surface2, borderRadius: OmiRadius.mdAll),
-                    alignment: Alignment.center,
+                  OmiIconTile(
+                    size: 40,
                     child: Text(
                       widget.conversation.structured.getEmoji(),
                       style: const TextStyle(fontSize: 20, fontWeight: FontWeight.w500),
@@ -670,7 +669,7 @@ class _ConversationListItemState extends State<ConversationListItem> {
       width: double.infinity,
       height: double.infinity,
       alignment: Alignment.center,
-      decoration: BoxDecoration(color: Colors.black.withValues(alpha: 0.6), borderRadius: OmiRadius.xlAll),
+      decoration: BoxDecoration(color: Colors.black.withValues(alpha: 0.6), borderRadius: BorderRadius.circular(OmiStone.cardRadius)),
       child: const MergingIndicator(),
     );
   }

@@ -1505,7 +1505,7 @@
     "additionalSampleIndex": "További minta {index}",
     "durationSeconds": "Időtartam: {seconds} másodperc",
     "additionalSpeechSampleRemoved": "További hangminta eltávolítva",
-    "consentDataMessage": "A folytatással beszélgetéseit, felvételeit és személyes adatait biztonságosan tároljuk szervereinken. Hangfelvételeit és átiratait harmadik féltől származó AI szolgáltatások dolgozzák fel (beleértve a Deepgramot az átíráshoz és az OpenAI-t az elemzéshez), hogy AI-alapú betekintéseket nyújtsunk Önnek és az alkalmazás összes funkcióját biztosítsuk.",
+    "consentDataMessage": "A folytatással elfogadod, hogy a beszélgetéseidet, felvételeidet és személyes adataidat biztonságosan tároljuk a cutstone record szervereden. A felvételek átírása a telefonodon történik, így a hangod a készülékeden marad, hacsak be nem kapcsolod a felhőalapú átírást a Beállításokban. A memo a Maple AI-n, egy privát és titkosított MI-szolgáltatáson keresztül olvassa az átiratokat, hogy összefoglalókat írjon, feladatokat találjon és válaszoljon a kérdéseidre.",
     "tasksEmptyStateMessage": "Feladat létrehozásához kezdj beszélgetést.",
     "clearChatAction": "Chat törlése",
     "enableApps": "Alkalmazások engedélyezése",

@@ -4914,7 +4914,7 @@ class AppLocalizationsSv extends AppLocalizations {
 
   @override
   String get consentDataMessage =>
-      'Genom att fortsätta kommer dina konversationer, inspelningar och personlig information att lagras säkert på våra servrar. Dina ljudinspelningar och transkriptioner behandlas av AI-tjänster från tredje part (inklusive Deepgram för transkription och OpenAI för analys) för att ge dig AI-drivna insikter och aktivera alla appfunktioner.';
+      'Genom att fortsätta godkänner du att dina samtal, inspelningar och personuppgifter lagras säkert på din cutstone record-server. Inspelningar transkriberas på din telefon, så ditt ljud stannar på enheten om du inte slår på molntranskribering i Inställningar. memo läser dina transkriptioner via Maple AI, en privat och krypterad AI-tjänst, för att skriva sammanfattningar, hitta uppgifter och svara på dina frågor.';
 
   @override
   String get tasksEmptyStateMessage => 'Starta ett samtal för att skapa en uppgift.';

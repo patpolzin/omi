@@ -58,10 +58,10 @@ class AppsPageState extends State<AppsPage> with AutomaticKeepAliveClientMixin {
   Widget build(BuildContext context) {
     super.build(context); // Required for AutomaticKeepAliveClientMixin
     return Scaffold(
-      backgroundColor: OmiColors.surface0,
+      backgroundColor: Colors.transparent,
       appBar: widget.showAppBar
           ? AppBar(
-              backgroundColor: OmiColors.surface0,
+              backgroundColor: Colors.transparent,
               leading: const OmiBackButton(),
               title: Text(context.l10n.apps),
               centerTitle: true,

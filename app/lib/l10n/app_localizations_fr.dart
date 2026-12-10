@@ -4962,7 +4962,7 @@ class AppLocalizationsFr extends AppLocalizations {
 
   @override
   String get consentDataMessage =>
-      'En continuant, vos conversations, enregistrements et informations personnelles seront stockés en toute sécurité sur nos serveurs. Vos enregistrements audio et transcriptions sont traités par des services d\'IA tiers (notamment Deepgram pour la transcription et OpenAI pour l\'analyse) afin de vous fournir des informations alimentées par l\'IA et d\'activer toutes les fonctionnalités de l\'application.';
+      'En continuant, vous acceptez que vos conversations, enregistrements et informations personnelles soient stockés en toute sécurité sur votre serveur cutstone record. Les enregistrements sont transcrits sur votre téléphone : votre audio reste donc sur votre appareil, sauf si vous activez la transcription dans le cloud dans les Réglages. memo lit vos transcriptions via Maple AI, un service d\'IA privé et chiffré, pour rédiger des résumés, repérer des tâches et répondre à vos questions.';
 
   @override
   String get tasksEmptyStateMessage => 'Démarrez une conversation pour créer une tâche.';

@@ -4920,7 +4920,7 @@ class AppLocalizationsLv extends AppLocalizations {
 
   @override
   String get consentDataMessage =>
-      'Turpinot, jūsu sarunas, ieraksti un personiskā informācija tiks droši glabāta mūsu serveros. Jūsu audio ieraksti un transkripcijas tiek apstrādātas ar trešo pušu AI pakalpojumiem (ieskaitot Deepgram transkripcijai un OpenAI analīzei), lai sniegtu jums AI vadītus ieskatus un iespējotu visas lietotnes funkcijas.';
+      'Turpinot jūs piekrītat, ka jūsu sarunas, ieraksti un personiskā informācija tiek droši glabāta jūsu cutstone record serverī. Ieraksti tiek transkribēti jūsu tālrunī, tāpēc audio paliek jūsu ierīcē, ja vien Iestatījumos neieslēdzat transkribēšanu mākonī. memo lasa jūsu transkripcijas, izmantojot Maple AI — privātu un šifrētu MI pakalpojumu —, lai rakstītu kopsavilkumus, atrastu uzdevumus un atbildētu uz jūsu jautājumiem.';
 
   @override
   String get tasksEmptyStateMessage => 'Sāciet sarunu, lai izveidotu uzdevumu.';

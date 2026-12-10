@@ -427,17 +427,30 @@ class _HomeRecordButtonState extends State<HomeRecordButton> {
               width: 62,
               height: 62,
               alignment: Alignment.center,
+              // A dark stone orb inside a turquoise ring, the same in both modes; the ring glows
+              // brighter while the phone records.
               decoration: BoxDecoration(
-                color: OmiColors.surface1,
                 shape: BoxShape.circle,
-                border: Border.all(color: OmiColors.border, width: 1),
+                gradient: const RadialGradient(
+                  center: Alignment(-0.3, -0.4),
+                  radius: 0.9,
+                  colors: [Color(0xFF2E3338), Color(0xFF0B0D0F)],
+                ),
+                border: Border.all(color: OmiPalette.dark.accent, width: 2),
+                boxShadow: [
+                  BoxShadow(
+                    color: OmiPalette.dark.accent.withValues(alpha: isRecording ? 0.7 : 0.4),
+                    blurRadius: isRecording ? 22 : 14,
+                  ),
+                  OmiGem.glow(blur: 10),
+                ],
               ),
               child: isRecording
                   ? Container(
                       width: 18,
                       height: 18,
-                      decoration: BoxDecoration(
-                        color: OmiColors.textPrimary,
+                      decoration: const BoxDecoration(
+                        color: Colors.white,
                         borderRadius: _stopGlyphRadius,
                       ),
                     )
@@ -446,7 +459,11 @@ class _HomeRecordButtonState extends State<HomeRecordButton> {
                       : Container(
                           width: 20,
                           height: 20,
-                          decoration: BoxDecoration(color: OmiColors.textPrimary, shape: BoxShape.circle),
+                          decoration: BoxDecoration(
+                            shape: BoxShape.circle,
+                            gradient: OmiGem.gradient,
+                            boxShadow: [BoxShadow(color: OmiColors.accent.withValues(alpha: 0.8), blurRadius: 8)],
+                          ),
                         ),
             ),
           ),

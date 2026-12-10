@@ -630,7 +630,7 @@ class _DeviceSettingsState extends State<DeviceSettings> {
     final deviceStreaming = capture != null && deviceSource != null && deviceSource != 'phone';
 
     return Scaffold(
-      backgroundColor: OmiColors.surface0,
+      backgroundColor: Colors.transparent,
       appBar: AppBar(leading: const OmiBackButton(), title: Text(context.l10n.deviceSettings)),
       body: ListView(
         padding: const EdgeInsets.fromLTRB(OmiSpacing.md, OmiSpacing.xs, OmiSpacing.md, 48),

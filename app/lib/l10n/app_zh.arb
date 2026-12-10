@@ -1508,7 +1508,7 @@
     "additionalSampleIndex": "附加样本 {index}",
     "durationSeconds": "时长: {seconds} 秒",
     "additionalSpeechSampleRemoved": "已删除附加语音样本",
-    "consentDataMessage": "继续即表示您的对话、录音和个人信息将安全存储在我们的服务器上。您的音频录音和转录由第三方AI服务处理（包括用于转录的Deepgram和用于分析的OpenAI），以为您提供AI驱动的洞察并启用所有应用功能。",
+    "consentDataMessage": "继续即表示你同意将你的对话、录音和个人信息安全地存储在你的 cutstone record 服务器上。录音会在你的手机上转写，因此除非你在设置中开启云端转写，否则音频会留在你的设备上。memo 通过 Maple AI（一项私密且加密的 AI 服务）读取你的转写内容，用于撰写摘要、找出待办事项并回答你的问题。",
     "tasksEmptyStateMessage": "开始对话以创建任务。",
     "clearChatAction": "清除聊天",
     "enableApps": "启用应用",

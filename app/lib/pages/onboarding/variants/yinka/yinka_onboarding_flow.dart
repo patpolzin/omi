@@ -200,7 +200,7 @@ class _YinkaOnboardingFlowState extends State<YinkaOnboardingFlow> {
       child: GestureDetector(
         onTap: () => FocusScope.of(context).unfocus(),
         child: Scaffold(
-          backgroundColor: OmiColors.surface0,
+          backgroundColor: Colors.transparent,
           body: OnboardingStepLayout(
             reserveHeader: _index == kConnectOmiPage,
             onBack: previous == null ? null : _goBack,

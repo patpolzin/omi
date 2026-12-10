@@ -4828,7 +4828,7 @@ class AppLocalizationsJa extends AppLocalizations {
 
   @override
   String get consentDataMessage =>
-      '続行することで、会話、録音、個人情報は安全に当社のサーバーに保存されます。音声録音と文字起こしは、サードパーティのAIサービス（文字起こし用のDeepgramと分析用のOpenAIを含む）によって処理され、AI駆動のインサイトを提供し、すべてのアプリ機能を有効にします。';
+      '続行すると、会話、録音、個人情報があなたの cutstone record サーバーに安全に保存されることに同意したものとみなされます。録音はスマートフォン上で文字起こしされるため、設定でクラウド文字起こしをオンにしない限り、音声は端末から出ません。memo は、プライベートで暗号化された AI サービスである Maple AI を通じて文字起こしを読み、要約の作成、タスクの抽出、質問への回答を行います。';
 
   @override
   String get tasksEmptyStateMessage => '会話を始めてタスクを作成しましょう。';

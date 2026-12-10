@@ -2,6 +2,8 @@ import 'package:flutter/cupertino.dart';
 import 'package:flutter/foundation.dart';
 import 'package:flutter/material.dart';
 
+import 'package:omi/ui/components/omi_stone.dart';
+
 /// A page route that keeps the platform's own transition and back gesture: a
 /// [CupertinoPageRoute] on iOS (edge-swipe back works) and a [MaterialPageRoute] elsewhere.
 ///
@@ -19,11 +21,13 @@ Route<T> omiPageRoute<T>({
   bool fullscreenDialog = false,
   bool maintainState = true,
 }) {
+  // Every page stands on stone (see OmiStonePage).
+  Widget stoned(BuildContext context) => OmiStonePage(child: builder(context));
   switch (defaultTargetPlatform) {
     case TargetPlatform.iOS:
     case TargetPlatform.macOS:
       return CupertinoPageRoute<T>(
-        builder: builder,
+        builder: stoned,
         settings: settings,
         fullscreenDialog: fullscreenDialog,
         maintainState: maintainState,
@@ -33,7 +37,7 @@ Route<T> omiPageRoute<T>({
     case TargetPlatform.linux:
     case TargetPlatform.windows:
       return MaterialPageRoute<T>(
-        builder: builder,
+        builder: stoned,
         settings: settings,
         fullscreenDialog: fullscreenDialog,
         maintainState: maintainState,

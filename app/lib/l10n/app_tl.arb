@@ -5783,7 +5783,7 @@
     "@additionalSpeechSampleRemoved": {
         "description": "Confirmation message when an additional speech sample is deleted"
     },
-    "consentDataMessage": "Sa pagpapatuloy, ang iyong mga pag-uusap, recording, at personal na impormasyon ay ligtas na maiimbak sa aming mga server. Ang iyong mga audio recording at transcript ay pinoproseso ng third-party na mga serbisyo ng AI (kabilang ang Deepgram para sa transcription at OpenAI para sa analysis) upang mabigyan ka ng AI-powered na mga insight at ma-enable ang lahat ng feature ng app.",
+    "consentDataMessage": "Sa pagpapatuloy, sumasang-ayon ka na ligtas na itatago ang iyong mga usapan, recording at personal na impormasyon sa iyong cutstone record server. Tina-transcribe ang mga recording sa iyong telepono, kaya nananatili ang iyong audio sa device mo maliban kung i-on mo ang cloud transcription sa Settings. Binabasa ng memo ang iyong mga transcript sa pamamagitan ng Maple AI, isang pribado at naka-encrypt na serbisyong AI, para magsulat ng mga buod, maghanap ng mga gawain at sagutin ang iyong mga tanong.",
     "@consentDataMessage": {
         "description": "Consent message explaining how user data will be stored and used"
     },

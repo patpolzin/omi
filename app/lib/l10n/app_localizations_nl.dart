@@ -4924,7 +4924,7 @@ class AppLocalizationsNl extends AppLocalizations {
 
   @override
   String get consentDataMessage =>
-      'Door verder te gaan worden uw gesprekken, opnames en persoonlijke informatie veilig opgeslagen op onze servers. Uw audio-opnames en transcripties worden verwerkt door AI-diensten van derden (waaronder Deepgram voor transcriptie en OpenAI voor analyse) om u AI-gestuurde inzichten te bieden en alle app-functies mogelijk te maken.';
+      'Door verder te gaan, ga je ermee akkoord dat je gesprekken, opnames en persoonlijke gegevens veilig worden opgeslagen op je cutstone record-server. Opnames worden op je telefoon getranscribeerd, dus je audio blijft op je apparaat tenzij je cloudtranscriptie inschakelt in Instellingen. memo leest je transcripties via Maple AI, een privé en versleutelde AI-dienst, om samenvattingen te schrijven, taken te vinden en je vragen te beantwoorden.';
 
   @override
   String get tasksEmptyStateMessage => 'Begin een gesprek om een taak aan te maken.';

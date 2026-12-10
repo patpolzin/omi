@@ -4912,7 +4912,7 @@ class AppLocalizationsNo extends AppLocalizations {
 
   @override
   String get consentDataMessage =>
-      'Ved å fortsette vil samtalene, opptakene og den personlige informasjonen din bli lagret sikkert på våre servere. Lydopptakene og transkripsjonene dine behandles av tredjeparts AI-tjenester (inkludert Deepgram for transkripsjon og OpenAI for analyse) for å gi deg AI-drevne innsikter og aktivere alle appfunksjoner.';
+      'Ved å fortsette godtar du at samtalene, opptakene og personopplysningene dine lagres trygt på cutstone record-serveren din. Opptak transkriberes på telefonen din, så lyden din blir på enheten med mindre du slår på skytranskribering i Innstillinger. memo leser transkripsjonene dine via Maple AI, en privat og kryptert AI-tjeneste, for å skrive sammendrag, finne oppgaver og svare på spørsmålene dine.';
 
   @override
   String get tasksEmptyStateMessage => 'Start en samtale for å opprette en oppgave.';

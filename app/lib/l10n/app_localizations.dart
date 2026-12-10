@@ -9318,7 +9318,7 @@ abstract class AppLocalizations {
   /// Consent message explaining how user data will be stored and used
   ///
   /// In en, this message translates to:
-  /// **'By continuing, your conversations, recordings, and personal information will be securely stored on our servers. Your audio recordings and transcripts are processed by third-party AI services — Deepgram for transcription and OpenAI for analysis — to provide you with AI-powered insights and enable all app features.'**
+  /// **'By continuing, you agree that your conversations, recordings and personal information are stored securely on your cutstone record server. Recordings are transcribed on your phone, so your audio stays on your device unless you turn on cloud transcription in Settings. memo reads your transcripts through Maple AI, a private and encrypted AI service, to write summaries, find tasks and answer your questions.'**
   String get consentDataMessage;
 
   /// Guidance on the empty Tasks tab: start a conversation to create a task.

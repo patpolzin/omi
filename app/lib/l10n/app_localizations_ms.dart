@@ -4927,7 +4927,7 @@ class AppLocalizationsMs extends AppLocalizations {
 
   @override
   String get consentDataMessage =>
-      'Dengan meneruskan, perbualan, rakaman dan maklumat peribadi anda akan disimpan dengan selamat di pelayan kami. Rakaman audio dan transkrip anda diproses oleh perkhidmatan AI pihak ketiga (termasuk Deepgram untuk transkripsi dan OpenAI untuk analisis) untuk memberikan anda pandangan dikuasakan AI dan membolehkan semua ciri aplikasi.';
+      'Dengan meneruskan, anda bersetuju bahawa perbualan, rakaman dan maklumat peribadi anda disimpan dengan selamat pada pelayan cutstone record anda. Rakaman ditranskripsikan pada telefon anda, jadi audio anda kekal pada peranti melainkan anda menghidupkan transkripsi awan dalam Tetapan. memo membaca transkrip anda melalui Maple AI, perkhidmatan AI yang peribadi dan disulitkan, untuk menulis ringkasan, mencari tugasan dan menjawab soalan anda.';
 
   @override
   String get tasksEmptyStateMessage => 'Mulakan perbualan untuk mencipta tugasan.';

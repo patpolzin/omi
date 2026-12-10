@@ -4829,7 +4829,7 @@ class AppLocalizationsKo extends AppLocalizations {
 
   @override
   String get consentDataMessage =>
-      '계속하면 대화, 녹음 및 개인 정보가 서버에 안전하게 저장됩니다. 오디오 녹음 및 텍스트 변환은 제3자 AI 서비스(전사를 위한 Deepgram 및 분석을 위한 OpenAI 포함)에 의해 처리되어 AI 기반 인사이트를 제공하고 모든 앱 기능을 활성화합니다.';
+      '계속하면 대화, 녹음 및 개인 정보가 사용자의 cutstone record 서버에 안전하게 저장되는 데 동의하게 됩니다. 녹음은 휴대폰에서 텍스트로 변환되므로, 설정에서 클라우드 변환을 켜지 않는 한 오디오는 기기에 남아 있습니다. memo는 비공개 암호화 AI 서비스인 Maple AI를 통해 기록을 읽고 요약을 작성하며 할 일을 찾고 질문에 답합니다.';
 
   @override
   String get tasksEmptyStateMessage => '대화를 시작하여 할 일을 만드세요.';

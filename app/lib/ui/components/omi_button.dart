@@ -3,6 +3,7 @@ import 'dart:async';
 import 'package:flutter/material.dart';
 
 import 'package:omi/ui/components/omi_spinner.dart';
+import 'package:omi/ui/components/omi_stone.dart';
 import 'package:omi/ui/omi_tokens.dart';
 
 /// What a button does, which decides how loud it is.
@@ -250,7 +251,9 @@ class _OmiButtonState extends State<OmiButton> {
   Widget build(BuildContext context) {
     final compact = widget.size == OmiButtonSize.compact;
     final enabled = widget.onPressed != null;
-    final colors = _colors(enabled);
+    // The primary action wears the gem: marble, gloss and glow, with white text.
+    final gem = enabled && widget.colors == null && widget.variant == OmiButtonVariant.primary;
+    final colors = gem ? (background: Colors.transparent, foreground: OmiGem.foreground) : _colors(enabled);
     final visualHeight = widget.height ?? (compact ? 36.0 : 48.0);
     final baseStyle = compact ? OmiType.subhead : OmiType.callout;
     // A label with no family drops the surrounding face. Keep it so a themed
@@ -258,6 +261,7 @@ class _OmiButtonState extends State<OmiButton> {
     final ambient = DefaultTextStyle.of(context).style;
     final textStyle = (widget.labelStyle ?? baseStyle.copyWith(fontWeight: FontWeight.w600)).copyWith(
       color: colors.foreground,
+      shadows: gem ? OmiGem.textShadow : null,
       fontFamily: widget.labelStyle?.fontFamily ?? ambient.fontFamily,
       fontFamilyFallback: widget.labelStyle?.fontFamilyFallback ?? ambient.fontFamilyFallback,
     );
@@ -306,10 +310,20 @@ class _OmiButtonState extends State<OmiButton> {
         padding: WidgetStatePropertyAll(EdgeInsets.symmetric(horizontal: horizontalPadding)),
         minimumSize: WidgetStatePropertyAll(Size(widget.width ?? visualHeight, visualHeight)),
         fixedSize: widget.width != null ? WidgetStatePropertyAll(Size(widget.width!, visualHeight)) : null,
-        shape: const WidgetStatePropertyAll(RoundedRectangleBorder(borderRadius: OmiRadius.mdAll)),
+        // Capsules, like polished stones; a toolbar button keeps its squarer card shape.
+        shape: WidgetStatePropertyAll(widget.variant == OmiButtonVariant.toolbar
+            ? const RoundedRectangleBorder(borderRadius: OmiRadius.mdAll)
+            : const StadiumBorder()),
         // A visual under 44pt gets padded out to a 48pt target; a 48pt button needs no padding.
         tapTargetSize: visualHeight < 44 ? MaterialTapTargetSize.padded : MaterialTapTargetSize.shrinkWrap,
         textStyle: WidgetStatePropertyAll(textStyle),
+        // Built inside the visual bounds, so a padded tap target does not grow the stone.
+        backgroundBuilder: gem
+            ? (context, states, child) => DecoratedBox(
+                  decoration: OmiGem.decoration(),
+                  child: DecoratedBox(position: DecorationPosition.foreground, decoration: OmiGem.gloss(), child: child),
+                )
+            : null,
       ),
       child: content,
     );

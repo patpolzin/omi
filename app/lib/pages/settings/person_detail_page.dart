@@ -127,7 +127,7 @@ class _PersonDetailPageState extends State<PersonDetailPage> {
     final index = provider.people.indexWhere((p) => p.id == widget.personId);
     if (index == -1) {
       return Scaffold(
-        backgroundColor: OmiColors.surface0,
+        backgroundColor: Colors.transparent,
         appBar: AppBar(leading: const OmiBackButton(), title: Text(l10n.people)),
         body: OmiEmptyState(icon: Icons.person_off_outlined, title: l10n.noPeopleYet),
       );
@@ -137,7 +137,7 @@ class _PersonDetailPageState extends State<PersonDetailPage> {
     final samples = person.speechSamples ?? const <String>[];
     final transcripts = person.speechSampleTranscripts ?? const <String>[];
     return Scaffold(
-      backgroundColor: OmiColors.surface0,
+      backgroundColor: Colors.transparent,
       appBar: AppBar(
         leading: const OmiBackButton(),
         actions: [

@@ -56,12 +56,12 @@ class _UpdateAppPageState extends State<UpdateAppPage> {
             FocusScope.of(context).unfocus();
           },
           child: Scaffold(
-            backgroundColor: OmiColors.surface0,
+            backgroundColor: Colors.transparent,
             extendBody: true,
             appBar: AppBar(
               leading: const OmiBackButton(),
               title: Text(l10n.manageYourApp),
-              backgroundColor: OmiColors.surface0,
+              backgroundColor: Colors.transparent,
               actions: [
                 if (provider.selectedCapabilities.any((c) => c.id == 'external_integration') &&
                     provider.chatToolsManifestUrlController.text.isNotEmpty)

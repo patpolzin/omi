@@ -255,7 +255,7 @@ class _AddMcpServerPageState extends State<AddMcpServerPage> with WidgetsBinding
   void _showConnectedApp(App app, {bool announce = true}) {
     if (!mounted || ModalRoute.of(context)?.isCurrent != true) return;
     if (announce) OmiFeedback.confirm(context, context.l10n.mcpServerConnected(app.chatTools?.length ?? 0));
-    Navigator.of(context).pushReplacement(MaterialPageRoute<void>(builder: (_) => AppDetailPage(app: app)));
+    Navigator.of(context).pushReplacement(omiPageRoute<void>(builder: (_) => AppDetailPage(app: app)));
   }
 
   void _showError(String message) {
@@ -267,9 +267,9 @@ class _AddMcpServerPageState extends State<AddMcpServerPage> with WidgetsBinding
   Widget build(BuildContext context) {
     final l10n = context.l10n;
     return Scaffold(
-      backgroundColor: OmiColors.surface0,
+      backgroundColor: Colors.transparent,
       appBar: AppBar(
-        backgroundColor: OmiColors.surface0,
+        backgroundColor: Colors.transparent,
         title: Text(l10n.addMcpServer, style: OmiType.body),
         leading: const OmiBackButton(),
       ),

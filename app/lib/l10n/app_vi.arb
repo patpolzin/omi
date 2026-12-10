@@ -1505,7 +1505,7 @@
     "additionalSampleIndex": "Mẫu bổ sung {index}",
     "durationSeconds": "Thời lượng: {seconds} giây",
     "additionalSpeechSampleRemoved": "Đã xóa mẫu giọng nói bổ sung",
-    "consentDataMessage": "Bằng cách tiếp tục, các cuộc trò chuyện, bản ghi âm và thông tin cá nhân của bạn sẽ được lưu trữ an toàn trên máy chủ của chúng tôi. Bản ghi âm và bản phiên âm của bạn được xử lý bởi các dịch vụ AI bên thứ ba (bao gồm Deepgram cho phiên âm và OpenAI cho phân tích) để cung cấp cho bạn thông tin chi tiết được hỗ trợ bởi AI và kích hoạt tất cả các tính năng ứng dụng.",
+    "consentDataMessage": "Khi tiếp tục, bạn đồng ý rằng các cuộc trò chuyện, bản ghi âm và thông tin cá nhân của bạn được lưu trữ an toàn trên máy chủ cutstone record của bạn. Bản ghi âm được chép lời ngay trên điện thoại, nên âm thanh của bạn vẫn ở trên thiết bị trừ khi bạn bật chép lời trên đám mây trong Cài đặt. memo đọc bản chép lời của bạn qua Maple AI, một dịch vụ AI riêng tư và được mã hóa, để viết tóm tắt, tìm việc cần làm và trả lời câu hỏi của bạn.",
     "tasksEmptyStateMessage": "Bắt đầu cuộc trò chuyện để tạo nhiệm vụ.",
     "clearChatAction": "Xóa cuộc trò chuyện",
     "enableApps": "Kích hoạt ứng dụng",

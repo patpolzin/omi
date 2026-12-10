@@ -185,7 +185,7 @@ class MemoriesPageState extends State<MemoriesPage> with AutomaticKeepAliveClien
         // built during a scroll cost O(all memories).
         final visibleMemories = provider.filteredMemories;
         return Scaffold(
-          backgroundColor: OmiColors.surface0,
+          backgroundColor: Colors.transparent,
           appBar: AppBar(leading: const OmiBackButton(), title: Text(context.l10n.memories)),
           body: Stack(
             children: [
