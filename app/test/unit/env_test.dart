@@ -138,7 +138,8 @@ void main() {
         'https://arbitrary.example.test/',
         // Widening local_dev must not widen the production family. A tailnet
         // is private to its owner, which is the whole reason local_dev takes
-        // one -- and the whole reason a shipped build must not.
+        // one -- and the whole reason a shipped build must not, unless that
+        // build was compiled with that exact address (see the group below).
         'https://device.tailnet-abc123.ts.net/',
       ]) {
         expect(
@@ -147,6 +148,87 @@ void main() {
           reason: endpoint,
         );
       }
+    });
+
+    // cutstone record ships production builds against its own backend, which
+    // Codemagic compiles into `.env` as API_BASE_URL. That one address is the
+    // build's pinned authority; anything else is still rejected.
+    group('production pinned to the build API_BASE_URL', () {
+      const buildUrl = 'https://cutstone.tailnet-abc123.ts.net/';
+
+      test('accepts the https address compiled into the build', () {
+        for (final configured in [buildUrl, 'https://cutstone.tailnet-abc123.ts.net']) {
+          expect(
+            () => Env.validateStartupRouting(
+              productionFamily: true,
+              configuredApiBaseUrl: configured,
+              buildApiBaseUrl: buildUrl,
+            ),
+            returnsNormally,
+            reason: configured,
+          );
+        }
+      });
+
+      test('rejects any address other than the compiled one, including api.omi.me', () {
+        for (final configured in [
+          'https://api.omi.me/',
+          'https://other.tailnet-abc123.ts.net/',
+          'https://arbitrary.example.test/',
+          'http://cutstone.tailnet-abc123.ts.net/',
+        ]) {
+          expect(
+            () => Env.validateStartupRouting(
+              productionFamily: true,
+              configuredApiBaseUrl: configured,
+              buildApiBaseUrl: buildUrl,
+            ),
+            throwsStateError,
+            reason: configured,
+          );
+        }
+      });
+
+      test('ignores a compiled address that is not https with a host', () {
+        for (final compiled in [
+          'http://cutstone.tailnet-abc123.ts.net/',
+          'https://user:secret@cutstone.tailnet-abc123.ts.net/',
+          'cutstone.tailnet-abc123.ts.net',
+          '   ',
+        ]) {
+          expect(Env.pinnedProductionApiBaseUrl(compiled), isNull, reason: compiled);
+          expect(
+            () => Env.validateStartupRouting(
+              productionFamily: true,
+              configuredApiBaseUrl: compiled,
+              buildApiBaseUrl: compiled,
+            ),
+            throwsStateError,
+            reason: compiled,
+          );
+          expect(
+            () => Env.validateStartupRouting(
+              productionFamily: true,
+              configuredApiBaseUrl: Env.productionApiBaseUrl,
+              buildApiBaseUrl: compiled,
+            ),
+            returnsNormally,
+            reason: compiled,
+          );
+        }
+      });
+
+      test('does not widen mobile beta', () {
+        expect(
+          () => Env.validateStartupRouting(
+            productionFamily: true,
+            configuredProfile: AppEnvironmentProfile.mobileBeta,
+            configuredApiBaseUrl: buildUrl,
+            buildApiBaseUrl: buildUrl,
+          ),
+          throwsStateError,
+        );
+      });
     });
 
     test('local dev accepts loopback and every private-network range, including CGNAT', () {

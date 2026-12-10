@@ -51,7 +51,9 @@ in this repository.
 3. Code signing identities: generate or upload an Apple Distribution certificate, then fetch the
    App Store profiles for the three bundle IDs above.
 4. Environment variables: create a group `cutstone_record` with `CUTSTONE_API_BASE_URL`, the HTTPS
-   address of your backend (for example `https://<machine>.<tailnet>.ts.net/`).
+   address of your backend (for example `https://<machine>.<tailnet>.ts.net/`). The app treats
+   this address as the one backend it may talk to: at launch it accepts only this `https://`
+   address and stops on any other.
 5. Start the **cutstone record to TestFlight** workflow. It numbers the build one above the latest
    TestFlight build and submits it to TestFlight.
 
