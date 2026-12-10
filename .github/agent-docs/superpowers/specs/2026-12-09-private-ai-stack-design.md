@@ -161,6 +161,11 @@ fork), closes every route by which raw audio reaches Omi's speech service:
 The on-device background transcriber runs without the PostHog experiment and starts
 enabled. With the switch off, behavior is identical to upstream.
 
+The Transcription settings page follows the switch. For the default source it says
+audio is processed locally, in place of the premium-minutes and speaker-label text that
+describes Omi's speech service, and it offers the hosted Parakeet engine only when that
+was chosen earlier: the engine choice changes nothing when live speech never reaches Omi.
+
 ### 3. Phone: stored recordings transcribed on the phone
 
 `LocalWalSync.addExternalWal` is the one seam every recording from outside the live
