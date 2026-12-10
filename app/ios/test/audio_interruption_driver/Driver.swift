@@ -83,11 +83,11 @@ final class Driver: UIViewController {
             label.text = "Local CallKit test requires this helper's microphone grant."
             return
         }
-        label.text = "Omi Local Test\nLocal CallKit audio only. No external call."
+        label.text = "cutstone record Local Test\nLocal CallKit audio only. No external call."
         backgroundTask = UIApplication.shared.beginBackgroundTask { [weak self] in
             self?.abortLocalCall("background_time_expired")
         }
-        let config = CXProviderConfiguration(localizedName: "Omi Local Test")
+        let config = CXProviderConfiguration(localizedName: "cutstone record Local Test")
         config.includesCallsInRecents = false
         config.supportsVideo = false
         config.maximumCallGroups = 1
@@ -142,7 +142,7 @@ final class Driver: UIViewController {
         terminal = true
         cleanupTask?.cancel(); cleanupTask = nil
         record("completed")
-        label.text = "Omi Local Test ended.\nCallKit released audio; check the microphone trace."
+        label.text = "cutstone record Local Test ended.\nCallKit released audio; check the microphone trace."
         callProvider?.invalidate(); callProvider = nil
         endBackgroundTask()
     }
@@ -274,7 +274,7 @@ extension Driver: CXProviderDelegate {
             // CallKit owns activation. Never call setActive(true) here.
             record("local_call_audio_configured")
             let update = CXCallUpdate()
-            update.localizedCallerName = "Omi Local Test"
+            update.localizedCallerName = "cutstone record Local Test"
             update.remoteHandle = CXHandle(type: .generic, value: "omi-local-test")
             update.hasVideo = false
             update.supportsHolding = false; update.supportsGrouping = false; update.supportsUngrouping = false

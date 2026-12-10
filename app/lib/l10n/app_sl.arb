@@ -2,7 +2,7 @@
     "@@locale": "sl",
     "sessionExpiredSignInAgain": "Seja je potekla — znova se prijavite.",
     "@@last_modified": "2024-12-26",
-    "appTitle": "Omi",
+    "appTitle": "cutstone record",
     "@appTitle": {
         "description": "The app title displayed in various places"
     },
@@ -158,7 +158,7 @@
     "@editPerson": {
         "description": "Title for edit person dialog"
     },
-    "createPersonHint": "Ustvari novo osebo in nauči Omi, da prepozna tudi njihov glas!",
+    "createPersonHint": "Ustvari novo osebo in nauči cutstone record, da prepozna tudi njihov glas!",
     "@createPersonHint": {
         "description": "Hint text for creating a person"
     },
@@ -212,7 +212,7 @@
     "@couldNotAccessFile": {
         "description": "Error when file access fails"
     },
-    "askOmi": "Vprašaj Omi",
+    "askOmi": "Vprašaj cutstone record",
     "@askOmi": {
         "description": "Shortcut to ask Omi a question"
     },
@@ -350,7 +350,7 @@
     "@noMessagesYet": {
         "description": "Empty chat state message"
     },
-    "deletingMessages": "Brisanje vaših sporočil iz Ominega pomnenja…",
+    "deletingMessages": "Brisanje vaših sporočil iz cutstone recordnega pomnenja…",
     "@deletingMessages": {
         "description": "Loading text when clearing chat"
     },
@@ -390,7 +390,7 @@
     "@maxFilesLimit": {
         "description": "Max files upload warning"
     },
-    "chatWithOmi": "Klepetaj z Omi",
+    "chatWithOmi": "Klepetaj z cutstone record",
     "@chatWithOmi": {
         "description": "Chat share subject"
     },
@@ -426,7 +426,7 @@
     "@unableToFetchApps": {
         "description": "Error when apps fail to load"
     },
-    "aboutOmi": "O Omi",
+    "aboutOmi": "O cutstone record",
     "@aboutOmi": {
         "description": "About page title"
     },
@@ -549,7 +549,7 @@
     "offlineSync": "Sinhroniziranje brez povezave",
     "autoSync": "Samodejna sinhronizacija",
     "autoSyncDescription": "Samodejno sinhroniziraj posnetke brez povezave, ko se naprava poveže",
-    "omiButtonActions": "Dejanja gumba Omi",
+    "omiButtonActions": "Dejanja gumba cutstone record",
     "@offlineSync": {
         "description": "Page title for offline sync"
     },
@@ -573,7 +573,7 @@
     "@developerSettings": {
         "description": "Title for developer settings page"
     },
-    "getOmiForMac": "Prenesite Omi za Mac",
+    "getOmiForMac": "Prenesite cutstone record za Mac",
     "@getOmiForMac": {
         "description": "Mac app download link"
     },
@@ -681,7 +681,7 @@
     "@unpairAndForget": {
         "description": "Unpair and forget device button"
     },
-    "deviceDisconnectedMessage": "Vaš Omi je bil odklopljen 😔",
+    "deviceDisconnectedMessage": "Vaš cutstone record je bil odklopljen 😔",
     "@deviceDisconnectedMessage": {
         "description": "Message shown when device is disconnected"
     },
@@ -701,7 +701,7 @@
     "@deviceNotConnected": {
         "description": "Device not connected header"
     },
-    "connectDeviceMessage": "Povežite svojo Omi napravo za dostop\ndo nastavitev naprave in prilagoditve",
+    "connectDeviceMessage": "Povežite svojo cutstone record napravo za dostop\ndo nastavitev naprave in prilagoditve",
     "@connectDeviceMessage": {
         "description": "Message encouraging user to connect device"
     },
@@ -833,7 +833,7 @@
     "@conversationTimeout": {
         "description": "Conversation timeout feature name"
     },
-    "conversationTimeoutConfig": "Kako dolgo Omi čaka v tišini, preden konča pogovor",
+    "conversationTimeoutConfig": "Kako dolgo cutstone record čaka v tišini, preden konča pogovor",
     "@conversationTimeoutConfig": {
         "description": "Conversation timeout configuration subtitle"
     },
@@ -865,7 +865,7 @@
     "@docs": {
         "description": "Documentation button text"
     },
-    "yourOmiInsights": "Vaši Omi uvidi",
+    "yourOmiInsights": "Vaši cutstone record uvidi",
     "@yourOmiInsights": {
         "description": "Usage page title"
     },
@@ -889,7 +889,7 @@
     "@noActivityYet": {
         "description": "Empty state title"
     },
-    "startConversationToSeeInsights": "Začnite pogovor z Omi\nda vidite svoje uvide v uporabi tukaj.",
+    "startConversationToSeeInsights": "Začnite pogovor z cutstone record\nda vidite svoje uvide v uporabi tukaj.",
     "@startConversationToSeeInsights": {
         "description": "Empty state description"
     },
@@ -897,7 +897,7 @@
     "@listening": {
         "description": "Listening stat title"
     },
-    "listeningSubtitle": "Skupni čas, ko je Omi aktivno poslušal.",
+    "listeningSubtitle": "Skupni čas, ko je cutstone record aktivno poslušal.",
     "@listeningSubtitle": {
         "description": "Listening stat subtitle"
     },
@@ -917,7 +917,7 @@
     "@remembering": {
         "description": "Remembering stat title"
     },
-    "unlimitedPlan": "Omi Pro",
+    "unlimitedPlan": "cutstone record Pro",
     "@unlimitedPlan": {
         "description": "Unlimited plan name"
     },
@@ -957,7 +957,7 @@
     "@upgrade": {
         "description": "Upgrade button"
     },
-    "upgradeToUnlimited": "Nadgradi na Omi Pro",
+    "upgradeToUnlimited": "Nadgradi na cutstone record Pro",
     "@upgradeToUnlimited": {
         "description": "Message shown on locked memory items"
     },
@@ -971,23 +971,23 @@
             }
         }
     },
-    "shareStatsMessage": "Delim Omi statistiko! (omi.me - vaš vedno dostopen AI pomočnik)",
+    "shareStatsMessage": "Delim cutstone record statistiko!",
     "@shareStatsMessage": {
         "description": "Share stats base message"
     },
-    "sharePeriodToday": "Danes je Omi:",
+    "sharePeriodToday": "Danes je cutstone record:",
     "@sharePeriodToday": {
         "description": "Share stats period: Today"
     },
-    "sharePeriodMonth": "Ta mesec je Omi:",
+    "sharePeriodMonth": "Ta mesec je cutstone record:",
     "@sharePeriodMonth": {
         "description": "Share stats period: Month"
     },
-    "sharePeriodYear": "To leto je Omi:",
+    "sharePeriodYear": "To leto je cutstone record:",
     "@sharePeriodYear": {
         "description": "Share stats period: Year"
     },
-    "sharePeriodAllTime": "Doslej je Omi:",
+    "sharePeriodAllTime": "Doslej je cutstone record:",
     "@sharePeriodAllTime": {
         "description": "Share stats period: All Time"
     },
@@ -1034,7 +1034,7 @@
     "debugLogs": "Dnevniki razhroščevanja",
     "debugLogsAutoDelete": "Samodejno briše po 3 dneh.",
     "noLogFilesFound": "Nobena dnevniška datoteka ni bila najdena.",
-    "omiDebugLog": "Omi dnevnik razhroščevanja",
+    "omiDebugLog": "cutstone record dnevnik razhroščevanja",
     "logShared": "Dnevnik deljen",
     "selectLogFile": "Izberite dnevniško datoteko",
     "shareLogs": "Delite dnevnike",
@@ -1042,7 +1042,7 @@
     "exportStarted": "Izvoz je začet. To lahko traja nekaj sekund…",
     "exportAllData": "Izvozi vse podatke",
     "exportDataDesc": "Izvozi pogovore v datoteko JSON",
-    "exportedConversations": "Izvoženi pogovori iz Omi",
+    "exportedConversations": "Izvoženi pogovori iz cutstone record",
     "exportShared": "Izvoz deljen",
     "deleteKnowledgeGraphTitle": "Izbriši graf znanja?",
     "knowledgeGraphDeleted": "Graf znanja je izbrisan",
@@ -1139,7 +1139,7 @@
     "customVocabularyTitle": "Prilagojena besedila",
     "addWords": "Dodaj besede",
     "addWordsDesc": "Imena, pogoji ali neobičajne besede",
-    "vocabularyHint": "Omi, Callie, OpenAI",
+    "vocabularyHint": "cutstone record, Callie, OpenAI",
     "connect": "Povežite",
     "comingSoon": "Kmalu",
     "integrationsFooter": "Povežite svoje aplikacije za prikaz podatkov in metrike v klepetu.",
@@ -1185,7 +1185,7 @@
             }
         }
     },
-    "authAccessMessage": "Dovoljiti morate Omi dostop do podatkov {appName}. To bo odpro vaš brskalnik za avtentifikacijo.",
+    "authAccessMessage": "Dovoljiti morate cutstone record dostop do podatkov {appName}. To bo odpro vaš brskalnik za avtentifikacijo.",
     "@authAccessMessage": {
         "placeholders": {
             "appName": {
@@ -1221,7 +1221,7 @@
     "permissionRevokedMessage": "Ali želite, da izbrišemo tudi vse vaše obstoječe posnetke?",
     "yes": "Da",
     "editName": "Uredi ime",
-    "howShouldOmiCallYou": "Kako te mora Omi oslovljati?",
+    "howShouldOmiCallYou": "Kako te mora cutstone record oslovljati?",
     "enterYourName": "Vnesite svoje ime",
     "nameCannotBeEmpty": "Ime ne sme biti prazno",
     "nameUpdatedSuccessfully": "Ime je bilo uspešno posodobljeno!",
@@ -1275,7 +1275,7 @@
         }
     },
     "tellUsPrimaryLanguage": "Povejte nam svoj primarni jezik",
-    "languageForTranscription": "Omi to jezik uporablja za transkripcije, povzetke in spomine.",
+    "languageForTranscription": "cutstone record to jezik uporablja za transkripcije, povzetke in spomine.",
     "singleLanguageModeInfo": "Način enega jezika je omogočen. Prevajanje je onemogočeno za večjo natančnost.",
     "searchLanguageHint": "Poiščite jezik po imenu ali kodi",
     "noLanguagesFound": "Ni najdenih jezikov",
@@ -1405,7 +1405,7 @@
             }
         }
     },
-    "authorizeOmiForTasks": "Avtorizirati moramo Omi, da ustvari naloge v vašem {appName} računu. To bo odprlo brskalnik za avtentikacijo.",
+    "authorizeOmiForTasks": "Avtorizirati moramo cutstone record, da ustvari naloge v vašem {appName} računu. To bo odprlo brskalnik za avtentikacijo.",
     "@authorizeOmiForTasks": {
         "placeholders": {
             "appName": {
@@ -1436,9 +1436,9 @@
     "importConfiguration": "Uvozite nastavitve",
     "exportConfiguration": "Izvozite nastavitve",
     "bringYourOwn": "Prinesite svoje",
-    "payYourSttProvider": "Omi je brezplačen. Ponudniku transkripcije plačate neposredno vi.",
+    "payYourSttProvider": "cutstone record je brezplačen. Ponudniku transkripcije plačate neposredno vi.",
     "freeMinutesMonth": "300 brezplačnih minut/mesec vključenih. Neomejeno z ",
-    "omiUnlimited": "Omi Unlimited",
+    "omiUnlimited": "cutstone record Unlimited",
     "hostRequired": "Potreben je gostitelj",
     "validPortRequired": "Potreben je veljaven port",
     "validWebsocketUrlRequired": "Potreben je veljaven WebSocket URL (wss://)",
@@ -1496,7 +1496,7 @@
     "logs": "Dnevniki",
     "logsCopied": "Dnevniki so kopirani",
     "noLogsYet": "Dnevnikov še ni. Posnemite nekaj, da vidite zahteve za vašega ponudnika transkripcije.",
-    "deviceUsesCodec": "{device} snema v obliki, ki je ta ponudnik ne more prebrati ({reason}), zato se namesto tega uporabi transkripcija Omi.",
+    "deviceUsesCodec": "{device} snema v obliki, ki je ta ponudnik ne more prebrati ({reason}), zato se namesto tega uporabi transkripcija cutstone record.",
     "@deviceUsesCodec": {
         "description": "Warning about device codec compatibility",
         "placeholders": {
@@ -1508,7 +1508,7 @@
             }
         }
     },
-    "omiTranscription": "Omi Transkripcija",
+    "omiTranscription": "cutstone record Transkripcija",
     "instantSpeakerLabels": "Takojšnje oznake govorcev",
     "languageTranslation": "Prevajanje v 100+ jezikov",
     "autoLanguageDetection": "Samodejno zaznavanje jezika",
@@ -1586,7 +1586,7 @@
     "@enableBluetooth": {
         "description": "Title for dialog prompting user to enable Bluetooth"
     },
-    "bluetoothNeeded": "Omi potrebuje Bluetooth za povezavo z vašo nosljivo napravo. Prosimo omogočite Bluetooth in poskusite znova.",
+    "bluetoothNeeded": "cutstone record potrebuje Bluetooth za povezavo z vašo nosljivo napravo. Prosimo omogočite Bluetooth in poskusite znova.",
     "@bluetoothNeeded": {
         "description": "Explanation text for why Bluetooth is required"
     },
@@ -1606,7 +1606,7 @@
     "@backgroundActivity": {
         "description": "Title for background activity permission"
     },
-    "backgroundActivityDesc": "Da Omi nadaljuje snemanje, ko je zaslon izklopljen ali preklopite aplikacijo.",
+    "backgroundActivityDesc": "Da cutstone record nadaljuje snemanje, ko je zaslon izklopljen ali preklopite aplikacijo.",
     "@backgroundActivityDesc": {
         "description": "Description for background activity permission"
     },
@@ -1614,7 +1614,7 @@
     "@locationAccess": {
         "description": "Title for location access permission"
     },
-    "locationAccessDesc": "Da lahko Omi zabeleži, kje so potekali vaši pogovori.",
+    "locationAccessDesc": "Da lahko cutstone record zabeleži, kje so potekali vaši pogovori.",
     "@locationAccessDesc": {
         "description": "Description for location access permission"
     },
@@ -1622,7 +1622,7 @@
     "@notifications": {
         "description": "AppBar title for notifications settings page"
     },
-    "notificationsDesc": "Da vam Omi lahko pošilja povzetke pogovorov, opomnike za opravila in odgovore iz vaših aplikacij.",
+    "notificationsDesc": "Da vam cutstone record lahko pošilja povzetke pogovorov, opomnike za opravila in odgovore iz vaših aplikacij.",
     "@notificationsDesc": {
         "description": "Description for notifications permission"
     },
@@ -1645,7 +1645,7 @@
     "@backgroundLocationDeniedDesc": {
         "description": "Instructions to grant background location permission"
     },
-    "lovingOmi": "Vam je všeč Omi?",
+    "lovingOmi": "Vam je všeč cutstone record?",
     "@lovingOmi": {
         "description": "Title for the app review prompt"
     },
@@ -1653,7 +1653,7 @@
     "@maybeLater": {
         "description": "Button text to defer action"
     },
-    "speechProfileIntro": "Omi mora spoznati vaše cilje in vaš glas. Pozneje ga boste lahko spremenili.",
+    "speechProfileIntro": "cutstone record mora spoznati vaše cilje in vaš glas. Pozneje ga boste lahko spremenili.",
     "@speechProfileIntro": {
         "description": "Introduction text for speech profile setup"
     },
@@ -1718,7 +1718,7 @@
     "@tryAgain": {
         "description": "Button text to retry an action"
     },
-    "connectOmiOmiGlass": "Povežite Omi / OmiGlass",
+    "connectOmiOmiGlass": "Povežite cutstone record / cutstone record glass",
     "@connectOmiOmiGlass": {
         "description": "Button text to connect specific device models"
     },
@@ -1765,11 +1765,11 @@
     "@termsOfUse": {
         "description": "Link text for Terms of Use"
     },
-    "omiYourAiCompanion": "Omi – Vaš AI spremljevalec",
+    "omiYourAiCompanion": "cutstone record – Vaš AI spremljevalec",
     "@omiYourAiCompanion": {
         "description": "App title or branding on onboarding screen"
     },
-    "captureEveryMoment": "Omi snema vaše pogovore in za vas napiše\npovzetek in opravila.",
+    "captureEveryMoment": "cutstone record snema vaše pogovore in za vas napiše\npovzetek in opravila.",
     "@captureEveryMoment": {
         "description": "App value proposition or description"
     },
@@ -1785,7 +1785,7 @@
     "@microphonePermission": {
         "description": "Title for microphone permission section"
     },
-    "permissionGrantedNow": "Dovoljenka je bila odobrena! Zdaj:\n\nOdprite aplikacijo Omi na uri in tapnite »Nadaljuj« spodaj",
+    "permissionGrantedNow": "Dovoljenka je bila odobrena! Zdaj:\n\nOdprite aplikacijo cutstone record na uri in tapnite »Nadaljuj« spodaj",
     "@permissionGrantedNow": {
         "description": "Instructions after permission is granted"
     },
@@ -1801,7 +1801,7 @@
     "@needHelp": {
         "description": "Link to help dialog"
     },
-    "troubleshootingSteps": "Odpravljanje težav:\n\n1. Prepričajte se, da je Omi nameščen na vaši uri\n2. Odprite aplikacijo Omi na vaši uri\n3. Poiščite okno dovoljenke\n4. Tapnite »Dovoli« ko je prikazano\n5. Aplikacija na uri se bo zaprla - ponovno jo odprite\n6. Pridite nazaj in tapnite »Nadaljuj« na iPhonu",
+    "troubleshootingSteps": "Odpravljanje težav:\n\n1. Prepričajte se, da je cutstone record nameščen na vaši uri\n2. Odprite aplikacijo cutstone record na vaši uri\n3. Poiščite okno dovoljenke\n4. Tapnite »Dovoli« ko je prikazano\n5. Aplikacija na uri se bo zaprla - ponovno jo odprite\n6. Pridite nazaj in tapnite »Nadaljuj« na iPhonu",
     "@troubleshootingSteps": {
         "description": "Troubleshooting instructions for watch setup"
     },
@@ -1838,7 +1838,7 @@
     "@selectPrimaryLanguage": {
         "description": "Title for language selection dialog"
     },
-    "languageBenefits": "Omi to jezik uporablja za transkripcije, povzetke in spomine.",
+    "languageBenefits": "cutstone record to jezik uporablja za transkripcije, povzetke in spomine.",
     "@languageBenefits": {
         "description": "Explanation of why language selection matters"
     },
@@ -2027,7 +2027,7 @@
     "@addFirstMemory": {
         "description": "Button to add first memory"
     },
-    "clearMemoryTitle": "Počisti Omijevo spominno",
+    "clearMemoryTitle": "Počisti cutstone recordevo spominno",
     "@clearMemoryTitle": {
         "description": "Dialog title for clearing memory"
     },
@@ -2039,7 +2039,7 @@
     "@clearMemoryButton": {
         "description": "Button text to confirm clearing all memories"
     },
-    "memoryClearedSuccess": "Omijevo spomin o vas je bila počiščena",
+    "memoryClearedSuccess": "cutstone recordevo spomin o vas je bila počiščena",
     "@memoryClearedSuccess": {
         "description": "Snackbar success message"
     },
@@ -2236,7 +2236,7 @@
     "@translationNotice": {
         "description": "Title for dialog explaining that conversations are translated"
     },
-    "translationNoticeMessage": "Omi prevaja pogovore v svoj primarni jezik. Posodobite ga kadar koli v Nastavitve → Profili.",
+    "translationNoticeMessage": "cutstone record prevaja pogovore v svoj primarni jezik. Posodobite ga kadar koli v Nastavitve → Profili.",
     "@translationNoticeMessage": {
         "description": "Message explaining how translation works and where to change language settings"
     },
@@ -2485,7 +2485,7 @@
     "@privacyPolicyTitle": {
         "description": "Title for privacy policy page"
     },
-    "omiSttProvider": "Omi",
+    "omiSttProvider": "cutstone record",
     "@omiSttProvider": {
         "description": "Label for default Omi STT provider"
     },
@@ -2506,7 +2506,7 @@
     "@createKeyToGetStarted": {
         "description": "Hint to create first API key"
     },
-    "setWhenConversationsAutoEnd": "Kako dolgo Omi čaka v tišini, preden konča pogovor",
+    "setWhenConversationsAutoEnd": "Kako dolgo cutstone record čaka v tišini, preden konča pogovor",
     "@setWhenConversationsAutoEnd": {
         "description": "Description for conversation timeout setting"
     },
@@ -2752,7 +2752,7 @@
     "@checksForAudioFiles": {
         "description": "Step 1: Checking for audio files"
     },
-    "omiSyncsAudioFiles": "Omi nato sinhronizira zvočne datoteke s strežnikom",
+    "omiSyncsAudioFiles": "cutstone record nato sinhronizira zvočne datoteke s strežnikom",
     "@omiSyncsAudioFiles": {
         "description": "Step 2: Syncing audio files"
     },
@@ -2764,7 +2764,7 @@
     "@youreAllSet": {
         "description": "Completion message when onboarding is finished"
     },
-    "startUsingOmi": "Začni uporabljati Omi",
+    "startUsingOmi": "Začni uporabljati cutstone record",
     "@startUsingOmi": {
         "description": "Button to complete onboarding and start using the app"
     },
@@ -2881,7 +2881,7 @@
     "@showAll": {
         "description": "Button text to show all items"
     },
-    "noTasksForToday": "Danes ni nalog.\nPoprosi Omi za več nalog ali jih ustvari ročno.",
+    "noTasksForToday": "Danes ni nalog.\nPoprosi cutstone record za več nalog ali jih ustvari ročno.",
     "@noTasksForToday": {
         "description": "Message shown when there are no tasks due today"
     },
@@ -3076,7 +3076,7 @@
     "@createNewApp": {
         "description": "Title for the create new app page"
     },
-    "buildSubmitCustomOmiApp": "Zgradite in pošljite svojo prilagojeno Omi aplikacijo",
+    "buildSubmitCustomOmiApp": "Zgradite in pošljite svojo prilagojeno cutstone record aplikacijo",
     "@buildSubmitCustomOmiApp": {
         "description": "Subtitle describing the purpose of the create app page"
     },
@@ -3136,7 +3136,7 @@
     "@makeMyAppPublic": {
         "description": "Checkbox label for making app publicly available"
     },
-    "submitAppTermsAgreement": "S predložitvijo te aplikacije se strinjam s pogoji storitve in politiko zasebnosti Omi AI",
+    "submitAppTermsAgreement": "S predložitvijo te aplikacije se strinjam s pogoji storitve in politiko zasebnosti cutstone record AI",
     "@submitAppTermsAgreement": {
         "description": "Terms and conditions agreement checkbox text"
     },
@@ -3192,7 +3192,7 @@
     "@dataAccessNotice": {
         "description": "Dialog title warning about app data access"
     },
-    "dataAccessWarning": "Ta aplikacija bo dostopala do vaših podatkov. Omi AI ni odgovoren za to, kako so vaši podatki uporabljeni, spremenjeni ali izbrisani s stran te aplikacije",
+    "dataAccessWarning": "Ta aplikacija bo dostopala do vaših podatkov. cutstone record AI ni odgovoren za to, kako so vaši podatki uporabljeni, spremenjeni ali izbrisani s stran te aplikacije",
     "@dataAccessWarning": {
         "description": "Warning message about app data access in confirmation dialog"
     },
@@ -3652,11 +3652,11 @@
     "@pro": {
         "description": "Badge label for pro/unlimited users"
     },
-    "upgradeToPro": "Nadgradi na Omi Pro",
+    "upgradeToPro": "Nadgradi na cutstone record Pro",
     "@upgradeToPro": {
         "description": "Subscription banner button text"
     },
-    "getOmiDevice": "Pridobi napravo Omi",
+    "getOmiDevice": "Pridobi napravo cutstone record",
     "@getOmiDevice": {
         "description": "Widget title for device promotion"
     },
@@ -3743,7 +3743,7 @@
     "@makeAllMemoriesPublic": {
         "description": "Action to make all memories public"
     },
-    "permanentlyRemoveAllMemories": "Trajno odstrani vse spomine iz Omi",
+    "permanentlyRemoveAllMemories": "Trajno odstrani vse spomine iz cutstone record",
     "@permanentlyRemoveAllMemories": {
         "description": "Description for deleting all memories"
     },
@@ -3755,7 +3755,7 @@
     "@allMemoriesAreNowPublic": {
         "description": "Success message after making all memories public"
     },
-    "clearOmisMemory": "Počisti Omijin spomin",
+    "clearOmisMemory": "Počisti cutstone recordin spomin",
     "@clearOmisMemory": {
         "description": "Confirmation dialog title for clearing all memories"
     },
@@ -3768,11 +3768,11 @@
             }
         }
     },
-    "omisMemoryCleared": "Omijin spomin o tebi je bil počišten",
+    "omisMemoryCleared": "cutstone recordin spomin o tebi je bil počišten",
     "@omisMemoryCleared": {
         "description": "Success message after clearing all memories"
     },
-    "welcomeToOmi": "Dobrodošli v Omi",
+    "welcomeToOmi": "Dobrodošli v cutstone record",
     "@welcomeToOmi": {
         "description": "Welcome message on auth screen"
     },
@@ -3831,7 +3831,7 @@
     "tryDifferentSearchTerm": "Poskusite z drugim iskalnim izrazom",
     "pleaseEnterYourName": "Prosimo, vnesite svoje ime",
     "nameMustBeAtLeast2Characters": "Ime mora imeti najmanj 2 znaka",
-    "tellUsHowYouWouldLikeToBeAddressed": "Povejte nam, kako vas želite nagovarjati. To pomaga pri personalizaciji vaše izkušnje z Omi.",
+    "tellUsHowYouWouldLikeToBeAddressed": "Povejte nam, kako vas želite nagovarjati. To pomaga pri personalizaciji vaše izkušnje z cutstone record.",
     "charactersCount": "{count} znakov",
     "@charactersCount": {
         "placeholders": {
@@ -3842,13 +3842,13 @@
     },
     "microphoneAccess": "Dostop do mikrofona",
     "recordAudioConversations": "Snemanje audio pogovorov",
-    "microphoneAccessDescription": "Omi potrebuje dostop do mikrofona za snemanje vaših pogovorov in zagotavljanje prepisov.",
+    "microphoneAccessDescription": "cutstone record potrebuje dostop do mikrofona za snemanje vaših pogovorov in zagotavljanje prepisov.",
     "screenRecording": "Snemanje zaslona",
     "captureSystemAudioFromMeetings": "Zajemanje sistemskega zvoka s srečanj",
-    "screenRecordingDescription": "Omi potrebuje dovoljenježe za snemanje zaslona, da bi zajel sistemski zvok iz vaših srečanj v brskalnikih.",
+    "screenRecordingDescription": "cutstone record potrebuje dovoljenježe za snemanje zaslona, da bi zajel sistemski zvok iz vaših srečanj v brskalnikih.",
     "accessibility": "Dostopnost",
     "detectBrowserBasedMeetings": "Zaznavanje srečanj v brskalniku",
-    "accessibilityDescription": "Omi potrebuje dovoljenje za dostopnost za zaznavanje, ko se pridružite srečanjem Zoom, Meet ali Teams v vašem brskalniku.",
+    "accessibilityDescription": "cutstone record potrebuje dovoljenje za dostopnost za zaznavanje, ko se pridružite srečanjem Zoom, Meet ali Teams v vašem brskalniku.",
     "pleaseWait": "Prosimo, počakajte…",
     "joinTheCommunity": "Pridružite se skupnosti!",
     "loadingProfile": "Nalaganje profila…",
@@ -3859,12 +3859,12 @@
     "setYourName": "Nastavite svoje ime",
     "changeYourName": "Spremenite svoje ime",
     "voiceAndPeople": "Glas in ljudje",
-    "teachOmiYourVoice": "Naučite Omi vašega glasu",
-    "tellOmiWhoSaidIt": "Povejte Omi, kdo je to rekel 🗣️",
+    "teachOmiYourVoice": "Naučite cutstone record vašega glasu",
+    "tellOmiWhoSaidIt": "Povejte cutstone record, kdo je to rekel 🗣️",
     "payment": "Plačilo",
     "addOrChangeYourPaymentMethod": "Dodajte ali spremenite svoj način plačila",
     "preferences": "Preference",
-    "helpImproveOmiBySharing": "Pomagajte izboljšati Omi z deljenjem anonimizirane analitike",
+    "helpImproveOmiBySharing": "Pomagajte izboljšati cutstone record z deljenjem anonimizirane analitike",
     "deleteAccount": "Izbris računa",
     "deleteYourAccountAndAllData": "Izbrišite svoj račun in vse podatke",
     "clearLogs": "Briši dnevnike",
@@ -3872,7 +3872,7 @@
     "exportConversations": "Izvoz pogovorov",
     "exportAllConversationsToJson": "Izvozite vse svoje pogovore v JSON datoteko.",
     "conversationsExportStarted": "Izvoz pogovorov je začet. To lahko traja nekaj sekund, prosimo počakajte.",
-    "mcpDescription": "Če želite Omi povezati z drugimi aplikacijami za branje, iskanje in upravljanje vaših spomin in pogovorov. Ustvarite ključ, da bi se začeli.",
+    "mcpDescription": "Če želite cutstone record povezati z drugimi aplikacijami za branje, iskanje in upravljanje vaših spomin in pogovorov. Ustvarite ključ, da bi se začeli.",
     "apiKeys": "Ključi API",
     "errorLabel": "Napaka: {error}",
     "@errorLabel": {
@@ -3890,7 +3890,7 @@
     "triggersWhenAudioBytesReceived": "Se sproži, ko so prejeti audio bajti.",
     "everyXSeconds": "Vsako x sekund",
     "triggersWhenDaySummaryGenerated": "Se sproži, ko je generiran povzetek dneva.",
-    "tryLatestExperimentalFeatures": "Poskusite najnovejše eksperimentalne funkcije Omi tima.",
+    "tryLatestExperimentalFeatures": "Poskusite najnovejše eksperimentalne funkcije cutstone record tima.",
     "transcriptionServiceDiagnosticStatus": "Diagnostični status storitve prepisa",
     "enableDetailedDiagnosticMessages": "Omogočite podrobna diagnostična sporočila iz storitve prepisa",
     "autoCreateAndTagNewSpeakers": "Samodejna ustvaritev in označevanje novih govorcev",
@@ -3926,7 +3926,7 @@
             }
         }
     },
-    "letOmiChooseAutomatically": "Pusti Omi, da samodejno izbere najboljšo aplikacijo",
+    "letOmiChooseAutomatically": "Pusti cutstone record, da samodejno izbere najboljšo aplikacijo",
     "deleteConversationConfirmation": "Izbrišem ta pogovor? Tega ni mogoče razveljaviti.",
     "conversationDeleted": "Pogovor je izbrisan",
     "generatingLink": "Generiranje povezave…",
@@ -4065,7 +4065,7 @@
             }
         }
     },
-    "translatedByOmi": "prevod s strani Omi",
+    "translatedByOmi": "prevod s strani cutstone record",
     "@translatedByOmi": {
         "description": "Credit line for translations"
     },
@@ -4181,7 +4181,7 @@
     "@customVocabularyHeader": {
         "description": "Custom vocabulary section header"
     },
-    "addWordsDescription": "Dodajte besede, ki bi jih Omi moral prepoznati med prepisom.",
+    "addWordsDescription": "Dodajte besede, ki bi jih cutstone record moral prepoznati med prepisom.",
     "@addWordsDescription": {
         "description": "Custom vocabulary description"
     },
@@ -4234,7 +4234,7 @@
     "exportConversationsDescription": "Izvozite pogovore v JSON",
     "exportingConversations": "Izvažam pogovore…",
     "deleteKnowledgeGraphQuestion": "Izbriši graf znanja?",
-    "connectOmiWithAI": "Povežite Omi s pomočniki umetne inteligence",
+    "connectOmiWithAI": "Povežite cutstone record s pomočniki umetne inteligence",
     "noAPIKeys": "Nobenih ključev API. Ustvarite enega, da bi se začeli.",
     "autoCreateWhenDetected": "Samodejna ustvaritev pri zaznavi imena",
     "trackPersonalGoals": "Sledite osebnim ciljem na domači strani",
@@ -4254,7 +4254,7 @@
     "@holdOnPreparingForm": {
         "description": "Loading message while preparing form"
     },
-    "bySubmittingYouAgreeToOmi": "Z oddajo se strinjate z Omi ",
+    "bySubmittingYouAgreeToOmi": "Z oddajo se strinjate z cutstone record ",
     "@bySubmittingYouAgreeToOmi": {
         "description": "Text before Terms & Privacy Policy link"
     },
@@ -4462,7 +4462,7 @@
     "@issueActivatingApp": {
         "description": "Dialog description for activation error"
     },
-    "dataAccessNoticeDescription": "Ta aplikacija bo dostopala do vaših podatkov. Omi AI ni odgovorna za to, kako vaši podatki se uporabljajo, spreminjajo ali brišejo s te aplikacije",
+    "dataAccessNoticeDescription": "Ta aplikacija bo dostopala do vaših podatkov. cutstone record AI ni odgovorna za to, kako vaši podatki se uporabljajo, spreminjajo ali brišejo s te aplikacije",
     "@dataAccessNoticeDescription": {
         "description": "Description for data access notice dialog"
     },
@@ -4594,15 +4594,15 @@
             }
         }
     },
-    "omiApiKeys": "Omi ključi API",
+    "omiApiKeys": "cutstone record ključi API",
     "@omiApiKeys": {
         "description": "Dialog title for API keys info"
     },
-    "apiKeysDescription": "Ključi API se uporabljajo za avtentifikacijo, ko vaša aplikacija komunicira s strežnikom Omi. Omogočajo vaši aplikaciji, da varno ustvari spomine in dostopa do drugih storitev Omi.",
+    "apiKeysDescription": "Ključi API se uporabljajo za avtentifikacijo, ko vaša aplikacija komunicira s strežnikom cutstone record. Omogočajo vaši aplikaciji, da varno ustvari spomine in dostopa do drugih storitev cutstone record.",
     "@apiKeysDescription": {
         "description": "Description of what API keys are used for"
     },
-    "aboutOmiApiKeys": "O Omi ključih API",
+    "aboutOmiApiKeys": "O cutstone record ključih API",
     "@aboutOmiApiKeys": {
         "description": "Tooltip for API keys info button"
     },
@@ -4933,7 +4933,7 @@
             }
         }
     },
-    "omiTraining": "Omi usposabljanja",
+    "omiTraining": "cutstone record usposabljanja",
     "@omiTraining": {
         "description": "Title for the Omi Training page/section"
     },
@@ -4941,7 +4941,7 @@
     "@trainingDataProgram": {
         "description": "Label for training data program"
     },
-    "getOmiUnlimitedFree": "Pridobite Omi Pro brezplačno z deljenjem podatkov za usposabljanje modelov umetne inteligence.",
+    "getOmiUnlimitedFree": "Pridobite cutstone record Pro brezplačno z deljenjem podatkov za usposabljanje modelov umetne inteligence.",
     "@getOmiUnlimitedFree": {
         "description": "Description for getting Omi Unlimited free by contributing data"
     },
@@ -4949,7 +4949,7 @@
     "@trainingDataBullets": {
         "description": "Bullet points explaining training data program benefits"
     },
-    "learnMoreAtOmiTraining": "Več o tem na omi.me/training",
+    "learnMoreAtOmiTraining": "Izvedite več…",
     "@learnMoreAtOmiTraining": {
         "description": "Link text to learn more about training"
     },
@@ -5096,7 +5096,7 @@
     "@unlimitedConversations": {
         "description": "Feature: unlimited conversations"
     },
-    "askOmiAnything": "Vprašajte Omi kaj koli o svojem življenju",
+    "askOmiAnything": "Vprašajte cutstone record kaj koli o svojem življenju",
     "@askOmiAnything": {
         "description": "Feature: ask Omi anything"
     },
@@ -5309,7 +5309,7 @@
     "@minutes": {
         "description": "Unit label for minutes"
     },
-    "omiHas": "Omi ima:",
+    "omiHas": "cutstone record ima:",
     "@omiHas": {
         "description": "Fallback text for share stats when period is unknown"
     },
@@ -5799,7 +5799,7 @@
     "@enableApps": {
         "description": "Menu item text to navigate to apps page and enable more chat apps"
     },
-    "omiAppName": "Omi",
+    "omiAppName": "cutstone record",
     "@omiAppName": {
         "description": "The Omi app/assistant name shown in chat app selection"
     },
@@ -5831,19 +5831,19 @@
     "@checkingAppleWatch": {
         "description": "Loading text while checking Apple Watch status"
     },
-    "installOmiOnAppleWatch": "Namestite Omi na vaš\nApple Watch",
+    "installOmiOnAppleWatch": "Namestite cutstone record na vaš\nApple Watch",
     "@installOmiOnAppleWatch": {
         "description": "Title prompting user to install Omi on Apple Watch"
     },
-    "installOmiOnAppleWatchDescription": "Za uporabo vašega Apple Watch z Omijem morali najprej namestiti aplikacijo Omi na uro.",
+    "installOmiOnAppleWatchDescription": "Za uporabo vašega Apple Watch z cutstone recordem morali najprej namestiti aplikacijo cutstone record na uro.",
     "@installOmiOnAppleWatchDescription": {
         "description": "Description explaining need to install Omi app on watch"
     },
-    "openOmiOnAppleWatch": "Odprite Omi na vašem\nApple Watch",
+    "openOmiOnAppleWatch": "Odprite cutstone record na vašem\nApple Watch",
     "@openOmiOnAppleWatch": {
         "description": "Title prompting user to open Omi on Apple Watch"
     },
-    "openOmiOnAppleWatchDescription": "Aplikacija Omi je nameščena na vašem Apple Watch. Odprite jo in tapnite Začni.",
+    "openOmiOnAppleWatchDescription": "Aplikacija cutstone record je nameščena na vašem Apple Watch. Odprite jo in tapnite Začni.",
     "@openOmiOnAppleWatchDescription": {
         "description": "Description explaining Omi is installed and user should open it"
     },
@@ -5855,7 +5855,7 @@
     "@iveInstalledAndOpenedTheApp": {
         "description": "Button text confirming user has installed and opened the app"
     },
-    "unableToOpenWatchApp": "Ni mogoče odpreti Apple Watch aplikacijo. Prosimo, ročno odprite Watch aplikacijo na svojem Apple Watch in namestite Omi iz razdelka \"Razpoložljive aplikacije\".",
+    "unableToOpenWatchApp": "Ni mogoče odpreti Apple Watch aplikacijo. Prosimo, ročno odprite Watch aplikacijo na svojem Apple Watch in namestite cutstone record iz razdelka \"Razpoložljive aplikacije\".",
     "@unableToOpenWatchApp": {
         "description": "Error message when Watch app cannot be opened automatically"
     },
@@ -5863,7 +5863,7 @@
     "@appleWatchConnectedSuccessfully": {
         "description": "Success message when Apple Watch connects"
     },
-    "appleWatchNotReachable": "Apple Watch je še vedno nedostopen. Prosimo, prepričajte se, da je aplikacija Omi odprta na vaši uri.",
+    "appleWatchNotReachable": "Apple Watch je še vedno nedostopen. Prosimo, prepričajte se, da je aplikacija cutstone record odprta na vaši uri.",
     "@appleWatchNotReachable": {
         "description": "Error message when Apple Watch is not reachable"
     },
@@ -5977,7 +5977,7 @@
     "@noSummary": {
         "description": "Message when no summary is available"
     },
-    "updateOmiFirmware": "Posodobite Omi vdelano programsko opremo",
+    "updateOmiFirmware": "Posodobite cutstone record vdelano programsko opremo",
     "@updateOmiFirmware": {
         "description": "Button text to update Omi device firmware"
     },
@@ -5989,7 +5989,7 @@
     "@welcomeBackSimple": {
         "description": "Simple welcome message without user name"
     },
-    "addVocabularyDescription": "Dodajte besede, ki bi jih Omi moral prepoznati med prepisom.",
+    "addVocabularyDescription": "Dodajte besede, ki bi jih cutstone record moral prepoznati med prepisom.",
     "@addVocabularyDescription": {
         "description": "Description for custom vocabulary section"
     },
@@ -6222,7 +6222,7 @@
     "@wrappedNoDataAvailable": {
         "description": "Shown when wrapped result is null"
     },
-    "wrappedOmiLifeRecap": "Omi povzetek življenja",
+    "wrappedOmiLifeRecap": "cutstone record povzetek življenja",
     "@wrappedOmiLifeRecap": {
         "description": "Subtitle on the intro card"
     },
@@ -6230,7 +6230,7 @@
     "@wrappedSwipeUpToBegin": {
         "description": "Instruction text on intro card"
     },
-    "wrappedShareText": "Moje 2025, zapomnjena po Omi ✨ omi.me/wrapped",
+    "wrappedShareText": "Moje 2025, zapomnjena po cutstone record ✨",
     "@wrappedShareText": {
         "description": "Text shared when sharing wrapped images"
     },
@@ -6258,7 +6258,7 @@
     "@wrappedMy2025": {
         "description": "Title text for shareable image"
     },
-    "wrappedRememberedByOmi": "zapomnjena po Omi",
+    "wrappedRememberedByOmi": "zapomnjena po cutstone record",
     "@wrappedRememberedByOmi": {
         "description": "Subtitle text for shareable image"
     },
@@ -6542,7 +6542,7 @@
     "@notificationFrequency": {
         "description": "Section header for notification frequency settings"
     },
-    "controlNotificationFrequency": "Kontrolirajte, kako pogosto Omi pošilja proaktivna obvestila.",
+    "controlNotificationFrequency": "Kontrolirajte, kako pogosto cutstone record pošilja proaktivna obvestila.",
     "@controlNotificationFrequency": {
         "description": "Description for notification frequency control"
     },
@@ -6574,7 +6574,7 @@
     "@dailyScoreExplanation": {
         "description": "Explanation of how daily score is calculated"
     },
-    "notificationFrequencyDescription": "Kontrolirajte, kako pogosto Omi pošilja proaktivna obvestila in opomniki.",
+    "notificationFrequencyDescription": "Kontrolirajte, kako pogosto cutstone record pošilja proaktivna obvestila in opomniki.",
     "@notificationFrequencyDescription": {
         "description": "Description text for notification frequency section"
     },
@@ -6844,7 +6844,7 @@
     "@noRecordings": {
         "description": "Empty state title when there are no recordings"
     },
-    "audioFromOmiWillAppearHere": "Zvok iz vaše naprave Omi se bo pojavil tukaj",
+    "audioFromOmiWillAppearHere": "Zvok iz vaše naprave cutstone record se bo pojavil tukaj",
     "@audioFromOmiWillAppearHere": {
         "description": "Empty state description for recordings"
     },
@@ -7024,7 +7024,7 @@
     "@batteryUsageHigher": {
         "description": "Warning about battery usage"
     },
-    "considerOmiCloud": "Razmislite o uporabi Omi Cloud za boljšo zmogljivost.",
+    "considerOmiCloud": "Razmislite o uporabi cutstone record Cloud za boljšo zmogljivost.",
     "@considerOmiCloud": {
         "description": "Suggestion to use cloud transcription"
     },
@@ -7251,7 +7251,7 @@
             }
         }
     },
-    "omiTranscriptionOptimized": "Prepis v živo v Omi je ustvarjen za pogovore v realnem času in označi, kdo je kaj rekel.",
+    "omiTranscriptionOptimized": "Prepis v živo v cutstone record je ustvarjen za pogovore v realnem času in označi, kdo je kaj rekel.",
     "@omiTranscriptionOptimized": {
         "description": "Description of Omi transcription features"
     },
@@ -7373,7 +7373,7 @@
     "@writeReviewOptional": {
         "description": "Hint text for review input field"
     },
-    "setupQuestionsIntro": "Pomagajte nam izboljšati Omi z odgovori na nekaj vprašanj.  🫶 💜",
+    "setupQuestionsIntro": "Pomagajte nam izboljšati cutstone record z odgovori na nekaj vprašanj.  🫶 💜",
     "@setupQuestionsIntro": {
         "description": "Intro text for setup questions page"
     },
@@ -7381,7 +7381,7 @@
     "@setupQuestionProfession": {
         "description": "Question about profession"
     },
-    "setupQuestionUsage": "2. Kje nameravate uporabljati svoj Omi?",
+    "setupQuestionUsage": "2. Kje nameravate uporabljati svoj cutstone record?",
     "@setupQuestionUsage": {
         "description": "Question about Omi usage location"
     },
@@ -8027,8 +8027,8 @@
         "description": "Title for low battery notification"
     },
     "lowBatteryAlertBody": "Vaša baterija je na {level}%. Čas je za polnjenje! 🔋",
-    "batteryFullyChargedTitle": "Omi je popolnoma napolnjen",
-    "batteryFullyChargedBody": "Vaša naprava Omi je popolnoma napolnjena. Lahko jo odklopite!",
+    "batteryFullyChargedTitle": "cutstone record je popolnoma napolnjen",
+    "batteryFullyChargedBody": "Vaša naprava cutstone record je popolnoma napolnjena. Lahko jo odklopite!",
     "@lowBatteryAlertBody": {
         "description": "Body text for low battery notification",
         "placeholders": {
@@ -8037,11 +8037,11 @@
             }
         }
     },
-    "deviceDisconnectedNotificationTitle": "Vaša Naprava Omi je Odklopljena",
+    "deviceDisconnectedNotificationTitle": "Vaša Naprava cutstone record je Odklopljena",
     "@deviceDisconnectedNotificationTitle": {
         "description": "Title for device disconnected notification"
     },
-    "deviceDisconnectedNotificationBody": "Prosimo, ponovno se povežite, da nadaljujete z uporabo Omi.",
+    "deviceDisconnectedNotificationBody": "Prosimo, ponovno se povežite, da nadaljujete z uporabo cutstone record.",
     "@deviceDisconnectedNotificationBody": {
         "description": "Body text for device disconnected notification"
     },
@@ -8049,7 +8049,7 @@
     "@firmwareUpdateAvailable": {
         "description": "Title for firmware update available dialog"
     },
-    "firmwareUpdateAvailableDescription": "Nova posodobitev vdelane programske opreme ({version}) je dostopna za vaš naprav Omi. Ali želite posodobiti zdaj?",
+    "firmwareUpdateAvailableDescription": "Nova posodobitev vdelane programske opreme ({version}) je dostopna za vaš naprav cutstone record. Ali želite posodobiti zdaj?",
     "@firmwareUpdateAvailableDescription": {
         "description": "Description for firmware update dialog with version parameter",
         "placeholders": {
@@ -8104,7 +8104,7 @@
     "@almostDone": {
         "description": "Migration is almost complete"
     },
-    "omiSays": "Omi pravi",
+    "omiSays": "cutstone record pravi",
     "@omiSays": {
         "description": "Notification title for omi app messages"
     },
@@ -8443,7 +8443,7 @@
     "@nextButton": {
         "description": "Button text to proceed to next step"
     },
-    "connectOmiDevice": "Povežite Napravo Omi",
+    "connectOmiDevice": "Povežite Napravo cutstone record",
     "@connectOmiDevice": {
         "description": "Button text to connect Omi device"
     },
@@ -8484,7 +8484,7 @@
     "@transcriptionJsonPlaceholder": {
         "description": "JSON configuration placeholder hint text in transcription settings"
     },
-    "transcriptionSourceOmi": "Omi",
+    "transcriptionSourceOmi": "cutstone record",
     "@transcriptionSourceOmi": {
         "description": "Tab title for Omi transcription source option"
     },
@@ -8526,7 +8526,7 @@
             }
         }
     },
-    "actionItemReminderTitle": "Opomnik Omi",
+    "actionItemReminderTitle": "Opomnik cutstone record",
     "@actionItemReminderTitle": {
         "description": "Title for action item reminder notifications"
     },
@@ -8570,7 +8570,7 @@
     "@onboardingComplete": {
         "description": "Onboarding step title for completion"
     },
-    "onboardingWelcomeToOmi": "Dobrodošli v Omi",
+    "onboardingWelcomeToOmi": "Dobrodošli v cutstone record",
     "@onboardingWelcomeToOmi": {
         "description": "Onboarding step description for sign in"
     },
@@ -9322,7 +9322,7 @@
     },
     "mcpConnectionFailed": "Napaka pri povezavi na MCP strežnik",
     "authorizingMcpServer": "Preverjam …",
-    "whereDidYouHearAboutOmi": "Kako si spoznal Omi?",
+    "whereDidYouHearAboutOmi": "Kako si spoznal cutstone record?",
     "tiktok": "TikTok",
     "youtube": "YouTube",
     "instagram": "Instagram",
@@ -9343,7 +9343,7 @@
     "pairNewDevice": "Poveži novo napravo",
     "dontSeeYourDevice": "Ne vidiš svoje naprave?",
     "reportAnIssue": "Prijavi težavo",
-    "pairingTitleOmi": "Vključi Omi",
+    "pairingTitleOmi": "Vključi cutstone record",
     "@pairingTitleOmi": {
         "description": "Pairing title for Omi device"
     },
@@ -9351,7 +9351,7 @@
     "@pairingDescOmi": {
         "description": "Pairing description for Omi device"
     },
-    "pairingTitleOmiDevkit": "Postavi Omi DevKit v način pariranja",
+    "pairingTitleOmiDevkit": "Postavi cutstone record DevKit v način pariranja",
     "@pairingTitleOmiDevkit": {
         "description": "Pairing title for Omi DevKit"
     },
@@ -9359,7 +9359,7 @@
     "@pairingDescOmiDevkit": {
         "description": "Pairing description for Omi DevKit"
     },
-    "pairingTitleOmiGlass": "Vključi Omi Glass",
+    "pairingTitleOmiGlass": "Vključi cutstone record Glass",
     "@pairingTitleOmiGlass": {
         "description": "Pairing title for Omi Glass"
     },
@@ -9411,7 +9411,7 @@
     "@pairingTitleAppleWatch": {
         "description": "Pairing title for Apple Watch"
     },
-    "pairingDescAppleWatch": "Namesti in odpri Omi aplikacijo na Apple Watch, nato v aplikaciji tapni Poveži.",
+    "pairingDescAppleWatch": "Namesti in odpri cutstone record aplikacijo na Apple Watch, nato v aplikaciji tapni Poveži.",
     "@pairingDescAppleWatch": {
         "description": "Pairing description for Apple Watch"
     },
@@ -9505,7 +9505,7 @@
     "@onboardingWhatIKnowAboutYouTitle": {
         "description": "Title for onboarding step that previews the memory graph"
     },
-    "onboardingWhatIKnowAboutYouDescription": "Ta zemljevid se posodablja, ko se Omi uči iz tvojih pogovorov.",
+    "onboardingWhatIKnowAboutYouDescription": "Ta zemljevid se posodablja, ko se cutstone record uči iz tvojih pogovorov.",
     "@onboardingWhatIKnowAboutYouDescription": {
         "description": "Description for onboarding memory graph preview step"
     },
@@ -9559,7 +9559,7 @@
         "description": "Confirmation dialog message for cleaning today task deadlines"
     },
     "tasksOverdue": "Zamujeno",
-    "phoneCallsWithOmi": "Telefonski klici z Omi",
+    "phoneCallsWithOmi": "Telefonski klici z cutstone record",
     "phoneCallsSubtitle": "Kliči z živim prepisovanjem",
     "phoneSetupStep1Title": "Preveri svojo telefonsko številko",
     "phoneSetupStep1Subtitle": "Pokličemo te, da potrdimo, da je tvoja",
@@ -9664,11 +9664,11 @@
     "@showTasksOnHomepage": {
         "description": "Description for show tasks toggle in developer settings"
     },
-    "phoneCallsUnlimitedOnly": "Telefonski klici prek Omi",
+    "phoneCallsUnlimitedOnly": "Telefonski klici prek cutstone record",
     "@phoneCallsUnlimitedOnly": {
         "description": "Title for the phone calls upsell sheet shown to non-unlimited users"
     },
-    "phoneCallsUpsellSubtitle": "Kliči prek Omi in prejmi živo prepisovanje, samodejne povzetke in več. Na voljo izključno za naročnike načrta Unlimited.",
+    "phoneCallsUpsellSubtitle": "Kliči prek cutstone record in prejmi živo prepisovanje, samodejne povzetke in več. Na voljo izključno za naročnike načrta Unlimited.",
     "@phoneCallsUpsellSubtitle": {
         "description": "Subtitle explaining phone calls feature on upsell sheet"
     },
@@ -9785,7 +9785,7 @@
     "fairUse3Day": "3-dnevni rolling",
     "fairUseWeekly": "Tedenski rolling",
     "fairUseAboutTitle": "O pošteni rabi",
-    "fairUseAboutBody": "Omi je zasnovan za osebne pogovore, sestanke in žive interakcije. Poraba se meri po času govorjenja, ne po času povezave. Če je vaša poraba precej nad običajno osebno rabo, boste najprej prejeli opozorilo. Nadaljnja intenzivna raba lahko upočasni ali omeji transkripcijo.",
+    "fairUseAboutBody": "cutstone record je zasnovan za osebne pogovore, sestanke in žive interakcije. Poraba se meri po času govorjenja, ne po času povezave. Če je vaša poraba precej nad običajno osebno rabo, boste najprej prejeli opozorilo. Nadaljnja intenzivna raba lahko upočasni ali omeji transkripcijo.",
     "fairUseCaseRefCopied": "{caseRef} kopiran",
     "@fairUseCaseRefCopied": {
         "description": "Snackbar message when case reference is copied to clipboard",
@@ -9827,7 +9827,7 @@
         }
     },
     "improveConnectionTitle": "Izboljšaj povezavo",
-    "improveConnectionContent": "Izboljšali smo, kako se Omi ostane povezana z tvojo napravo. Če želiš to aktivirati, pojdi na stran Podatki naprave, tapni \"Prekini napravo\" in nato ponovno poveži svojo napravo.",
+    "improveConnectionContent": "Izboljšali smo, kako se cutstone record ostane povezana z tvojo napravo. Če želiš to aktivirati, pojdi na stran Podatki naprave, tapni \"Prekini napravo\" in nato ponovno poveži svojo napravo.",
     "improveConnectionAction": "Razumem",
     "clockSkewWarning": "Ura na tvoji napravi je napačna za ~{minutes} min. Preveridatum in čas.",
     "@clockSkewWarning": {
@@ -9837,7 +9837,7 @@
             }
         }
     },
-    "omisStorage": "Omi-jeva shramba",
+    "omisStorage": "cutstone record-jeva shramba",
     "@omisStorage": {
         "description": "Label for device storage tier in sync pipeline"
     },
@@ -9890,7 +9890,7 @@
     "@cancelSyncQuestion": {
         "description": "Title for cancel sync confirmation dialog"
     },
-    "phoneStorageDesc": "Ko se Omi znova poveži, se posnetki avtomatično prenesejo na tvoj telefon kot začasno skladišče, preden se naložijo.",
+    "phoneStorageDesc": "Ko se cutstone record znova poveži, se posnetki avtomatično prenesejo na tvoj telefon kot začasno skladišče, preden se naložijo.",
     "@phoneStorageDesc": {
         "description": "Description of phone storage in sync info sheet"
     },
@@ -9926,11 +9926,11 @@
     "@permissionEnable": {
         "description": "Action text to enable a permission"
     },
-    "permissionsPageDescription": "Omi to uporablja za povezavo z vašo napravo, snemanje zvoka, delovanje v ozadju, pošiljanje opomnikov in beleženje, kje so potekali pogovori.",
+    "permissionsPageDescription": "cutstone record to uporablja za povezavo z vašo napravo, snemanje zvoka, delovanje v ozadju, pošiljanje opomnikov in beleženje, kje so potekali pogovori.",
     "@permissionsPageDescription": {
         "description": "Description text shown at the bottom of the permissions page"
     },
-    "permissionsRequiredDescription": "Omi potrebuje nekaj dovoljenj za pravilno delovanje. Prosimo, da jih odobriš, da nadaljuješ.",
+    "permissionsRequiredDescription": "cutstone record potrebuje nekaj dovoljenj za pravilno delovanje. Prosimo, da jih odobriš, da nadaljuješ.",
     "@permissionsRequiredDescription": {
         "description": "Description for the permissions interstitial screen"
     },
@@ -10063,7 +10063,7 @@
     "@feedbackTitleFoundAlternative": {
         "description": "Feedback title when cancel reason is found alternative"
     },
-    "feedbackTitleNotUsing": "Kaj bi te spodbudilo, da bi več uporabljal Omi?",
+    "feedbackTitleNotUsing": "Kaj bi te spodbudilo, da bi več uporabljal cutstone record?",
     "@feedbackTitleNotUsing": {
         "description": "Feedback title when cancel reason is not using enough"
     },
@@ -10087,7 +10087,7 @@
     "@feedbackSubtitleFoundAlternative": {
         "description": "Feedback subtitle for found alternative"
     },
-    "feedbackSubtitleNotUsing": "Želimo narediti Omi bolj uporabnega zate.",
+    "feedbackSubtitleNotUsing": "Želimo narediti cutstone record bolj uporabnega zate.",
     "@feedbackSubtitleNotUsing": {
         "description": "Feedback subtitle for not using enough"
     },
@@ -10204,20 +10204,20 @@
     "tasksSelectAll": "Izberi vse",
     "tasksDeleteSelected": "Izbriši {count} nalogo(e)",
     "tasksMarkComplete": "Označeno kot dokončano",
-    "appleHealthManageNote": "Omi dostopa do Apple Health prek Applovega ogrodja HealthKit. Dostop lahko kadar koli prekličete v nastavitvah iOS.",
+    "appleHealthManageNote": "cutstone record dostopa do Apple Health prek Applovega ogrodja HealthKit. Dostop lahko kadar koli prekličete v nastavitvah iOS.",
     "appleHealthConnectCta": "Poveži z Apple Health",
     "appleHealthDisconnectCta": "Prekini povezavo z Apple Health",
     "appleHealthConnectedBadge": "Povezano",
     "appleHealthFeatureChatTitle": "Pogovarjajte se o svojem zdravju",
-    "appleHealthFeatureChatDesc": "Vprašajte Omi o vaših korakih, spanju, srčnem utripu in treningih.",
+    "appleHealthFeatureChatDesc": "Vprašajte cutstone record o vaših korakih, spanju, srčnem utripu in treningih.",
     "appleHealthFeatureReadOnlyTitle": "Dostop samo za branje",
-    "appleHealthFeatureReadOnlyDesc": "Omi nikoli ne piše v Apple Health in ne spreminja vaših podatkov.",
+    "appleHealthFeatureReadOnlyDesc": "cutstone record nikoli ne piše v Apple Health in ne spreminja vaših podatkov.",
     "appleHealthFeatureSecureTitle": "Varna sinhronizacija",
-    "appleHealthFeatureSecureDesc": "Vaši podatki Apple Health se zasebno sinhronizirajo z računom Omi.",
+    "appleHealthFeatureSecureDesc": "Vaši podatki Apple Health se zasebno sinhronizirajo z računom cutstone record.",
     "appleHealthDeniedTitle": "Dostop do Apple Health zavrnjen",
-    "appleHealthDeniedBody": "Omi nima dovoljenja za branje vaših podatkov Apple Health. Omogočite ga v Nastavitvah iOS → Zasebnost in varnost → Health → Omi.",
+    "appleHealthDeniedBody": "cutstone record nima dovoljenja za branje vaših podatkov Apple Health. Omogočite ga v Nastavitvah iOS → Zasebnost in varnost → Health → cutstone record.",
     "deleteFlowReasonTitle": "Zakaj odhajate?",
-    "deleteFlowReasonSubtitle": "Vaše povratne informacije nam pomagajo izboljšati Omi za vse.",
+    "deleteFlowReasonSubtitle": "Vaše povratne informacije nam pomagajo izboljšati cutstone record za vse.",
     "deleteReasonPrivacy": "Skrbi glede zasebnosti",
     "deleteReasonNotUsing": "Ne uporabljam dovolj pogosto",
     "deleteReasonMissingFeatures": "Manjkajo funkcije, ki jih potrebujem",
@@ -10225,15 +10225,15 @@
     "deleteReasonFoundAlternative": "Uporabljam nekaj drugega",
     "deleteReasonTakingBreak": "Samo si vzamem premor",
     "deleteReasonOther": "Drugo",
-    "deletePauseInsteadTitle": "Začasno ustavite Omi namesto izbrisa?",
+    "deletePauseInsteadTitle": "Začasno ustavite cutstone record namesto izbrisa?",
     "deletePauseInsteadSubtitle": "Ustavite snemanje in obdržite vse. Vrnite se kadar koli.",
     "deletePauseRecordingLine": "Snemanje se bo ustavilo. Med vašo odsotnostjo se ne bo zajemalo nič novega.",
     "deletePauseKeepLine": "Vaši spomini, pogovori in aplikacije ostanejo nespremenjeni.",
     "deletePauseReturnLine": "Ostanete prijavljeni. Snemanje lahko kadar koli nadaljujete. Vaša naročnina ostane nespremenjena.",
-    "pauseOmiButton": "Začasno ustavi Omi",
+    "pauseOmiButton": "Začasno ustavi cutstone record",
     "continueDeletingButton": "Nadaljuj brisanje",
     "deleteFlowFeedbackTitle": "Povejte nam več",
-    "deleteFlowFeedbackSubtitle": "Kaj bi povzročilo, da bi Omi deloval za vas?",
+    "deleteFlowFeedbackSubtitle": "Kaj bi povzročilo, da bi cutstone record deloval za vas?",
     "deleteFlowFeedbackHint": "Neobvezno — vaše misli nam pomagajo zgraditi boljši izdelek.",
     "deleteFlowConfirmTitle": "Želite izbrisati svoj račun?",
     "deleteFlowConfirmSubtitle": "Tega ni mogoče razveljaviti, niti s pomočjo podpore.",
@@ -10282,13 +10282,13 @@
     "chatUsageCostNoLimit": "Klepet: {used} porabljeno ta mesec",
     "chatUsageMessages": "Klepet: {used} / {limit} sporočil ta mesec",
     "chatUsageMessagesNoLimit": "Klepet: {used} sporočil ta mesec",
-    "chatQuotaSubtitle": "AI chat messages used with Omi this month.",
-    "chatQuotaExceededReply": "Dosegli ste svojo mesečno omejitev. Nadgradite, da nadaljujete pogovor z Omi brez omejitev.",
+    "chatQuotaSubtitle": "AI chat messages used with cutstone record this month.",
+    "chatQuotaExceededReply": "Dosegli ste svojo mesečno omejitev. Nadgradite, da nadaljujete pogovor z cutstone record brez omejitev.",
     "batteryHistory": "Baterija",
     "day": "Dan",
     "noBatteryDataYet": "Še ni podatkov o bateriji",
     "week": "Teden",
-    "voiceResponseAudio": "Preberi odgovor Omi na glas",
+    "voiceResponseAudio": "Preberi odgovor cutstone record na glas",
     "voiceResponseMode": "Glasovni odgovor",
     "voiceResponseModeTitle": "Kdaj prebrati odgovore",
     "voiceResponseOff": "Izklop",
@@ -10300,7 +10300,7 @@
         "description": "Section header for memory knowledge graph on home page"
     },
     "voiceMode": "Glasovni način",
-    "quickActionAskOmi": "Vprašajte Omi karkoli",
+    "quickActionAskOmi": "Vprašajte cutstone record karkoli",
     "record": "Posnemi",
     "stop": "Ustavi",
     "recordWithPhoneMic": "Snemaj s telefonskim mikrofonom",
@@ -10334,28 +10334,28 @@
     "syncStatusWaiting": "Čaka na sinhronizacijo",
     "syncStatusRetrying": "Obdelava ni uspela — vnovični poskus",
     "syncStatusFailed": "Ni uspelo — tapnite Poskusi znova",
-    "syncStatusTooOld": "Prestaro za sinhronizacijo — Omi ga ne more sprejeti",
+    "syncStatusTooOld": "Prestaro za sinhronizacijo — cutstone record ga ne more sprejeti",
     "syncStatusFileUnavailable": "Datoteka ni na voljo",
-    "syncStatusUploaded": "Naloženo · obdelava v Omi",
+    "syncStatusUploaded": "Naloženo · obdelava v cutstone record",
     "noRecordingsYet": "Še ni posnetkov",
     "syncInProgress": "Sinhronizacija poteka",
     "deleteWhileProcessingTitle": "Še poteka obdelava",
-    "deleteWhileProcessingMessage": "Ta posnetek je naložen, vendar Omi še ustvarja pogovor. Če ga zdaj izbrišete in obdelava ne uspe, ga ne bo mogoče obnoviti. Vseeno izbrišem?",
+    "deleteWhileProcessingMessage": "Ta posnetek je naložen, vendar cutstone record še ustvarja pogovor. Če ga zdaj izbrišete in obdelava ne uspe, ga ne bo mogoče obnoviti. Vseeno izbrišem?",
     "syncCardAllBackedUp": "Vsi posnetki sinhronizirani",
     "syncCardReadyCount": "{count, plural, one{1 posnetek pripravljen za sinhronizacijo} two{{count} posnetka pripravljena za sinhronizacijo} few{{count} posnetki pripravljeni za sinhronizacijo} other{{count} posnetkov pripravljenih za sinhronizacijo}}",
-    "syncCardProcessing": "Obdelava v Omi…",
+    "syncCardProcessing": "Obdelava v cutstone record…",
     "syncCardWaitingInternet": "Čakanje na internet",
     "syncCardNeedsAttention": "{count, plural, one{{count} posnetek potrebuje pozornost} two{{count} posnetka potrebujeta pozornost} few{{count} posnetki potrebujejo pozornost} other{{count} posnetkov potrebuje pozornost}}",
-    "syncFlowIntro": "Posnetki se prenesejo iz vaše naprave v ta telefon in shranijo lokalno, nato pa naložijo na strežnik Omi, kjer se prepišejo in pretvorijo v pogovore.",
+    "syncFlowIntro": "Posnetki se prenesejo iz vaše naprave v ta telefon in shranijo lokalno, nato pa naložijo na strežnik cutstone record, kjer se prepišejo in pretvorijo v pogovore.",
     "syncStepUpload": "Sinhronizacija",
-    "syncStepUploadDesc": "Vaš posnetek se pošlje na Omijev strežnik",
+    "syncStepUploadDesc": "Vaš posnetek se pošlje na cutstone recordev strežnik",
     "syncStepProcess": "Prepis",
-    "syncStepProcessDesc": "Omi spremeni zvok v pogovor",
+    "syncStepProcessDesc": "cutstone record spremeni zvok v pogovor",
     "syncStepBackedUp": "Pogovor pripravljen",
     "syncStepBackedUpDesc": "Najdeš ga pod Pogovori",
     "syncFailureFootnote": "Če obdelava ne uspe, se posnetek samodejno ponovi pri naslednji sinhronizaciji.",
     "syncStatusConversationCreated": "Pogovor ustvarjen",
-    "syncCardUploadingTitle": "Nalaganje v Omi",
+    "syncCardUploadingTitle": "Nalaganje v cutstone record",
     "syncCardDownloadingTitle": "Prenašanje iz vaše naprave",
     "syncStatusOnDevice": "V vaši napravi",
     "syncStatusDownloadingFromDevice": "Prenašanje iz vaše naprave",
@@ -10367,23 +10367,23 @@
     "syncProcessingBackgroundHint": "To se nadaljuje v ozadju — ta zaslon lahko zapustite.",
     "syncCardRateLimited": "Dosežena je meja poštene uporabe — sinhronizacija se bo samodejno nadaljevala",
     "syncCardThrottlePaused": "Sinhronizacija je za kratek čas ustavljena — samodejno se bo nadaljevala",
-    "syncCardBackendBusy": "Strežniki Omi so obremenjeni — vaši posnetki se bodo sinhronizirali, ko se sprosti zmogljivost",
+    "syncCardBackendBusy": "Strežniki cutstone record so obremenjeni — vaši posnetki se bodo sinhronizirali, ko se sprosti zmogljivost",
     "unableToDetermineFirmwareVersion": "Trenutne različice vdelane programske opreme ni mogoče določiti",
     "promoCode": "Promocijska koda",
     "enterPromoCode": "Vnesite promocijsko kodo",
     "invalidPromotionCode": "Neveljavna promocijska koda.",
     "backgroundModeTitle": "Način v ozadju",
-    "backgroundModeDescription": "Ohranite snemanje Omi tudi ko je aplikacija popolnoma zaprta.",
+    "backgroundModeDescription": "Ohranite snemanje cutstone record tudi ko je aplikacija popolnoma zaprta.",
     "regenerateRecap": "Ponovno ustvari povzetek",
     "recapRegeneratedSnackbar": "Povzetek ponovno ustvarjen",
     "recapRegenerateFailed": "Povzetka ni bilo mogoče ponovno ustvariti. Poskusite pozneje.",
     "recapRegenerateCooldown": "Pred ponovnim ustvarjanjem počakajte nekaj sekund.",
     "recapRegenerateNoConversations": "Za ta dan ni pogovorov za povzemanje.",
-    "syncCustomSttWarningTitle": "Sinhronizacija uporablja prepis Omi",
-    "syncCustomSttWarningMessage": "Uporabljate svojega ponudnika prepisa. Sinhronizacija teh posnetkov jih prepiše na strežnikih Omi in se štejejo v omejitev prepisa vašega paketa.",
+    "syncCustomSttWarningTitle": "Sinhronizacija uporablja prepis cutstone record",
+    "syncCustomSttWarningMessage": "Uporabljate svojega ponudnika prepisa. Sinhronizacija teh posnetkov jih prepiše na strežnikih cutstone record in se štejejo v omejitev prepisa vašega paketa.",
     "transcribeLaterTitle": "Prepiši pozneje",
     "transcribeLaterDescription": "Snemajte zdaj, prepišite, ko želite. Do takrat zvok ostane v vašem telefonu.",
-    "transcribeLaterNote": "Deluje z mikrofonom telefona ter napravami Omi in Limitless. Zvok ostane v vašem telefonu, dokler ga ne naložite sami.",
+    "transcribeLaterNote": "Deluje z mikrofonom telefona ter napravami cutstone record in Limitless. Zvok ostane v vašem telefonu, dokler ga ne naložite sami.",
     "transcribeLaterStorageFull": "V telefonu primanjkuje prostora, zato je snemanje začasno ustavljeno. Sprostite prostor ali naložite posnetke in samodejno se bo nadaljevalo.",
     "unmute": "Vklopi zvok",
     "newRecording": "Novo snemanje",
@@ -10392,19 +10392,19 @@
     "captureModeLater": "Pozneje",
     "captureModeLiveDescription": "Prepisujte v realnem času, medtem ko govorite.",
     "captureModeLaterDescription": "Shranite zvok zdaj in ga prepišite, kadar koli želite.",
-    "backgroundModeUnavailable": "Način v ozadju ni na voljo, ker ni povezana nobena združljiva naprava. Za uporabo te funkcije povežite napravo Omi, OpenGlass ali Friend Pendant.",
+    "backgroundModeUnavailable": "Način v ozadju ni na voljo, ker ni povezana nobena združljiva naprava. Za uporabo te funkcije povežite napravo cutstone record, OpenGlass ali Friend Pendant.",
     "memoryThisDevice": "Ta naprava",
     "memoryThisIphone": "Ta iPhone",
     "memoryThisPhone": "Ta telefon",
     "memoryProvenanceMac": "Mac",
     "memoryProvenanceIphone": "iPhone",
     "memoryProvenanceAndroid": "Android",
-    "deviceTutorial": "Kako uporabljati Omi",
-    "deviceOnboardingTranscriptionTitle": "Govorite v Omi",
+    "deviceTutorial": "Kako uporabljati cutstone record",
+    "deviceOnboardingTranscriptionTitle": "Govorite v cutstone record",
     "deviceOnboardingTranscriptionSubtitle": "Izgovorite nekaj besed in opazujte, kako se sproti izpisujejo",
     "deviceOnboardingGoodJob": "Odlično!",
     "deviceOnboardingStartSpeaking": "Začnite govoriti …",
-    "deviceOnboardingAskQuestionTitle": "Vprašajte Omi",
+    "deviceOnboardingAskQuestionTitle": "Vprašajte cutstone record",
     "deviceOnboardingAskQuestionSubtitle": "Enkrat pritisnite gumb, izgovorite vprašanje in ko končate, znova pritisnite",
     "deviceOnboardingProcessingQuestion": "Obdelujem vaše vprašanje …",
     "deviceOnboardingListening": "Poslušam …",
@@ -10425,10 +10425,10 @@
     "deviceOnboardingStarConversation": "Označi pogovor z zvezdico",
     "deviceOnboardingStarConversationDesc": "Označite pogovor kot pomemben",
     "deviceOnboardingSingleTapHint": "To je bil enojni tap – poskusite hitro tapniti dvakrat!",
-    "deviceOnboardingTryDoubleTap": "Poskusite zdaj! Dvakrat tapnite Omi",
+    "deviceOnboardingTryDoubleTap": "Poskusite zdaj! Dvakrat tapnite cutstone record",
     "deviceOnboardingContinue": "Naprej",
     "deviceOnboardingFinish": "Končaj",
-    "deviceOnboardingIntroTitle": "Spoznajte svoj Omi",
+    "deviceOnboardingIntroTitle": "Spoznajte svoj cutstone record",
     "deviceOnboardingIntroSubtitle": "Preizkusite živo transkripcijo, postavite vprašanje in bližnjico z dvojnim dotikom.",
     "deviceOnboardingIntroDuration": "Približno 1 minuta",
     "quoteJumpToTime": "Skoči na {duration}",
@@ -10449,15 +10449,15 @@
     },
     "pendantStorageAlmostFull": "Pomnilnik obeska je skoraj poln — pustite aplikacijo odprto za sinhronizacijo.",
     "connectRayBanMeta": "Povežite Ray-Ban Meta",
-    "raybanMetaSetupDescription": "Uporabite očala Ray-Ban Meta kot napravo za zajem Omi za pogovore in vizualni kontekst. Omi bo odprl aplikacijo Meta AI za povezavo vaših očal.",
+    "raybanMetaSetupDescription": "Uporabite očala Ray-Ban Meta kot napravo za zajem cutstone record za pogovore in vizualni kontekst. cutstone record bo odprl aplikacijo Meta AI za povezavo vaših očal.",
     "raybanMetaOpenMetaAI": "Povežite prek Meta AI",
     "raybanMetaWaitingForMetaAI": "Dokončajte povezovanje v aplikaciji Meta AI, nato se vrnite sem.",
     "raybanMetaCheckAgain": "Preverite znova",
     "raybanMetaAllowCamera": "Dovolite kamero na očalih",
-    "raybanMetaCameraExplanation": "Omi uporablja kamero vaših očal za dodajanje fotografij k vašim pogovorom. To lahko preskočite in uporabljate samo zvok.",
+    "raybanMetaCameraExplanation": "cutstone record uporablja kamero vaših očal za dodajanje fotografij k vašim pogovorom. To lahko preskočite in uporabljate samo zvok.",
     "raybanMetaSkipForNow": "Preskoči za zdaj",
     "raybanMetaAudioOnlyTitle": "Način samo za zvok Ray-Ban Meta",
-    "raybanMetaAudioOnlyExplanation": "Ta različica Omi lahko uporablja mikrofon vaših očal prek Bluetooth. Zajem fotografij zahteva Meta razvijalsko različico Omi.",
+    "raybanMetaAudioOnlyExplanation": "Ta različica cutstone record lahko uporablja mikrofon vaših očal prek Bluetooth. Zajem fotografij zahteva Meta razvijalsko različico cutstone record.",
     "raybanMetaMusicPauseNote": "Glasba na vašem telefonu se ustavi, medtem ko je mikrofon očal v uporabi.",
     "raybanMetaContinue": "Nadaljujte",
     "raybanMetaCapturePhoto": "Zajemi fotografijo",
@@ -10482,7 +10482,7 @@
     "phoneMicOfflineFallbackMessage": "Ni povezave – snemanje poteka lokalno. Prepis bo opravljen, ko boste spet povezani.",
     "dataEncryptedBanner": "Vaši podatki so privzeto zaščiteni z močnim šifriranjem, vi pa nadzorujete, kako so shranjeni in uporabljeni.",
     "rayBanMetaMicPickerTitle": "Izberite mikrofon Ray-Ban Meta",
-    "rayBanMetaMicPickerDescription": "Izberite Bluetooth mikrofon očal. Glasba se začasno ustavi, ko ga uporablja Omi.",
+    "rayBanMetaMicPickerDescription": "Izberite Bluetooth mikrofon očal. Glasba se začasno ustavi, ko ga uporablja cutstone record.",
     "rayBanMetaMicPickerEmpty": "Ni bilo mogoče najti mikrofonov Bluetooth. Povežite očala v nastavitvah iPhona in poskusite znova.",
     "rayBanMetaMicPickerLoadError": "Mikrofonov Bluetooth ni bilo mogoče naložiti. Preverite, ali je Bluetooth vklopljen, in poskusite znova.",
     "rayBanMetaMicPickerConnectError": "S tem mikrofonom se ni bilo mogoče povezati. Prepričajte se, da je povezan v nastavitvah iPhona.",
@@ -10542,30 +10542,30 @@
     "noDesktopAccess": "Ne deluje na računalniku",
     "annualBillingSummary": "{months} mesecev / {price}",
     "monthsFreeBadge": "{count, plural, one{{count} mesec brezplačno} two{{count} meseca brezplačno} few{{count} mesece brezplačno} other{{count} mesecev brezplačno}}",
-    "freemiumLimitsIntro": "Omi je brezplačen, vendar ima brezplačna različica omejitve, ki vplivajo na vašo izkušnjo:",
+    "freemiumLimitsIntro": "cutstone record je brezplačen, vendar ima brezplačna različica omejitve, ki vplivajo na vašo izkušnjo:",
     "downgradeLimitDelayNotRealTime": "Zamik 5–7 sekund (ne v realnem času)",
     "downgradeToFreemiumAction": "Preklopi na brezplačno različico",
-    "getFreeUnlimitedAccess": "Pridobite Omi Pro brezplačno",
+    "getFreeUnlimitedAccess": "Pridobite cutstone record Pro brezplačno",
     "shareDataForTraining": "Deli podatke za učenje",
     "yourRequestUnderReview": "Vaša zahteva je v pregledu",
     "pinAsBaseline": "Pripni kot osnovo",
     "unpinAsBaseline": "Odpni z osnove",
     "baselineMemory": "Osnovni spomin",
     "accountCutoverUpdateRequiredTitle": "Je vyžadována aktualizace",
-    "accountCutoverUpdateRequiredMessage": "Nainstalujte nejnovější aplikaci Omi, abyste mohli pokračovat po migraci účtu.",
+    "accountCutoverUpdateRequiredMessage": "Nainstalujte nejnovější aplikaci cutstone record, abyste mohli pokračovat po migraci účtu.",
     "accountCutoverMigrationInProgressTitle": "Probíhá migrace",
     "accountCutoverMigrationInProgressMessage": "Váš účet se migrací. Produktové funkce jsou pozastaveny až do dokončení migrace.",
     "accountCutoverMigrationRollbackMessage": "Váš účet je po vrácení migrace v režimu údržby. Novější data mohou být izolována.",
     "accountCutoverOpenStore": "Otevřít obchod",
     "chatScopeAbout": "O: {title}",
     "askAboutThisConversation": "Vprašaj o tem",
-    "sendRawAudioToOmi": "Pošiljaj neobdelan zvok v Omi",
-    "sendRawAudioToOmiDescription": "Izklopite, da preprečite pošiljanje neobdelanega zvoka v Omi. Prepisi in podatki, potrebni za funkcije v oblaku, se lahko še vedno pošiljajo v Omi.",
+    "sendRawAudioToOmi": "Pošiljaj neobdelan zvok v cutstone record",
+    "sendRawAudioToOmiDescription": "Izklopite, da preprečite pošiljanje neobdelanega zvoka v cutstone record. Prepisi in podatki, potrebni za funkcije v oblaku, se lahko še vedno pošiljajo v cutstone record.",
     "findDevice": "Poišči",
     "diagnosticsShareFailed": "Diagnostike ni bilo mogoče deliti. Poskusi znova.",
     "appDisabledTitle": "Ta aplikacija je onemogočena in je ni mogoče namestiti.",
     "appDisabledWebhookFailures": "Njena končna točka je odpovedovala 72 ur zapored, zato je bila dostava ustavljena.",
-    "appDisabledGeneric": "Onemogočila jo je Omi.",
+    "appDisabledGeneric": "Onemogočila jo je cutstone record.",
     "appDisabledOwnerHint": "Najprej popravi končno točko — ponovna omogočitev znova preveri vsak nastavljen URL.",
     "appReEnable": "Znova omogoči",
     "appReEnableFailedTitle": "Ponovna omogočitev ni uspela",
@@ -10605,7 +10605,7 @@
         "description": "Filter option for retained memory history"
     },
     "tapPlusToStartRecording": "Tapnite gumb za snemanje za začetek snemanja",
-    "speechProfileEnrollmentPrompt": "Da bo Omi vedel, kateri glas je vaš — govorite o čemer koli približno 5 sekund.",
+    "speechProfileEnrollmentPrompt": "Da bo cutstone record vedel, kateri glas je vaš — govorite o čemer koli približno 5 sekund.",
     "home": "Domov",
     "failedToUpdateBaselineStatus": "Tega spomina ni bilo mogoče posodobiti. Poskusite znova.",
     "unstarConversation": "Odstrani zvezdico s pogovora",
@@ -10613,7 +10613,7 @@
     "filterByDate": "Filtriraj po datumu",
     "memoryGraph": "Graf spominov",
     "guidedVoiceExperience": "{part, select, unavailable{Voice transcription is unavailable right now. Type your answer instead.} type{Type Your Answer Instead} typing{Your answer} heard{Here's what I heard} transcribing{Got it, transcribing…} confirm{Use This Answer} answer{Save Answer} retry{Try Speaking Again} title{Here's what I'll remember} question{What should I focus on this week?} fallback{I’ll use these to help you.} thinking{Thinking about your answers…} failed{We couldn't transcribe that answer. You can type it instead or try speaking again.} engine{The microphone couldn't start. Try again or type your answer instead.} retryTranscription{Retry transcription} namePrompt{My name is ___, and I usually ___.} other{}}",
-    "voiceIntroduction": "{part, select, title{Let Omi get to know you} intro{Finish four short sentences out loud. This helps Omi recognize your voice and remember what matters to you. Share only what you want.} hint{Say the whole sentence and finish it in your own words.} name{My name is ___, and I spend most of my time ___.} work{Right now, I am working on ___.} enjoy{Outside of that, I really enjoy ___.} food{My favorite food is ___.} remember{Something I would like help remembering is ___.} day{A good day for me includes ___.} another{Try Another Prompt} start{Start Speaking} skipPrompt{Skip Question} captured{Voice sample captured} silence{Take your time. Speak toward your phone microphone.} audio{Audio detected} review{Here is what I heard} reviewHint{Uncheck anything you don't want saved.} saveVoice{Save Voice Profile} savingVoice{Saving your voice profile…} savedVoice{Voice profile saved} voiceLater{Set Up My Voice Later} keep{Save Selected Answers} without{Continue Without Saving Answers} savedMemories{Your memories are saved} short{We need a little more audio. Add one more sentence; your earlier answers are safe.} addSample{Add Another Sentence} uploadError{Your voice profile could not be saved. Retry with the same recording, or set it up later.} memoryError{Some answers could not be saved. Saved items are safe; retry to save the rest.} transcriptionError{We could not transcribe that answer. Try again, keep speaking, or skip this question.} noMemories{You can tell Omi more about yourself whenever you like.} voiceOnlyHint{You can skip any personal prompt and talk about something else.} goalPrompt{Right now my number one goal is to ___.} savedGoal{Your goal is saved} goalError{Your goal could not be saved. Retry to save the same goal without duplicating it. Any memories already saved are safe.} goalLong{Shorten your goal to 500 characters or fewer, then try again.} voiceUnavailable{Voice setup is temporarily unavailable. Saved answers are safe. Retry, or continue and set up your voice later.} saveFinish{Save and Finish} retryRemaining{Retry Remaining} saveHint{Saves your voice profile and checked answers.} savedAll{Your introduction is saved.} continueSaved{Continue With What Is Saved} reviewAnswers{Review Answers} originalGoal{Use Original Wording} savingAnswers{Saving your answers…} other{}}",
+    "voiceIntroduction": "{part, select, title{Let cutstone record get to know you} intro{Finish four short sentences out loud. This helps cutstone record recognize your voice and remember what matters to you. Share only what you want.} hint{Say the whole sentence and finish it in your own words.} name{My name is ___, and I spend most of my time ___.} work{Right now, I am working on ___.} enjoy{Outside of that, I really enjoy ___.} food{My favorite food is ___.} remember{Something I would like help remembering is ___.} day{A good day for me includes ___.} another{Try Another Prompt} start{Start Speaking} skipPrompt{Skip Question} captured{Voice sample captured} silence{Take your time. Speak toward your phone microphone.} audio{Audio detected} review{Here is what I heard} reviewHint{Uncheck anything you don't want saved.} saveVoice{Save Voice Profile} savingVoice{Saving your voice profile…} savedVoice{Voice profile saved} voiceLater{Set Up My Voice Later} keep{Save Selected Answers} without{Continue Without Saving Answers} savedMemories{Your memories are saved} short{We need a little more audio. Add one more sentence; your earlier answers are safe.} addSample{Add Another Sentence} uploadError{Your voice profile could not be saved. Retry with the same recording, or set it up later.} memoryError{Some answers could not be saved. Saved items are safe; retry to save the rest.} transcriptionError{We could not transcribe that answer. Try again, keep speaking, or skip this question.} noMemories{You can tell cutstone record more about yourself whenever you like.} voiceOnlyHint{You can skip any personal prompt and talk about something else.} goalPrompt{Right now my number one goal is to ___.} savedGoal{Your goal is saved} goalError{Your goal could not be saved. Retry to save the same goal without duplicating it. Any memories already saved are safe.} goalLong{Shorten your goal to 500 characters or fewer, then try again.} voiceUnavailable{Voice setup is temporarily unavailable. Saved answers are safe. Retry, or continue and set up your voice later.} saveFinish{Save and Finish} retryRemaining{Retry Remaining} saveHint{Saves your voice profile and checked answers.} savedAll{Your introduction is saved.} continueSaved{Continue With What Is Saved} reviewAnswers{Review Answers} originalGoal{Use Original Wording} savingAnswers{Saving your answers…} other{}}",
     "voiceRecognitionStatus": "{status, select, ready{Glas je pripravljen za prepoznavanje} saved_sample_awaiting_embedding{Vzorec shranjen, potrebna je še obdelava glasu} not_learned{Glas ni naučen} other{Stanje glasu ni znano}}",
     "tagSpeakerIncludingLaterSpeech": "Označi tudi poznejši govor tega govorca",
     "updateSummaryWithNewNames": "Posodobi povzetek z novimi imeni",
@@ -10706,15 +10706,15 @@
     "phoneContactsAccessTitle": "Dovoli dostop do stikov",
     "phoneSelectCountryTitle": "Izberite državo",
     "phoneNoVerifiedNumbersTitle": "Ni potrjenih številk",
-    "phoneNoVerifiedNumbersMessage": "Potrdite svojo številko za klicanje prek Omi.",
+    "phoneNoVerifiedNumbersMessage": "Potrdite svojo številko za klicanje prek cutstone record.",
     "phoneDeleteNumberFailed": "Številke ni bilo mogoče izbrisati",
     "forgetDeviceConfirmTitle": "Pozabim napravo?",
-    "forgetDeviceConfirmMessage": "Omi se ne bo več povezoval s to napravo.",
+    "forgetDeviceConfirmMessage": "cutstone record se ne bo več povezoval s to napravo.",
     "deviceForgottenMessage": "Naprava pozabljena",
     "unpairDeviceConfirmTitle": "Prekličem seznanitev naprave?",
     "rollBack": "Povrni",
     "dataRateKbps": "{rate} kbps",
-    "diagnosticsExportTitle": "Diagnostika naprave Omi",
+    "diagnosticsExportTitle": "Diagnostika naprave cutstone record",
     "diagnosticsFailBadge": "Neuspešno",
     "diagnosticsReconnectedIn": "ponovno povezano v {duration}",
     "timeCompactDays": "{count}d",
@@ -10743,7 +10743,7 @@
     "flashCustomFirmware": "Namesti prilagojeno vdelano programsko opremo",
     "flashCustomFirmwareDescription": "Namestite prilagojene različice vdelane programske opreme",
     "selectFirmwareZip": "Izberite datoteko ZIP z vdelano programsko opremo",
-    "customFirmwareWarning": "Prilagojena vdelana programska oprema lahko trajno poškoduje napravo. Prepričajte se, da gre za veljavno različico za Omi, in med posodobitvijo ne prekinjajte povezave.",
+    "customFirmwareWarning": "Prilagojena vdelana programska oprema lahko trajno poškoduje napravo. Prepričajte se, da gre za veljavno različico za cutstone record, in med posodobitvijo ne prekinjajte povezave.",
     "firmwareFlashed": "Vdelana programska oprema nameščena",
     "deviceWillRestart": "Naprava se bo znova zagnala.",
     "exportFailedTryAgain": "Izvoz ni uspel. Poskusite znova.",
@@ -10758,14 +10758,14 @@
     "permissionBlockedHint": "Izklopljeno v Nastavitvah. Dovolite to tam, da boste to lahko uporabljali.",
     "useDifferentAccount": "Uporabi drug račun",
     "onboardingStepOf": "Korak {current} od {total}",
-    "onboardingCompleteMessage": "Omi naj nekaj dni teče. Vaši pogovori, spomini in opravila se bodo začeli polniti.",
+    "onboardingCompleteMessage": "cutstone record naj nekaj dni teče. Vaši pogovori, spomini in opravila se bodo začeli polniti.",
     "cantFindDeviceHint": "Ne najdete naprave? Preverite, ali je vklopljena in blizu telefona, nato znova iščite.",
     "scanAgain": "Išči znova",
     "howToPair": "Kako seznaniti",
     "contactSupportAction": "Obrni se na podporo",
     "deviceOfflineWakeHint": "{deviceName} ni povezan. Pritisnite njegov gumb, da ga zbudite, in poskusite znova.",
     "batteryLevelSemantics": "Baterija {level} %",
-    "updateOmiGlassFirmware": "Posodobi strojno programsko opremo OmiGlass",
+    "updateOmiGlassFirmware": "Posodobi strojno programsko opremo cutstone record glass",
     "deviceConnecting": "Povezovanje…",
     "recordOptionsTip": "Namig: tapnite puščico na gumbu za snemanje, da posnamete telefonski klic.",
     "firmwareUpdateFailedTitle": "Posodobitev ni uspela",
@@ -10791,15 +10791,15 @@
     "showPassword": "Pokaži geslo",
     "hidePassword": "Skrij geslo",
     "appNotFoundOrRemoved": "Ta aplikacija ni več na voljo",
-    "startupFailedTitle": "Omi se ni uspel zagnati",
-    "startupFailedMessage": "Med zagonom Omi je prišlo do napake. Preverite povezavo in nato poskusite znova.",
-    "startupFailedConfigMessage": "Ta različica Omi ima težavo s konfiguracijo. Ne gre za težavo z vašo napravo. Obrnite se na podporo in priložite spodnje podrobnosti.",
+    "startupFailedTitle": "cutstone record se ni uspel zagnati",
+    "startupFailedMessage": "Med zagonom cutstone record je prišlo do napake. Preverite povezavo in nato poskusite znova.",
+    "startupFailedConfigMessage": "Ta različica cutstone record ima težavo s konfiguracijo. Ne gre za težavo z vašo napravo. Obrnite se na podporo in priložite spodnje podrobnosti.",
     "discardRecordingTitle": "Želite zavreči snemanje?",
     "discardRecordingMessage": "Vaš glasovni vzorec še ni shranjen. Če zdaj zapustite, bo zavržen.",
     "keepRecording": "Nadaljuj s snemanjem",
     "view": "Prikaži",
     "appDataAccessTitle": "Dovolim dostop aplikaciji {appName}?",
-    "appDataAccessMessage": "{appName} bo prejemal vaše pogovore, spomine in posnetke na strežnik svojega razvijalca. Omi ni odgovoren za to, kako se ti podatki tam uporabljajo.",
+    "appDataAccessMessage": "{appName} bo prejemal vaše pogovore, spomine in posnetke na strežnik svojega razvijalca. cutstone record ni odgovoren za to, kako se ti podatki tam uporabljajo.",
     "appDisabledNamed": "{appName} je onemogočena",
     "appRatingCount": "{count, plural, =1{1 ocena} other{{count} ocen}}",
     "previewImageLabel": "Posnetek zaslona {index} od {total}",
@@ -10812,7 +10812,7 @@
     "removeAttachment": "Odstrani prilogo",
     "chatRemoveSelectedText": "Odstrani citirano besedilo",
     "chatOfflineHint": "Niste povezani. Za pošiljanje sporočil se znova povežite.",
-    "chatReplyFailed": "Omi ni mogel odgovoriti. Preverite povezavo in poskusite znova.",
+    "chatReplyFailed": "cutstone record ni mogel odgovoriti. Preverite povezavo in poskusite znova.",
     "disableAppNamed": "Onemogoči {appName}",
     "whatWentWrong": "Kaj je šlo narobe?",
     "selectAReason": "Izberite razlog",
@@ -10878,7 +10878,7 @@
     "recordingAndTranscription": "Snemanje in transkripcija",
     "notificationsAndDisplay": "Obvestila in prikaz",
     "helpAndAbout": "Pomoč in o aplikaciji",
-    "speakerTagPromptTitle": "Pomagajte Omiju prepoznavati glasove",
+    "speakerTagPromptTitle": "Pomagajte cutstone recordu prepoznavati glasove",
     "speakerTagPromptIsThisYou": "Ste bili to vi?",
     "speakerTagPromptIsThisPerson": "Je to {name}?",
     "speakerTagPromptWhoIsThis": "Kdo je to?",
@@ -10890,14 +10890,14 @@
     "speakerTagPromptPlayClip": "Predvajaj posnetek",
     "speakerTagPromptProgress": "{current} od {total}",
     "speakerTagPromptSaveVoicesTitle": "Zapomni si glasove oseb, ki jih poimenuješ",
-    "speakerTagPromptSaveVoicesBody": "Omi shrani kratek vzorec glasu, da jih naslednjič prepozna. To lahko kadar koli spremenite v Nastavitvah.",
-    "speakerTagPromptThanks": "Hvala! Omi bo glasove prepoznaval vedno bolje.",
+    "speakerTagPromptSaveVoicesBody": "cutstone record shrani kratek vzorec glasu, da jih naslednjič prepozna. To lahko kadar koli spremenite v Nastavitvah.",
+    "speakerTagPromptThanks": "Hvala! cutstone record bo glasove prepoznaval vedno bolje.",
     "speakerTagPromptNameHint": "Ime osebe",
     "speakerTagPromptClipUnavailable": "Posnetka ni bilo mogoče predvajati",
     "speakerTagPromptAnswerFailed": "Shranjevanje ni uspelo. Poskusite znova.",
     "voiceSettingsAskToTag": "Prosi me za označevanje glasov",
-    "voiceSettingsAskToTagSubtitle": "Občasno vas Omi vpraša, kdo je govoril v vaših nedavnih pogovorih",
-    "voiceSettingsSaveOthersSubtitle": "Ko nekoga poimenujete, Omi shrani kratek vzorec glasu, da ga naslednjič prepozna",
+    "voiceSettingsAskToTagSubtitle": "Občasno vas cutstone record vpraša, kdo je govoril v vaših nedavnih pogovorih",
+    "voiceSettingsSaveOthersSubtitle": "Ko nekoga poimenujete, cutstone record shrani kratek vzorec glasu, da ga naslednjič prepozna",
     "leaveBlank": "Pustite prazno",
     "mcpOAuthSetup": "Na claude.ai dodajte prirojeni konektor in prilepite URL strežnika. Če Claude zahteva napredni OAuth Client ID, uporabite spodnjo vrednost in pustite skrivnost prazno — nikoli ne uporabljajte svojega MCP API ključa kot OAuth skrivnost.",
     "claudeCode": "Claude Code",
@@ -10912,7 +10912,7 @@
     "finish": "Končaj",
     "pendantPausedResumesWhenYouFinish": "Obesek je ustavljen · nadaljuje, ko končate",
     "pendantIsListeningTitle": "Vaš obesek posluša",
-    "oneSourceAtATime": "Omi snema samo iz enega vira hkrati.",
+    "oneSourceAtATime": "cutstone record snema samo iz enega vira hkrati.",
     "recordWithPhoneInstead": "Raje snemaj s telefonom",
     "pendantPausesUntilYouFinish": "Obesek je ustavljen, dokler ne končate",
     "pendantPausesDuringCall": "Obesek je med klicem ustavljen",
@@ -10920,32 +10920,32 @@
     "recordWith": "Snemaj z",
     "moreWaysToRecord": "Več načinov snemanja",
     "openCall": "Odpri klic",
-    "captureRecoveryBannerTitle": "Omi ne pošilja zvoka",
+    "captureRecoveryBannerTitle": "cutstone record ne pošilja zvoka",
     "phoneRecordingBlockedByPendantBatch": "Pred snemanjem s telefonom ustavite Transcribe Later na obesku.",
     "captureNotTranscribing": "Ni prepisa",
     "captureAudioSavedTranscribesLater": "Zvok shranjen, prepis pozneje",
     "captureBannerTryReconnect": "Poskusi znova povezati",
     "captureBannerRetrySync": "Ponovi sinhronizacijo",
-    "captureWedgeBleExplanation": "Bluetooth-povezava z vašim Omijem se je ustavila, zato zvok ne prihaja v aplikacijo. Omi še naprej snema na napravi in se sinhronizira, ko se povezava obnovi. Ponovni poskus ponovno vzpostavi povezavo; če še naprej ne uspeva, preverite napravo v Nastavitve > Naprava.",
+    "captureWedgeBleExplanation": "Bluetooth-povezava z vašim cutstone recordem se je ustavila, zato zvok ne prihaja v aplikacijo. cutstone record še naprej snema na napravi in se sinhronizira, ko se povezava obnovi. Ponovni poskus ponovno vzpostavi povezavo; če še naprej ne uspeva, preverite napravo v Nastavitve > Naprava.",
     "captureConnecting": "Povezovanje…",
     "captureNoAudioDetail": "Obesek je povezan, vendar do vašega telefona ne prihaja noben zvok",
-    "captureIngressNeedsReconnect": "Zvok ne dosega aplikacije — znova priključite Omi",
-    "captureIngressNeedsReconnectExplanation": "Aplikacija ne more več prejemati zvoka iz naprave Omi in ni uspela samodejno obnoviti povezave. Izklopite in znova priključite napravo — v nastavitvah naprave ali z izklopom in vklopom. Zvok, shranjen v napravi, se bo sinhroniziral pozneje.",
+    "captureIngressNeedsReconnect": "Zvok ne dosega aplikacije — znova priključite cutstone record",
+    "captureIngressNeedsReconnectExplanation": "Aplikacija ne more več prejemati zvoka iz naprave cutstone record in ni uspela samodejno obnoviti povezave. Izklopite in znova priključite napravo — v nastavitvah naprave ali z izklopom in vklopom. Zvok, shranjen v napravi, se bo sinhroniziral pozneje.",
     "captureStillRecording": "Snemanje se nadaljuje",
     "captureMicInUseElsewhere": "Mikrofon uporablja druga aplikacija",
-    "captureMicInterruptedDetail": "Klic ali druga aplikacija je prevzela mikrofon, zato Omi trenutno ne sliši. Omi bo sam nadaljeval, ko bo mikrofon prost. Vse, kar je bilo posneto prej, je varno.",
-    "captureCustomSttUnreachableDetail": "Vaša storitev za pretvorbo govora v besedilo ni dosegljiva. Omi hrani zvok v tem telefonu in ga pošlje, ko bo storitev spet na voljo. Nič se ne izgubi.",
+    "captureMicInterruptedDetail": "Klic ali druga aplikacija je prevzela mikrofon, zato cutstone record trenutno ne sliši. cutstone record bo sam nadaljeval, ko bo mikrofon prost. Vse, kar je bilo posneto prej, je varno.",
+    "captureCustomSttUnreachableDetail": "Vaša storitev za pretvorbo govora v besedilo ni dosegljiva. cutstone record hrani zvok v tem telefonu in ga pošlje, ko bo storitev spet na voljo. Nič se ne izgubi.",
     "captureStarting": "Zaganjanje…",
     "capturePhoneStorageFull": "Pomnilnik telefona je poln",
     "captureStorageAlmostFull": "Pomnilnik je skoraj poln",
     "participantsSummaryUncounted": "{name} in drugi",
-    "deviceOnboardingVoiceReplyTitle": "Poslušajte Omijeve odgovore",
+    "deviceOnboardingVoiceReplyTitle": "Poslušajte cutstone recordeve odgovore",
     "deviceOnboardingVoiceReplySample": "Razumem. Vaš naslednji sestanek se začne čez dvajset minut.",
     "deviceOnboardingAllSetTitle": "Vse je pripravljeno",
     "deviceOnboardingAllSetSubtitle": "Tapnite vrstico, da jo pregledate ali spremenite.",
     "deviceOnboardingAllSetSinglePressBadge": "1×",
     "deviceOnboardingAllSetDoublePressBadge": "2×",
-    "deviceOnboardingVoiceReplySubtitle": "Ko vprašate z gumbom, lahko Omi glasno prebere svoj odgovor.",
+    "deviceOnboardingVoiceReplySubtitle": "Ko vprašate z gumbom, lahko cutstone record glasno prebere svoj odgovor.",
     "deviceOnboardingVoiceReplyPreviewIdle": "Poslušaj svoj zadnji odgovor",
     "deviceOnboardingVoiceReplyPreviewPlaying": "Predvajam vaš zadnji odgovor ...",
     "deviceOnboardingVoiceReplyPreviewThroughDevice": "Prek {device}",
@@ -10954,9 +10954,9 @@
     "deviceOnboardingVoiceReplyOffDescription": "Odgovori ostanejo na zaslonu. Nič se ne govori.",
     "deviceOnboardingVoiceReplyHeadphonesDescription": "Zasebno. Govori samo prek AirPods, Bluetooth ali žičnih slušalk.",
     "deviceOnboardingVoiceReplyAlwaysDescription": "Uporablja zvočnik telefona, ko niso priključene slušalke.",
-    "deviceOnboardingVoiceReplyStatusOff": "Omi bo molčal. Odgovori so še vedno prikazani v aplikaciji.",
-    "deviceOnboardingVoiceReplyStatusHeadphonesConnected": "{device} povezan. Omi bo govoril tukaj.",
-    "deviceOnboardingVoiceReplyStatusHeadphonesDisconnected": "Slušalke niso priključene. Omi ostane tiho, dokler jih ne povežete.",
+    "deviceOnboardingVoiceReplyStatusOff": "cutstone record bo molčal. Odgovori so še vedno prikazani v aplikaciji.",
+    "deviceOnboardingVoiceReplyStatusHeadphonesConnected": "{device} povezan. cutstone record bo govoril tukaj.",
+    "deviceOnboardingVoiceReplyStatusHeadphonesDisconnected": "Slušalke niso priključene. cutstone record ostane tiho, dokler jih ne povežete.",
     "deviceOnboardingVoiceReplyStatusAlwaysHeadphones": "Igra prek {device}.",
     "deviceOnboardingVoiceReplyStatusAlwaysSpeaker": "Predvaja na glas prek zvočnika telefona.",
     "deviceOnboardingVoiceReplySettingsHint": "To lahko kadar koli spremenite v {settings} › {voiceResponse}",
@@ -10983,7 +10983,7 @@
     "appearanceDark": "Temno",
     "chatDiscardRecording": "Zavrzi",
     "voiceQuestionNoSpeech": "Nisem razumel — poskusite znova",
-    "siriIndexSetting": "Use Omi with Siri & Apple Intelligence",
+    "siriIndexSetting": "Use cutstone record with Siri & Apple Intelligence",
     "siriIndexSettingDescription": "Allow Siri to find your conversations, memories, and tasks on this device. Turning this off removes them from Apple search.",
     "sendToSupport": "Send to support",
     "deviceDiagnosticsUploadDescription": "Review the diagnostics JSON below. It includes your device identifier, connection history, battery readings, firmware diagnostics, and BLE events. No audio or transcripts are included.",
@@ -11031,15 +11031,15 @@
     "whatDoYouWantToKnow": "Kaj želite izvedeti?",
     "askSuggestDecide": "Kaj sem danes odločil?",
     "askSuggestOwe": "Kaj sem ljudem še dolžan?",
-    "askSuggestNotice": "Kaj je opazil Omi?",
+    "askSuggestNotice": "Kaj je opazil cutstone record?",
     "pastChats": "Prejšnji klepeti",
     "newChat": "Nov klepet",
     "startFresh": "Začni znova",
-    "noPastChats": "Tu se prikažejo vaši klepeti z Omijem.",
+    "noPastChats": "Tu se prikažejo vaši klepeti z cutstone recordem.",
     "deleteChatQuestion": "Izbrišem ta klepet?",
     "deleteChatMessage": "Iz prejšnjih klepetov bo za vedno izginil.",
     "deleteChat": "Izbriši klepet",
-    "appsAskWith": "Vprašajte Omi z",
+    "appsAskWith": "Vprašajte cutstone record z",
     "conversationsTodayCount": "{count, plural, =0{Danes ni pogovorov.} =1{1 pogovor danes.} other{{count} pogovorov danes.}}",
     "meetingScreenshotsTitle": "Kaj je bilo na zaslonu",
     "meetingScreenshotFallbackCaption": "Posnetek zaslona s tega sestanka",
@@ -11067,9 +11067,9 @@
     "confidenceReasonNeedsVoice": "še ni vzorca glasu",
     "confidenceReasonNotHeard": "še ni slišan",
     "confidenceSheetTitle": "Zanesljivost",
-    "confidenceSummaryConfirmed": "Omi prepozna glas osebe {name}, vi pa ste to potrdili.",
-    "confidenceSummaryLikely": "Omi običajno prepozna glas osebe {name}, vendar ste ga potrdili le nekajkrat.",
-    "confidenceSummaryUnverified": "Osebe {name} še niste označili ali potrdili, zato Omi ni prepričan, ali pozna glas te osebe.",
+    "confidenceSummaryConfirmed": "cutstone record prepozna glas osebe {name}, vi pa ste to potrdili.",
+    "confidenceSummaryLikely": "cutstone record običajno prepozna glas osebe {name}, vendar ste ga potrdili le nekajkrat.",
+    "confidenceSummaryUnverified": "Osebe {name} še niste označili ali potrdili, zato cutstone record ni prepričan, ali pozna glas te osebe.",
     "confidenceEvidenceHeader": "Dokazi",
     "evidenceManualLabels": "{count, plural, =1{Označili ste v 1 pogovoru} other{Označili ste v pogovorih: {count}}}",
     "evidenceCardConfirms": "{count, plural, =1{Da pri 1 predlogu} other{Da pri predlogih: {count}}}",
@@ -11088,7 +11088,7 @@
     "effectCountsAgainst": "Škodi",
     "effectNeeded": "Potrebno za raven Potrjeno",
     "confidenceToReachConfirmed": "Za raven Potrjeno",
-    "confidenceNextVoice": "Omi potrebuje tudi glasovni vzorec osebe {name}. Označite jo z vklopljeno možnostjo Zapomni si glasove.",
+    "confidenceNextVoice": "cutstone record potrebuje tudi glasovni vzorec osebe {name}. Označite jo z vklopljeno možnostjo Zapomni si glasove.",
     "confidenceIsConfirmed": "{name}: Potrjeno. Ničesar drugega ni treba storiti.",
     "confidenceFootnote": "Oznake in potrditve, ki jih naredite vi, štejejo najbolj. Samodejne oznake štejejo malo, dokler jih ne potrdite.",
     "personWhyConfidence": "Zakaj?",
@@ -11099,27 +11099,27 @@
     "personUnpinnedToast": "Oseba {name} odpeta",
     "whyConfidenceMenu": "Zakaj: {level}?",
     "deletePersonNamedTitle": "Izbrišem osebo {name}?",
-    "deletePinnedPersonMessage": "Oseba {name} je pripeta. Njeni glasovni vzorci bodo odstranjeni, Omi je ne bo več prepoznal, pretekli prepisi pa jo bodo prikazali kot neimenovanega govorca. Tega ni mogoče razveljaviti.",
+    "deletePinnedPersonMessage": "Oseba {name} je pripeta. Njeni glasovni vzorci bodo odstranjeni, cutstone record je ne bo več prepoznal, pretekli prepisi pa jo bodo prikazali kot neimenovanega govorca. Tega ni mogoče razveljaviti.",
     "deleteNamedPerson": "Izbriši osebo {name}",
     "selectPeople": "Izberi ljudi",
     "cleanUpEllipsis": "Počisti…",
-    "cleanUpUnsureCount": "{count, plural, =1{1 oseba, pri kateri Omi ni prepričan} other{Oseb, pri katerih Omi ni prepričan: {count}}}",
+    "cleanUpUnsureCount": "{count, plural, =1{1 oseba, pri kateri cutstone record ni prepričan} other{Oseb, pri katerih cutstone record ni prepričan: {count}}}",
     "cleanUpBannerBody": "Večinoma napačno slišana imena. Preglejte jih in odstranite tista, ki niso resnična.",
     "reviewAction": "Preglej",
     "cleanUpTitle": "Počisti",
-    "cleanUpLead": "{count, plural, =1{Omi ni prepričan glede te osebe. Odznačite jo, če jo želite obdržati.} other{Omi ni prepričan glede teh oseb ({count}). Večinoma so to napačno slišana imena iz prepisov. Odznačite vse, ki jih želite obdržati.}}",
+    "cleanUpLead": "{count, plural, =1{cutstone record ni prepričan glede te osebe. Odznačite jo, če jo želite obdržati.} other{cutstone record ni prepričan glede teh oseb ({count}). Večinoma so to napačno slišana imena iz prepisov. Odznačite vse, ki jih želite obdržati.}}",
     "cleanUpPinnedNote": "Pripete osebe niso nikoli vključene v čiščenje.",
     "deletePeopleCountAction": "{count, plural, =1{Izbriši 1 osebo} other{Izbriši osebe: {count}}}",
     "peopleDeletedToast": "{count, plural, =1{1 oseba izbrisana} other{Izbrisanih oseb: {count}}}",
     "cleanUpNothingTitle": "Ni kaj počistiti",
-    "cleanUpNothingMessage": "Omi trenutno ni negotov glede nikogar.",
+    "cleanUpNothingMessage": "cutstone record trenutno ni negotov glede nikogar.",
     "selectAllSkipsPinned": "Izberi vse preskoči pripete osebe. Izbrišite jih posamično na njihovi strani.",
     "pinnedNotSelectable": "Pripeto, ni mogoče izbrati",
     "ignoredVoicesTitle": "Prezrti glasovi",
     "ignoredVoicesSubtitle": "TV, podkasti in drugi glasovi, ki ste jih označili kot Ni oseba",
     "ignoredVoicesEmpty": "Ni prezrtih glasov",
     "restoreAction": "Obnovi",
-    "voiceRestoredToast": "Omi vas bo morda znova vprašal o tem glasu",
+    "voiceRestoredToast": "cutstone record vas bo morda znova vprašal o tem glasu",
     "speakerTagPromptSomeoneElse": "Nekdo drug…",
     "speakerTagPromptNotAPerson": "Ni oseba",
     "speakerTagPromptNotSureAction": "Nisem prepričan",
@@ -11130,11 +11130,11 @@
     "voiceMatchPossible": "Možno ujemanje",
     "voiceMatchWeak": "Šibko ujemanje",
     "voiceMatchMeterLabel": "Ujemanje glasu: {level}",
-    "speakerTagPromptHintIdentify": "Vaš odgovor bo Omiju pomagal prepoznati ta glas naslednjič.",
+    "speakerTagPromptHintIdentify": "Vaš odgovor bo cutstone recordu pomagal prepoznati ta glas naslednjič.",
     "speakerTagPromptHintOwner": "Vaš odgovor označi samo predvajani odlomek.",
     "speakerTagPromptSavedAs": "Shranjeno kot {name}",
     "speakerTagPromptSavedAsYou": "Shranjeno kot vi",
-    "speakerTagPromptIgnoredNote": "Omi vas o tem glasu ne bo več spraševal",
+    "speakerTagPromptIgnoredNote": "cutstone record vas o tem glasu ne bo več spraševal",
     "speakerTagPromptLabeledToast": "Označeno kot {name}",
     "speakerTagPromptLabeledYouToast": "Označeno kot vi",
     "speakerTagPromptNotAPersonToast": "Označeno kot ni oseba",
@@ -11148,24 +11148,24 @@
     "collapseAction": "Strni",
     "speakerTagPromptNotMeAction": "Nisem jaz",
     "confidenceNextLabels": "{count, plural, =1{Označite jih še v 1 pogovoru.} other{Označite jih še v {count} pogovorih.}}",
-    "siriShortcutsSetupHint": "Vklopite Omi v Bližnjice → Siri. Recite «{askPhrase}» ali «{questionPhrase}» in nato postavite svoje vprašanje.",
+    "siriShortcutsSetupHint": "Vklopite cutstone record v Bližnjice → Siri. Recite «{askPhrase}» ali «{questionPhrase}» in nato postavite svoje vprašanje.",
     "siriShortcutsSearchHint": " Lahko rečete tudi «{searchPhrase} for what I did today».",
     "updateAvailableTitle": "Na voljo je posodobitev",
-    "updateAvailableMessage": "Nova različica aplikacije Omi je pripravljena, s popravki in izboljšavami.",
+    "updateAvailableMessage": "Nova različica aplikacije cutstone record je pripravljena, s popravki in izboljšavami.",
     "updateRequiredTitle": "Potrebna je posodobitev",
-    "updateRequiredMessage": "Ta različica aplikacije Omi ni več podprta. Posodobite jo, da boste lahko še naprej snemali in sinhronizirali.",
-    "exportingAllData": "Izvažanje vaših podatkov… Omi naj ostane odprt; pri velikih računih lahko traja nekaj minut.",
+    "updateRequiredMessage": "Ta različica aplikacije cutstone record ni več podprta. Posodobite jo, da boste lahko še naprej snemali in sinhronizirali.",
+    "exportingAllData": "Izvažanje vaših podatkov… cutstone record naj ostane odprt; pri velikih računih lahko traja nekaj minut.",
     "transcriptSpeakerCount": "{count, plural, =1{1 govorec} other{Govorci: {count}}}",
     "autoRemoveSyncedCopiesTitle": "Samodejno odstrani sinhronizirane kopije",
     "autoRemoveSyncedCopiesDays": "Sinhronizirane kopije se izbrišejo po {days} dneh",
     "autoRemoveSyncedCopiesDescription": "Izbriše lokalne kopije {days} dni po sinhronizaciji. Oblačne kopije ostanejo ohranjene.",
     "speakerLabelLinesLabeled": "{count, plural, =1{Označena 1 vrstica} other{Označene vrstice: {count}}}",
     "speakerLabelVoiceStatus": "{state, select, learned{Glas je naučen} pending{Učenje glasu…} disabled{Shranjevanje glasu je izklopljeno} other{Glas še ni naučen}}",
-    "speakerLabelVoiceDetail": "{state, select, learned{Omi bo osebo {name} prepoznal prihodnjič.} pending{To traja nekaj sekund.} disabled{V nastavitvah vklopite shranjevanje glasov, da bo Omi lahko prepoznal osebo {name}.} other{Omi potrebuje več jasnega govora osebe {name} in bo poskušal še naprej.}}",
+    "speakerLabelVoiceDetail": "{state, select, learned{cutstone record bo osebo {name} prepoznal prihodnjič.} pending{To traja nekaj sekund.} disabled{V nastavitvah vklopite shranjevanje glasov, da bo cutstone record lahko prepoznal osebo {name}.} other{cutstone record potrebuje več jasnega govora osebe {name} in bo poskušal še naprej.}}",
     "speakerLabelEarlierMatches": "{count, plural, =1{Najden v 1 prejšnjem pogovoru} other{Najden v prejšnjih pogovorih: {count}}}",
-    "speakerLabelText": "{part, select, likely{Verjetno} soundsLike{Zveni kot {name}} notPerson{Ni {name}} alsoTitle{Je to tudi {name}?} alsoBody{Omi je našel isti glas v prejšnjih pogovorih.} confirmed{Potrdili ste to oznako} other{Preglej}}",
+    "speakerLabelText": "{part, select, likely{Verjetno} soundsLike{Zveni kot {name}} notPerson{Ni {name}} alsoTitle{Je to tudi {name}?} alsoBody{cutstone record je našel isti glas v prejšnjih pogovorih.} confirmed{Potrdili ste to oznako} other{Preglej}}",
     "speakerLabelTalkTime": "{duration} tega glasu",
-    "findDeviceNoneTitle": "Omi ni bil najden",
+    "findDeviceNoneTitle": "cutstone record ni bil najden",
     "findDeviceNoneMessage": "Vklopite ga in ga držite blizu telefona.",
     "startupFailedDetails": "Podrobnosti",
     "couldNotLoadApiKeys": "Ključev API ni bilo mogoče naložiti.",
@@ -11193,7 +11193,7 @@
     "voiceSharedAcrossDevices": "Vaša izbira glasu je skupna mobilni in namizni aplikaciji.",
     "readChatRepliesAloud": "Naglas beri odgovore klepeta",
     "readChatRepliesAloudDescription": "Govori le, ko to dovoli \"Glasovni odgovor\".",
-    "voicePreviewSample": "Živjo, sem Omi. To je moj glas.",
+    "voicePreviewSample": "Živjo, sem cutstone record. To je moj glas.",
     "peopleStatsIncomplete": "Števila so lahko nepopolna.",
     "previousDay": "Prejšnji dan",
     "nextDay": "Naslednji dan",
@@ -11208,7 +11208,7 @@
     "unnamedSpeakerLabel": "Govorec",
     "unresolvedSpeakersNotice": "Oznake govorcev se morda ne ujemajo med posnetki tega pogovora.",
     "unresolvedSpeakersTitle": "O oznakah govorcev",
-    "unresolvedSpeakersMessage": "Omi ni mogel ločiti drugih glasov med posnetki. Tapnite oznako govorca, da poimenujete, kdo govori.",
+    "unresolvedSpeakersMessage": "cutstone record ni mogel ločiti drugih glasov med posnetki. Tapnite oznako govorca, da poimenujete, kdo govori.",
     "nameSpeakerTitle": "Poimenujte govorca",
     "playbackPreparingAudio": "Pripravljanje zvoka…",
     "playbackBackToCurrent": "Nazaj na trenutno",
@@ -11220,14 +11220,14 @@
     "syncCardDownloadPercentSpeed": "{percent}% · {speed} KB/s",
     "showOnLockScreen": "Prikaži na zaklenjenem zaslonu",
     "accountDeletionInProgressSignInAgain": "Ta račun se briše. Prijavite se z drugim računom ali počakajte nekaj minut in poskusite znova.",
-    "onboardingSetupTitle": "Nastavljamo vaš Omi",
-    "onboardingSetupSubtitle": "Daj Omiju trenutek za prilagoditev",
+    "onboardingSetupTitle": "Nastavljamo vaš cutstone record",
+    "onboardingSetupSubtitle": "Daj cutstone recordu trenutek za prilagoditev",
     "onboardingSetupStepWorkspace": "Pripravljamo vaš delovni prostor",
     "onboardingSetupStepLanguage": "Prilagajamo prepis vašemu jeziku",
     "onboardingSetupStepMemory": "Nastavljamo vaš spomin",
     "onboardingSetupStepDevices": "Povezujemo vaše naprave",
     "onboardingSetupStepPersonalize": "Prilagajamo vašo izkušnjo",
-    "onboardingRatingPromptTitle": "Vam je Omi všeč?",
+    "onboardingRatingPromptTitle": "Vam je cutstone record všeč?",
     "onboardingRatingPromptYes": "Da",
     "onboardingRatingPromptNo": "Ne",
     "partialRecording": "Delni posnetek",
@@ -11270,17 +11270,17 @@
     "reviewSpellingCustom": "Vpišite",
     "reviewLoadFailed": "Vaših vprašanj ni bilo mogoče naložiti.",
     "reviewCaughtUpTitle": "Ni nič za odgovoriti",
-    "reviewCaughtUpBody": "Omi bo tukaj spraševal le, kadar vas bo potreboval.",
+    "reviewCaughtUpBody": "cutstone record bo tukaj spraševal le, kadar vas bo potreboval.",
     "reviewRecentChanges": "Nedavne spremembe",
     "reviewChangeAfter": "Potem",
     "reviewChangeBefore": "Prej",
     "reviewChangeRemoved": "Odstranjeno z aktivnega seznama",
-    "reviewChangesIntro": "Kaj je Omi sam spremenil v zadnjih 30 dneh. Razveljavite vse, kar se zdi napačno.",
-    "reviewChangeUndone": "Razveljavljeno. Omi tega ne bo ponovil sam.",
+    "reviewChangesIntro": "Kaj je cutstone record sam spremenil v zadnjih 30 dneh. Razveljavite vse, kar se zdi napačno.",
+    "reviewChangeUndone": "Razveljavljeno. cutstone record tega ne bo ponovil sam.",
     "reviewChangeFailed": "Te spremembe ni bilo mogoče posodobiti. Poskusite znova.",
     "reviewChangesLoadFailed": "Nedavnih sprememb ni bilo mogoče naložiti.",
     "reviewNoChangesTitle": "Še ni sprememb",
-    "reviewNoChangesBody": "Ko bo Omi uredil vaše zapiske, se bodo spremembe pojavile tukaj.",
+    "reviewNoChangesBody": "Ko bo cutstone record uredil vaše zapiske, se bodo spremembe pojavile tukaj.",
     "reviewChangesSectionTerms": "Imena in izrazi",
     "reviewChangesSectionTitles": "Naslovi in povzetki",
     "reviewChangesSectionOther": "Druge spremembe",
@@ -11293,11 +11293,11 @@
     "reviewChangeViewTask": "Prikaži opravilo",
     "reviewChangesUndoPartial": "Razveljavitev {failed} od {total} ni uspela. Poskusite znova.",
     "reviewShowMore": "Pokaži več",
-    "entityKeptCurrent": "Posodablja Omi",
+    "entityKeptCurrent": "Posodablja cutstone record",
     "entityNotRight": "Ni prav?",
     "entityCorrectionTitle": "Kaj ni prav?",
-    "entityCorrectionHint": "Povejte Omiju, kaj naj popravi",
-    "entityCorrectionSaved": "Hvala. Omi bo to popravil.",
+    "entityCorrectionHint": "Povejte cutstone recordu, kaj naj popravi",
+    "entityCorrectionSaved": "Hvala. cutstone record bo to popravil.",
     "entityCorrectionFailed": "Popravka ni bilo mogoče poslati. Poskusite znova.",
     "entityLoadFailed": "Te strani ni bilo mogoče naložiti.",
     "entityProject": "Projekt",
@@ -11307,7 +11307,7 @@
     "entityOpenThreads": "Odprte teme",
     "entityWaitingOn": "Čakamo na: {name}",
     "entityDue": "Rok: {date}",
-    "entityWhatOmiKnows": "Kaj Omi ve",
+    "entityWhatOmiKnows": "Kaj cutstone record ve",
     "entityRecentConversations": "Nedavni pogovori",
     "tasksNoProject": "Brez projekta",
     "tasksGroupByProject": "Združi po projektu",
@@ -11334,7 +11334,7 @@
     "dreamReportWouldAsk": "Bi vas vprašal",
     "dreamReportWouldSuggestTasks": "Bi predlagal opravila",
     "dreamReportLearnedWords": "Naučene besede",
-    "dreamReportFeedback": "Sporočeno ekipi Omi",
+    "dreamReportFeedback": "Sporočeno ekipi cutstone record",
     "dreamReportDeletedItem": "Izbrisan element",
     "dreamReportPasses": "Danes {count} od {limit} tekov",
     "dreamReportQueued": "{count, plural, =0{Ni čakajočih sprememb} =1{1 sprememba čaka} other{{count} sprememb čaka}}",
@@ -11347,7 +11347,7 @@
     "chatAppsProblemFailed": "Nekaj je šlo narobe. Poskusite znova.",
     "chatAppsIsConnected": "{app} je povezan",
     "chatAppsRefreshFailed": "Osvežitev ni uspela. Prikazujemo zadnje znane podatke.",
-    "chatAppsReadOnlyBanner": "Samo za branje. Omiju odgovorite v aplikaciji {app}.",
+    "chatAppsReadOnlyBanner": "Samo za branje. cutstone recordu odgovorite v aplikaciji {app}.",
     "chatAppsWaitlistConfirmed": "Hvala. WhatsApp se bo pojavil tukaj, ko bo pripravljen.",
     "chatAppsUseTelegramForNow": "Za zdaj uporabi Telegram",
     "chatAppsCouldNotOpen": "Aplikacije {app} ni bilo mogoče odpreti. Preverite, ali je nameščena, in poskusite znova.",
@@ -11356,18 +11356,18 @@
     "chatAppsOnTheList": "Na seznamu",
     "chatAppsNoChatsTitle": "Še ni klepetov",
     "chatAppsInChannel": "V aplikaciji {app}",
-    "chatAppsConnectTelegramMessage": "Omi bo odprl Telegram z zasebno povezavo, ki je samo za vas.",
+    "chatAppsConnectTelegramMessage": "cutstone record bo odprl Telegram z zasebno povezavo, ki je samo za vas.",
     "chatAppsOpenMessages": "Odpri Sporočila",
     "chatAppsDisconnectTitle": "Želite prekiniti povezavo z {app}?",
     "chatAppsPrivateMemoriesSubtitle": "Zdravje, denar in vse, kar ste označili kot zasebno, ostane zunaj klepetalnih aplikacij.",
-    "chatAppsConnectIMessageMessage": "Pošljite Omi eno sporočilo s številke, ki jo želite uporabljati. Koda v njem poveže to številko z vašim računom.",
-    "chatAppsWhatsAppMessage": "Delamo na tem, da Omi pride v WhatsApp. Ko bo pripravljen, se bo pojavil tukaj.",
-    "chatAppsNoChatsMessage": "Klepeti z Omi v aplikaciji {app} se prikažejo tukaj.",
+    "chatAppsConnectIMessageMessage": "Pošljite cutstone record eno sporočilo s številke, ki jo želite uporabljati. Koda v njem poveže to številko z vašim računom.",
+    "chatAppsWhatsAppMessage": "Delamo na tem, da cutstone record pride v WhatsApp. Ko bo pripravljen, se bo pojavil tukaj.",
+    "chatAppsNoChatsMessage": "Klepeti z cutstone record v aplikaciji {app} se prikažejo tukaj.",
     "chatAppsViewChats": "Prikaži klepete",
-    "chatAppsDisconnectMessage": "Omi ne bo več odgovarjal v aplikaciji {app} in bo izbrisal zgodovino klepetov, ki jo hrani zanjo. Sporočila, ki so že v aplikaciji {app}, ostanejo tam.",
+    "chatAppsDisconnectMessage": "cutstone record ne bo več odgovarjal v aplikaciji {app} in bo izbrisal zgodovino klepetov, ki jo hrani zanjo. Sporočila, ki so že v aplikaciji {app}, ostanejo tam.",
     "chatAppsReadOnlyFooter": "Ti klepeti so tu samo za branje. Odgovorite v aplikaciji {app}.",
-    "chatAppsAddToContacts": "Dodaj Omi med stike",
-    "chatAppsProPerkContext": "Omi si zapomni kontekst v vseh aplikacijah",
+    "chatAppsAddToContacts": "Dodaj cutstone record med stike",
+    "chatAppsProPerkContext": "cutstone record si zapomni kontekst v vseh aplikacijah",
     "chatAppsWhatsAppMeantime": "Telegram in iMessage že delujeta, z enakimi spomini in opravili.",
     "chatAppsComingLater": "Kmalu",
     "chatAppsProblemRateLimited": "Preveč poskusov. Počakajte minuto in poskusite znova.",
@@ -11375,65 +11375,65 @@
     "chatAppsOpenApp": "Odpri {app}",
     "chatAppsTelegramSubtitle": "Nastavitev z dvema dotikoma",
     "chatAppsLoadFailedTitle": "Klepetalnih aplikacij ni bilo mogoče naložiti",
-    "chatAppsInsights": "Vpogledi od Omi",
+    "chatAppsInsights": "Vpogledi od cutstone record",
     "chatAppsShowInAppOff": "Izklopljeno: vidite jih samo v aplikaciji {app}.",
-    "chatAppsProPerkText": "Pišite Omi iz Telegrama in iMessagea",
-    "chatAppsVoiceNotesSubtitle": "Pošljite glasovno sporočilo in Omi bo odgovoril.",
-    "chatAppsPartOfPro": "Klepetalne aplikacije so del paketa Omi Pro",
+    "chatAppsProPerkText": "Pišite cutstone record iz Telegrama in iMessagea",
+    "chatAppsVoiceNotesSubtitle": "Pošljite glasovno sporočilo in cutstone record bo odgovoril.",
+    "chatAppsPartOfPro": "Klepetalne aplikacije so del paketa cutstone record Pro",
     "chatAppsMessagesApp": "Sporočila",
     "chatAppsTelegramOtherDevice": "Telegram na drugi napravi?",
-    "chatAppsHeroMessage": "Vprašajte o svojem dnevu, shranjujte spomine in upravljajte opravila iz Telegrama ali iMessagea. Vaši klepeti ostanejo v aplikaciji, ki jo uporabljate, Omi pa si zapomni, o čem ste se pogovarjali, povsod.",
+    "chatAppsHeroMessage": "Vprašajte o svojem dnevu, shranjujte spomine in upravljajte opravila iz Telegrama ali iMessagea. Vaši klepeti ostanejo v aplikaciji, ki jo uporabljate, cutstone record pa si zapomni, o čem ste se pogovarjali, povsod.",
     "chatAppsTryRemind": "Opomni me, naj v nedeljo pokličem mamo",
     "chatAppsChannelsTitle": "Klepetalne aplikacije",
     "chatAppsDoesAnswer": "Odgovarja na vprašanja o vaših pogovorih in spominih",
     "chatAppsChannelChats": "Klepeti v aplikaciji {app}",
-    "chatAppsIncludedWithPro": "VKLJUČENO V OMI PRO",
+    "chatAppsIncludedWithPro": "VKLJUČENO V cutstone record PRO",
     "chatAppsLink": "Povezava",
     "chatAppsNeverMessagesOthers": "Nikoli ne piše drugim namesto vas",
     "chatAppsNotConnectedTitle": "Ni povezano",
-    "chatAppsTelegramPrivacyNote": "Vaše klepete z Omi hrani tudi Telegram. Omi odgovarja samo vam, nikoli drugim, povezavo pa lahko kadar koli prekinete.",
+    "chatAppsTelegramPrivacyNote": "Vaše klepete z cutstone record hrani tudi Telegram. cutstone record odgovarja samo vam, nikoli drugim, povezavo pa lahko kadar koli prekinete.",
     "chatAppsProblemOffline": "Ste brez povezave. Preverite povezavo in poskusite znova.",
-    "chatAppsIMessageSubtitle": "Pošljite Omi sporočilo s svoje telefonske številke",
+    "chatAppsIMessageSubtitle": "Pošljite cutstone record sporočilo s svoje telefonske številke",
     "chatAppsPrivateMemories": "Zasebne spomine obdrži v aplikaciji",
     "chatAppsConnectTelegramTitle": "Poveži Telegram",
-    "chatAppsInsightsSubtitle": "Naj vam Omi tu pošlje povzetek ali vpogled.",
+    "chatAppsInsightsSubtitle": "Naj vam cutstone record tu pošlje povzetek ali vpogled.",
     "chatAppsTelegramWaiting": "Čakamo, da v Telegramu tapnete Začni …",
-    "chatAppsEntrySubtitle": "Pogovarjajte se z Omi v aplikacijah, ki jih vsak dan že uporabljate.",
+    "chatAppsEntrySubtitle": "Pogovarjajte se z cutstone record v aplikacijah, ki jih vsak dan že uporabljate.",
     "chatAppsConnectedAs": "Povezano kot {handle}",
     "chatAppsProPerkSave": "Shranjujte spomine in upravljajte opravila kar iz klepeta",
     "chatAppsConnectIMessageTitle": "Pošljite sporočilo za povezavo",
-    "chatAppsWaitingMessage": "Pošljite sporočilo v aplikaciji Sporočila. Ta zaslon se posodobi, takoj ko ga Omi prejme.",
-    "chatAppsShowInApp": "Prikaži te klepete v aplikaciji Omi",
+    "chatAppsWaitingMessage": "Pošljite sporočilo v aplikaciji Sporočila. Ta zaslon se posodobi, takoj ko ga cutstone record prejme.",
+    "chatAppsShowInApp": "Prikaži te klepete v aplikaciji cutstone record",
     "chatAppsCodeExpiredMessage": "Pridobite novo kodo in jo pošljite iz aplikacije Sporočila.",
     "chatAppsNoMessages": "Ni sporočil",
-    "chatAppsHeroTitle": "Klepetajte z Omi tam, kjer že klepetate",
+    "chatAppsHeroTitle": "Klepetajte z cutstone record tam, kjer že klepetate",
     "chatAppsEntryRowSubtitle": "Telegram, iMessage in več",
     "chatAppsCodeExpiresIn": "Koda poteče čez {time}",
     "chatAppsNotConnectedMessage": "Povezava s to klepetalno aplikacijo je bila prekinjena.",
-    "chatAppsRepliesOnlyNote": "Omi odgovarja samo vam. Nikoli ne piše prvi.",
-    "chatAppsDisconnectFooter": "Ko prekinete povezavo, se izbriše zgodovina, ki jo Omi hrani za {app}.",
-    "chatAppsReplyThereAnytime": "Kadar koli pišite Omi v aplikaciji {app}.",
+    "chatAppsRepliesOnlyNote": "cutstone record odgovarja samo vam. Nikoli ne piše prvi.",
+    "chatAppsDisconnectFooter": "Ko prekinete povezavo, se izbriše zgodovina, ki jo cutstone record hrani za {app}.",
+    "chatAppsReplyThereAnytime": "Kadar koli pišite cutstone record v aplikaciji {app}.",
     "chatAppsTryAsking": "Poskusite vprašati",
     "chatAppsTelegramStepReturn": "Vrnite se sem. Potrdili bomo, da je delovalo.",
     "chatAppsDoesFiles": "Pošilja in prejema datoteke, fotografije in glasovna sporočila",
     "chatAppsTryWeek": "Povzemi moj teden v treh vrsticah",
-    "chatAppsChannelFooter": "Vaši klepeti v aplikaciji {app} ostanejo v aplikaciji {app}. Omi še vedno ve, o čem ste se pogovarjali v aplikaciji in v drugih klepetalnih aplikacijah.",
+    "chatAppsChannelFooter": "Vaši klepeti v aplikaciji {app} ostanejo v aplikaciji {app}. cutstone record še vedno ve, o čem ste se pogovarjali v aplikaciji in v drugih klepetalnih aplikacijah.",
     "chatAppsWhatsAppTitle": "WhatsApp prihaja",
     "chatAppsCodeExpiredTitle": "Ta koda je potekla",
     "chatAppsProblemUnavailable": "Klepetalne aplikacije za vaš račun še niso na voljo.",
-    "chatAppsWhatOmiDoes": "Kaj Omi počne v klepetalnih aplikacijah",
+    "chatAppsWhatOmiDoes": "Kaj cutstone record počne v klepetalnih aplikacijah",
     "chatAppsVoiceNotes": "Glasovna sporočila",
     "chatAppsNotAvailableYet": "Še ni na voljo",
     "chatAppsOpenMessagesAgain": "Ponovno odpri Sporočila",
     "chatAppsConnectedOn": "Povezano {date}",
     "chatAppsWaitingTitle": "Čakamo na vaše sporočilo",
-    "chatAppsEntryTitle": "Klepet z Omi",
+    "chatAppsEntryTitle": "Klepet z cutstone record",
     "chatAppsTelegramStepOpen": "Spodaj tapnite Odpri Telegram",
-    "chatAppsShowInAppOn": "Vklopljeno: v aplikaciji Omi se prikažejo kot klepeti samo za branje.",
+    "chatAppsShowInAppOn": "Vklopljeno: v aplikaciji cutstone record se prikažejo kot klepeti samo za branje.",
     "chatAppsDisconnectChannel": "Prekini povezavo z {app}",
-    "chatAppsTelegramStepStart": "V klepetu z Omi tapnite Začni",
-    "chatAppsLocked": "Zahteva Omi Pro",
-    "chatAppsIMessageBody": "Živjo Omi, koda za povezavo {code}",
+    "chatAppsTelegramStepStart": "V klepetu z cutstone record tapnite Začni",
+    "chatAppsLocked": "Zahteva cutstone record Pro",
+    "chatAppsIMessageBody": "Živjo cutstone record, koda za povezavo {code}",
     "chatAppsChatIn": "Klepet v aplikaciji {app}",
     "chatAppsContactsApp": "Stiki",
     "chatAppsCodeNote": "Koda deluje samo enkrat in poteče čez 10 minut.",
@@ -11444,8 +11444,8 @@
     "chatAppsPrefilled": "Že izpolnjeno",
     "chatAppsTextThisTo": "Se ni odprlo? Pošljite to na {address}",
     "chatAppsLinkExpired": "Povezava je potekla. Tapnite Odpri Telegram za novo.",
-    "chatAppsIMessageTo": "Za: Omi · {address}",
-    "chatAppsOmiPro": "OMI PRO",
+    "chatAppsIMessageTo": "Za: cutstone record · {address}",
+    "chatAppsOmiPro": "cutstone record PRO",
     "reviewProposalCloseTask": "Označim »{task}« kot opravljeno?",
     "reviewProposalRetireTask": "Odstranim opravilo »{task}«?",
     "reviewProposalMergePeople": "Ali je »{name}« ista oseba kot »{other}«?",
@@ -11470,15 +11470,15 @@
     "paywallPlans": "Plans",
     "firstCaptureTitle": "How will you capture?",
     "firstCaptureDescription": "Choose how you want to capture your first conversation.",
-    "firstCaptureOmi": "I Have an Omi",
+    "firstCaptureOmi": "I Have an cutstone record",
     "firstCapturePhone": "This Phone",
     "firstCaptureWatch": "Apple Watch",
-    "firstCaptureConnectTitle": "Poveži svoj Omi",
-    "firstCaptureConnectDescription": "Seznani svoj Omi in ta bo cel dan prostoročno zajemal tvoje pogovore.",
-    "firstCaptureConnect": "Poveži moj Omi",
-    "firstCaptureNoDevice": "Še nimam Omija",
+    "firstCaptureConnectTitle": "Poveži svoj cutstone record",
+    "firstCaptureConnectDescription": "Seznani svoj cutstone record in ta bo cel dan prostoročno zajemal tvoje pogovore.",
+    "firstCaptureConnect": "Poveži moj cutstone record",
+    "firstCaptureNoDevice": "Še nimam cutstone recorda",
     "firstCaptureSkip": "Skip for Now",
-    "firstCapturePrompt": "Tell Omi what you're working on today, or what's on your mind. Talk for about 30 seconds.",
+    "firstCapturePrompt": "Tell cutstone record what you're working on today, or what's on your mind. Talk for about 30 seconds.",
     "firstCaptureKeepGoing": "Keep going… 30 seconds is ideal.",
     "firstCaptureReady": "You can finish now, or keep talking.",
     "firstCaptureStart": "Start Recording",
@@ -11488,31 +11488,31 @@
     "firstCaptureResult": "Your first conversation",
     "firstCaptureEmpty": "I didn't catch enough speech, try again with a few sentences",
     "watchCaptureTitle": "Record from your Apple Watch",
-    "watchCaptureOpen": "Open Omi on your Apple Watch.",
+    "watchCaptureOpen": "Open cutstone record on your Apple Watch.",
     "watchCaptureRecord": "Tap Record. Allow microphone access if asked.",
-    "watchCaptureSync": "Your recording syncs to Omi on this phone.",
+    "watchCaptureSync": "Your recording syncs to cutstone record on this phone.",
     "pairingBluetoothOff": "Turn on Bluetooth on your phone, then try again.",
-    "pairingBluetoothPermission": "Allow Bluetooth access for Omi in Settings, then try again.",
-    "pairingNearbyPermission": "Allow Nearby devices access for Omi in Settings, then try again.",
-    "pairingLocationPermission": "Allow location access for Omi in Settings so this phone can find your device, then try again.",
-    "pairingNotFoundOrDropped": "Couldn't reach your Omi. Make sure it's charged, close to your phone, and its light is blinking, then try again.",
-    "pairingBondRecovery": "Forget Omi in your phone’s Bluetooth settings, then try pairing again.",
+    "pairingBluetoothPermission": "Allow Bluetooth access for cutstone record in Settings, then try again.",
+    "pairingNearbyPermission": "Allow Nearby devices access for cutstone record in Settings, then try again.",
+    "pairingLocationPermission": "Allow location access for cutstone record in Settings so this phone can find your device, then try again.",
+    "pairingNotFoundOrDropped": "Couldn't reach your cutstone record. Make sure it's charged, close to your phone, and its light is blinking, then try again.",
+    "pairingBondRecovery": "Forget cutstone record in your phone’s Bluetooth settings, then try pairing again.",
     "pairingHowTo": "How to pair",
-    "firstCaptureWatchInstructions": "Open Omi on your Apple Watch and tap Record. Allow microphone access if asked. Your capture will sync to Omi on this phone.",
-    "firstCaptureWatchInstall": "In the Watch app on your iPhone, install Omi on your Apple Watch. Then open Omi on your watch and tap Record.",
-    "firstCaptureWatchPair": "Pair your Apple Watch with this iPhone using the Watch app, then install and open Omi on your watch.",
+    "firstCaptureWatchInstructions": "Open cutstone record on your Apple Watch and tap Record. Allow microphone access if asked. Your capture will sync to cutstone record on this phone.",
+    "firstCaptureWatchInstall": "In the Watch app on your iPhone, install cutstone record on your Apple Watch. Then open cutstone record on your watch and tap Record.",
+    "firstCaptureWatchPair": "Pair your Apple Watch with this iPhone using the Watch app, then install and open cutstone record on your watch.",
     "firstCaptureUnavailable": "Recording could not start. Check microphone access and your connection, then try again.",
     "firstCaptureDelayed": "Your recording is taking longer to process. You can check your conversations on Home or try again.",
     "firstCaptureEmptyTitle": "Let's try that again",
     "firstCaptureShortTitle": "Finish This Recording?",
-    "firstCaptureShortWarning": "A few more sentences help Omi understand you. About 30 seconds is ideal.",
+    "firstCaptureShortWarning": "A few more sentences help cutstone record understand you. About 30 seconds is ideal.",
     "firstCaptureCancelTitle": "Leave This Recording?",
-    "firstCaptureCancelWarning": "Going back stops this recording. Keep talking to give Omi a few more sentences.",
-    "firstCaptureSiriTip": "Tip: Enable Omi in Shortcuts → Siri.",
+    "firstCaptureCancelWarning": "Going back stops this recording. Keep talking to give cutstone record a few more sentences.",
+    "firstCaptureSiriTip": "Tip: Enable cutstone record in Shortcuts → Siri.",
     "paywallOutlineHeadline": "Nikoli več ne zamudite niti besede.",
     "billingRecurringPrice": "{price}{interval, select, year{/leto} other{/mesec}}",
     "billingTrialPrice": "{days} dni brezplačno, nato {price}{interval, select, year{/leto} other{/mesec}}",
-    "paywallTrialBrand": "Omi Pro",
+    "paywallTrialBrand": "cutstone record Pro",
     "paywallTrialHeadline": "Tako deluje vaša brezplačna preizkusna doba.",
     "paywallTrialSlideSummariesTitle": "Neomejeni povzetki, shranjeni za vedno",
     "paywallTrialSlideSummariesBody": "Vsak pogovor postane jasen povzetek z naslednjimi koraki, da nič ne uide.",
@@ -11531,42 +11531,42 @@
     "paywallTrialTodayTitle": "Danes",
     "paywallTrialTodayBody": "Vse v Pro je odklenjeno.",
     "paywallTrialFreeDaysTitle": "+ {days} dni brezplačno",
-    "paywallTrialFreeDaysBody": "{days} dni Omi Pro, na naš račun.",
+    "paywallTrialFreeDaysBody": "{days} dni cutstone record Pro, na naš račun.",
     "paywallTrialInDaysTitle": "Čez {days} dni",
     "paywallTrialEndsBody": "Preizkusna doba se izteče. Brez preklica vam bomo zaračunali.",
     "paywallTrialFeatureModels": "Najnovejši modeli umetne inteligence",
-    "paywallTrialFeatureAsk": "Neomejeno Ask Omi",
+    "paywallTrialFeatureAsk": "Neomejeno Ask cutstone record",
     "paywallTrialBilledMonthly": "Mesečno zaračunavanje",
     "paywallTrialBilledYearly": "Letno zaračunavanje",
     "paywallTrialSaveAmount": "Prihranite {amount}",
     "paywallTrialCta": "Začnite za {price}",
     "paywallTrialCancelNote": "Prekličite kadar koli. Brez stroškov, brez kazni.",
-    "paywallTrialStarted": "Vaša {days}-dnevna brezplačna preizkusna različica Omi Pro se je začela.",
+    "paywallTrialStarted": "Vaša {days}-dnevna brezplačna preizkusna različica cutstone record Pro se je začela.",
     "paywallCancelAnytime": "Prekličite kadar koli.",
     "connectAnAgent": "Poveži agenta",
     "connectAnAgentSubtitle": "Pridobite poziv za nastavitev za Claude, ChatGPT, Codex ali katerega koli agenta",
     "syncCardSyncingAmount": "Sinhronizacija {amount} zvoka",
     "syncCardSyncingTitle": "Sinhronizacija posnetkov",
-    "syncStepDownloadingAmount": "Prenos iz naprave Omi · {done} od {total}",
+    "syncStepDownloadingAmount": "Prenos iz naprave cutstone record · {done} od {total}",
     "syncStepUploadingAmount": "Nalaganje · {done} od {total}",
     "syncCardTranscribingAmount": "Pretvarjanje {amount} v pogovore",
     "syncCardTranscribedOf": "Končano {done} od {total} · lahko zapustite ta zaslon",
     "syncCardReadyAmount": "{amount} pripravljeno za sinhronizacijo",
-    "syncStepLabelDownload": "Omi → telefon",
+    "syncStepLabelDownload": "cutstone record → telefon",
     "syncStepLabelUpload": "Nalaganje",
     "syncStepLabelTranscribe": "Prepis",
     "syncDetailsTitle": "Podrobnosti sinhronizacije",
     "syncDetailsRightNow": "Trenutno",
-    "syncDetailsYourOmi": "Vaš Omi",
+    "syncDetailsYourOmi": "Vaš cutstone record",
     "syncDetailsTransferSpeed": "Hitrost prenosa",
-    "syncDetailsWaitingOnOmi": "Čaka na Omi",
+    "syncDetailsWaitingOnOmi": "Čaka na cutstone record",
     "syncDetailsWaitingOnPhone": "Čaka na tem telefonu",
-    "syncDetailsTranscribing": "Prepisovanje v Omi",
+    "syncDetailsTranscribing": "Prepisovanje v cutstone record",
     "syncDetailsForSupport": "Za podporo",
     "syncDetailsAudioFiles": "Zvočne datoteke",
     "syncDetailsServerJobs": "Opravila strežnika (končana / skupaj)",
     "syncDetailsCopy": "Kopiraj podrobnosti za podporo",
-    "chatAppsChannelPlanRequired": "Na voljo v paketu Omi Pro",
+    "chatAppsChannelPlanRequired": "Na voljo v paketu cutstone record Pro",
     "chatAppsAtCapacity": "{app} je zaseden",
     "chatAppsJoinWaitlist": "Pridruži se čakalnemu seznamu",
     "chatAppsOnWaitlist": "Ste na čakalnem seznamu",
@@ -11576,30 +11576,30 @@
     "onboardingActDemoTask1": "Do petka poslati predstavitev ekipi",
     "onboardingActDemoTask2": "Na poti domov kupiti mleko",
     "onboardingActDemoTitle": "Kosilo s Sam",
-    "onboardingActDictateBody": "Povejte po svoje. Za ostalo poskrbi Omi.",
-    "onboardingActDictateBodyOmi": "Samo govorite. Vaš Omi posluša.",
+    "onboardingActDictateBody": "Povejte po svoje. Za ostalo poskrbi cutstone record.",
+    "onboardingActDictateBodyOmi": "Samo govorite. Vaš cutstone record posluša.",
     "onboardingActDictateExample": "Pravkar sem kosil s Sam, junija se seli v Lizbono! Opomni me, naj do petka pošljem predstavitev ekipi in na poti domov kupim mleko.",
     "onboardingActDictateHint": "Ko končate, tapnite kljukico",
-    "onboardingActDictateTitle": "Povejte Omiju o svojem dnevu",
-    "onboardingActIntro": "Preizkusimo Omi.",
+    "onboardingActDictateTitle": "Povejte cutstone recordu o svojem dnevu",
+    "onboardingActIntro": "Preizkusimo cutstone record.",
     "onboardingActJustNow": "Pravkar",
     "onboardingActMicAllow": "Dovoli mikrofon",
-    "onboardingActMicBody": "Da vas Omi sliši, ko mu govorite.",
-    "onboardingActMicFallbackBody": "Omi še ne pošilja zvoka. Za zdaj uporabite telefon.",
-    "onboardingActMicTitle": "Omi potrebuje mikrofon",
-    "onboardingActNoAudioOmi": "Omija ne slišimo. Preverite, ali je vklopljen in blizu.",
+    "onboardingActMicBody": "Da vas cutstone record sliši, ko mu govorite.",
+    "onboardingActMicFallbackBody": "cutstone record še ne pošilja zvoka. Za zdaj uporabite telefon.",
+    "onboardingActMicTitle": "cutstone record potrebuje mikrofon",
+    "onboardingActNoAudioOmi": "cutstone recorda ne slišimo. Preverite, ali je vklopljen in blizu.",
     "onboardingActNoAudioPhone": "Še vas ne slišimo. Poskusite govoriti malo glasneje.",
     "onboardingActNotesLabel": "Vaš dan na kratko",
     "onboardingActPhoneMic": "Mikrofon telefona",
-    "onboardingActRateTitle": "Vam je Omi všeč?",
-    "onboardingActRemembers": "Omi si zapomni namesto vas",
+    "onboardingActRateTitle": "Vam je cutstone record všeč?",
+    "onboardingActRemembers": "cutstone record si zapomni namesto vas",
     "onboardingActSavedToTasks": "Shranjeno med vaša opravila",
-    "onboardingActTasksLabel": "Omi je ujel vaša opravila",
+    "onboardingActTasksLabel": "cutstone record je ujel vaša opravila",
     "onboardingActWriting": "Povzemamo…",
     "onboardingActYourWords": "To ste povedali",
-    "onboardingConnectOmi": "Povežite Omi",
-    "onboardingConnectTapToConnect": "Tapnite svoj Omi za povezavo.",
-    "onboardingNoOmiYet": "Še nimate Omi?",
+    "onboardingConnectOmi": "Povežite cutstone record",
+    "onboardingConnectTapToConnect": "Tapnite svoj cutstone record za povezavo.",
+    "onboardingNoOmiYet": "Še nimate cutstone record?",
     "onboardingOmiNotOrdered": "Še nisem naročil/a",
     "onboardingOmiOrdered": "Naročil/a sem ga",
     "onboardingPermissionTapToFix": "Tapnite za popravilo",
@@ -11620,11 +11620,11 @@
     "activityAttentionUploadRecordings": "{count, plural, =1{Čaka 1 posnetek} other{Čaka {count} posnetkov}}",
     "attentionSummaryFailed": "Tega pogovora ni bilo mogoče povzeti",
     "activityAttentionSemantics": "Dejavnost, zahteva pozornost",
-    "connectAgentHeadline": "Uporabljajte svoj spomin Omi v ChatGPT in svojih agentih UI",
+    "connectAgentHeadline": "Uporabljajte svoj spomin cutstone record v ChatGPT in svojih agentih UI",
     "connectAgentIntro": "Povežite se enkrat. Nato jih sprašujte o svojih pogovorih, spominih in nalogah.",
     "connectAgentOneTap": "Z enim dotikom",
     "connectAgentComputerAgents": "Agenti z lastnim računalnikom",
-    "connectAgentComputerAgentsSubtitle": "Kopirajte en poziv. Omi ustvari ključ samo za tega agenta in ga varno pošlje.",
+    "connectAgentComputerAgentsSubtitle": "Kopirajte en poziv. cutstone record ustvari ključ samo za tega agenta in ga varno pošlje.",
     "connectAgentOtherAgent": "Drug agent",
     "connectAgentKeyActive": "Ključ je aktiven",
     "connectAgentLastUsed": "Nazadnje uporabljeno: {time}",
@@ -11633,25 +11633,25 @@
     "connectAgentActionFailed": "Prišlo je do napake. Poskusite znova.",
     "connectChatGptTitle": "Povežite ChatGPT",
     "connectChatGptSubtitle": "Traja približno 30 sekund. Odobrite v ChatGPT in deluje v telefonu in računalniku.",
-    "connectChatGptStepOpen": "Odpremo Omi v ChatGPT",
-    "connectChatGptStepOpenBody": "ChatGPT se odpre neposredno na strani aplikacije Omi.",
-    "connectChatGptStepApprove": "Tapnite »Poveži«, nato se prijavite v Omi",
+    "connectChatGptStepOpen": "Odpremo cutstone record v ChatGPT",
+    "connectChatGptStepOpenBody": "ChatGPT se odpre neposredno na strani aplikacije cutstone record.",
+    "connectChatGptStepApprove": "Tapnite »Poveži«, nato se prijavite v cutstone record",
     "connectChatGptStepApproveBody": "Uporabite isti račun kot tukaj.",
-    "connectChatGptStepReturn": "Vrnite se v Omi",
+    "connectChatGptStepReturn": "Vrnite se v cutstone record",
     "connectChatGptStepReturnBody": "Povezavo preverimo samodejno.",
     "openChatGpt": "Odpri ChatGPT",
     "chatGptConnectedEverywhere": "Povezano v telefonu in računalniku",
     "tryAskingChatGpt": "Poskusite vprašati ChatGPT",
     "tryAskingChatGptFooter": "Tapnite eno, da odprete ChatGPT z že izpolnjenim vprašanjem.",
     "chatGptExampleMeetings": "S čim sem se strinjal na včerajšnjih sestankih?",
-    "chatGptExampleTasks": "Spremeni moje odprte naloge v Omi v načrt za ta teden.",
-    "chatGptExampleGoals": "Kaj Omi ve o mojih ciljih?",
+    "chatGptExampleTasks": "Spremeni moje odprte naloge v cutstone record v načrt za ta teden.",
+    "chatGptExampleGoals": "Kaj cutstone record ve o mojih ciljih?",
     "disconnectChatGpt": "Odklopi ChatGPT",
     "disconnectChatGptQuestion": "Odklopim ChatGPT?",
-    "disconnectChatGptMessage": "ChatGPT ne bo mogel več brati vaših spominov, pogovorov ali nalog v Omi.",
+    "disconnectChatGptMessage": "ChatGPT ne bo mogel več brati vaših spominov, pogovorov ali nalog v cutstone record.",
     "connectAgentNamed": "Povežite {name}",
-    "connectAgentPromptSubtitle": "Prilepite en poziv. {name} nastavi Omi na svojem računalniku.",
-    "connectAgentGenericPromptSubtitle": "Prilepite en poziv. Vaš agent nastavi Omi na svojem računalniku.",
+    "connectAgentPromptSubtitle": "Prilepite en poziv. {name} nastavi cutstone record na svojem računalniku.",
+    "connectAgentGenericPromptSubtitle": "Prilepite en poziv. Vaš agent nastavi cutstone record na svojem računalniku.",
     "connectAgentKeyCreated": "Ključ »{name}« je ustvarjen",
     "connectAgentKeyCreatedBody": "Poziv vsebuje enkratno povezavo, ne samega ključa. Odpre se enkrat in poteče v 1 uri. Ključ lahko tukaj kadar koli prekličete.",
     "connectAgentPreparing": "Ustvarjanje ključa in varne povezave…",
@@ -11659,11 +11659,11 @@
     "copyPrompt": "Kopiraj poziv",
     "connectAgentNewLink": "Je povezava potekla? Ustvarite novo",
     "connectAgentActiveTitle": "{name} je povezan",
-    "connectAgentActiveBody": "{name} ima ključ Omi. Prekličite ga, da prekinete dostop. Znova se lahko povežete kadar koli.",
+    "connectAgentActiveBody": "{name} ima ključ cutstone record. Prekličite ga, da prekinete dostop. Znova se lahko povežete kadar koli.",
     "revokeAgentKeyQuestion": "Prekličem ključ za {name}?",
-    "revokeAgentKeyMessage": "{name} takoj izgubi dostop do vašega spomina Omi.",
+    "revokeAgentKeyMessage": "{name} takoj izgubi dostop do vašega spomina cutstone record.",
     "askAboutConversation": "Vprašaj o tem pogovoru",
-    "askAboutConversationSubtitle": "Odpre ChatGPT s pripravljenim vprašanjem. Pogovor poišče prek Omi, zato vam prepisa ni treba prilepiti.",
+    "askAboutConversationSubtitle": "Odpre ChatGPT s pripravljenim vprašanjem. Pogovor poišče prek cutstone record, zato vam prepisa ni treba prilepiti.",
     "askYourQuestion": "Vaše vprašanje",
     "askSuggestFollowUp": "Pripravi osnutek nadaljnjega e-poštnega sporočila iz tega pogovora.",
     "askSuggestCommitments": "K čemu sem se zavezal v tem pogovoru?",
@@ -11676,8 +11676,8 @@
     "connectAgentWaiting": "Čakamo, da agent uporabi svoj ključ",
     "connectAgentWaitingTitle": "{name} še ni povezan",
     "summaryNotSummarizedYet": "Še ni povzeto",
-    "summaryEmptyStateBody": "Omi lahko ta pogovor pretvori v pregled, ključne točke in naloge.",
-    "summaryWithOmi": "Povzemi z Omi",
+    "summaryEmptyStateBody": "cutstone record lahko ta pogovor pretvori v pregled, ključne točke in naloge.",
+    "summaryWithOmi": "Povzemi z cutstone record",
     "summaryWithTemplate": "Povzemi z {name}",
     "summaryUseDifferentTemplate": "Uporabi drugo predlogo",
     "summaryFromTheTranscript": "Iz prepisa",
@@ -11689,14 +11689,14 @@
     "summaryBrowseTemplates": "Prebrskaj predloge",
     "summaryCreateYourOwn": "Ustvari svojo",
     "summaryUseForNewConversations": "Nastavi kot privzeto",
-    "summaryTemplatesLoadFailed": "Vaših predlog ni bilo mogoče naložiti. Omi še vedno deluje.",
+    "summaryTemplatesLoadFailed": "Vaših predlog ni bilo mogoče naložiti. cutstone record še vedno deluje.",
     "summaryNoTemplatesYet": "Dodali še niste nobene predloge. Prebrskajte nekaj ali ustvarite svojo.",
     "summarySummarizingWith": "Povzemanje z {name}…",
     "summaryTemplateFailedTitle": "{name} ni mogel dokončati",
     "summaryTemplateFailedBody": "Predloga za ta pogovor ni vrnila povzetka.",
-    "summaryWithOmiInstead": "Raje povzemi z Omi",
+    "summaryWithOmiInstead": "Raje povzemi z cutstone record",
     "summaryBusyTitle": "Obdelava še poteka",
-    "summaryBusyBody": "Omi že obdeluje ta pogovor. Povzetek se bo prikazal tukaj, ko bo končan.",
+    "summaryBusyBody": "cutstone record že obdeluje ta pogovor. Povzetek se bo prikazal tukaj, ko bo končan.",
     "summaryCheckAgain": "Preveri znova",
     "summaryLimitTitle": "Dosežena omejitev povzetkov",
     "summaryLimitBody": "V zadnji uri ste večkrat znova ustvarili povzetke. Poskusite znova pozneje.",
@@ -11708,15 +11708,15 @@
     },
     "processingTakingLonger": "Še poteka — traja dlje kot običajno.",
     "onDeviceAtCapTitle": "Dosegli ste omejitev tega meseca",
-    "onDeviceAtCapBody": "Omi še vedno snema. Izberite, kako bo prepisan preostanek meseca.",
+    "onDeviceAtCapBody": "cutstone record še vedno snema. Izberite, kako bo prepisan preostanek meseca.",
     "onDeviceLiveHoursReturn": "Vaša poraba se ponastavi {date}.",
     "onDeviceTranscribeOnPhone": "Prepiši na tem telefonu",
     "onDeviceIncluded": "Vključeno",
     "onDeviceOptionChargingBody": "Deluje, medtem ko se telefon polni.",
-    "onDeviceUpgradeBody": "Nadgradite na Omi Pro za ločevanje govorcev in večjo natančnost",
+    "onDeviceUpgradeBody": "Nadgradite na cutstone record Pro za ločevanje govorcev in večjo natančnost",
     "onDeviceAtCapFooter": "Nič se ne izgubi. To lahko spremenite v Nastavitve › Transkripcija.",
     "onDeviceStepOf": "Korak {step} od {total}",
-    "onDeviceSetupBody": "Omi enkrat prenese govorni model. Nato se posnetki spremenijo v besedilo kar tukaj, ne da bi se šteli v porabo.",
+    "onDeviceSetupBody": "cutstone record enkrat prenese govorni model. Nato se posnetki spremenijo v besedilo kar tukaj, ne da bi se šteli v porabo.",
     "onDeviceSpeechModel": "Govorni model",
     "onDeviceMegabytes": "{size} MB",
     "onDeviceDownloadingWifi": "Prenašanje prek Wi-Fi · {percent} %",
@@ -11732,7 +11732,7 @@
     "onDeviceWifiOnly": "Prenašaj samo prek Wi-Fi",
     "onDeviceDownloadModel": "Prenesi govorni model",
     "onDeviceScheduleTitle": "Kdaj prepisovati",
-    "onDeviceScheduleHeadline": "Kdaj naj Omi prepisuje?",
+    "onDeviceScheduleHeadline": "Kdaj naj cutstone record prepisuje?",
     "onDeviceScheduleBody": "To lahko kadar koli spremenite.",
     "onDeviceScheduleCharging": "Med polnjenjem",
     "onDeviceScheduleChargingBody": "Prepisi se pokažejo, ko telefon priključite, običajno čez noč.",
@@ -11741,11 +11741,11 @@
     "onDeviceScheduleHoursBody": "Na bateriji dohiteva v kratkih sunkih, zato prepisi redko zamujajo več kot nekaj ur.",
     "onDeviceBatteryPerDay": "Baterija: približno {percent} % na dan",
     "onDeviceScheduleLive": "Med pogovorom",
-    "onDeviceScheduleLiveBody": "Redno prepisuje, ko je Omi odprt.",
+    "onDeviceScheduleLiveBody": "Redno prepisuje, ko je cutstone record odprt.",
     "onDeviceBatteryPerHour": "Baterija: približno {percent} % na uro pogovora",
     "onDeviceQueueWaiting": "{duration} čaka na prepis",
     "onDeviceQueueChargingBody": "Pripravljeni bodo, ko telefon priključite na polnilnik. Snemanje poteka normalno.",
-    "onDeviceQueueHoursBody": "Omi dohiteva vsakih nekaj ur. Snemanje poteka normalno.",
+    "onDeviceQueueHoursBody": "cutstone record dohiteva vsakih nekaj ur. Snemanje poteka normalno.",
     "onDeviceQueueLowBatteryBody": "Čakanje na polnilnik, ker je baterija skoraj prazna. Snemanje poteka normalno.",
     "onDeviceTranscribeNow": "Prepiši zdaj",
     "onDeviceUsesBattery": "Porablja baterijo",
@@ -11756,24 +11756,24 @@
     "onDeviceTranscribedOnIphone": "Prepisano na tem iPhonu",
     "onDeviceTranscribedOnPhone": "Prepisano na tem telefonu",
     "onDeviceTranscribedSummarizedOnIphone": "Prepisano in povzeto na tem iPhonu",
-    "onDeviceSummarizedByCloud": "Povzel Omi Cloud",
+    "onDeviceSummarizedByCloud": "Povzel cutstone record Cloud",
     "onDeviceWhyPhoneTitle": "Zakaj je bilo to narejeno na vašem telefonu",
-    "onDeviceWhyLiveHoursUsed": "Dosegli ste omejitev tega meseca, zato je Omi to prepisal na vašem telefonu.",
+    "onDeviceWhyLiveHoursUsed": "Dosegli ste omejitev tega meseca, zato je cutstone record to prepisal na vašem telefonu.",
     "onDeviceWhySavingLiveHours": "Odločili ste se za prepis na tem telefonu, da prihranite porabo.",
     "onDeviceWhySummaryOnPhone": "Tudi povzetek je bil napisan na tem iPhonu.",
     "onDeviceWhyNoSummary": "Vse hranite na tem telefonu, zato povzetka ni.",
-    "onDeviceWhyCloudTitle": "Zakaj je ta povzetek napisal Omi Cloud",
-    "onDeviceWhyCloudIphone": "Ta iPhone ne zmore sam povzemati (za to potrebujete iPhone 15 Pro ali novejšega). Prepis je bil narejen na vašem telefonu, v Omi pa je bilo za povzetek poslano samo njegovo besedilo. To se ne šteje v porabo.",
-    "onDeviceWhyCloudPhone": "Ta telefon ne zmore sam povzemati. Prepis je bil narejen na vašem telefonu, v Omi pa je bilo za povzetek poslano samo njegovo besedilo. To se ne šteje v porabo.",
-    "onDeviceRedoWithCloud": "Ponovi z Omi Cloud",
-    "onDeviceRedoHint": "Nadgradite na Omi Pro za ločevanje govorcev in večjo natančnost",
+    "onDeviceWhyCloudTitle": "Zakaj je ta povzetek napisal cutstone record Cloud",
+    "onDeviceWhyCloudIphone": "Ta iPhone ne zmore sam povzemati (za to potrebujete iPhone 15 Pro ali novejšega). Prepis je bil narejen na vašem telefonu, v cutstone record pa je bilo za povzetek poslano samo njegovo besedilo. To se ne šteje v porabo.",
+    "onDeviceWhyCloudPhone": "Ta telefon ne zmore sam povzemati. Prepis je bil narejen na vašem telefonu, v cutstone record pa je bilo za povzetek poslano samo njegovo besedilo. To se ne šteje v porabo.",
+    "onDeviceRedoWithCloud": "Ponovi z cutstone record Cloud",
+    "onDeviceRedoHint": "Nadgradite na cutstone record Pro za ločevanje govorcev in večjo natančnost",
     "onDeviceKeepEverything": "Vse obdrži na tem telefonu",
     "onDeviceKeepEverythingSubtitle": "Samo prepisi, brez povzetkov",
     "onDeviceAfterLiveHours": "Ko dosežete omejitev",
     "onDeviceWhen": "Kdaj",
     "onDeviceSummaries": "Povzetki",
     "onDeviceSummariesOnIphone": "Na tem iPhonu",
-    "onDeviceSummariesCloud": "Prek Omi Cloud",
+    "onDeviceSummariesCloud": "Prek cutstone record Cloud",
     "onDeviceSaveLiveHours": "Vedno prepisuj na tem telefonu",
     "onDeviceSaveLiveHoursSubtitle": "Prihrani porabo. Brez oznak govorcev.",
     "onDeviceOnThisPhone": "Na tem telefonu",
@@ -11783,7 +11783,7 @@
     "onDeviceRemoveModelMessage": "Posnetki bodo na tem telefonu počakali, dokler ga ne prenesete znova ali se poraba ne ponastavi.",
     "onDeviceRemove": "Odstrani",
     "onDeviceFinishSetupTitle": "Dokončajte nastavitev za ogled prepisov",
-    "onDeviceFinishSetupBody": "Dosegli ste omejitev tega meseca. Omi še vedno snema in shranjuje zvok na vašem telefonu. Prenesite govorni model in bo ujel zaostanek.",
+    "onDeviceFinishSetupBody": "Dosegli ste omejitev tega meseca. cutstone record še vedno snema in shranjuje zvok na vašem telefonu. Prenesite govorni model in bo ujel zaostanek.",
     "onDeviceDownloadSize": "Prenos {size}",
     "onDeviceUnsupportedBody": "Ta telefon še ne more zagnati govornega modela. Zvok ostane shranjen, dokler se poraba ne ponastavi ali ne nadgradite.",
     "onDeviceEntrySubtitle": "Ko dosežete omejitev, prepisujte na tem telefonu",
@@ -11796,7 +11796,7 @@
     "heldAudioRecordingTitle": "Posnetek, {time}",
     "heldAudioRecordingSubtitle": "{duration} · Čaka na prepis",
     "heldAudioLiveTitle": "Prepis v oblaku je zaustavljen",
-    "heldAudioLiveBody": "Dosegli ste omejitev za ta mesec. Omi še naprej snema.",
+    "heldAudioLiveBody": "Dosegli ste omejitev za ta mesec. cutstone record še naprej snema.",
     "heldAudioRecordedSinceLimit": "{minutes} min posneto po omejitvi",
     "heldAudioTranscribesOn": "Prepis po ponastavitvi omejitve {date}",
     "heldAudioWaiting": "{duration} čaka",
@@ -11814,7 +11814,7 @@
     "processingDeferred": "Čaka na obdelavo",
     "processingCount": "{count, plural, =1{1 pogovor čaka} other{{count} pogovorov čaka}}",
     "playbackPartialAudioSaved": "Shranjeno {saved} od {total} zvoka",
-    "activityAttentionLinkStalledSubtitle": "Omi še vedno snema",
+    "activityAttentionLinkStalledSubtitle": "cutstone record še vedno snema",
     "episodeNow": "Zdaj",
     "episodeLiveFor": "V živo · {duration}",
     "episodeMomentsCount": "{count, plural, =1{1 trenutek} other{{count} trenutkov}}",
@@ -11830,11 +11830,11 @@
     "captureChunksPending": "Čakajoči deli: {pending}",
     "episodeNotesSoon": "Zapiski se prikažejo po prvih minutah pogovora.",
     "episodeWrapUpNow": "Zaključi zdaj",
-    "episodeWrapsUpHint": "Omi to zaključi, ko greste naprej",
+    "episodeWrapsUpHint": "cutstone record to zaključi, ko greste naprej",
     "episodeTaskCaptured": "Zaznana naloga: {text}",
     "episodeReminderCaptured": "Zaznan opomnik: {text}",
     "episodeTaskSaved": "Naloga shranjena: {text}",
-    "episodeAddingFromOmi": "dodajanje {duration} z vašega Omija",
+    "episodeAddingFromOmi": "dodajanje {duration} z vašega cutstone recorda",
     "episodeListeningNow": "Posluša zdaj",
     "deviceHeardToday": "Slišano danes",
     "deviceToSync": "za sinhronizacijo",
@@ -11846,18 +11846,18 @@
     "deviceDisconnectedFor": "Prekinjeno {duration}",
     "deviceControls": "Kontrolniki",
     "homeBackgroundLine": "Tudi: {items}",
-    "deviceOnboardingPressButtonTitle": "Pritisni gumb na Omiju",
+    "deviceOnboardingPressButtonTitle": "Pritisni gumb na cutstone recordu",
     "deviceOnboardingPressButtonSubtitle": "En kratek pritisk. Nato vprašaj karkoli.",
     "deviceOnboardingAskNowTitle": "Zastavi vprašanje",
-    "deviceOnboardingAskNowSubtitle": "Povej na glas. Omi posluša.",
+    "deviceOnboardingAskNowSubtitle": "Povej na glas. cutstone record posluša.",
     "deviceOnboardingPressAgainHint": "Končano? Pritisni gumb še enkrat za pošiljanje.",
     "trialUpsellTitle": "Dobil si {days} dni brezplačno",
-    "trialUpsellBody": "{days} dni Omi Pro na naš račun. Opomnimo te pred plačilom. Prekliči kadarkoli.",
+    "trialUpsellBody": "{days} dni cutstone record Pro na naš račun. Opomnimo te pred plačilom. Prekliči kadarkoli.",
     "trialUpsellClaim": "Vzemi {days}-dnevni preizkus",
     "settingsUpgradeTrialSubtitle": "Začni {days}-dnevni brezplačni preizkus",
-    "pairingPowerOnTitle": "Vklopi Omi",
+    "pairingPowerOnTitle": "Vklopi cutstone record",
     "pairingPowerOnSubtitle": "Enkrat pritisni gumb in ga imej blizu telefona.",
-    "walkthroughBackgroundRecordingNote": "To je to. Omi bo še naprej snemal tvoje pogovore v ozadju.",
+    "walkthroughBackgroundRecordingNote": "To je to. cutstone record bo še naprej snemal tvoje pogovore v ozadju.",
     "noThanks": "Ne, hvala",
     "recapInTheBackground": "V ozadju",
     "retentionOfferAccept": "Ostani s {percent} % popustom",
@@ -11902,7 +11902,7 @@
     "homeNoiseFoldHide": "{count, plural, =1{Skrij 1 kratek posnetek} other{Skrij {count} kratkih posnetkov}}",
     "deleteLocalRecordingsWarning": "{count, plural, =1{1 posnetek še ni naložen. Če ga zdaj izbrišete, ga boste izgubili — pustite aplikacijo odprto, da se nalaganje dokonča.} other{{count} posnetki še niso naloženi. Če jih zdaj izbrišete, jih boste izgubili — pustite aplikacijo odprto, da se nalaganje dokonča.}}",
     "deleteConfirmGraceSubtitle": "Preden odidete, preverite, kaj se bo zgodilo z vašimi podatki.",
-    "deletePauseConfirmation": "Omi je začasno ustavljen. Snemanje lahko kadar koli nadaljujete.",
+    "deletePauseConfirmation": "cutstone record je začasno ustavljen. Snemanje lahko kadar koli nadaljujete.",
     "deleteProcessingKept": "{count, plural, =1{1 posnetek se še obdeluje. V vašem računu bo shranjen še } other{Obdelava {count} posnetkov še poteka. V vašem računu bodo shranjeni še }}{days, plural, =1{1 dan.} other{{days} dni.}}",
     "deleteDataErasedAfterDays": "{days, plural, =1{Vaši spomini in pogovori bodo izbrisani po 1 dnevu.} other{Vaši spomini in pogovori bodo izbrisani po {days} dneh.}}",
     "deleteAppsDisconnectImmediately": "Vaše aplikacije in integracije bodo takoj prekinjene.",
@@ -11919,10 +11919,10 @@
     "deleteRestoreLessThanDayRemaining": "Za obnovitev računa imate še manj kot 1 dan.",
     "deleteFinishNowTitle": "Izbriši račun?",
     "syncHealthAlerts": "Opozorila o stanju sinhronizacije",
-    "syncHealthAlertsDescription": "Opozori me, če Omi več kot dan ni sinhroniziral posnetkov",
-    "syncStallAlertTitle": "Omi se ne sinhronizira",
-    "syncStallAlertBody": "Več kot {hours} ur ni bilo sinhroniziranih posnetkov z vašega Omi. Odprite Omi in preverite povezavo naprave.",
-    "activityAttentionSyncStalledTitle": "Omi se ne sinhronizira",
+    "syncHealthAlertsDescription": "Opozori me, če cutstone record več kot dan ni sinhroniziral posnetkov",
+    "syncStallAlertTitle": "cutstone record se ne sinhronizira",
+    "syncStallAlertBody": "Več kot {hours} ur ni bilo sinhroniziranih posnetkov z vašega cutstone record. Odprite cutstone record in preverite povezavo naprave.",
+    "activityAttentionSyncStalledTitle": "cutstone record se ne sinhronizira",
     "activityAttentionSyncStalledSubtitle": "Več kot {hours} ur ni bilo sinhroniziranih posnetkov",
     "dailyRecapsOnHome": "Dnevni povzetki na začetnem zaslonu",
     "dailyRecapsOnHomeDescription": "Prikaži najnovejše povzetke na vrhu začetnega zaslona.",
@@ -11941,7 +11941,7 @@
     "yearlySwitchUnavailable": "Letno plačilo za vaš paket trenutno ni na voljo.",
     "yearlySwitchDoneTitle": "Zdaj plačujete letno",
     "yearlySwitchDoneBody": "Danes zaračunano {amount}. Podaljšanje {date}.",
-    "chatAppsWaitingMessageIn": "Pošljite sporočilo v aplikaciji {app}. Ta zaslon se posodobi, takoj ko ga Omi prejme.",
+    "chatAppsWaitingMessageIn": "Pošljite sporočilo v aplikaciji {app}. Ta zaslon se posodobi, takoj ko ga cutstone record prejme.",
     "chatAppsCodeExpiredMessageIn": "Pridobite novo kodo in jo pošljite iz aplikacije {app}.",
     "episodeWritingNotes": "Pišemo zapiske…",
     "episodeWritingNotesDetail": "Najprej dokončujemo prepis. To stran lahko zapustite.",

@@ -280,7 +280,7 @@ final class LiveActivityManager {
             closeCard(for: id)
             return
         }
-        let backgroundTask = UIApplication.shared.beginBackgroundTask(withName: "Omi recording action")
+        let backgroundTask = UIApplication.shared.beginBackgroundTask(withName: "cutstone record recording action")
         actionsInFlight += 1
         defer {
             actionsInFlight -= 1

@@ -18,14 +18,14 @@ struct BatteryTimelineProvider: TimelineProvider {
         BatteryEntry(
             date: Date(),
             info: DeviceBatteryInfo(
-                deviceName: "Omi",
+                deviceName: "cutstone record",
                 batteryLevel: 85,
                 deviceType: "omi",
                 isConnected: true,
                 lastUpdated: Date(),
                 isMuted: false
             ),
-            devices: [WidgetDevice(id: "omi", name: "Omi", image: "device-omi", connected: true, battery: 85, charging: false)]
+            devices: [WidgetDevice(id: "omi", name: "cutstone record", image: "device-omi", connected: true, battery: 85, charging: false)]
         )
     }
 
@@ -128,8 +128,8 @@ struct SmallBatteryView: View {
     }
 
     private var stateText: Text {
-        guard let device else { return Text("Open Omi to continue") }
-        let name = Text(verbatim: device.name.isEmpty ? "Omi" : device.name)
+        guard let device else { return Text("Open cutstone record to continue") }
+        let name = Text(verbatim: device.name.isEmpty ? "cutstone record" : device.name)
         if !device.connected { return name + Text(" · ") + Text("disconnected") }
         return device.charging ? name + Text(" · ") + Text("charging") : name
     }
@@ -289,7 +289,7 @@ struct OmiBatteryWidget_Previews: PreviewProvider {
         let connected = BatteryEntry(
             date: Date(),
             info: DeviceBatteryInfo(
-                deviceName: "Omi DevKit",
+                deviceName: "cutstone record DevKit",
                 batteryLevel: 98,
                 deviceType: "omi",
                 isConnected: true,
@@ -300,7 +300,7 @@ struct OmiBatteryWidget_Previews: PreviewProvider {
         let muted = BatteryEntry(
             date: Date(),
             info: DeviceBatteryInfo(
-                deviceName: "Omi",
+                deviceName: "cutstone record",
                 batteryLevel: 72,
                 deviceType: "omi",
                 isConnected: true,
@@ -311,7 +311,7 @@ struct OmiBatteryWidget_Previews: PreviewProvider {
         let disconnected = BatteryEntry(
             date: Date(),
             info: DeviceBatteryInfo(
-                deviceName: "Omi",
+                deviceName: "cutstone record",
                 batteryLevel: -1,
                 deviceType: "omi",
                 isConnected: false,
@@ -323,7 +323,7 @@ struct OmiBatteryWidget_Previews: PreviewProvider {
         let charging = BatteryEntry(
             date: Date(),
             info: DeviceBatteryInfo(
-                deviceName: "Omi",
+                deviceName: "cutstone record",
                 batteryLevel: 42,
                 deviceType: "omi",
                 isConnected: true,

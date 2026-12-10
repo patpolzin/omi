@@ -5,7 +5,7 @@ import Foundation
 
 final class TestPeripheral {
     let identifier = UUID()
-    var name: String? = "Omi"
+    var name: String? = "cutstone record"
     var state: CBPeripheralState = .disconnected
     weak var delegate: ManagerHarness?
 }

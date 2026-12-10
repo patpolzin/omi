@@ -28,21 +28,21 @@ class ConnectionGuideSheet extends StatelessWidget {
     return [
       DeviceGuideProduct(
         id: 'omi',
-        name: 'Omi',
+        name: 'cutstone record',
         pairingTitle: l10n.pairingTitleOmi,
         pairingDescription: l10n.pairingDescOmi,
         localImagePath: Assets.images.omiWithoutRope.path,
       ),
       DeviceGuideProduct(
         id: 'omi_devkit',
-        name: 'Omi DevKit',
+        name: 'cutstone record devkit',
         pairingTitle: l10n.pairingTitleOmiDevkit,
         pairingDescription: l10n.pairingDescOmiDevkit,
         localImagePath: Assets.images.omiDevkitWithoutRope.path,
       ),
       DeviceGuideProduct(
         id: 'omi_glass',
-        name: 'Omi Glass',
+        name: 'cutstone record glass',
         pairingTitle: l10n.pairingTitleOmiGlass,
         pairingDescription: l10n.pairingDescOmiGlass,
         localImagePath: Assets.images.omiGlass.path,

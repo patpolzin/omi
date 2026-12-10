@@ -191,7 +191,7 @@ class AudioPlayerUtils extends ChangeNotifier {
     final result = await SharePlus.instance.share(ShareParams(
       files: [XFile(audioFilePath, mimeType: 'audio/wav')],
       text:
-          'Omi Audio Recording - ${DateTime.fromMillisecondsSinceEpoch(wal.timerStart * 1000).toString().split('.')[0]}',
+          'cutstone record audio recording - ${DateTime.fromMillisecondsSinceEpoch(wal.timerStart * 1000).toString().split('.')[0]}',
       // No widget to anchor to here; the fallback is only required to be non-zero.
       sharePositionOrigin: shareSheetOrigin(),
     ));
@@ -245,7 +245,8 @@ class AudioPlayerUtils extends ChangeNotifier {
     }
     await SharePlus.instance.share(ShareParams(
       files: [XFile(file.path, mimeType: 'audio/wav')],
-      text: 'Omi Audio Recording - ${DateTime.fromMillisecondsSinceEpoch(start * 1000).toString().split('.')[0]}',
+      text:
+          'cutstone record audio recording - ${DateTime.fromMillisecondsSinceEpoch(start * 1000).toString().split('.')[0]}',
       sharePositionOrigin: shareSheetOrigin(),
     ));
   }

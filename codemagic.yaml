@@ -11,7 +11,7 @@ workflows:
   # extensions. See app/docs/cutstone-record.md.
 
   ios-cutstone-record:
-    name: Cutstone Record to TestFlight
+    name: cutstone record to TestFlight
     instance_type: mac_mini_m2
     max_build_duration: 120
     integrations:
@@ -70,7 +70,7 @@ workflows:
           LATEST="$(app-store-connect get-latest-testflight-build-number "$APP_ID" 2>/dev/null || echo 0)"
           BUILD_NUMBER=$((LATEST + 1))
           BUILD_NAME="$(grep '^version:' pubspec.yaml | sed 's/version: //' | cut -d+ -f1 | tr -d ' ')"
-          echo "Building Cutstone Record $BUILD_NAME ($BUILD_NUMBER)"
+          echo "Building cutstone record $BUILD_NAME ($BUILD_NUMBER)"
           flutter build ipa \
             --release \
             --flavor prod \

@@ -575,7 +575,7 @@ class _DictationStepState extends State<_DictationStep> {
   @override
   Widget build(BuildContext context) {
     final l10n = context.l10n;
-    final source = widget.capture.usesDevice ? 'Omi' : l10n.onboardingActPhoneMic;
+    final source = widget.capture.usesDevice ? 'cutstone record' : l10n.onboardingActPhoneMic;
     return ValueListenableBuilder<String>(
       valueListenable: widget.capture.liveText,
       builder: (context, text, _) {

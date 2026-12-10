@@ -50,12 +50,12 @@ enum SiriListeningFailure: Error {
 
     func spokenDialog(starting: Bool) -> String {
         switch self {
-        case .deviceAlreadyListening: "Omi is already listening from your device."
-        case .recordingOff: "Turn on audio recording in Omi first."
-        case .micDenied: "Allow microphone access in Omi first."
-        case .nothingToStop: "Omi isn't listening right now."
-        case .capturePaused: "Omi is paused. Open Omi to resume."
-        case .unavailable: starting ? "Open Omi to start listening." : "Open Omi to stop listening."
+        case .deviceAlreadyListening: "cutstone record is already listening from your device."
+        case .recordingOff: "Turn on audio recording in cutstone record first."
+        case .micDenied: "Allow microphone access in cutstone record first."
+        case .nothingToStop: "cutstone record isn't listening right now."
+        case .capturePaused: "cutstone record is paused. Open cutstone record to resume."
+        case .unavailable: starting ? "Open cutstone record to start listening." : "Open cutstone record to stop listening."
         }
     }
 }
@@ -162,7 +162,7 @@ final class SiriBridge: SiriIndexApi {
         currentActivity = nil
         guard let entityId, !entityId.isEmpty, #available(iOS 27.0, *) else { return }
         let activity = NSUserActivity(activityType: "com.omi.siri.viewing")
-        activity.title = "Viewing in Omi"
+        activity.title = "Viewing in cutstone record"
         if route.hasPrefix("/conversation/") {
             activity.appEntityIdentifier = EntityIdentifier(for: ConversationEntity.self, identifier: entityId)
         } else if route.hasPrefix("/memory/") {

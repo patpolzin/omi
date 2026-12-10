@@ -54,5 +54,5 @@ enum OmiCaptureActionDispatcher {
 
 enum CaptureActionError: LocalizedError {
     case unavailable
-    var errorDescription: String? { NSLocalizedString("Open Omi to control this recording", comment: "Live Activity action failure") }
+    var errorDescription: String? { NSLocalizedString("Open cutstone record to control this recording", comment: "Live Activity action failure") }
 }

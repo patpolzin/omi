@@ -23,9 +23,9 @@ class F {
   static String get title {
     switch (env) {
       case Environment.prod:
-        return 'Omi';
+        return 'cutstone record';
       case Environment.dev:
-        return 'Omi Dev';
+        return 'cutstone record dev';
     }
   }
 }

@@ -206,7 +206,7 @@ class _FirmwareUpdateState extends State<FirmwareUpdate> with FirmwareMixin {
               Semantics(header: true, child: Text(context.l10n.firmwareUpdated, style: OmiType.title3)),
               const SizedBox(height: OmiSpacing.xs),
               Text(
-                context.l10n.restartDeviceToComplete(widget.device?.name ?? 'Omi'),
+                context.l10n.restartDeviceToComplete(widget.device?.name ?? 'cutstone record'),
                 textAlign: TextAlign.center,
                 style: OmiType.subhead.copyWith(color: OmiColors.textSecondary, height: 1.4),
               ),

@@ -1,6 +1,6 @@
-# Cutstone Record: building this fork for your own App Store app
+# cutstone record: building this fork for your own App Store app
 
-This fork ships to TestFlight as **Cutstone Record** (bundle ID `com.patrickpolzin.cutstone.record`,
+This fork ships to TestFlight as **cutstone record** (bundle ID `com.patrickpolzin.cutstone.record`,
 App Store Connect app `6830999633`) instead of as Omi. The app talks only to a backend you run;
 Omi's cloud accepts only Omi's own sign-ins.
 
@@ -52,10 +52,12 @@ in this repository.
    App Store profiles for the three bundle IDs above.
 4. Environment variables: create a group `cutstone_record` with `CUTSTONE_API_BASE_URL`, the HTTPS
    address of your backend (for example `https://<machine>.<tailnet>.ts.net/`).
-5. Start the **Cutstone Record to TestFlight** workflow. It numbers the build one above the latest
+5. Start the **cutstone record to TestFlight** workflow. It numbers the build one above the latest
    TestFlight build and submits it to TestFlight.
 
-## What still says Omi
+## What the app shows
 
-The name on the home screen, the icon and the accent color are Cutstone Record's. Text inside the
-app still says "Omi" in many places; the typeface is still the system font.
+The app is always written **cutstone record**, in lowercase: the home-screen name, Siri, widgets,
+notifications, permission prompts and every screen in all 49 languages. The words "Omi" remain
+only where the app talks to the backend or to Omi hardware (network headers, device model names
+and internal identifiers), which users do not see. The typeface is still the system font.

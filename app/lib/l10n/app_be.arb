@@ -2,7 +2,7 @@
     "@@locale": "be",
     "sessionExpiredSignInAgain": "Сеанс скончыўся — увайдзіце зноў.",
     "@@last_modified": "2024-12-26",
-    "appTitle": "Omi",
+    "appTitle": "cutstone record",
     "@appTitle": {
         "description": "The app title displayed in various places"
     },
@@ -158,7 +158,7 @@
     "@editPerson": {
         "description": "Title for edit person dialog"
     },
-    "createPersonHint": "Стварыце новую асобу і навучыце Omi распазнаваць яе голас!",
+    "createPersonHint": "Стварыце новую асобу і навучыце cutstone record распазнаваць яе голас!",
     "@createPersonHint": {
         "description": "Hint text for creating a person"
     },
@@ -212,7 +212,7 @@
     "@couldNotAccessFile": {
         "description": "Error when file access fails"
     },
-    "askOmi": "Запытаць Omi",
+    "askOmi": "Запытаць cutstone record",
     "@askOmi": {
         "description": "Shortcut to ask Omi a question"
     },
@@ -350,7 +350,7 @@
     "@noMessagesYet": {
         "description": "Empty chat state message"
     },
-    "deletingMessages": "Выданне вашых паведамленняў з памяці Omi…",
+    "deletingMessages": "Выданне вашых паведамленняў з памяці cutstone record…",
     "@deletingMessages": {
         "description": "Loading text when clearing chat"
     },
@@ -390,7 +390,7 @@
     "@maxFilesLimit": {
         "description": "Max files upload warning"
     },
-    "chatWithOmi": "Чатаваць з Omi",
+    "chatWithOmi": "Чатаваць з cutstone record",
     "@chatWithOmi": {
         "description": "Chat share subject"
     },
@@ -426,7 +426,7 @@
     "@unableToFetchApps": {
         "description": "Error when apps fail to load"
     },
-    "aboutOmi": "Пра Omi",
+    "aboutOmi": "Пра cutstone record",
     "@aboutOmi": {
         "description": "About page title"
     },
@@ -549,7 +549,7 @@
     "offlineSync": "Аўтаномная сінхранізацыя",
     "autoSync": "Аўтасінхранізацыя",
     "autoSyncDescription": "Аўтаматычна сінхранізаваць офлайн-запісы пры падключэнні прылады",
-    "omiButtonActions": "Дзеянні кнопкі Omi",
+    "omiButtonActions": "Дзеянні кнопкі cutstone record",
     "@offlineSync": {
         "description": "Page title for offline sync"
     },
@@ -573,7 +573,7 @@
     "@developerSettings": {
         "description": "Title for developer settings page"
     },
-    "getOmiForMac": "Атрымаць Omi для Mac",
+    "getOmiForMac": "Атрымаць cutstone record для Mac",
     "@getOmiForMac": {
         "description": "Mac app download link"
     },
@@ -681,7 +681,7 @@
     "@unpairAndForget": {
         "description": "Unpair and forget device button"
     },
-    "deviceDisconnectedMessage": "Ваш Omi быў адключаны 😔",
+    "deviceDisconnectedMessage": "Ваш cutstone record быў адключаны 😔",
     "@deviceDisconnectedMessage": {
         "description": "Message shown when device is disconnected"
     },
@@ -701,7 +701,7 @@
     "@deviceNotConnected": {
         "description": "Device not connected header"
     },
-    "connectDeviceMessage": "Падключыце вашу прыладу Omi, каб атрымаць доступ\nдаа параметраў прылады і персанолізацыі",
+    "connectDeviceMessage": "Падключыце вашу прыладу cutstone record, каб атрымаць доступ\nдаа параметраў прылады і персанолізацыі",
     "@connectDeviceMessage": {
         "description": "Message encouraging user to connect device"
     },
@@ -833,7 +833,7 @@
     "@conversationTimeout": {
         "description": "Conversation timeout feature name"
     },
-    "conversationTimeoutConfig": "Колькі часу Omi чакае ў цішыні, перш чым завяршыць размову",
+    "conversationTimeoutConfig": "Колькі часу cutstone record чакае ў цішыні, перш чым завяршыць размову",
     "@conversationTimeoutConfig": {
         "description": "Conversation timeout configuration subtitle"
     },
@@ -865,7 +865,7 @@
     "@docs": {
         "description": "Documentation button text"
     },
-    "yourOmiInsights": "Вашы ўсвідомленні Omi",
+    "yourOmiInsights": "Вашы ўсвідомленні cutstone record",
     "@yourOmiInsights": {
         "description": "Usage page title"
     },
@@ -889,7 +889,7 @@
     "@noActivityYet": {
         "description": "Empty state title"
     },
-    "startConversationToSeeInsights": "Пачніце размову з Omi\nкаб убачыць вашыя ўсвідомленні выкарыстання тут.",
+    "startConversationToSeeInsights": "Пачніце размову з cutstone record\nкаб убачыць вашыя ўсвідомленні выкарыстання тут.",
     "@startConversationToSeeInsights": {
         "description": "Empty state description"
     },
@@ -897,7 +897,7 @@
     "@listening": {
         "description": "Listening stat title"
     },
-    "listeningSubtitle": "Усяго часу Omi актыўна слуша.",
+    "listeningSubtitle": "Усяго часу cutstone record актыўна слуша.",
     "@listeningSubtitle": {
         "description": "Listening stat subtitle"
     },
@@ -917,7 +917,7 @@
     "@remembering": {
         "description": "Remembering stat title"
     },
-    "unlimitedPlan": "Omi Pro",
+    "unlimitedPlan": "cutstone record Pro",
     "@unlimitedPlan": {
         "description": "Unlimited plan name"
     },
@@ -957,7 +957,7 @@
     "@upgrade": {
         "description": "Upgrade button"
     },
-    "upgradeToUnlimited": "Абнавіць да Omi Pro",
+    "upgradeToUnlimited": "Абнавіць да cutstone record Pro",
     "@upgradeToUnlimited": {
         "description": "Message shown on locked memory items"
     },
@@ -971,23 +971,23 @@
             }
         }
     },
-    "shareStatsMessage": "Раздзеляюся мая статыстыкай Omi! (omi.me - ваш заўсёды ўключаны AI ассістэнт)",
+    "shareStatsMessage": "Раздзеляюся мая статыстыкай cutstone record!",
     "@shareStatsMessage": {
         "description": "Share stats base message"
     },
-    "sharePeriodToday": "Сёння, Omi:",
+    "sharePeriodToday": "Сёння, cutstone record:",
     "@sharePeriodToday": {
         "description": "Share stats period: Today"
     },
-    "sharePeriodMonth": "Гэты месяц, Omi:",
+    "sharePeriodMonth": "Гэты месяц, cutstone record:",
     "@sharePeriodMonth": {
         "description": "Share stats period: Month"
     },
-    "sharePeriodYear": "Гэты год, Omi:",
+    "sharePeriodYear": "Гэты год, cutstone record:",
     "@sharePeriodYear": {
         "description": "Share stats period: Year"
     },
-    "sharePeriodAllTime": "Да гэтага пункта, Omi:",
+    "sharePeriodAllTime": "Да гэтага пункта, cutstone record:",
     "@sharePeriodAllTime": {
         "description": "Share stats period: All Time"
     },
@@ -1034,7 +1034,7 @@
     "debugLogs": "Лагі адладкі",
     "debugLogsAutoDelete": "Аўтаматычна выдаляюцца пасля 3 дзён.",
     "noLogFilesFound": "Файлы логаў не знойдзены.",
-    "omiDebugLog": "Лог адладкі Omi",
+    "omiDebugLog": "Лог адладкі cutstone record",
     "logShared": "Лог раздзелены",
     "selectLogFile": "Выберыце файл логу",
     "shareLogs": "Раздзеліцеся логамі",
@@ -1042,7 +1042,7 @@
     "exportStarted": "Экспорт пачаўся. Гэта можа заняць нешто секунд…",
     "exportAllData": "Экспартаваць усе дадзеныя",
     "exportDataDesc": "Экспартаваць размовы ў JSON файл",
-    "exportedConversations": "Экспартаваныя размовы з Omi",
+    "exportedConversations": "Экспартаваныя размовы з cutstone record",
     "exportShared": "Экспорт раздзелены",
     "deleteKnowledgeGraphTitle": "Выдаліць граф ведаў?",
     "knowledgeGraphDeleted": "Граф ведаў выдалены",
@@ -1139,7 +1139,7 @@
     "customVocabularyTitle": "Дапаўніты слоўнік",
     "addWords": "Дадаць словы",
     "addWordsDesc": "Імёны, тэрміны або не звычайныя словы",
-    "vocabularyHint": "Omi, Callie, OpenAI",
+    "vocabularyHint": "cutstone record, Callie, OpenAI",
     "connect": "Падключыць",
     "comingSoon": "Па-скорасцінаў",
     "integrationsFooter": "Падключыце вашы дадатыі, каб праглядаць дадзеныя і метрыкі ў чаце.",
@@ -1185,7 +1185,7 @@
             }
         }
     },
-    "authAccessMessage": "Вам потрабіцца аўтарызаваць Omi, каб атрымаць доступ да вашых дадзеных {appName}. Гэта адкрые ваш браўзер для аўтэнтыфікацыі.",
+    "authAccessMessage": "Вам потрабіцца аўтарызаваць cutstone record, каб атрымаць доступ да вашых дадзеных {appName}. Гэта адкрые ваш браўзер для аўтэнтыфікацыі.",
     "@authAccessMessage": {
         "placeholders": {
             "appName": {
@@ -1221,7 +1221,7 @@
     "permissionRevokedMessage": "Хочаце, каб мы выдалілі ўсе вашы існуючыя запісы?",
     "yes": "Так",
     "editName": "Змяніць імя",
-    "howShouldOmiCallYou": "Як Omi павінна вас называць?",
+    "howShouldOmiCallYou": "Як cutstone record павінна вас называць?",
     "enterYourName": "Уведзіце ваше імя",
     "nameCannotBeEmpty": "Імя не можа быць пустым",
     "nameUpdatedSuccessfully": "Імя паспяхова абноўлена!",
@@ -1275,7 +1275,7 @@
         }
     },
     "tellUsPrimaryLanguage": "Скажыце нам вашу асноўную мову",
-    "languageForTranscription": "Omi выкарыстоўвае гэту мову для расшыфроўкі, рэзюме і ўспамінаў.",
+    "languageForTranscription": "cutstone record выкарыстоўвае гэту мову для расшыфроўкі, рэзюме і ўспамінаў.",
     "singleLanguageModeInfo": "Адзінмоўны рэжым уключаны. Пераклад адключаны для больш высокай дакладнасці.",
     "searchLanguageHint": "Пошук мовы па імі ці коду",
     "noLanguagesFound": "Мовы не знойдзены",
@@ -1405,7 +1405,7 @@
             }
         }
     },
-    "authorizeOmiForTasks": "Вам трэба авторызаваць Omi для стварэння задач ў вашым ліку {appName}. Гэта адкрые ваш браўзер для аўтэнтыфікацыі.",
+    "authorizeOmiForTasks": "Вам трэба авторызаваць cutstone record для стварэння задач ў вашым ліку {appName}. Гэта адкрые ваш браўзер для аўтэнтыфікацыі.",
     "@authorizeOmiForTasks": {
         "placeholders": {
             "appName": {
@@ -1436,9 +1436,9 @@
     "importConfiguration": "Імпартаваць канфігурацыю",
     "exportConfiguration": "Экспартаваць канфігурацыю",
     "bringYourOwn": "Прынясіце ваше",
-    "payYourSttProvider": "У Omi гэта бясплатна. Вы плаціце свайму пастаўшчыку транскрыпцыі напрамую.",
+    "payYourSttProvider": "У cutstone record гэта бясплатна. Вы плаціце свайму пастаўшчыку транскрыпцыі напрамую.",
     "freeMinutesMonth": "300 свабодных мінут/месяц уключана. Неабмежавана з ",
-    "omiUnlimited": "Omi Unlimited",
+    "omiUnlimited": "cutstone record Unlimited",
     "hostRequired": "Хост абавязаны",
     "validPortRequired": "Абавязаны сапраўдны порт",
     "validWebsocketUrlRequired": "Абавязаны сапраўдны URL WebSocket (wss://)",
@@ -1496,7 +1496,7 @@
     "logs": "Логі",
     "logsCopied": "Логі скапіяваны",
     "noLogsYet": "Журналаў пакуль няма. Запішыце што-небудзь, каб убачыць запыты да вашага пастаўшчыка транскрыпцыі.",
-    "deviceUsesCodec": "{device} запісвае ў фармаце, які гэты пастаўшчык не можа прачытаць ({reason}), таму будзе выкарыстана транскрыпцыя Omi.",
+    "deviceUsesCodec": "{device} запісвае ў фармаце, які гэты пастаўшчык не можа прачытаць ({reason}), таму будзе выкарыстана транскрыпцыя cutstone record.",
     "@deviceUsesCodec": {
         "description": "Warning about device codec compatibility",
         "placeholders": {
@@ -1508,7 +1508,7 @@
             }
         }
     },
-    "omiTranscription": "Расшыфроўка Omi",
+    "omiTranscription": "Расшыфроўка cutstone record",
     "instantSpeakerLabels": "Імгненныя метакі дыктарай",
     "languageTranslation": "Пераклад более чем 100 моў",
     "autoLanguageDetection": "Аўтаматычнае вызначэнне мовы",
@@ -1586,7 +1586,7 @@
     "@enableBluetooth": {
         "description": "Title for dialog prompting user to enable Bluetooth"
     },
-    "bluetoothNeeded": "Omi трэба Bluetooth для падлучэння да вашага нашпігальнага прыстроя. Калі ласка, уключыце Bluetooth і спробуйце яшчэ раз.",
+    "bluetoothNeeded": "cutstone record трэба Bluetooth для падлучэння да вашага нашпігальнага прыстроя. Калі ласка, уключыце Bluetooth і спробуйце яшчэ раз.",
     "@bluetoothNeeded": {
         "description": "Explanation text for why Bluetooth is required"
     },
@@ -1606,7 +1606,7 @@
     "@backgroundActivity": {
         "description": "Title for background activity permission"
     },
-    "backgroundActivityDesc": "Каб Omi працягваў запіс, калі экран выключаны або вы пераключаецеся на іншую праграму.",
+    "backgroundActivityDesc": "Каб cutstone record працягваў запіс, калі экран выключаны або вы пераключаецеся на іншую праграму.",
     "@backgroundActivityDesc": {
         "description": "Description for background activity permission"
     },
@@ -1614,7 +1614,7 @@
     "@locationAccess": {
         "description": "Title for location access permission"
     },
-    "locationAccessDesc": "Каб Omi мог адзначаць, дзе адбываліся вашы размовы.",
+    "locationAccessDesc": "Каб cutstone record мог адзначаць, дзе адбываліся вашы размовы.",
     "@locationAccessDesc": {
         "description": "Description for location access permission"
     },
@@ -1622,7 +1622,7 @@
     "@notifications": {
         "description": "AppBar title for notifications settings page"
     },
-    "notificationsDesc": "Каб Omi мог дасылаць вам зводкі размоў, напаміны пра задачы і адказы ад вашых праграм.",
+    "notificationsDesc": "Каб cutstone record мог дасылаць вам зводкі размоў, напаміны пра задачы і адказы ад вашых праграм.",
     "@notificationsDesc": {
         "description": "Description for notifications permission"
     },
@@ -1645,7 +1645,7 @@
     "@backgroundLocationDeniedDesc": {
         "description": "Instructions to grant background location permission"
     },
-    "lovingOmi": "Нравіцца вам Omi?",
+    "lovingOmi": "Нравіцца вам cutstone record?",
     "@lovingOmi": {
         "description": "Title for the app review prompt"
     },
@@ -1653,7 +1653,7 @@
     "@maybeLater": {
         "description": "Button text to defer action"
     },
-    "speechProfileIntro": "Omi трэба вывучыць вашы мэты і ваш голас. Вы зможаце яго змяніць пазней.",
+    "speechProfileIntro": "cutstone record трэба вывучыць вашы мэты і ваш голас. Вы зможаце яго змяніць пазней.",
     "@speechProfileIntro": {
         "description": "Introduction text for speech profile setup"
     },
@@ -1718,7 +1718,7 @@
     "@tryAgain": {
         "description": "Button text to retry an action"
     },
-    "connectOmiOmiGlass": "Падключыце Omi / OmiGlass",
+    "connectOmiOmiGlass": "Падключыце cutstone record / cutstone record glass",
     "@connectOmiOmiGlass": {
         "description": "Button text to connect specific device models"
     },
@@ -1765,11 +1765,11 @@
     "@termsOfUse": {
         "description": "Link text for Terms of Use"
     },
-    "omiYourAiCompanion": "Omi – вашы AI помочнік",
+    "omiYourAiCompanion": "cutstone record – вашы AI помочнік",
     "@omiYourAiCompanion": {
         "description": "App title or branding on onboarding screen"
     },
-    "captureEveryMoment": "Omi запісвае вашыя размовы і\nсклада для вас рэзюме і спіс спраў.",
+    "captureEveryMoment": "cutstone record запісвае вашыя размовы і\nсклада для вас рэзюме і спіс спраў.",
     "@captureEveryMoment": {
         "description": "App value proposition or description"
     },
@@ -1785,7 +1785,7 @@
     "@microphonePermission": {
         "description": "Title for microphone permission section"
     },
-    "permissionGrantedNow": "Дазвол дадзены! Зараз:\n\nАдкрыйце прыкладанне Omi на вашым гадзінніку і дакніце \"Прадоўжыць\" ніжэй",
+    "permissionGrantedNow": "Дазвол дадзены! Зараз:\n\nАдкрыйце прыкладанне cutstone record на вашым гадзінніку і дакніце \"Прадоўжыць\" ніжэй",
     "@permissionGrantedNow": {
         "description": "Instructions after permission is granted"
     },
@@ -1801,7 +1801,7 @@
     "@needHelp": {
         "description": "Link to help dialog"
     },
-    "troubleshootingSteps": "Развязанне праблем:\n\n1. Пераканайцеся, што Omi ўстаноўлена на вашым гадзінніку\n2. Адкрыйце прыкладанне Omi на вашым гадзінніку\n3. Поўкайце спливаючае акно дазвола\n4. Дакніце \"Дазволіць\" пры запыте\n5. Прыкладанне на гадзінніку затворыцца - адкрыйце яго\n6. Вярніцеся і дакніце \"Прадоўжыць\" на вашым iPhone",
+    "troubleshootingSteps": "Развязанне праблем:\n\n1. Пераканайцеся, што cutstone record ўстаноўлена на вашым гадзінніку\n2. Адкрыйце прыкладанне cutstone record на вашым гадзінніку\n3. Поўкайце спливаючае акно дазвола\n4. Дакніце \"Дазволіць\" пры запыте\n5. Прыкладанне на гадзінніку затворыцца - адкрыйце яго\n6. Вярніцеся і дакніце \"Прадоўжыць\" на вашым iPhone",
     "@troubleshootingSteps": {
         "description": "Troubleshooting instructions for watch setup"
     },
@@ -1838,7 +1838,7 @@
     "@selectPrimaryLanguage": {
         "description": "Title for language selection dialog"
     },
-    "languageBenefits": "Omi выкарыстоўвае гэту мову для расшыфроўкі, рэзюме і ўспамінаў.",
+    "languageBenefits": "cutstone record выкарыстоўвае гэту мову для расшыфроўкі, рэзюме і ўспамінаў.",
     "@languageBenefits": {
         "description": "Explanation of why language selection matters"
     },
@@ -2027,7 +2027,7 @@
     "@addFirstMemory": {
         "description": "Button to add first memory"
     },
-    "clearMemoryTitle": "Вычысціць памяць Omi",
+    "clearMemoryTitle": "Вычысціць памяць cutstone record",
     "@clearMemoryTitle": {
         "description": "Dialog title for clearing memory"
     },
@@ -2039,7 +2039,7 @@
     "@clearMemoryButton": {
         "description": "Button text to confirm clearing all memories"
     },
-    "memoryClearedSuccess": "Памяць Omi аб вас вычышчана",
+    "memoryClearedSuccess": "Памяць cutstone record аб вас вычышчана",
     "@memoryClearedSuccess": {
         "description": "Snackbar success message"
     },
@@ -2236,7 +2236,7 @@
     "@translationNotice": {
         "description": "Title for dialog explaining that conversations are translated"
     },
-    "translationNoticeMessage": "Omi перакладае разговоры на вашу асноўную мову. Абнавіце яе ў любы час у Наладах → Профілі.",
+    "translationNoticeMessage": "cutstone record перакладае разговоры на вашу асноўную мову. Абнавіце яе ў любы час у Наладах → Профілі.",
     "@translationNoticeMessage": {
         "description": "Message explaining how translation works and where to change language settings"
     },
@@ -2485,7 +2485,7 @@
     "@privacyPolicyTitle": {
         "description": "Title for privacy policy page"
     },
-    "omiSttProvider": "Omi",
+    "omiSttProvider": "cutstone record",
     "@omiSttProvider": {
         "description": "Label for default Omi STT provider"
     },
@@ -2506,7 +2506,7 @@
     "@createKeyToGetStarted": {
         "description": "Hint to create first API key"
     },
-    "setWhenConversationsAutoEnd": "Колькі часу Omi чакае ў цішыні, перш чым завяршыць размову",
+    "setWhenConversationsAutoEnd": "Колькі часу cutstone record чакае ў цішыні, перш чым завяршыць размову",
     "@setWhenConversationsAutoEnd": {
         "description": "Description for conversation timeout setting"
     },
@@ -2752,7 +2752,7 @@
     "@checksForAudioFiles": {
         "description": "Step 1: Checking for audio files"
     },
-    "omiSyncsAudioFiles": "Omi затым сінхранізуе аўдыёфайлы з сервером",
+    "omiSyncsAudioFiles": "cutstone record затым сінхранізуе аўдыёфайлы з сервером",
     "@omiSyncsAudioFiles": {
         "description": "Step 2: Syncing audio files"
     },
@@ -2764,7 +2764,7 @@
     "@youreAllSet": {
         "description": "Completion message when onboarding is finished"
     },
-    "startUsingOmi": "Пачаць выкарыстоўваць Omi",
+    "startUsingOmi": "Пачаць выкарыстоўваць cutstone record",
     "@startUsingOmi": {
         "description": "Button to complete onboarding and start using the app"
     },
@@ -2881,7 +2881,7 @@
     "@showAll": {
         "description": "Button text to show all items"
     },
-    "noTasksForToday": "Памежаў на сёння няма.\nПапросіце Omi для дапамогаў або стварыце ручна.",
+    "noTasksForToday": "Памежаў на сёння няма.\nПапросіце cutstone record для дапамогаў або стварыце ручна.",
     "@noTasksForToday": {
         "description": "Message shown when there are no tasks due today"
     },
@@ -3076,7 +3076,7 @@
     "@createNewApp": {
         "description": "Title for the create new app page"
     },
-    "buildSubmitCustomOmiApp": "Збудуйце і падайце ваш другасны Omi прыбор",
+    "buildSubmitCustomOmiApp": "Збудуйце і падайце ваш другасны cutstone record прыбор",
     "@buildSubmitCustomOmiApp": {
         "description": "Subtitle describing the purpose of the create app page"
     },
@@ -3136,7 +3136,7 @@
     "@makeMyAppPublic": {
         "description": "Checkbox label for making app publicly available"
     },
-    "submitAppTermsAgreement": "Адпраўляючы гэты прыбор, я пагаджаюся з Тэрмінамі абслугоўвання Omi AI і Палітыкай прыватнасці",
+    "submitAppTermsAgreement": "Адпраўляючы гэты прыбор, я пагаджаюся з Тэрмінамі абслугоўвання cutstone record AI і Палітыкай прыватнасці",
     "@submitAppTermsAgreement": {
         "description": "Terms and conditions agreement checkbox text"
     },
@@ -3192,7 +3192,7 @@
     "@dataAccessNotice": {
         "description": "Dialog title warning about app data access"
     },
-    "dataAccessWarning": "Гэты прыбор будзе мець доступ да вашых дадзеных. Omi AI не адказны за тое, як вашыя дадзеныя выкарыстоўваюцца, змяняюцца ці выдаляюцца гэтым прыбором",
+    "dataAccessWarning": "Гэты прыбор будзе мець доступ да вашых дадзеных. cutstone record AI не адказны за тое, як вашыя дадзеныя выкарыстоўваюцца, змяняюцца ці выдаляюцца гэтым прыбором",
     "@dataAccessWarning": {
         "description": "Warning message about app data access in confirmation dialog"
     },
@@ -3652,11 +3652,11 @@
     "@pro": {
         "description": "Badge label for pro/unlimited users"
     },
-    "upgradeToPro": "Абнавіць да Omi Pro",
+    "upgradeToPro": "Абнавіць да cutstone record Pro",
     "@upgradeToPro": {
         "description": "Subscription banner button text"
     },
-    "getOmiDevice": "Атрымаць прыбор Omi",
+    "getOmiDevice": "Атрымаць прыбор cutstone record",
     "@getOmiDevice": {
         "description": "Widget title for device promotion"
     },
@@ -3743,7 +3743,7 @@
     "@makeAllMemoriesPublic": {
         "description": "Action to make all memories public"
     },
-    "permanentlyRemoveAllMemories": "Назаўсёды выдаліць усе памяткі з Omi",
+    "permanentlyRemoveAllMemories": "Назаўсёды выдаліць усе памяткі з cutstone record",
     "@permanentlyRemoveAllMemories": {
         "description": "Description for deleting all memories"
     },
@@ -3755,7 +3755,7 @@
     "@allMemoriesAreNowPublic": {
         "description": "Success message after making all memories public"
     },
-    "clearOmisMemory": "Очыстіць памяць Omi",
+    "clearOmisMemory": "Очыстіць памяць cutstone record",
     "@clearOmisMemory": {
         "description": "Confirmation dialog title for clearing all memories"
     },
@@ -3768,11 +3768,11 @@
             }
         }
     },
-    "omisMemoryCleared": "Памяць Omi аб вас была очышчана",
+    "omisMemoryCleared": "Памяць cutstone record аб вас была очышчана",
     "@omisMemoryCleared": {
         "description": "Success message after clearing all memories"
     },
-    "welcomeToOmi": "Вітаем у Omi",
+    "welcomeToOmi": "Вітаем у cutstone record",
     "@welcomeToOmi": {
         "description": "Welcome message on auth screen"
     },
@@ -3831,7 +3831,7 @@
     "tryDifferentSearchTerm": "Спрабуйце іншы тэрмін пошуку",
     "pleaseEnterYourName": "Пажалуйста, увядзіце ваше імя",
     "nameMustBeAtLeast2Characters": "Імя павінна быць не менш за 2 сімвалы",
-    "tellUsHowYouWouldLikeToBeAddressed": "Скажыце нам, як вас завяць. Гэта дапамагае персаналізаваць ваш вопыт Omi.",
+    "tellUsHowYouWouldLikeToBeAddressed": "Скажыце нам, як вас завяць. Гэта дапамагае персаналізаваць ваш вопыт cutstone record.",
     "charactersCount": "{count} сімвалаў",
     "@charactersCount": {
         "placeholders": {
@@ -3842,13 +3842,13 @@
     },
     "microphoneAccess": "Доступ да мікрофона",
     "recordAudioConversations": "Запісваць аўдыёразмовы",
-    "microphoneAccessDescription": "Omi патрабуе доступ да мікрофона для запісу вашых размаў і прадастаўлення транскрыпцый.",
+    "microphoneAccessDescription": "cutstone record патрабуе доступ да мікрофона для запісу вашых размаў і прадастаўлення транскрыпцый.",
     "screenRecording": "Запіс экрана",
     "captureSystemAudioFromMeetings": "Захопіць сістэмны аўдыё з сустрэч",
-    "screenRecordingDescription": "Omi патрабуе дазвол на запіс экрана для захопу сістэмнага аўдыё з вашых веб-сустрэч.",
+    "screenRecordingDescription": "cutstone record патрабуе дазвол на запіс экрана для захопу сістэмнага аўдыё з вашых веб-сустрэч.",
     "accessibility": "Доступнасць",
     "detectBrowserBasedMeetings": "Выявіць веб-сустрэчы",
-    "accessibilityDescription": "Omi патрабуе дазвол на доступнасць для выявлення, калі вы ўдзельнічаеце ў сустрэчах Zoom, Meet або Teams у вашым браўзеры.",
+    "accessibilityDescription": "cutstone record патрабуе дазвол на доступнасць для выявлення, калі вы ўдзельнічаеце ў сустрэчах Zoom, Meet або Teams у вашым браўзеры.",
     "pleaseWait": "Пачакайце…",
     "joinTheCommunity": "Приєднайцеся да суполкі!",
     "loadingProfile": "Загрузка профіля…",
@@ -3859,12 +3859,12 @@
     "setYourName": "Ўстаноўце ваше імя",
     "changeYourName": "Змяніце ваше імя",
     "voiceAndPeople": "Голас і людзі",
-    "teachOmiYourVoice": "Навучыце Omi вашему голасу",
-    "tellOmiWhoSaidIt": "Скажыце Omi, хто гэта сказаў 🗣️",
+    "teachOmiYourVoice": "Навучыце cutstone record вашему голасу",
+    "tellOmiWhoSaidIt": "Скажыце cutstone record, хто гэта сказаў 🗣️",
     "payment": "Плата",
     "addOrChangeYourPaymentMethod": "Дадайце або змяніце спосаб платы",
     "preferences": "Адпавіды",
-    "helpImproveOmiBySharing": "Дапамажыце палепшыць Omi, дзяліўшыся анонімнымі дадзенымі аналітыкі",
+    "helpImproveOmiBySharing": "Дапамажыце палепшыць cutstone record, дзяліўшыся анонімнымі дадзенымі аналітыкі",
     "deleteAccount": "Выдаліць акаўнт",
     "deleteYourAccountAndAllData": "Выдаліце ваш акаўнт і ўсе даныя",
     "clearLogs": "Очысціць журналы",
@@ -3872,7 +3872,7 @@
     "exportConversations": "Экспартаваць размовы",
     "exportAllConversationsToJson": "Экспартуйце ўсе вашы размовы ў JSON файл.",
     "conversationsExportStarted": "Экспарт размаў пачаўся. Гэта можа заняць некалькі секунд, пачакайце.",
-    "mcpDescription": "Для злучэння Omi з іншымі прыкладаннямі для чытання, пошуку і кіравання вашымі спогадамі і размовамі. Создайте ключ для пачатку.",
+    "mcpDescription": "Для злучэння cutstone record з іншымі прыкладаннямі для чытання, пошуку і кіравання вашымі спогадамі і размовамі. Создайте ключ для пачатку.",
     "apiKeys": "API ключы",
     "errorLabel": "Памылка: {error}",
     "@errorLabel": {
@@ -3890,7 +3890,7 @@
     "triggersWhenAudioBytesReceived": "Спрацёўвае, калі атрыманы байты аўдыё.",
     "everyXSeconds": "Кожныя х секунд",
     "triggersWhenDaySummaryGenerated": "Спрацёўвае, калі генеруецца зводка дня.",
-    "tryLatestExperimentalFeatures": "Спрабуйце найноўшыя эксперыментальныя функцыі ад каманды Omi.",
+    "tryLatestExperimentalFeatures": "Спрабуйце найноўшыя эксперыментальныя функцыі ад каманды cutstone record.",
     "transcriptionServiceDiagnosticStatus": "Статус дыягностыкі сервісу транскрыпцыі",
     "enableDetailedDiagnosticMessages": "Ўключыце дэталёвыя дыягностычныя паведамленні з сервісу транскрыпцыі",
     "autoCreateAndTagNewSpeakers": "Аўтаматычна стварыць і пазначыць новых дыктараў",
@@ -3926,7 +3926,7 @@
             }
         }
     },
-    "letOmiChooseAutomatically": "Дозвольце Omi выбраць най­лепшае прыкладанне аўтаматычна",
+    "letOmiChooseAutomatically": "Дозвольце cutstone record выбраць най­лепшае прыкладанне аўтаматычна",
     "deleteConversationConfirmation": "Выдаліць гэту размову? Гэта нельзя адмяніць.",
     "conversationDeleted": "Размова выдалена",
     "generatingLink": "Генеруецца спасылка…",
@@ -4065,7 +4065,7 @@
             }
         }
     },
-    "translatedByOmi": "перавязана Omi",
+    "translatedByOmi": "перавязана cutstone record",
     "@translatedByOmi": {
         "description": "Credit line for translations"
     },
@@ -4181,7 +4181,7 @@
     "@customVocabularyHeader": {
         "description": "Custom vocabulary section header"
     },
-    "addWordsDescription": "Дадайце словы, якія Omi павінна распазнаць падчас транскрыпцыі.",
+    "addWordsDescription": "Дадайце словы, якія cutstone record павінна распазнаць падчас транскрыпцыі.",
     "@addWordsDescription": {
         "description": "Custom vocabulary description"
     },
@@ -4234,7 +4234,7 @@
     "exportConversationsDescription": "Экспартуйце размовы ў JSON",
     "exportingConversations": "Экспарт размаў…",
     "deleteKnowledgeGraphQuestion": "Выдаліць граф ведаў?",
-    "connectOmiWithAI": "Злучыце Omi з помацнікамі ШІ",
+    "connectOmiWithAI": "Злучыце cutstone record з помацнікамі ШІ",
     "noAPIKeys": "Адсутнічаюць API ключы. Создайте адзін для пачатку.",
     "autoCreateWhenDetected": "Аўтаматычна стварыць, калі выявлена імя",
     "trackPersonalGoals": "Сачыць персанальныя мэты на хатняй старонцы",
@@ -4254,7 +4254,7 @@
     "@holdOnPreparingForm": {
         "description": "Loading message while preparing form"
     },
-    "bySubmittingYouAgreeToOmi": "Адправляючы, вы пагаджаецеся з Omi ",
+    "bySubmittingYouAgreeToOmi": "Адправляючы, вы пагаджаецеся з cutstone record ",
     "@bySubmittingYouAgreeToOmi": {
         "description": "Text before Terms & Privacy Policy link"
     },
@@ -4462,7 +4462,7 @@
     "@issueActivatingApp": {
         "description": "Dialog description for activation error"
     },
-    "dataAccessNoticeDescription": "Гэта прыкладанне будзе мець доступ да вашых даных. Omi AI не адказвае за тое, як ваша прыкладанне выкарыстоўвае, змяняе або выдаляе вашы даныя",
+    "dataAccessNoticeDescription": "Гэта прыкладанне будзе мець доступ да вашых даных. cutstone record AI не адказвае за тое, як ваша прыкладанне выкарыстоўвае, змяняе або выдаляе вашы даныя",
     "@dataAccessNoticeDescription": {
         "description": "Description for data access notice dialog"
     },
@@ -4594,15 +4594,15 @@
             }
         }
     },
-    "omiApiKeys": "API ключы Omi",
+    "omiApiKeys": "API ключы cutstone record",
     "@omiApiKeys": {
         "description": "Dialog title for API keys info"
     },
-    "apiKeysDescription": "API ключы выкарыстоўваюцца для аўтэнтыфікацыі, калі ваша прыкладанне зносіцца з сервером Omi. Яны дазваляюць вашаму прыкладанню стварыць спогады і бяспечна атрымаць доступ да іншых сервісаў Omi.",
+    "apiKeysDescription": "API ключы выкарыстоўваюцца для аўтэнтыфікацыі, калі ваша прыкладанне зносіцца з сервером cutstone record. Яны дазваляюць вашаму прыкладанню стварыць спогады і бяспечна атрымаць доступ да іншых сервісаў cutstone record.",
     "@apiKeysDescription": {
         "description": "Description of what API keys are used for"
     },
-    "aboutOmiApiKeys": "Аб API ключах Omi",
+    "aboutOmiApiKeys": "Аб API ключах cutstone record",
     "@aboutOmiApiKeys": {
         "description": "Tooltip for API keys info button"
     },
@@ -4933,7 +4933,7 @@
             }
         }
     },
-    "omiTraining": "Omi обучение",
+    "omiTraining": "cutstone record обучение",
     "@omiTraining": {
         "description": "Title for the Omi Training page/section"
     },
@@ -4941,7 +4941,7 @@
     "@trainingDataProgram": {
         "description": "Label for training data program"
     },
-    "getOmiUnlimitedFree": "Атрымайце Omi Pro бясплатна, удзельнічаючы ў даных для навучання мадэляў ШІ.",
+    "getOmiUnlimitedFree": "Атрымайце cutstone record Pro бясплатна, удзельнічаючы ў даных для навучання мадэляў ШІ.",
     "@getOmiUnlimitedFree": {
         "description": "Description for getting Omi Unlimited free by contributing data"
     },
@@ -4949,7 +4949,7 @@
     "@trainingDataBullets": {
         "description": "Bullet points explaining training data program benefits"
     },
-    "learnMoreAtOmiTraining": "Больш дзеянняў на omi.me/training",
+    "learnMoreAtOmiTraining": "Даведацца больш…",
     "@learnMoreAtOmiTraining": {
         "description": "Link text to learn more about training"
     },
@@ -5096,7 +5096,7 @@
     "@unlimitedConversations": {
         "description": "Feature: unlimited conversations"
     },
-    "askOmiAnything": "Запытайцеся у Omi ўсё аб вашым жыцці",
+    "askOmiAnything": "Запытайцеся у cutstone record ўсё аб вашым жыцці",
     "@askOmiAnything": {
         "description": "Feature: ask Omi anything"
     },
@@ -5309,7 +5309,7 @@
     "@minutes": {
         "description": "Unit label for minutes"
     },
-    "omiHas": "Omi мае:",
+    "omiHas": "cutstone record мае:",
     "@omiHas": {
         "description": "Fallback text for share stats when period is unknown"
     },
@@ -5799,7 +5799,7 @@
     "@enableApps": {
         "description": "Menu item text to navigate to apps page and enable more chat apps"
     },
-    "omiAppName": "Omi",
+    "omiAppName": "cutstone record",
     "@omiAppName": {
         "description": "The Omi app/assistant name shown in chat app selection"
     },
@@ -5831,19 +5831,19 @@
     "@checkingAppleWatch": {
         "description": "Loading text while checking Apple Watch status"
     },
-    "installOmiOnAppleWatch": "Ўстаноўьце Omi на ваш\nApple Watch",
+    "installOmiOnAppleWatch": "Ўстаноўьце cutstone record на ваш\nApple Watch",
     "@installOmiOnAppleWatch": {
         "description": "Title prompting user to install Omi on Apple Watch"
     },
-    "installOmiOnAppleWatchDescription": "Каб выкарыстоўваць ваш Apple Watch з Omi, вам трэба спачатку ўсталяваць прыложэнне Omi на вашы гадзінкі.",
+    "installOmiOnAppleWatchDescription": "Каб выкарыстоўваць ваш Apple Watch з cutstone record, вам трэба спачатку ўсталяваць прыложэнне cutstone record на вашы гадзінкі.",
     "@installOmiOnAppleWatchDescription": {
         "description": "Description explaining need to install Omi app on watch"
     },
-    "openOmiOnAppleWatch": "Адкрыйце Omi на ваш\nApple Watch",
+    "openOmiOnAppleWatch": "Адкрыйце cutstone record на ваш\nApple Watch",
     "@openOmiOnAppleWatch": {
         "description": "Title prompting user to open Omi on Apple Watch"
     },
-    "openOmiOnAppleWatchDescription": "Прыложэнне Omi ўстаноўлена на вашым Apple Watch. Адкрыйце яго і тапніце Пачаць, каб пачаць.",
+    "openOmiOnAppleWatchDescription": "Прыложэнне cutstone record ўстаноўлена на вашым Apple Watch. Адкрыйце яго і тапніце Пачаць, каб пачаць.",
     "@openOmiOnAppleWatchDescription": {
         "description": "Description explaining Omi is installed and user should open it"
     },
@@ -5855,7 +5855,7 @@
     "@iveInstalledAndOpenedTheApp": {
         "description": "Button text confirming user has installed and opened the app"
     },
-    "unableToOpenWatchApp": "Не ўдалося адкрыць прыложэнне Apple Watch. Калі ласка, ручнічна адкрыйце прыложэнне Watch на вашым Apple Watch і ўсталяйце Omi з секкіі \"Даступныя Прыложэнні\".",
+    "unableToOpenWatchApp": "Не ўдалося адкрыць прыложэнне Apple Watch. Калі ласка, ручнічна адкрыйце прыложэнне Watch на вашым Apple Watch і ўсталяйце cutstone record з секкіі \"Даступныя Прыложэнні\".",
     "@unableToOpenWatchApp": {
         "description": "Error message when Watch app cannot be opened automatically"
     },
@@ -5863,7 +5863,7 @@
     "@appleWatchConnectedSuccessfully": {
         "description": "Success message when Apple Watch connects"
     },
-    "appleWatchNotReachable": "Apple Watch яшчэ недаступна. Калі ласка, пераканайцеся, што прыложэнне Omi адкрыто на вашых гадзінках.",
+    "appleWatchNotReachable": "Apple Watch яшчэ недаступна. Калі ласка, пераканайцеся, што прыложэнне cutstone record адкрыто на вашых гадзінках.",
     "@appleWatchNotReachable": {
         "description": "Error message when Apple Watch is not reachable"
     },
@@ -5977,7 +5977,7 @@
     "@noSummary": {
         "description": "Message when no summary is available"
     },
-    "updateOmiFirmware": "Абнавіць прашыўку Omi",
+    "updateOmiFirmware": "Абнавіць прашыўку cutstone record",
     "@updateOmiFirmware": {
         "description": "Button text to update Omi device firmware"
     },
@@ -5989,7 +5989,7 @@
     "@welcomeBackSimple": {
         "description": "Simple welcome message without user name"
     },
-    "addVocabularyDescription": "Дадайце словы, якія Omi павінен распазнаваць падчас транскрыпцыі.",
+    "addVocabularyDescription": "Дадайце словы, якія cutstone record павінен распазнаваць падчас транскрыпцыі.",
     "@addVocabularyDescription": {
         "description": "Description for custom vocabulary section"
     },
@@ -6222,7 +6222,7 @@
     "@wrappedNoDataAvailable": {
         "description": "Shown when wrapped result is null"
     },
-    "wrappedOmiLifeRecap": "Omi Жыццё Резюмэ",
+    "wrappedOmiLifeRecap": "cutstone record Жыццё Резюмэ",
     "@wrappedOmiLifeRecap": {
         "description": "Subtitle on the intro card"
     },
@@ -6230,7 +6230,7 @@
     "@wrappedSwipeUpToBegin": {
         "description": "Instruction text on intro card"
     },
-    "wrappedShareText": "Мая 2025, запамінана Omi ✨ omi.me/wrapped",
+    "wrappedShareText": "Мая 2025, запамінана cutstone record ✨",
     "@wrappedShareText": {
         "description": "Text shared when sharing wrapped images"
     },
@@ -6258,7 +6258,7 @@
     "@wrappedMy2025": {
         "description": "Title text for shareable image"
     },
-    "wrappedRememberedByOmi": "запамінана Omi",
+    "wrappedRememberedByOmi": "запамінана cutstone record",
     "@wrappedRememberedByOmi": {
         "description": "Subtitle text for shareable image"
     },
@@ -6542,7 +6542,7 @@
     "@notificationFrequency": {
         "description": "Section header for notification frequency settings"
     },
-    "controlNotificationFrequency": "Кантраліруйце, як часта Omi адпраўляе вам прааактыўныя апавяшчэнні.",
+    "controlNotificationFrequency": "Кантраліруйце, як часта cutstone record адпраўляе вам прааактыўныя апавяшчэнні.",
     "@controlNotificationFrequency": {
         "description": "Description for notification frequency control"
     },
@@ -6574,7 +6574,7 @@
     "@dailyScoreExplanation": {
         "description": "Explanation of how daily score is calculated"
     },
-    "notificationFrequencyDescription": "Кантраліруйце, як часта Omi адпраўляе вам прааактыўныя апавяшчэнні і напамінаўі.",
+    "notificationFrequencyDescription": "Кантраліруйце, як часта cutstone record адпраўляе вам прааактыўныя апавяшчэнні і напамінаўі.",
     "@notificationFrequencyDescription": {
         "description": "Description text for notification frequency section"
     },
@@ -6844,7 +6844,7 @@
     "@noRecordings": {
         "description": "Empty state title when there are no recordings"
     },
-    "audioFromOmiWillAppearHere": "Аудыё з вашага прыбора Omi будзе пацвяршана тут",
+    "audioFromOmiWillAppearHere": "Аудыё з вашага прыбора cutstone record будзе пацвяршана тут",
     "@audioFromOmiWillAppearHere": {
         "description": "Empty state description for recordings"
     },
@@ -7024,7 +7024,7 @@
     "@batteryUsageHigher": {
         "description": "Warning about battery usage"
     },
-    "considerOmiCloud": "Разгледайце выкарыстанне Omi Cloud для лепшай прадуктыўнасці.",
+    "considerOmiCloud": "Разгледайце выкарыстанне cutstone record Cloud для лепшай прадуктыўнасці.",
     "@considerOmiCloud": {
         "description": "Suggestion to use cloud transcription"
     },
@@ -7251,7 +7251,7 @@
             }
         }
     },
-    "omiTranscriptionOptimized": "Жывая расшыфроўка Omi створана для размоў у рэальным часе і пазначае, хто што сказаў.",
+    "omiTranscriptionOptimized": "Жывая расшыфроўка cutstone record створана для размоў у рэальным часе і пазначае, хто што сказаў.",
     "@omiTranscriptionOptimized": {
         "description": "Description of Omi transcription features"
     },
@@ -7373,7 +7373,7 @@
     "@writeReviewOptional": {
         "description": "Hint text for review input field"
     },
-    "setupQuestionsIntro": "Дапамажыце нам палепшыць Omi, адпавядаючы на некалькі пытанняў. 🫶 💜",
+    "setupQuestionsIntro": "Дапамажыце нам палепшыць cutstone record, адпавядаючы на некалькі пытанняў. 🫶 💜",
     "@setupQuestionsIntro": {
         "description": "Intro text for setup questions page"
     },
@@ -7381,7 +7381,7 @@
     "@setupQuestionProfession": {
         "description": "Question about profession"
     },
-    "setupQuestionUsage": "2. Дзе вы плануеце выкарыстоўваць сваю Omi?",
+    "setupQuestionUsage": "2. Дзе вы плануеце выкарыстоўваць сваю cutstone record?",
     "@setupQuestionUsage": {
         "description": "Question about Omi usage location"
     },
@@ -8027,8 +8027,8 @@
         "description": "Title for low battery notification"
     },
     "lowBatteryAlertBody": "Ваша батарэя на {level}%. Час пазарадзіць! 🔋",
-    "batteryFullyChargedTitle": "Omi поўнасцю зараджаны",
-    "batteryFullyChargedBody": "Ваш прылада Omi поўнасцю зараджана. Можаце адключыць!",
+    "batteryFullyChargedTitle": "cutstone record поўнасцю зараджаны",
+    "batteryFullyChargedBody": "Ваш прылада cutstone record поўнасцю зараджана. Можаце адключыць!",
     "@lowBatteryAlertBody": {
         "description": "Body text for low battery notification",
         "placeholders": {
@@ -8037,11 +8037,11 @@
             }
         }
     },
-    "deviceDisconnectedNotificationTitle": "Ваша прыстасаванне Omi адключылося",
+    "deviceDisconnectedNotificationTitle": "Ваша прыстасаванне cutstone record адключылося",
     "@deviceDisconnectedNotificationTitle": {
         "description": "Title for device disconnected notification"
     },
-    "deviceDisconnectedNotificationBody": "Калі ласка, перазлучыцеся, каб пацягнуць Omi.",
+    "deviceDisconnectedNotificationBody": "Калі ласка, перазлучыцеся, каб пацягнуць cutstone record.",
     "@deviceDisconnectedNotificationBody": {
         "description": "Body text for device disconnected notification"
     },
@@ -8049,7 +8049,7 @@
     "@firmwareUpdateAvailable": {
         "description": "Title for firmware update available dialog"
     },
-    "firmwareUpdateAvailableDescription": "Новае абнаўленне прашывак ({version}) даступнае для вашага прыстасавання Omi. Ці хочаце вы абнавіць прямо зараз?",
+    "firmwareUpdateAvailableDescription": "Новае абнаўленне прашывак ({version}) даступнае для вашага прыстасавання cutstone record. Ці хочаце вы абнавіць прямо зараз?",
     "@firmwareUpdateAvailableDescription": {
         "description": "Description for firmware update dialog with version parameter",
         "placeholders": {
@@ -8104,7 +8104,7 @@
     "@almostDone": {
         "description": "Migration is almost complete"
     },
-    "omiSays": "Omi кажа",
+    "omiSays": "cutstone record кажа",
     "@omiSays": {
         "description": "Notification title for omi app messages"
     },
@@ -8443,7 +8443,7 @@
     "@nextButton": {
         "description": "Button text to proceed to next step"
     },
-    "connectOmiDevice": "Падключыць прыстасаванне Omi",
+    "connectOmiDevice": "Падключыць прыстасаванне cutstone record",
     "@connectOmiDevice": {
         "description": "Button text to connect Omi device"
     },
@@ -8484,7 +8484,7 @@
     "@transcriptionJsonPlaceholder": {
         "description": "JSON configuration placeholder hint text in transcription settings"
     },
-    "transcriptionSourceOmi": "Omi",
+    "transcriptionSourceOmi": "cutstone record",
     "@transcriptionSourceOmi": {
         "description": "Tab title for Omi transcription source option"
     },
@@ -8526,7 +8526,7 @@
             }
         }
     },
-    "actionItemReminderTitle": "Нагадаванне Omi",
+    "actionItemReminderTitle": "Нагадаванне cutstone record",
     "@actionItemReminderTitle": {
         "description": "Title for action item reminder notifications"
     },
@@ -8570,7 +8570,7 @@
     "@onboardingComplete": {
         "description": "Onboarding step title for completion"
     },
-    "onboardingWelcomeToOmi": "Вітаем у Omi",
+    "onboardingWelcomeToOmi": "Вітаем у cutstone record",
     "@onboardingWelcomeToOmi": {
         "description": "Onboarding step description for sign in"
     },
@@ -9343,7 +9343,7 @@
     "pairNewDevice": "Спарыць новае прыстасаванне",
     "dontSeeYourDevice": "Не бачыце свайго прыстасавання?",
     "reportAnIssue": "Паведаміць аб праблеме",
-    "pairingTitleOmi": "Уключыце Omi",
+    "pairingTitleOmi": "Уключыце cutstone record",
     "@pairingTitleOmi": {
         "description": "Pairing title for Omi device"
     },
@@ -9351,7 +9351,7 @@
     "@pairingDescOmi": {
         "description": "Pairing description for Omi device"
     },
-    "pairingTitleOmiDevkit": "Пакладзіце Omi DevKit у рэжым спарыпання",
+    "pairingTitleOmiDevkit": "Пакладзіце cutstone record DevKit у рэжым спарыпання",
     "@pairingTitleOmiDevkit": {
         "description": "Pairing title for Omi DevKit"
     },
@@ -9359,7 +9359,7 @@
     "@pairingDescOmiDevkit": {
         "description": "Pairing description for Omi DevKit"
     },
-    "pairingTitleOmiGlass": "Уключыце Omi Glass",
+    "pairingTitleOmiGlass": "Уключыце cutstone record Glass",
     "@pairingTitleOmiGlass": {
         "description": "Pairing title for Omi Glass"
     },
@@ -9411,7 +9411,7 @@
     "@pairingTitleAppleWatch": {
         "description": "Pairing title for Apple Watch"
     },
-    "pairingDescAppleWatch": "Устанавіце і адкрыйце прыкладанне Omi на сваім Apple Watch, потым натысніце Connect у прыкладанні.",
+    "pairingDescAppleWatch": "Устанавіце і адкрыйце прыкладанне cutstone record на сваім Apple Watch, потым натысніце Connect у прыкладанні.",
     "@pairingDescAppleWatch": {
         "description": "Pairing description for Apple Watch"
     },
@@ -9505,7 +9505,7 @@
     "@onboardingWhatIKnowAboutYouTitle": {
         "description": "Title for onboarding step that previews the memory graph"
     },
-    "onboardingWhatIKnowAboutYouDescription": "Гэта карта абнаўляецца, калі Omi вучыцца з вашых размоў.",
+    "onboardingWhatIKnowAboutYouDescription": "Гэта карта абнаўляецца, калі cutstone record вучыцца з вашых размоў.",
     "@onboardingWhatIKnowAboutYouDescription": {
         "description": "Description for onboarding memory graph preview step"
     },
@@ -9559,7 +9559,7 @@
         "description": "Confirmation dialog message for cleaning today task deadlines"
     },
     "tasksOverdue": "Прострочаныя",
-    "phoneCallsWithOmi": "Тэлефонныя вызовы з Omi",
+    "phoneCallsWithOmi": "Тэлефонныя вызовы з cutstone record",
     "phoneCallsSubtitle": "Делайце вызовы з трансляцыяй у рэжыме рэальнага часу",
     "phoneSetupStep1Title": "Параўнайце свой тэлефонны нумар",
     "phoneSetupStep1Subtitle": "Мы вам пазвоним, каб растацьь яго",
@@ -9664,11 +9664,11 @@
     "@showTasksOnHomepage": {
         "description": "Description for show tasks toggle in developer settings"
     },
-    "phoneCallsUnlimitedOnly": "Тэлефонныя вызовы праз Omi",
+    "phoneCallsUnlimitedOnly": "Тэлефонныя вызовы праз cutstone record",
     "@phoneCallsUnlimitedOnly": {
         "description": "Title for the phone calls upsell sheet shown to non-unlimited users"
     },
-    "phoneCallsUpsellSubtitle": "Звяжэцца праз Omi і атрымайце трансляцыю у рэжыме рэальнага часу, аўтаматычныя аніяцыі і іншае. Даступна толькі для падпісчыкаў плана Unlimited.",
+    "phoneCallsUpsellSubtitle": "Звяжэцца праз cutstone record і атрымайце трансляцыю у рэжыме рэальнага часу, аўтаматычныя аніяцыі і іншае. Даступна толькі для падпісчыкаў плана Unlimited.",
     "@phoneCallsUpsellSubtitle": {
         "description": "Subtitle explaining phone calls feature on upsell sheet"
     },
@@ -9785,7 +9785,7 @@
     "fairUse3Day": "3-дневны прокат",
     "fairUseWeekly": "Еженедельны прокат",
     "fairUseAboutTitle": "Аб справядлівым ўжыванні",
-    "fairUseAboutBody": "Omi створаны для асабістых размоў, сустрэч і жывых узаемадзеянняў. Выкарыстанне вымяраецца часам мовы, а не часам злучэння. Калі ваша выкарыстанне значна перавышае звычайнае асабістае, вы спачатку атрымаеце папярэджанне. Працяглае інтэнсіўнае выкарыстанне можа запаволіць або абмежаваць расшыфроўку.",
+    "fairUseAboutBody": "cutstone record створаны для асабістых размоў, сустрэч і жывых узаемадзеянняў. Выкарыстанне вымяраецца часам мовы, а не часам злучэння. Калі ваша выкарыстанне значна перавышае звычайнае асабістае, вы спачатку атрымаеце папярэджанне. Працяглае інтэнсіўнае выкарыстанне можа запаволіць або абмежаваць расшыфроўку.",
     "fairUseCaseRefCopied": "{caseRef} скапіравана",
     "@fairUseCaseRefCopied": {
         "description": "Snackbar message when case reference is copied to clipboard",
@@ -9827,7 +9827,7 @@
         }
     },
     "improveConnectionTitle": "Палепшыць злучэнне",
-    "improveConnectionContent": "Мы палепшылі, як Omi астается злучаным з вашым прыстасаваннем. Каб актывіраваць гэта, перайдзіце на старонку Device Info, натысніце \"Адключыць прыстасаванне\", а потым яшчэ раз спарыце свая прыстасаванне.",
+    "improveConnectionContent": "Мы палепшылі, як cutstone record астается злучаным з вашым прыстасаваннем. Каб актывіраваць гэта, перайдзіце на старонку Device Info, натысніце \"Адключыць прыстасаванне\", а потым яшчэ раз спарыце свая прыстасаванне.",
     "improveConnectionAction": "Зразумелі",
     "clockSkewWarning": "Годзiнник вашага прыстасавання збіты прыблізна на {minutes} мін. Праверьце параметры даты і часу.",
     "@clockSkewWarning": {
@@ -9837,7 +9837,7 @@
             }
         }
     },
-    "omisStorage": "Сховішча Omi",
+    "omisStorage": "Сховішча cutstone record",
     "@omisStorage": {
         "description": "Label for device storage tier in sync pipeline"
     },
@@ -9890,7 +9890,7 @@
     "@cancelSyncQuestion": {
         "description": "Title for cancel sync confirmation dialog"
     },
-    "phoneStorageDesc": "Калі Omi яшчэ раз злучаюцца, запісы аўтаматычна переносяцца на вашы тэлефон як часовае адзінаў да загрузкі.",
+    "phoneStorageDesc": "Калі cutstone record яшчэ раз злучаюцца, запісы аўтаматычна переносяцца на вашы тэлефон як часовае адзінаў да загрузкі.",
     "@phoneStorageDesc": {
         "description": "Description of phone storage in sync info sheet"
     },
@@ -9926,11 +9926,11 @@
     "@permissionEnable": {
         "description": "Action text to enable a permission"
     },
-    "permissionsPageDescription": "Omi выкарыстоўвае гэтыя дазволы, каб падключацца да прылады, запісваць гук, працаваць у фоне, адпраўляць напаміны і адзначаць, дзе адбываліся размовы.",
+    "permissionsPageDescription": "cutstone record выкарыстоўвае гэтыя дазволы, каб падключацца да прылады, запісваць гук, працаваць у фоне, адпраўляць напаміны і адзначаць, дзе адбываліся размовы.",
     "@permissionsPageDescription": {
         "description": "Description text shown at the bottom of the permissions page"
     },
-    "permissionsRequiredDescription": "Omi патрабуе некалькі дазволаў для нармальнай работы. Калі ласка, дайце іх, каб прадолжыць.",
+    "permissionsRequiredDescription": "cutstone record патрабуе некалькі дазволаў для нармальнай работы. Калі ласка, дайце іх, каб прадолжыць.",
     "@permissionsRequiredDescription": {
         "description": "Description for the permissions interstitial screen"
     },
@@ -10063,7 +10063,7 @@
     "@feedbackTitleFoundAlternative": {
         "description": "Feedback title when cancel reason is found alternative"
     },
-    "feedbackTitleNotUsing": "Што б зрабіў Omi больш карыснаю?",
+    "feedbackTitleNotUsing": "Што б зрабіў cutstone record больш карыснаю?",
     "@feedbackTitleNotUsing": {
         "description": "Feedback title when cancel reason is not using enough"
     },
@@ -10087,7 +10087,7 @@
     "@feedbackSubtitleFoundAlternative": {
         "description": "Feedback subtitle for found alternative"
     },
-    "feedbackSubtitleNotUsing": "Мы хочам зрабіць Omi больш карыснаю для вас.",
+    "feedbackSubtitleNotUsing": "Мы хочам зрабіць cutstone record больш карыснаю для вас.",
     "@feedbackSubtitleNotUsing": {
         "description": "Feedback subtitle for not using enough"
     },
@@ -10204,20 +10204,20 @@
     "tasksSelectAll": "Выбраць усё",
     "tasksDeleteSelected": "Выдаліць {count} задачу(і)",
     "tasksMarkComplete": "Адзначана як выкананае",
-    "appleHealthManageNote": "Omi атрымлівае доступ да Apple Health праз фрэймворк HealthKit ад Apple. Вы можаце адклікаць доступ у любы час у Наладах iOS.",
+    "appleHealthManageNote": "cutstone record атрымлівае доступ да Apple Health праз фрэймворк HealthKit ад Apple. Вы можаце адклікаць доступ у любы час у Наладах iOS.",
     "appleHealthConnectCta": "Падключыць Apple Health",
     "appleHealthDisconnectCta": "Адключыць Apple Health",
     "appleHealthConnectedBadge": "Падключана",
     "appleHealthFeatureChatTitle": "Размаўляйце пра здароўе",
-    "appleHealthFeatureChatDesc": "Пытайцеся ў Omi пра крокі, сон, пульс і трэніроўкі.",
+    "appleHealthFeatureChatDesc": "Пытайцеся ў cutstone record пра крокі, сон, пульс і трэніроўкі.",
     "appleHealthFeatureReadOnlyTitle": "Толькі для чытання",
-    "appleHealthFeatureReadOnlyDesc": "Omi ніколі не піша ў Apple Health і не змяняе вашы даныя.",
+    "appleHealthFeatureReadOnlyDesc": "cutstone record ніколі не піша ў Apple Health і не змяняе вашы даныя.",
     "appleHealthFeatureSecureTitle": "Бяспечная сінхранізацыя",
-    "appleHealthFeatureSecureDesc": "Даныя Apple Health прыватна сінхранізуюцца з акаўнтам Omi.",
+    "appleHealthFeatureSecureDesc": "Даныя Apple Health прыватна сінхранізуюцца з акаўнтам cutstone record.",
     "appleHealthDeniedTitle": "Доступ да Apple Health адхілены",
-    "appleHealthDeniedBody": "У Omi няма дазволу на чытанне даных Apple Health. Уключыце яго ў Налады iOS → Прыватнасць і бяспека → Health → Omi.",
+    "appleHealthDeniedBody": "У cutstone record няма дазволу на чытанне даных Apple Health. Уключыце яго ў Налады iOS → Прыватнасць і бяспека → Health → cutstone record.",
     "deleteFlowReasonTitle": "Чаму вы сыходзіце?",
-    "deleteFlowReasonSubtitle": "Ваш водгук дапамагае нам зрабіць Omi лепшым для ўсіх.",
+    "deleteFlowReasonSubtitle": "Ваш водгук дапамагае нам зрабіць cutstone record лепшым для ўсіх.",
     "deleteReasonPrivacy": "Праблемы з прыватнасцю",
     "deleteReasonNotUsing": "Карыстаюся недастаткова часта",
     "deleteReasonMissingFeatures": "Не хапае патрэбных функцый",
@@ -10225,15 +10225,15 @@
     "deleteReasonFoundAlternative": "Карыстаюся нечым іншым",
     "deleteReasonTakingBreak": "Проста раблю перапынак",
     "deleteReasonOther": "Іншае",
-    "deletePauseInsteadTitle": "Прыпыніць Omi замест выдалення?",
+    "deletePauseInsteadTitle": "Прыпыніць cutstone record замест выдалення?",
     "deletePauseInsteadSubtitle": "Спыніце запіс і захавайце ўсё. Вяртайцеся ў любы час.",
     "deletePauseRecordingLine": "Запіс спыніцца. Пакуль вас няма, новыя запісы не будуць стварацца.",
     "deletePauseKeepLine": "Вашы ўспаміны, размовы і праграмы застануцца без змен.",
     "deletePauseReturnLine": "Вы застаняцеся ў сістэме. Аднавіць запіс можна ў любы час. Ваша падпіска працягнецца без змен.",
-    "pauseOmiButton": "Прыпыніць Omi",
+    "pauseOmiButton": "Прыпыніць cutstone record",
     "continueDeletingButton": "Працягнуць выдаленне",
     "deleteFlowFeedbackTitle": "Раскажыце падрабязней",
-    "deleteFlowFeedbackSubtitle": "Што прымусіла б Omi працаваць для вас?",
+    "deleteFlowFeedbackSubtitle": "Што прымусіла б cutstone record працаваць для вас?",
     "deleteFlowFeedbackHint": "Неабавязкова — вашы думкі дапамагаюць нам ствараць лепшы прадукт.",
     "deleteFlowConfirmTitle": "Выдаліць ваш уліковы запіс?",
     "deleteFlowConfirmSubtitle": "Гэта нельга адмяніць, нават службе падтрымкі.",
@@ -10282,13 +10282,13 @@
     "chatUsageCostNoLimit": "Чат: {used} выкарыстана ў гэтым месяцы",
     "chatUsageMessages": "Чат: {used} / {limit} паведамленняў у гэтым месяцы",
     "chatUsageMessagesNoLimit": "Чат: {used} паведамленняў у гэтым месяцы",
-    "chatQuotaSubtitle": "AI chat messages used with Omi this month.",
-    "chatQuotaExceededReply": "Вы дасягнулі свайго месячнага ліміту. Абнавіце, каб працягваць размаўляць з Omi без абмежаванняў.",
+    "chatQuotaSubtitle": "AI chat messages used with cutstone record this month.",
+    "chatQuotaExceededReply": "Вы дасягнулі свайго месячнага ліміту. Абнавіце, каб працягваць размаўляць з cutstone record без абмежаванняў.",
     "batteryHistory": "Батарэя",
     "day": "Дзень",
     "noBatteryDataYet": "Даных пра батарэю яшчэ няма",
     "week": "Тыдзень",
-    "voiceResponseAudio": "Чытаць адказ Omi уголас",
+    "voiceResponseAudio": "Чытаць адказ cutstone record уголас",
     "voiceResponseMode": "Галасавы адказ",
     "voiceResponseModeTitle": "Калі агучваць адказы",
     "voiceResponseOff": "Выкл",
@@ -10300,7 +10300,7 @@
         "description": "Section header for memory knowledge graph on home page"
     },
     "voiceMode": "Галасавы рэжым",
-    "quickActionAskOmi": "Спытайце ў Омі што заўгодна",
+    "quickActionAskOmi": "Спытайце ў cutstone record што заўгодна",
     "record": "Запісаць",
     "stop": "Спыніць",
     "recordWithPhoneMic": "Запіс мікрафонам тэлефона",
@@ -10334,28 +10334,28 @@
     "syncStatusWaiting": "Чакае сінхранізацыі",
     "syncStatusRetrying": "Не атрымалася апрацаваць — паўтор",
     "syncStatusFailed": "Памылка — націсніце «Паўтарыць»",
-    "syncStatusTooOld": "Занадта старое для сінхранізацыі — Omi не можа яго прыняць",
+    "syncStatusTooOld": "Занадта старое для сінхранізацыі — cutstone record не можа яго прыняць",
     "syncStatusFileUnavailable": "Файл недаступны",
-    "syncStatusUploaded": "Запампавана · апрацоўка ў Omi",
+    "syncStatusUploaded": "Запампавана · апрацоўка ў cutstone record",
     "noRecordingsYet": "Запісаў пакуль няма",
     "syncInProgress": "Сінхранізацыя выконваецца",
     "deleteWhileProcessingTitle": "Усё яшчэ апрацоўваецца",
-    "deleteWhileProcessingMessage": "Гэты запіс запампаваны, але Omi яшчэ стварае размову. Калі выдаліць зараз і апрацоўка не атрымаецца, аднавіць будзе немагчыма. Усё роўна выдаліць?",
+    "deleteWhileProcessingMessage": "Гэты запіс запампаваны, але cutstone record яшчэ стварае размову. Калі выдаліць зараз і апрацоўка не атрымаецца, аднавіць будзе немагчыма. Усё роўна выдаліць?",
     "syncCardAllBackedUp": "Усе запісы сінхранізаваны",
     "syncCardReadyCount": "{count, plural, one{1 запіс гатовы да сінхранізацыі} few{{count} запісы гатовыя да сінхранізацыі} many{{count} запісаў гатовыя да сінхранізацыі} other{{count} запісу гатовыя да сінхранізацыі}}",
-    "syncCardProcessing": "Апрацоўка ў Omi…",
+    "syncCardProcessing": "Апрацоўка ў cutstone record…",
     "syncCardWaitingInternet": "Чаканне інтэрнэту",
     "syncCardNeedsAttention": "{count, plural, one{{count} запіс патрабуе ўвагі} few{{count} запісы патрабуюць увагі} many{{count} запісаў патрабуюць увагі} other{{count} запісу патрабуе ўвагі}}",
-    "syncFlowIntro": "Запісы перадаюцца з вашага прыбора на гэты тэлефон і захоўваюцца лакальна, а потым загружаюцца на сервер Omi, дзе яны транскрыбуюцца і ператвараюцца ў размовы.",
+    "syncFlowIntro": "Запісы перадаюцца з вашага прыбора на гэты тэлефон і захоўваюцца лакальна, а потым загружаюцца на сервер cutstone record, дзе яны транскрыбуюцца і ператвараюцца ў размовы.",
     "syncStepUpload": "Сінхранізацыя",
-    "syncStepUploadDesc": "Ваш запіс адпраўляецца на сервер Omi",
+    "syncStepUploadDesc": "Ваш запіс адпраўляецца на сервер cutstone record",
     "syncStepProcess": "Транскрыпцыя",
-    "syncStepProcessDesc": "Omi ператварае аўдыя ў размову",
+    "syncStepProcessDesc": "cutstone record ператварае аўдыя ў размову",
     "syncStepBackedUp": "Размова гатовая",
     "syncStepBackedUpDesc": "Знайдзіце яе ў раздзеле «Разнамовы»",
     "syncFailureFootnote": "Калі апрацоўка не атрымаецца, запіс будзе аўтаматычна паўторны падчас наступнай сінхранізацыі.",
     "syncStatusConversationCreated": "Размова створана",
-    "syncCardUploadingTitle": "Запампоўка ў Omi",
+    "syncCardUploadingTitle": "Запампоўка ў cutstone record",
     "syncCardDownloadingTitle": "Загрузка з вашага прыбора",
     "syncStatusOnDevice": "На вашым прыборы",
     "syncStatusDownloadingFromDevice": "Загрузка з вашага прыбора",
@@ -10367,23 +10367,23 @@
     "syncProcessingBackgroundHint": "Працэс працягваецца ў фонавым рэжыме — вы можаце пакінуць гэты экран.",
     "syncCardRateLimited": "Дасягнуты ліміт сумленнага выкарыстання — сінхранізацыя адновіцца аўтаматычна",
     "syncCardThrottlePaused": "Сінхранізацыя ненадоўга прыпынена — яна адновіцца аўтаматычна",
-    "syncCardBackendBusy": "Серверы Omi загружаныя — вашы запісы сінхранізуюцца, калі з'явіцца магчымасць",
+    "syncCardBackendBusy": "Серверы cutstone record загружаныя — вашы запісы сінхранізуюцца, калі з'явіцца магчымасць",
     "unableToDetermineFirmwareVersion": "Не ўдалося вызначыць бягучую версію прашыўкі",
     "promoCode": "Промакод",
     "enterPromoCode": "Увядзіце промакод",
     "invalidPromotionCode": "Няправільны промакод.",
     "backgroundModeTitle": "Фонавы рэжым",
-    "backgroundModeDescription": "Працягвайце запіс Omi, нават калі праграма цалкам закрыта.",
+    "backgroundModeDescription": "Працягвайце запіс cutstone record, нават калі праграма цалкам закрыта.",
     "regenerateRecap": "Згенераваць рэзюмэ паўторна",
     "recapRegeneratedSnackbar": "Рэзюмэ перагенеравана",
     "recapRegenerateFailed": "Не атрымалася перагенераваць рэзюмэ. Паспрабуйце пазней.",
     "recapRegenerateCooldown": "Калі ласка, пачакайце некалькі секунд перад паўторнай генерацыяй.",
     "recapRegenerateNoConversations": "Няма размоў для рэзюмавання гэтага дня.",
-    "syncCustomSttWarningTitle": "Сінхранізацыя выкарыстоўвае транскрыпцыю Omi",
-    "syncCustomSttWarningMessage": "Вы карыстаецеся ўласным сэрвісам транскрыпцыі. Сінхранізацыя гэтых запісаў транскрыбуе іх на серверах Omi, і яны залічацца ў ліміт транскрыпцыі вашага тарыфу.",
+    "syncCustomSttWarningTitle": "Сінхранізацыя выкарыстоўвае транскрыпцыю cutstone record",
+    "syncCustomSttWarningMessage": "Вы карыстаецеся ўласным сэрвісам транскрыпцыі. Сінхранізацыя гэтых запісаў транскрыбуе іх на серверах cutstone record, і яны залічацца ў ліміт транскрыпцыі вашага тарыфу.",
     "transcribeLaterTitle": "Транскрыпцыя пазней",
     "transcribeLaterDescription": "Запісвайце зараз, расшыфроўвайце, калі захочаце. Да таго часу аўдыя застаецца на тэлефоне.",
-    "transcribeLaterNote": "Працуе з мікрафонам тэлефона, прыладамі Omi і Limitless. Аўдыя застаецца на тэлефоне, пакуль вы самі не вырашыце яго загрузіць.",
+    "transcribeLaterNote": "Працуе з мікрафонам тэлефона, прыладамі cutstone record і Limitless. Аўдыя застаецца на тэлефоне, пакуль вы самі не вырашыце яго загрузіць.",
     "transcribeLaterStorageFull": "На тэлефоне мала вольнага месца, таму запіс прыпынены. Вызваліце месца ці загрузіце свае запісы — і ён аднавіцца аўтаматычна.",
     "unmute": "Уключыць гук",
     "newRecording": "Новы запіс",
@@ -10392,19 +10392,19 @@
     "captureModeLater": "Пазней",
     "captureModeLiveDescription": "Транскрыбаванне ў рэальным часе падчас размовы.",
     "captureModeLaterDescription": "Захавайце аўдыя зараз і транскрыбуйце калі заўгодна.",
-    "backgroundModeUnavailable": "Фонавы рэжым недаступны, бо не падключана сумяшчальная прылада. Падключыце Omi, OpenGlass або Friend Pendant, каб выкарыстоўваць гэту функцыю.",
+    "backgroundModeUnavailable": "Фонавы рэжым недаступны, бо не падключана сумяшчальная прылада. Падключыце cutstone record, OpenGlass або Friend Pendant, каб выкарыстоўваць гэту функцыю.",
     "memoryThisDevice": "Гэта прылада",
     "memoryThisIphone": "Гэты iPhone",
     "memoryThisPhone": "Гэты тэлефон",
     "memoryProvenanceMac": "Mac",
     "memoryProvenanceIphone": "iPhone",
     "memoryProvenanceAndroid": "Android",
-    "deviceTutorial": "Як карыстацца Omi",
-    "deviceOnboardingTranscriptionTitle": "Скажыце нешта свайму Omi",
+    "deviceTutorial": "Як карыстацца cutstone record",
+    "deviceOnboardingTranscriptionTitle": "Скажыце нешта свайму cutstone record",
     "deviceOnboardingTranscriptionSubtitle": "Скажыце некалькі слоў і паглядзіце, як яны з'яўляюцца ў рэальным часе",
     "deviceOnboardingGoodJob": "Выдатна!",
     "deviceOnboardingStartSpeaking": "Пачніце гаварыць…",
-    "deviceOnboardingAskQuestionTitle": "Задайце Omi пытанне",
+    "deviceOnboardingAskQuestionTitle": "Задайце cutstone record пытанне",
     "deviceOnboardingAskQuestionSubtitle": "Націсніце кнопку адзін раз, задайце пытанне, а пасля скончыўшы націсніце зноў",
     "deviceOnboardingProcessingQuestion": "Апрацоўка вашага пытання…",
     "deviceOnboardingListening": "Слухаю…",
@@ -10425,10 +10425,10 @@
     "deviceOnboardingStarConversation": "Пазначыць бягучую размову",
     "deviceOnboardingStarConversationDesc": "Пазначыць размову як важную",
     "deviceOnboardingSingleTapHint": "Гэта быў адзіночны націск — паспрабуйце націснуць двойчы хутка!",
-    "deviceOnboardingTryDoubleTap": "Паспрабуйце цяпер! Двойчы націсніце свой Omi",
+    "deviceOnboardingTryDoubleTap": "Паспрабуйце цяпер! Двойчы націсніце свой cutstone record",
     "deviceOnboardingContinue": "Працягнуць",
     "deviceOnboardingFinish": "Гатова",
-    "deviceOnboardingIntroTitle": "Пазнаёмцеся з Omi",
+    "deviceOnboardingIntroTitle": "Пазнаёмцеся з cutstone record",
     "deviceOnboardingIntroSubtitle": "Паспрабуйце жывую расшыфроўку, пытанне і хуткі доступ двайным дотыкам.",
     "deviceOnboardingIntroDuration": "Каля 1 хвіліны",
     "quoteJumpToTime": "Перайсці да {duration}",
@@ -10449,15 +10449,15 @@
     },
     "pendantStorageAlmostFull": "Памяць кулона амаль запоўнена — трымайце праграму адкрытай для сінхранізацыі.",
     "connectRayBanMeta": "Падключыць Ray-Ban Meta",
-    "raybanMetaSetupDescription": "Выкарыстоўвайце свае акуляры Ray-Ban Meta ў якасці прылады захопу Omi для размоў і візуальнага кантэксту. Omi адкрые праграму Meta AI, каб звязаць вашы акуляры.",
+    "raybanMetaSetupDescription": "Выкарыстоўвайце свае акуляры Ray-Ban Meta ў якасці прылады захопу cutstone record для размоў і візуальнага кантэксту. cutstone record адкрые праграму Meta AI, каб звязаць вашы акуляры.",
     "raybanMetaOpenMetaAI": "Падключыцца праз Meta AI",
     "raybanMetaWaitingForMetaAI": "Завяршыце падключэнне ў праграме Meta AI, а потым вярніцеся сюды.",
     "raybanMetaCheckAgain": "Праверыць зноў",
     "raybanMetaAllowCamera": "Дазволіць камеру на акулярах",
-    "raybanMetaCameraExplanation": "Omi выкарыстоўвае камеру вашых акуляраў, каб дадаваць фота ў вашы размовы. Вы можаце прапусціць гэта і выкарыстоўваць толькі гук.",
+    "raybanMetaCameraExplanation": "cutstone record выкарыстоўвае камеру вашых акуляраў, каб дадаваць фота ў вашы размовы. Вы можаце прапусціць гэта і выкарыстоўваць толькі гук.",
     "raybanMetaSkipForNow": "Прапусціць пакуль",
     "raybanMetaAudioOnlyTitle": "Рэжым толькі гук для Ray-Ban Meta",
-    "raybanMetaAudioOnlyExplanation": "Гэтая версія Omi можа выкарыстоўваць мікрафон вашых акуляраў праз Bluetooth. Захоп фота патрабуе версіі распрацоўшчыка Omi ад Meta.",
+    "raybanMetaAudioOnlyExplanation": "Гэтая версія cutstone record можа выкарыстоўваць мікрафон вашых акуляраў праз Bluetooth. Захоп фота патрабуе версіі распрацоўшчыка cutstone record ад Meta.",
     "raybanMetaMusicPauseNote": "Музыка на вашым тэлефоне прыпыняецца, пакуль выкарыстоўваецца мікрафон акуляраў.",
     "raybanMetaContinue": "Працягнуць",
     "raybanMetaCapturePhoto": "Зрабіць фота",
@@ -10482,7 +10482,7 @@
     "phoneMicOfflineFallbackMessage": "Няма злучэння — запіс вядзецца лакальна. Транскрыпцыя адбудзецца, калі вы зноў будзеце ў сетцы.",
     "dataEncryptedBanner": "Вашы даныя па змаўчанні абаронены моцным шыфраваннем, і вы кантралюеце, як яны захоўваюцца і выкарыстоўваюцца.",
     "rayBanMetaMicPickerTitle": "Выберыце мікрафон Ray-Ban Meta",
-    "rayBanMetaMicPickerDescription": "Выберыце Bluetooth-мікрафон акуляраў. Музыка прыпыніцца, пакуль Omi яго выкарыстоўвае.",
+    "rayBanMetaMicPickerDescription": "Выберыце Bluetooth-мікрафон акуляраў. Музыка прыпыніцца, пакуль cutstone record яго выкарыстоўвае.",
     "rayBanMetaMicPickerEmpty": "Bluetooth-мікрафоны не знойдзены. Падключыце акуляры ў наладах iPhone і паўтарыце спробу.",
     "rayBanMetaMicPickerLoadError": "Не ўдалося загрузіць Bluetooth-мікрафоны. Праверце, ці ўключаны Bluetooth, і паўтарыце спробу.",
     "rayBanMetaMicPickerConnectError": "Не ўдалося падключыцца да гэтага мікрафона. Праверце, ці падключаны ён у наладах iPhone.",
@@ -10542,30 +10542,30 @@
     "noDesktopAccess": "Не працуе на камп'ютары",
     "annualBillingSummary": "{months} мес. / {price}",
     "monthsFreeBadge": "{count, plural, one{{count} месяц бясплатна} few{{count} месяцы бясплатна} many{{count} месяцаў бясплатна} other{{count} месяца бясплатна}}",
-    "freemiumLimitsIntro": "Omi бясплатны, але бясплатная версія мае абмежаванні, якія ўплываюць на ваш вопыт:",
+    "freemiumLimitsIntro": "cutstone record бясплатны, але бясплатная версія мае абмежаванні, якія ўплываюць на ваш вопыт:",
     "downgradeLimitDelayNotRealTime": "Затрымка 5-7 секунд (не ў рэальным часе)",
     "downgradeToFreemiumAction": "Перайсці на бясплатны план",
-    "getFreeUnlimitedAccess": "Атрымайце Omi Pro бясплатна",
+    "getFreeUnlimitedAccess": "Атрымайце cutstone record Pro бясплатна",
     "shareDataForTraining": "Дзяліцца дадзенымі для навучання",
     "yourRequestUnderReview": "Ваш запыт разглядаецца",
     "pinAsBaseline": "Замацаваць як базавае",
     "unpinAsBaseline": "Адмацаваць ад базавага",
     "baselineMemory": "Базавая памяць",
     "accountCutoverUpdateRequiredTitle": "Требуется обновление",
-    "accountCutoverUpdateRequiredMessage": "Установите последнее приложение Omi, чтобы продолжить после миграции аккаунта.",
+    "accountCutoverUpdateRequiredMessage": "Установите последнее приложение cutstone record, чтобы продолжить после миграции аккаунта.",
     "accountCutoverMigrationInProgressTitle": "Идёт миграция",
     "accountCutoverMigrationInProgressMessage": "Ваш аккаунт мигрирует. Функции продукта приостановлены до завершения миграции.",
     "accountCutoverMigrationRollbackMessage": "Ваш аккаунт на обслуживании после отката миграции. Часть более новых данных может быть изолирована.",
     "accountCutoverOpenStore": "Открыть магазин",
     "chatScopeAbout": "Пра: {title}",
     "askAboutThisConversation": "Спытаць пра гэта",
-    "sendRawAudioToOmi": "Адпраўляць неапрацаванае аўдыя ў Omi",
-    "sendRawAudioToOmiDescription": "Выключыце, каб не адпраўляць у Omi неапрацаванае аўдыя. Расшыфроўкі і даныя, патрэбныя воблачным функцыям, усё яшчэ могуць адпраўляцца ў Omi.",
+    "sendRawAudioToOmi": "Адпраўляць неапрацаванае аўдыя ў cutstone record",
+    "sendRawAudioToOmiDescription": "Выключыце, каб не адпраўляць у cutstone record неапрацаванае аўдыя. Расшыфроўкі і даныя, патрэбныя воблачным функцыям, усё яшчэ могуць адпраўляцца ў cutstone record.",
     "findDevice": "Знайсці",
     "diagnosticsShareFailed": "Не ўдалося падзяліцца дыягностыкай. Паспрабуйце яшчэ раз.",
     "appDisabledTitle": "Гэта праграма адключана, і яе нельга ўсталяваць.",
     "appDisabledWebhookFailures": "Яе endpoint не працаваў 72 гадзіны запар, таму дастаўка спынена.",
-    "appDisabledGeneric": "Яе адключыла Omi.",
+    "appDisabledGeneric": "Яе адключыла cutstone record.",
     "appDisabledOwnerHint": "Спачатку выправіце endpoint — паўторнае ўключэнне зноў правярае кожны наладжаны URL.",
     "appReEnable": "Уключыць зноў",
     "appReEnableFailedTitle": "Не ўдалося ўключыць зноў",
@@ -10605,7 +10605,7 @@
         "description": "Filter option for retained memory history"
     },
     "tapPlusToStartRecording": "Націсніце кнопку запісу, каб пачаць запіс",
-    "speechProfileEnrollmentPrompt": "Каб Omi ведаў, які голас ваш, гаварыце пра што заўгодна каля 5 секунд.",
+    "speechProfileEnrollmentPrompt": "Каб cutstone record ведаў, які голас ваш, гаварыце пра што заўгодна каля 5 секунд.",
     "home": "Галоўная",
     "failedToUpdateBaselineStatus": "Не атрымалася абнавіць гэты ўспамін. Паспрабуйце яшчэ раз.",
     "unstarConversation": "Зняць зорку з размовы",
@@ -10613,7 +10613,7 @@
     "filterByDate": "Фільтр па даце",
     "memoryGraph": "Граф успамінаў",
     "guidedVoiceExperience": "{part, select, unavailable{Voice transcription is unavailable right now. Type your answer instead.} type{Type Your Answer Instead} typing{Your answer} heard{Here's what I heard} transcribing{Got it, transcribing…} confirm{Use This Answer} answer{Save Answer} retry{Try Speaking Again} title{Here's what I'll remember} question{What should I focus on this week?} fallback{I’ll use these to help you.} thinking{Thinking about your answers…} failed{We couldn't transcribe that answer. You can type it instead or try speaking again.} engine{The microphone couldn't start. Try again or type your answer instead.} retryTranscription{Retry transcription} namePrompt{My name is ___, and I usually ___.} other{}}",
-    "voiceIntroduction": "{part, select, title{Let Omi get to know you} intro{Finish four short sentences out loud. This helps Omi recognize your voice and remember what matters to you. Share only what you want.} hint{Say the whole sentence and finish it in your own words.} name{My name is ___, and I spend most of my time ___.} work{Right now, I am working on ___.} enjoy{Outside of that, I really enjoy ___.} food{My favorite food is ___.} remember{Something I would like help remembering is ___.} day{A good day for me includes ___.} another{Try Another Prompt} start{Start Speaking} skipPrompt{Skip Question} captured{Voice sample captured} silence{Take your time. Speak toward your phone microphone.} audio{Audio detected} review{Here is what I heard} reviewHint{Uncheck anything you don't want saved.} saveVoice{Save Voice Profile} savingVoice{Saving your voice profile…} savedVoice{Voice profile saved} voiceLater{Set Up My Voice Later} keep{Save Selected Answers} without{Continue Without Saving Answers} savedMemories{Your memories are saved} short{We need a little more audio. Add one more sentence; your earlier answers are safe.} addSample{Add Another Sentence} uploadError{Your voice profile could not be saved. Retry with the same recording, or set it up later.} memoryError{Some answers could not be saved. Saved items are safe; retry to save the rest.} transcriptionError{We could not transcribe that answer. Try again, keep speaking, or skip this question.} noMemories{You can tell Omi more about yourself whenever you like.} voiceOnlyHint{You can skip any personal prompt and talk about something else.} goalPrompt{Right now my number one goal is to ___.} savedGoal{Your goal is saved} goalError{Your goal could not be saved. Retry to save the same goal without duplicating it. Any memories already saved are safe.} goalLong{Shorten your goal to 500 characters or fewer, then try again.} voiceUnavailable{Voice setup is temporarily unavailable. Saved answers are safe. Retry, or continue and set up your voice later.} saveFinish{Save and Finish} retryRemaining{Retry Remaining} saveHint{Saves your voice profile and checked answers.} savedAll{Your introduction is saved.} continueSaved{Continue With What Is Saved} reviewAnswers{Review Answers} originalGoal{Use Original Wording} savingAnswers{Saving your answers…} other{}}",
+    "voiceIntroduction": "{part, select, title{Let cutstone record get to know you} intro{Finish four short sentences out loud. This helps cutstone record recognize your voice and remember what matters to you. Share only what you want.} hint{Say the whole sentence and finish it in your own words.} name{My name is ___, and I spend most of my time ___.} work{Right now, I am working on ___.} enjoy{Outside of that, I really enjoy ___.} food{My favorite food is ___.} remember{Something I would like help remembering is ___.} day{A good day for me includes ___.} another{Try Another Prompt} start{Start Speaking} skipPrompt{Skip Question} captured{Voice sample captured} silence{Take your time. Speak toward your phone microphone.} audio{Audio detected} review{Here is what I heard} reviewHint{Uncheck anything you don't want saved.} saveVoice{Save Voice Profile} savingVoice{Saving your voice profile…} savedVoice{Voice profile saved} voiceLater{Set Up My Voice Later} keep{Save Selected Answers} without{Continue Without Saving Answers} savedMemories{Your memories are saved} short{We need a little more audio. Add one more sentence; your earlier answers are safe.} addSample{Add Another Sentence} uploadError{Your voice profile could not be saved. Retry with the same recording, or set it up later.} memoryError{Some answers could not be saved. Saved items are safe; retry to save the rest.} transcriptionError{We could not transcribe that answer. Try again, keep speaking, or skip this question.} noMemories{You can tell cutstone record more about yourself whenever you like.} voiceOnlyHint{You can skip any personal prompt and talk about something else.} goalPrompt{Right now my number one goal is to ___.} savedGoal{Your goal is saved} goalError{Your goal could not be saved. Retry to save the same goal without duplicating it. Any memories already saved are safe.} goalLong{Shorten your goal to 500 characters or fewer, then try again.} voiceUnavailable{Voice setup is temporarily unavailable. Saved answers are safe. Retry, or continue and set up your voice later.} saveFinish{Save and Finish} retryRemaining{Retry Remaining} saveHint{Saves your voice profile and checked answers.} savedAll{Your introduction is saved.} continueSaved{Continue With What Is Saved} reviewAnswers{Review Answers} originalGoal{Use Original Wording} savingAnswers{Saving your answers…} other{}}",
     "voiceRecognitionStatus": "{status, select, ready{Голас гатовы да распазнавання} saved_sample_awaiting_embedding{Узор захаваны, чакае апрацоўкі голасу} not_learned{Голас не вывучаны} other{Стан голасу невядомы}}",
     "tagSpeakerIncludingLaterSpeech": "Таксама пазначыць пазнейшую мову гэтага спікера",
     "updateSummaryWithNewNames": "Абнавіць зводку з новымі імёнамі",
@@ -10706,15 +10706,15 @@
     "phoneContactsAccessTitle": "Дазволіць доступ да кантактаў",
     "phoneSelectCountryTitle": "Выберыце краіну",
     "phoneNoVerifiedNumbersTitle": "Няма пацверджаных нумароў",
-    "phoneNoVerifiedNumbersMessage": "Пацвердзіце свой нумар, каб тэлефанаваць праз Omi.",
+    "phoneNoVerifiedNumbersMessage": "Пацвердзіце свой нумар, каб тэлефанаваць праз cutstone record.",
     "phoneDeleteNumberFailed": "Не ўдалося выдаліць гэты нумар",
     "forgetDeviceConfirmTitle": "Забыць прыладу?",
-    "forgetDeviceConfirmMessage": "Omi перастане падключацца да гэтай прылады.",
+    "forgetDeviceConfirmMessage": "cutstone record перастане падключацца да гэтай прылады.",
     "deviceForgottenMessage": "Прылада забыта",
     "unpairDeviceConfirmTitle": "Разарваць спалучэнне з прыладай?",
     "rollBack": "Адкаціць",
     "dataRateKbps": "{rate} кбіт/с",
-    "diagnosticsExportTitle": "Дыягностыка прылады Omi",
+    "diagnosticsExportTitle": "Дыягностыка прылады cutstone record",
     "diagnosticsFailBadge": "Збой",
     "diagnosticsReconnectedIn": "перападключана за {duration}",
     "timeCompactDays": "{count}д",
@@ -10743,7 +10743,7 @@
     "flashCustomFirmware": "Усталяваць уласную прашыўку",
     "flashCustomFirmwareDescription": "Усталёўвайце ўласныя зборкі прашыўкі",
     "selectFirmwareZip": "Выберыце ZIP-файл прашыўкі",
-    "customFirmwareWarning": "Уласная прашыўка можа вывесці прыладу са строю. Пераканайцеся, што гэта сапраўдная зборка прашыўкі Omi, і не адключайце прыладу падчас абнаўлення.",
+    "customFirmwareWarning": "Уласная прашыўка можа вывесці прыладу са строю. Пераканайцеся, што гэта сапраўдная зборка прашыўкі cutstone record, і не адключайце прыладу падчас абнаўлення.",
     "firmwareFlashed": "Прашыўка ўсталявана",
     "deviceWillRestart": "Прылада перазапусціцца.",
     "exportFailedTryAgain": "Не ўдалося экспартаваць. Паспрабуйце яшчэ раз.",
@@ -10758,14 +10758,14 @@
     "permissionBlockedHint": "Выключана ў Наладах. Дазвольце гэта там, каб карыстацца.",
     "useDifferentAccount": "Выкарыстаць іншы ўліковы запіс",
     "onboardingStepOf": "Крок {current} з {total}",
-    "onboardingCompleteMessage": "Пакіньце Omi працаваць некалькі дзён. Вашы размовы, успаміны і справы пачнуць запаўняцца.",
+    "onboardingCompleteMessage": "Пакіньце cutstone record працаваць некалькі дзён. Вашы размовы, успаміны і справы пачнуць запаўняцца.",
     "cantFindDeviceHint": "Не можаце знайсці прыладу? Пераканайцеся, што яна ўключана і побач з тэлефонам, і пашукайце зноў.",
     "scanAgain": "Шукаць зноў",
     "howToPair": "Як спалучыць",
     "contactSupportAction": "Звязацца з падтрымкай",
     "deviceOfflineWakeHint": "{deviceName} па-за сеткай. Націсніце яе кнопку, каб абудзіць, і паспрабуйце зноў.",
     "batteryLevelSemantics": "Батарэя {level}%",
-    "updateOmiGlassFirmware": "Абнавіць прашыўку OmiGlass",
+    "updateOmiGlassFirmware": "Абнавіць прашыўку cutstone record glass",
     "deviceConnecting": "Падключэнне…",
     "recordOptionsTip": "Парада: націсніце стрэлку на кнопцы запісу, каб запісаць тэлефонны званок.",
     "firmwareUpdateFailedTitle": "Абнаўленне не ўдалося",
@@ -10791,15 +10791,15 @@
     "showPassword": "Паказаць пароль",
     "hidePassword": "Схаваць пароль",
     "appNotFoundOrRemoved": "Гэта праграма больш недаступная",
-    "startupFailedTitle": "Не ўдалося запусціць Omi",
-    "startupFailedMessage": "Падчас запуску Omi нешта пайшло не так. Праверце злучэнне і паспрабуйце яшчэ раз.",
-    "startupFailedConfigMessage": "У гэтай зборцы Omi ёсць праблема з канфігурацыяй. Гэта не праблема з вашай прыладай. Звярніцеся ў падтрымку і дадайце дадзеныя ніжэй.",
+    "startupFailedTitle": "Не ўдалося запусціць cutstone record",
+    "startupFailedMessage": "Падчас запуску cutstone record нешта пайшло не так. Праверце злучэнне і паспрабуйце яшчэ раз.",
+    "startupFailedConfigMessage": "У гэтай зборцы cutstone record ёсць праблема з канфігурацыяй. Гэта не праблема з вашай прыладай. Звярніцеся ў падтрымку і дадайце дадзеныя ніжэй.",
     "discardRecordingTitle": "Адхіліць запіс?",
     "discardRecordingMessage": "Ваш узор голасу яшчэ не захаваны. Калі вы выйдзеце зараз, ён будзе адхілены.",
     "keepRecording": "Працягнуць запіс",
     "view": "Прагляд",
     "appDataAccessTitle": "Дазволіць доступ {appName}?",
-    "appDataAccessMessage": "{appName} атрымае вашы размовы, успаміны і запісы на сервер свайго распрацоўшчыка. Omi не адказвае за тое, як там выкарыстоўваюцца гэтыя даныя.",
+    "appDataAccessMessage": "{appName} атрымае вашы размовы, успаміны і запісы на сервер свайго распрацоўшчыка. cutstone record не адказвае за тое, як там выкарыстоўваюцца гэтыя даныя.",
     "appDisabledNamed": "{appName} адключана",
     "appRatingCount": "{count, plural, =1{1 ацэнка} other{Ацэнак: {count}}}",
     "previewImageLabel": "Здымак экрана {index} з {total}",
@@ -10812,7 +10812,7 @@
     "removeAttachment": "Выдаліць укладанне",
     "chatRemoveSelectedText": "Выдаліць цытату",
     "chatOfflineHint": "Вы па-за сеткай. Падключыцеся, каб адпраўляць паведамленні.",
-    "chatReplyFailed": "Omi не змог адказаць. Праверце злучэнне і паспрабуйце яшчэ раз.",
+    "chatReplyFailed": "cutstone record не змог адказаць. Праверце злучэнне і паспрабуйце яшчэ раз.",
     "disableAppNamed": "Адключыць {appName}",
     "whatWentWrong": "Што пайшло не так?",
     "selectAReason": "Выберыце прычыну",
@@ -10878,7 +10878,7 @@
     "recordingAndTranscription": "Запіс і транскрыпцыя",
     "notificationsAndDisplay": "Паведамленні і адлюстраванне",
     "helpAndAbout": "Дапамога і пра праграму",
-    "speakerTagPromptTitle": "Дапамажыце Omi распазнаваць галасы",
+    "speakerTagPromptTitle": "Дапамажыце cutstone record распазнаваць галасы",
     "speakerTagPromptIsThisYou": "Гэта былі вы?",
     "speakerTagPromptIsThisPerson": "Гэта {name}?",
     "speakerTagPromptWhoIsThis": "Хто гэта?",
@@ -10890,14 +10890,14 @@
     "speakerTagPromptPlayClip": "Прайграць фрагмент",
     "speakerTagPromptProgress": "{current} з {total}",
     "speakerTagPromptSaveVoicesTitle": "Запамінаць галасы людзей, якіх вы назвалі",
-    "speakerTagPromptSaveVoicesBody": "Omi захоўвае кароткі ўзор голасу, каб пазнаць іх наступным разам. Гэта можна змяніць у любы час у Наладах.",
-    "speakerTagPromptThanks": "Дзякуй! Omi будзе лепш распазнаваць галасы.",
+    "speakerTagPromptSaveVoicesBody": "cutstone record захоўвае кароткі ўзор голасу, каб пазнаць іх наступным разам. Гэта можна змяніць у любы час у Наладах.",
+    "speakerTagPromptThanks": "Дзякуй! cutstone record будзе лепш распазнаваць галасы.",
     "speakerTagPromptNameHint": "Імя",
     "speakerTagPromptClipUnavailable": "Не ўдалося прайграць гэты фрагмент",
     "speakerTagPromptAnswerFailed": "Не ўдалося захаваць. Паспрабуйце яшчэ раз.",
     "voiceSettingsAskToTag": "Прасіць мяне пазначаць галасы",
-    "voiceSettingsAskToTagSubtitle": "Час ад часу Omi пытаецца, хто гаварыў у вашых нядаўніх размовах",
-    "voiceSettingsSaveOthersSubtitle": "Калі вы называеце кагосьці, Omi захоўвае кароткі ўзор голасу, каб пазнаць яго наступным разам",
+    "voiceSettingsAskToTagSubtitle": "Час ад часу cutstone record пытаецца, хто гаварыў у вашых нядаўніх размовах",
+    "voiceSettingsSaveOthersSubtitle": "Калі вы называеце кагосьці, cutstone record захоўвае кароткі ўзор голасу, каб пазнаць яго наступным разам",
     "leaveBlank": "Пакіньце пустым",
     "mcpOAuthSetup": "На claude.ai дадайце карыстальніцкі каннектар і ўстаўце URL сервера. Калі Claude запытае пашыраны OAuth Client ID, выкарыстайце значэнне ніжэй і пакіньце сакрэт пустым — ніколі не выкарыстоўвайце свой ключ MCP API як сакрэт OAuth.",
     "claudeCode": "Claude Code",
@@ -10912,7 +10912,7 @@
     "finish": "Завяршыць",
     "pendantPausedResumesWhenYouFinish": "Кулон на паўзе · працягне пасля завяршэння",
     "pendantIsListeningTitle": "Ваш кулон слухае",
-    "oneSourceAtATime": "Omi запісвае толькі з адной крыніцы за раз.",
+    "oneSourceAtATime": "cutstone record запісвае толькі з адной крыніцы за раз.",
     "recordWithPhoneInstead": "Запісаць тэлефонам замест кулона",
     "pendantPausesUntilYouFinish": "Кулон на паўзе да завяршэння запісу",
     "pendantPausesDuringCall": "Кулон на паўзе падчас званка",
@@ -10920,32 +10920,32 @@
     "recordWith": "Запісаць праз",
     "moreWaysToRecord": "Іншыя спосабы запісу",
     "openCall": "Адкрыць званок",
-    "captureRecoveryBannerTitle": "Omi не перадае гук",
+    "captureRecoveryBannerTitle": "cutstone record не перадае гук",
     "phoneRecordingBlockedByPendantBatch": "Спыніце Transcribe Later на падвесцы перад запісам на тэлефоне.",
     "captureNotTranscribing": "Няма транскрыпцыі",
     "captureAudioSavedTranscribesLater": "Аўдыя захавана, транскрыпцыя пазней",
     "captureBannerTryReconnect": "Спробаваць падключыць зноў",
     "captureBannerRetrySync": "Паўтарыць сінхранізацыю",
-    "captureWedgeBleExplanation": "Спынілася Bluetooth-злучэнне з вашым Omi, таму гук не трапляе ў праграму. Omi працягвае запіс на прыладзе і сінхранізуецца, калі злучэнне адновіцца. Паўтор спрабыў зноў падлучыць злучэнне; калі гэта працягвае не працаваць, праверце прыладу ў Налады > Прылада.",
+    "captureWedgeBleExplanation": "Спынілася Bluetooth-злучэнне з вашым cutstone record, таму гук не трапляе ў праграму. cutstone record працягвае запіс на прыладзе і сінхранізуецца, калі злучэнне адновіцца. Паўтор спрабыў зноў падлучыць злучэнне; калі гэта працягвае не працаваць, праверце прыладу ў Налады > Прылада.",
     "captureConnecting": "Злучэнне…",
     "captureNoAudioDetail": "Кулон падлучаны, але гук не паступае на ваш тэлефон",
-    "captureIngressNeedsReconnect": "Аўдыё не даходзіць да праграмы — перападлучыце Omi",
-    "captureIngressNeedsReconnectExplanation": "Праграма больш не прымае аўдыё з прылады Omi і не змагла аднавіць сувязь аўтаматычна. Адлучыце і зноў падлучыце прыладу — у наладах прылады або выключыўшы і ўключыўшы яе. Аўдыё, якое захавана на прыладзе, сінхранізуецца пазней.",
+    "captureIngressNeedsReconnect": "Аўдыё не даходзіць да праграмы — перападлучыце cutstone record",
+    "captureIngressNeedsReconnectExplanation": "Праграма больш не прымае аўдыё з прылады cutstone record і не змагла аднавіць сувязь аўтаматычна. Адлучыце і зноў падлучыце прыладу — у наладах прылады або выключыўшы і ўключыўшы яе. Аўдыё, якое захавана на прыладзе, сінхранізуецца пазней.",
     "captureStillRecording": "Запіс працягваецца",
     "captureMicInUseElsewhere": "Мікрафон заняты іншай праграмай",
-    "captureMicInterruptedDetail": "Званок або іншая праграма заняла мікрафон, таму Omi зараз не чуе. Omi адновіць запіс сам, калі мікрафон вызваліцца. Усё, што запісана да гэтага, захавана.",
-    "captureCustomSttUnreachableDetail": "Ваш уласны сэрвіс распазнавання маўлення недаступны. Omi захоўвае аўдыя на гэтым тэлефоне і адправіць яго, калі сэрвіс вернецца. Нічога не страціцца.",
+    "captureMicInterruptedDetail": "Званок або іншая праграма заняла мікрафон, таму cutstone record зараз не чуе. cutstone record адновіць запіс сам, калі мікрафон вызваліцца. Усё, што запісана да гэтага, захавана.",
+    "captureCustomSttUnreachableDetail": "Ваш уласны сэрвіс распазнавання маўлення недаступны. cutstone record захоўвае аўдыя на гэтым тэлефоне і адправіць яго, калі сэрвіс вернецца. Нічога не страціцца.",
     "captureStarting": "Запуск…",
     "capturePhoneStorageFull": "Памяць тэлефона запоўнена",
     "captureStorageAlmostFull": "Памяць амаль запоўнена",
     "participantsSummaryUncounted": "{name} і іншыя",
-    "deviceOnboardingVoiceReplyTitle": "Слухайце адказы Omi",
+    "deviceOnboardingVoiceReplyTitle": "Слухайце адказы cutstone record",
     "deviceOnboardingVoiceReplySample": "Гатова. Ваша наступная сустрэча пачнецца праз дваццаць хвілін.",
     "deviceOnboardingAllSetTitle": "Усё гатова",
     "deviceOnboardingAllSetSubtitle": "Націсніце на радок, каб праглядзець або змяніць яго.",
     "deviceOnboardingAllSetSinglePressBadge": "1×",
     "deviceOnboardingAllSetDoublePressBadge": "2×",
-    "deviceOnboardingVoiceReplySubtitle": "Калі вы пытаецеся з дапамогай кнопкі, Omi можа прачытаць свой адказ услых.",
+    "deviceOnboardingVoiceReplySubtitle": "Калі вы пытаецеся з дапамогай кнопкі, cutstone record можа прачытаць свой адказ услых.",
     "deviceOnboardingVoiceReplyPreviewIdle": "Слухайце свой апошні адказ",
     "deviceOnboardingVoiceReplyPreviewPlaying": "Прайграванне вашага апошняга адказу...",
     "deviceOnboardingVoiceReplyPreviewThroughDevice": "Праз {device}",
@@ -10954,9 +10954,9 @@
     "deviceOnboardingVoiceReplyOffDescription": "Адказы застаюцца на экране. Нічога не гавораць.",
     "deviceOnboardingVoiceReplyHeadphonesDescription": "Прыватны. Размаўляе толькі праз AirPods, Bluetooth або праз правадныя навушнікі.",
     "deviceOnboardingVoiceReplyAlwaysDescription": "Выкарыстоўвае дынамік тэлефона, калі навушнікі не падключаны.",
-    "deviceOnboardingVoiceReplyStatusOff": "Omi будзе маўчаць. Адказы па-ранейшаму з'яўляюцца ў праграме.",
-    "deviceOnboardingVoiceReplyStatusHeadphonesConnected": "{device} падлучаны. Тут будзе гаварыць Omi.",
-    "deviceOnboardingVoiceReplyStatusHeadphonesDisconnected": "Навушнікі не падключаны. Omi маўчыць, пакуль вы не падключыце некаторыя.",
+    "deviceOnboardingVoiceReplyStatusOff": "cutstone record будзе маўчаць. Адказы па-ранейшаму з'яўляюцца ў праграме.",
+    "deviceOnboardingVoiceReplyStatusHeadphonesConnected": "{device} падлучаны. Тут будзе гаварыць cutstone record.",
+    "deviceOnboardingVoiceReplyStatusHeadphonesDisconnected": "Навушнікі не падключаны. cutstone record маўчыць, пакуль вы не падключыце некаторыя.",
     "deviceOnboardingVoiceReplyStatusAlwaysHeadphones": "Гуляе праз {device}.",
     "deviceOnboardingVoiceReplyStatusAlwaysSpeaker": "Прайграванне ўслых праз дынамік тэлефона.",
     "deviceOnboardingVoiceReplySettingsHint": "Вы можаце змяніць гэта ў любы час у {settings} › {voiceResponse}",
@@ -10983,7 +10983,7 @@
     "appearanceDark": "Цёмны",
     "chatDiscardRecording": "Адхіліць",
     "voiceQuestionNoSpeech": "Не ўдалося распазнаць — паспрабуйце яшчэ раз",
-    "siriIndexSetting": "Use Omi with Siri & Apple Intelligence",
+    "siriIndexSetting": "Use cutstone record with Siri & Apple Intelligence",
     "siriIndexSettingDescription": "Allow Siri to find your conversations, memories, and tasks on this device. Turning this off removes them from Apple search.",
     "sendToSupport": "Send to support",
     "deviceDiagnosticsUploadDescription": "Review the diagnostics JSON below. It includes your device identifier, connection history, battery readings, firmware diagnostics, and BLE events. No audio or transcripts are included.",
@@ -11031,15 +11031,15 @@
     "whatDoYouWantToKnow": "Што вы хочаце даведацца?",
     "askSuggestDecide": "Што я вырашыў сёння?",
     "askSuggestOwe": "Што я яшчэ павінен людзям?",
-    "askSuggestNotice": "Што заўважыў Omi?",
+    "askSuggestNotice": "Што заўважыў cutstone record?",
     "pastChats": "Мінулыя чаты",
     "newChat": "Новы чат",
     "startFresh": "Пачаць нанова",
-    "noPastChats": "Вашы чаты з Omi з'явяцца тут.",
+    "noPastChats": "Вашы чаты з cutstone record з'явяцца тут.",
     "deleteChatQuestion": "Выдаліць гэты чат?",
     "deleteChatMessage": "Ён знікне з мінулых чатаў назаўсёды.",
     "deleteChat": "Выдаліць чат",
-    "appsAskWith": "Пытайцеся ў Omi з",
+    "appsAskWith": "Пытайцеся ў cutstone record з",
     "conversationsTodayCount": "{count, plural, =0{Сёння размоў няма.} =1{1 размова сёння.} other{{count} размоў сёння.}}",
     "meetingScreenshotsTitle": "Што было на экране",
     "meetingScreenshotFallbackCaption": "Здымак экрана з гэтай сустрэчы",
@@ -11067,9 +11067,9 @@
     "confidenceReasonNeedsVoice": "голасавага ўзору пакуль няма",
     "confidenceReasonNotHeard": "пакуль не чуваць",
     "confidenceSheetTitle": "Упэўненасць",
-    "confidenceSummaryConfirmed": "Omi распазнае голас {name}, і вы гэта пацвердзілі.",
-    "confidenceSummaryLikely": "Omi звычайна распазнае голас {name}, але вы пацвердзілі гэта толькі некалькі разоў.",
-    "confidenceSummaryUnverified": "Вы яшчэ не пазначылі і не пацвердзілі {name}, таму Omi не ўпэўнены, што ведае яго голас.",
+    "confidenceSummaryConfirmed": "cutstone record распазнае голас {name}, і вы гэта пацвердзілі.",
+    "confidenceSummaryLikely": "cutstone record звычайна распазнае голас {name}, але вы пацвердзілі гэта толькі некалькі разоў.",
+    "confidenceSummaryUnverified": "Вы яшчэ не пазначылі і не пацвердзілі {name}, таму cutstone record не ўпэўнены, што ведае яго голас.",
     "confidenceEvidenceHeader": "Доказы",
     "evidenceManualLabels": "{count, plural, =1{Вы назвалі ў 1 размове} other{Вы назвалі ў размовах: {count}}}",
     "evidenceCardConfirms": "{count, plural, =1{«Так» у 1 падказцы} other{«Так» у падказках: {count}}}",
@@ -11088,7 +11088,7 @@
     "effectCountsAgainst": "Шкодзіць",
     "effectNeeded": "Патрэбна для «Пацверджана»",
     "confidenceToReachConfirmed": "Як дасягнуць «Пацверджана»",
-    "confidenceNextVoice": "Omi патрэбны яшчэ ўзор голасу {name}. Назавіце чалавека пры ўключаным «Запамінаць галасы».",
+    "confidenceNextVoice": "cutstone record патрэбны яшчэ ўзор голасу {name}. Назавіце чалавека пры ўключаным «Запамінаць галасы».",
     "confidenceIsConfirmed": "{name}: Пацверджана. Нічога больш рабіць не трэба.",
     "confidenceFootnote": "Вашыя пазнакі і пацвярджэнні маюць найбольшую вагу. Аўтаматычныя пазнакі маюць мала значэння, пакуль вы іх не пацвердзіце.",
     "personWhyConfidence": "Чаму?",
@@ -11099,27 +11099,27 @@
     "personUnpinnedToast": "Замацаванне знята: {name}",
     "whyConfidenceMenu": "Чаму {level}?",
     "deletePersonNamedTitle": "Выдаліць {name}?",
-    "deletePinnedPersonMessage": "Замацавана: {name}. Узоры голасу будуць выдалены, Omi перастане распазнаваць гэтага чалавека, а ў ранейшых расшыфроўках ён будзе безымянным спікерам. Гэта нельга адрабіць.",
+    "deletePinnedPersonMessage": "Замацавана: {name}. Узоры голасу будуць выдалены, cutstone record перастане распазнаваць гэтага чалавека, а ў ранейшых расшыфроўках ён будзе безымянным спікерам. Гэта нельга адрабіць.",
     "deleteNamedPerson": "Выдаліць {name}",
     "selectPeople": "Выбраць людзей",
     "cleanUpEllipsis": "Ачысціць…",
-    "cleanUpUnsureCount": "{count, plural, =1{1 чалавек, у якім Omi не ўпэўнены} other{Людзей, у якіх Omi не ўпэўнены: {count}}}",
+    "cleanUpUnsureCount": "{count, plural, =1{1 чалавек, у якім cutstone record не ўпэўнены} other{Людзей, у якіх cutstone record не ўпэўнены: {count}}}",
     "cleanUpBannerBody": "Часцей за ўсё гэта няправільна пачутыя імёны. Праглядзіце іх і выдаліце несапраўдныя.",
     "reviewAction": "Праглядзець",
     "cleanUpTitle": "Ачыстка",
-    "cleanUpLead": "{count, plural, =1{Omi не ўпэўнены ў гэтым чалавеку. Здыміце адзнаку, каб пакінуць.} other{Omi не ўпэўнены ў гэтых людзях: {count}. Большасць — імёны, памылкова пачутыя ў расшыфроўках. Здыміце адзнаку з тых, каго хочаце пакінуць.}}",
+    "cleanUpLead": "{count, plural, =1{cutstone record не ўпэўнены ў гэтым чалавеку. Здыміце адзнаку, каб пакінуць.} other{cutstone record не ўпэўнены ў гэтых людзях: {count}. Большасць — імёны, памылкова пачутыя ў расшыфроўках. Здыміце адзнаку з тых, каго хочаце пакінуць.}}",
     "cleanUpPinnedNote": "Замацаваныя людзі ніколі не трапляюць у ачыстку.",
     "deletePeopleCountAction": "{count, plural, =1{Выдаліць 1 чалавека} other{Выдаліць людзей: {count}}}",
     "peopleDeletedToast": "{count, plural, =1{Выдалены 1 чалавек} other{Выдалена людзей: {count}}}",
     "cleanUpNothingTitle": "Няма чаго ачышчаць",
-    "cleanUpNothingMessage": "Цяпер Omi ва ўсіх упэўнены.",
+    "cleanUpNothingMessage": "Цяпер cutstone record ва ўсіх упэўнены.",
     "selectAllSkipsPinned": "«Выбраць усё» прапускае замацаваных людзей. Выдаляйце іх па адным на іх старонках.",
     "pinnedNotSelectable": "Замацаваны, выбраць нельга",
     "ignoredVoicesTitle": "Ігнараваныя галасы",
     "ignoredVoicesSubtitle": "Тэлевізар, падкасты і іншыя галасы, пазначаныя «Не чалавек»",
     "ignoredVoicesEmpty": "Няма ігнараваных галасоў",
     "restoreAction": "Аднавіць",
-    "voiceRestoredToast": "Omi можа зноў спытаць пра гэты голас",
+    "voiceRestoredToast": "cutstone record можа зноў спытаць пра гэты голас",
     "speakerTagPromptSomeoneElse": "Хтосьці іншы…",
     "speakerTagPromptNotAPerson": "Не чалавек",
     "speakerTagPromptNotSureAction": "Не ведаю",
@@ -11130,11 +11130,11 @@
     "voiceMatchPossible": "Магчымае супадзенне",
     "voiceMatchWeak": "Слабое супадзенне",
     "voiceMatchMeterLabel": "Супадзенне голасу: {level}",
-    "speakerTagPromptHintIdentify": "Ваш адказ дапаможа Omi распазнаваць гэты голас наступным разам.",
+    "speakerTagPromptHintIdentify": "Ваш адказ дапаможа cutstone record распазнаваць гэты голас наступным разам.",
     "speakerTagPromptHintOwner": "Ваш адказ пазначае толькі праслуханы ўрывак.",
     "speakerTagPromptSavedAs": "Захавана як {name}",
     "speakerTagPromptSavedAsYou": "Захавана як вы",
-    "speakerTagPromptIgnoredNote": "Omi больш не будзе пытацца пра гэты голас",
+    "speakerTagPromptIgnoredNote": "cutstone record больш не будзе пытацца пра гэты голас",
     "speakerTagPromptLabeledToast": "Пазначана як {name}",
     "speakerTagPromptLabeledYouToast": "Пазначана як вы",
     "speakerTagPromptNotAPersonToast": "Пазначана як не чалавек",
@@ -11148,24 +11148,24 @@
     "collapseAction": "Згарнуць",
     "speakerTagPromptNotMeAction": "Не я",
     "confidenceNextLabels": "{count, plural, =1{Пазначце яго яшчэ ў 1 размове.} other{Пазначце яго яшчэ ў {count} размовах.}}",
-    "siriShortcutsSetupHint": "Уключыце Omi ў Камандах → Siri. Скажыце «{askPhrase}» або «{questionPhrase}», а затым задайце сваё пытанне.",
+    "siriShortcutsSetupHint": "Уключыце cutstone record ў Камандах → Siri. Скажыце «{askPhrase}» або «{questionPhrase}», а затым задайце сваё пытанне.",
     "siriShortcutsSearchHint": " Также можно сказать «{searchPhrase} for what I did today».",
     "updateAvailableTitle": "Даступнае абнаўленне",
-    "updateAvailableMessage": "Новая версія Omi гатовая: з выпраўленнямі і паляпшэннямі.",
+    "updateAvailableMessage": "Новая версія cutstone record гатовая: з выпраўленнямі і паляпшэннямі.",
     "updateRequiredTitle": "Патрабуецца абнаўленне",
-    "updateRequiredMessage": "Гэтая версія Omi больш не падтрымліваецца. Абнавіце, каб працягваць запіс і сінхранізацыю.",
-    "exportingAllData": "Экспарт вашых даных… Не закрывайце Omi; вялікія ўліковыя запісы могуць патрабаваць некалькі хвілін.",
+    "updateRequiredMessage": "Гэтая версія cutstone record больш не падтрымліваецца. Абнавіце, каб працягваць запіс і сінхранізацыю.",
+    "exportingAllData": "Экспарт вашых даных… Не закрывайце cutstone record; вялікія ўліковыя запісы могуць патрабаваць некалькі хвілін.",
     "transcriptSpeakerCount": "{count, plural, =1{1 удзельнік} other{Удзельнікаў: {count}}}",
     "autoRemoveSyncedCopiesTitle": "Аўтаматычна выдаляць сінхранізаваныя копіі",
     "autoRemoveSyncedCopiesDays": "Сінхранізаваныя копіі выдаляюцца праз {days} дзён",
     "autoRemoveSyncedCopiesDescription": "Выдаляе лакальныя копіі праз {days} дзён пасля сінхранізацыі. Воблачныя копіі захоўваюцца.",
     "speakerLabelLinesLabeled": "{count, plural, =1{Пазначаны 1 радок} other{Пазначана радкоў: {count}}}",
     "speakerLabelVoiceStatus": "{state, select, learned{Голас запомнены} pending{Вывучэнне голасу…} disabled{Захаванне голасу выключана} other{Голас яшчэ не вывучаны}}",
-    "speakerLabelVoiceDetail": "{state, select, learned{Omi пазнае {name} наступным разам.} pending{Гэта зойме некалькі секунд.} disabled{Уключыце захаванне галасоў у Наладах, каб Omi мог пазнаваць {name}.} other{Omi патрэбна больш выразнай мовы ад {name}, і ён будзе працягваць спробы.}}",
+    "speakerLabelVoiceDetail": "{state, select, learned{cutstone record пазнае {name} наступным разам.} pending{Гэта зойме некалькі секунд.} disabled{Уключыце захаванне галасоў у Наладах, каб cutstone record мог пазнаваць {name}.} other{cutstone record патрэбна больш выразнай мовы ад {name}, і ён будзе працягваць спробы.}}",
     "speakerLabelEarlierMatches": "{count, plural, =1{Ёсць у 1 ранейшай размове} other{Ёсць у ранейшых размовах: {count}}}",
-    "speakerLabelText": "{part, select, likely{Магчыма} soundsLike{Падобна на {name}} notPerson{Не {name}} alsoTitle{Гэта таксама {name}?} alsoBody{Omi знайшоў такі ж голас у ранейшых размовах.} confirmed{Вы пацвердзілі гэту пазнаку} other{Праглядзець}}",
+    "speakerLabelText": "{part, select, likely{Магчыма} soundsLike{Падобна на {name}} notPerson{Не {name}} alsoTitle{Гэта таксама {name}?} alsoBody{cutstone record знайшоў такі ж голас у ранейшых размовах.} confirmed{Вы пацвердзілі гэту пазнаку} other{Праглядзець}}",
     "speakerLabelTalkTime": "{duration} гэтага голасу",
-    "findDeviceNoneTitle": "Omi не знойдзены",
+    "findDeviceNoneTitle": "cutstone record не знойдзены",
     "findDeviceNoneMessage": "Уключыце яго і трымайце побач з тэлефонам.",
     "startupFailedDetails": "Падрабязнасці",
     "couldNotLoadApiKeys": "Не ўдалося загрузіць ключы API.",
@@ -11193,7 +11193,7 @@
     "voiceSharedAcrossDevices": "Выбраны вамі голас выкарыстоўваецца на мабільнай прыладзе і на камп'ютары.",
     "readChatRepliesAloud": "Чытаць адказы ў чаце ўголас",
     "readChatRepliesAloudDescription": "Агучвае толькі тады, калі гэта дазваляе «Галасавы адказ».",
-    "voicePreviewSample": "Прывітанне, я Omi. Гэта мой голас.",
+    "voicePreviewSample": "Прывітанне, я cutstone record. Гэта мой голас.",
     "peopleStatsIncomplete": "Колькасць можа быць няпоўнай.",
     "previousDay": "Папярэдні дзень",
     "nextDay": "Наступны дзень",
@@ -11208,7 +11208,7 @@
     "unnamedSpeakerLabel": "Дыктар",
     "unresolvedSpeakersNotice": "Пазнакі спікераў могуць не супадаць у розных запісах гэтай размовы.",
     "unresolvedSpeakersTitle": "Пра пазнакі спікераў",
-    "unresolvedSpeakersMessage": "Omi не змогла адрозніць іншыя галасы паміж запісамі. Націсніце пазнаку спікера, каб назваць таго, хто гаворыць.",
+    "unresolvedSpeakersMessage": "cutstone record не змогла адрозніць іншыя галасы паміж запісамі. Націсніце пазнаку спікера, каб назваць таго, хто гаворыць.",
     "nameSpeakerTitle": "Назваць дыктара",
     "playbackPreparingAudio": "Падрыхтоўка аўдыё…",
     "playbackBackToCurrent": "Назад да бягучага",
@@ -11220,14 +11220,14 @@
     "syncCardDownloadPercentSpeed": "{percent}% · {speed} KB/s",
     "showOnLockScreen": "Паказваць на экране блакіроўкі",
     "accountDeletionInProgressSignInAgain": "Гэты ўліковы запіс выдаляецца. Увайдзіце з іншым уліковым запісам або пачакайце некалькі хвілін і паспрабуйце зноў.",
-    "onboardingSetupTitle": "Налада вашага Omi",
-    "onboardingSetupSubtitle": "Дайце Omi хвілінку, каб наладзіцца пад вас",
+    "onboardingSetupTitle": "Налада вашага cutstone record",
+    "onboardingSetupSubtitle": "Дайце cutstone record хвілінку, каб наладзіцца пад вас",
     "onboardingSetupStepWorkspace": "Падрыхтоўка вашай працоўнай прасторы",
     "onboardingSetupStepLanguage": "Налада транскрыпцыі пад вашу мову",
     "onboardingSetupStepMemory": "Налада вашай памяці",
     "onboardingSetupStepDevices": "Падключэнне вашых прылад",
     "onboardingSetupStepPersonalize": "Персаналізацыя вашага вопыту",
-    "onboardingRatingPromptTitle": "Вам падабаецца Omi?",
+    "onboardingRatingPromptTitle": "Вам падабаецца cutstone record?",
     "onboardingRatingPromptYes": "Так",
     "onboardingRatingPromptNo": "Не",
     "partialRecording": "Частковы запіс",
@@ -11270,17 +11270,17 @@
     "reviewSpellingCustom": "Увесці ўручную",
     "reviewLoadFailed": "Не ўдалося загрузіць вашы пытанні.",
     "reviewCaughtUpTitle": "Няма пытанняў",
-    "reviewCaughtUpBody": "Omi пакажа пытанне тут, толькі калі спатрэбіцца ваша дапамога.",
+    "reviewCaughtUpBody": "cutstone record пакажа пытанне тут, толькі калі спатрэбіцца ваша дапамога.",
     "reviewRecentChanges": "Нядаўнія змены",
     "reviewChangeAfter": "Пасля",
     "reviewChangeBefore": "Да",
     "reviewChangeRemoved": "Выдалена з актыўнага спісу",
-    "reviewChangesIntro": "Што Omi змяніў сам за апошнія 30 дзён. Скасуйце ўсё, што выглядае няправільна.",
-    "reviewChangeUndone": "Скасавана. Omi не будзе паўтараць гэта сам.",
+    "reviewChangesIntro": "Што cutstone record змяніў сам за апошнія 30 дзён. Скасуйце ўсё, што выглядае няправільна.",
+    "reviewChangeUndone": "Скасавана. cutstone record не будзе паўтараць гэта сам.",
     "reviewChangeFailed": "Не ўдалося абнавіць гэту змену. Паспрабуйце яшчэ раз.",
     "reviewChangesLoadFailed": "Не ўдалося загрузіць нядаўнія змены.",
     "reviewNoChangesTitle": "Змен пакуль няма",
-    "reviewNoChangesBody": "Калі Omi наведзе парадак у нататках, змены з’явяцца тут.",
+    "reviewNoChangesBody": "Калі cutstone record наведзе парадак у нататках, змены з’явяцца тут.",
     "reviewChangesSectionTerms": "Імёны і тэрміны",
     "reviewChangesSectionTitles": "Назвы і зводкі",
     "reviewChangesSectionOther": "Іншыя змены",
@@ -11293,11 +11293,11 @@
     "reviewChangeViewTask": "Адкрыць задачу",
     "reviewChangesUndoPartial": "Не ўдалося адрабіць {failed} з {total}. Паспрабуйце яшчэ раз.",
     "reviewShowMore": "Паказаць больш",
-    "entityKeptCurrent": "Актуальнасць падтрымлівае Omi",
+    "entityKeptCurrent": "Актуальнасць падтрымлівае cutstone record",
     "entityNotRight": "Не так?",
     "entityCorrectionTitle": "Што няправільна?",
-    "entityCorrectionHint": "Скажыце Omi, што выправіць",
-    "entityCorrectionSaved": "Дзякуй. Omi гэта выправіць.",
+    "entityCorrectionHint": "Скажыце cutstone record, што выправіць",
+    "entityCorrectionSaved": "Дзякуй. cutstone record гэта выправіць.",
     "entityCorrectionFailed": "Не ўдалося адправіць выпраўленне. Паспрабуйце яшчэ раз.",
     "entityLoadFailed": "Не ўдалося загрузіць гэту старонку.",
     "entityProject": "Праект",
@@ -11307,7 +11307,7 @@
     "entityOpenThreads": "Адкрытыя пытанні",
     "entityWaitingOn": "Чакаем адказу ад: {name}",
     "entityDue": "Тэрмін: {date}",
-    "entityWhatOmiKnows": "Што ведае Omi",
+    "entityWhatOmiKnows": "Што ведае cutstone record",
     "entityRecentConversations": "Нядаўнія размовы",
     "tasksNoProject": "Без праекта",
     "tasksGroupByProject": "Групаваць па праектах",
@@ -11334,7 +11334,7 @@
     "dreamReportWouldAsk": "Спытаў бы вас",
     "dreamReportWouldSuggestTasks": "Прапанаваў бы задачы",
     "dreamReportLearnedWords": "Вывучаныя словы",
-    "dreamReportFeedback": "Адпраўлена камандзе Omi",
+    "dreamReportFeedback": "Адпраўлена камандзе cutstone record",
     "dreamReportDeletedItem": "Выдалены элемент",
     "dreamReportPasses": "{count} з {limit} запускаў сёння",
     "dreamReportQueued": "{count, plural, =0{Няма змен у чаканні} =1{1 змена чакае} other{{count} змены чакаюць}}",
@@ -11347,7 +11347,7 @@
     "chatAppsProblemFailed": "Нешта пайшло не так. Паспрабуй яшчэ раз.",
     "chatAppsIsConnected": "{app} падключаны",
     "chatAppsRefreshFailed": "Не атрымалася абнавіць. Паказваем апошнія даныя.",
-    "chatAppsReadOnlyBanner": "Толькі для чытання. Адказвай Omi у {app}.",
+    "chatAppsReadOnlyBanner": "Толькі для чытання. Адказвай cutstone record у {app}.",
     "chatAppsWaitlistConfirmed": "Дзякуй. WhatsApp пакажацца тут, калі будзе гатовы.",
     "chatAppsUseTelegramForNow": "Выкарыстоўваць Telegram пакуль",
     "chatAppsCouldNotOpen": "Не атрымалася адкрыць {app}. Пераканайся, што праграма ўсталявана, і паспрабуй яшчэ раз.",
@@ -11356,18 +11356,18 @@
     "chatAppsOnTheList": "У спісе",
     "chatAppsNoChatsTitle": "Чатаў пакуль няма",
     "chatAppsInChannel": "У {app}",
-    "chatAppsConnectTelegramMessage": "Omi адкрые Telegram з прыватнай спасылкай, якая толькі для цябе.",
+    "chatAppsConnectTelegramMessage": "cutstone record адкрые Telegram з прыватнай спасылкай, якая толькі для цябе.",
     "chatAppsOpenMessages": "Адкрыць Паведамленні",
     "chatAppsDisconnectTitle": "Адключыць {app}?",
     "chatAppsPrivateMemoriesSubtitle": "Здароўе, грошы і ўсё, што ты пазначыў прыватным, не трапляе ў чат-праграмы.",
-    "chatAppsConnectIMessageMessage": "Адпраў Omi адно паведамленне з нумара, які хочаш выкарыстоўваць. Код у ім прывяжа гэты нумар да твайго акаўнта.",
-    "chatAppsWhatsAppMessage": "Мы працуем над тым, каб Omi з'явіўся ў WhatsApp. Ён пакажацца тут, калі будзе гатовы.",
-    "chatAppsNoChatsMessage": "Чаты з Omi у {app} з'явяцца тут.",
+    "chatAppsConnectIMessageMessage": "Адпраў cutstone record адно паведамленне з нумара, які хочаш выкарыстоўваць. Код у ім прывяжа гэты нумар да твайго акаўнта.",
+    "chatAppsWhatsAppMessage": "Мы працуем над тым, каб cutstone record з'явіўся ў WhatsApp. Ён пакажацца тут, калі будзе гатовы.",
+    "chatAppsNoChatsMessage": "Чаты з cutstone record у {app} з'явяцца тут.",
     "chatAppsViewChats": "Паказаць чаты",
-    "chatAppsDisconnectMessage": "Omi перастане адказваць у {app} і выдаліць гісторыю чата, якую захоўвае для яго. Паведамленні, якія ўжо ёсць у {app}, там і застануцца.",
+    "chatAppsDisconnectMessage": "cutstone record перастане адказваць у {app} і выдаліць гісторыю чата, якую захоўвае для яго. Паведамленні, якія ўжо ёсць у {app}, там і застануцца.",
     "chatAppsReadOnlyFooter": "Тут гэтыя чаты толькі для чытання. Адказвай у {app}.",
-    "chatAppsAddToContacts": "Дадаць Omi ў Кантакты",
-    "chatAppsProPerkContext": "Omi памятае кантэкст ва ўсіх праграмах",
+    "chatAppsAddToContacts": "Дадаць cutstone record ў Кантакты",
+    "chatAppsProPerkContext": "cutstone record памятае кантэкст ва ўсіх праграмах",
     "chatAppsWhatsAppMeantime": "Telegram і iMessage працуюць ужо сёння, з тымі ж памяцямі і задачамі.",
     "chatAppsComingLater": "Пазней",
     "chatAppsProblemRateLimited": "Занадта шмат спроб. Пачакай хвіліну і паспрабуй яшчэ раз.",
@@ -11375,65 +11375,65 @@
     "chatAppsOpenApp": "Адкрыць {app}",
     "chatAppsTelegramSubtitle": "Наладжваецца за два націсканні",
     "chatAppsLoadFailedTitle": "Не атрымалася загрузіць чат-праграмы",
-    "chatAppsInsights": "Ідэі ад Omi",
+    "chatAppsInsights": "Ідэі ад cutstone record",
     "chatAppsShowInAppOff": "Выключана: ты бачыш іх толькі ў {app}.",
-    "chatAppsProPerkText": "Пішы Omi з Telegram і iMessage",
-    "chatAppsVoiceNotesSubtitle": "Адпраў галасавое паведамленне, і Omi адкажа на яго.",
-    "chatAppsPartOfPro": "Чат-праграмы ўваходзяць у Omi Pro",
+    "chatAppsProPerkText": "Пішы cutstone record з Telegram і iMessage",
+    "chatAppsVoiceNotesSubtitle": "Адпраў галасавое паведамленне, і cutstone record адкажа на яго.",
+    "chatAppsPartOfPro": "Чат-праграмы ўваходзяць у cutstone record Pro",
     "chatAppsMessagesApp": "Паведамленні",
     "chatAppsTelegramOtherDevice": "Telegram на іншай прыладзе?",
-    "chatAppsHeroMessage": "Пытайся пра свой дзень, захоўвай памяці і кіруй задачамі з Telegram або iMessage. Твае чаты застаюцца ў праграме, якой ты карыстаешся, а Omi памятае, пра што вы размаўлялі, усюды.",
+    "chatAppsHeroMessage": "Пытайся пра свой дзень, захоўвай памяці і кіруй задачамі з Telegram або iMessage. Твае чаты застаюцца ў праграме, якой ты карыстаешся, а cutstone record памятае, пра што вы размаўлялі, усюды.",
     "chatAppsTryRemind": "Нагадай патэлефанаваць маме ў нядзелю",
     "chatAppsChannelsTitle": "Чат-праграмы",
     "chatAppsDoesAnswer": "Адказвае на пытанні пра твае размовы і памяці",
     "chatAppsChannelChats": "Чаты {app}",
-    "chatAppsIncludedWithPro": "УКЛЮЧАНА Ў OMI PRO",
+    "chatAppsIncludedWithPro": "УКЛЮЧАНА Ў cutstone record PRO",
     "chatAppsLink": "Спасылка",
     "chatAppsNeverMessagesOthers": "Ніколі не піша іншым людзям ад твайго імя",
     "chatAppsNotConnectedTitle": "Не падключана",
-    "chatAppsTelegramPrivacyNote": "Твае чаты з Omi таксама захоўвае Telegram. Omi адказвае толькі табе, ніколі іншым людзям, і ты можаш адключыць яго ў любы момант.",
+    "chatAppsTelegramPrivacyNote": "Твае чаты з cutstone record таксама захоўвае Telegram. cutstone record адказвае толькі табе, ніколі іншым людзям, і ты можаш адключыць яго ў любы момант.",
     "chatAppsProblemOffline": "Няма злучэння. Праверь інтэрнэт і паспрабуй яшчэ раз.",
-    "chatAppsIMessageSubtitle": "Пішы Omi са свайго нумара тэлефона",
+    "chatAppsIMessageSubtitle": "Пішы cutstone record са свайго нумара тэлефона",
     "chatAppsPrivateMemories": "Трымаць прыватныя памяці ў праграме",
     "chatAppsConnectTelegramTitle": "Падключыць Telegram",
-    "chatAppsInsightsSubtitle": "Дазволь Omi дасылаць табе тут рэзюмэ або ідэю.",
+    "chatAppsInsightsSubtitle": "Дазволь cutstone record дасылаць табе тут рэзюмэ або ідэю.",
     "chatAppsTelegramWaiting": "Чакаем, пакуль ты націснеш «Пачаць» у Telegram…",
-    "chatAppsEntrySubtitle": "Размаўляй з Omi у праграмах, якімі карыстаешся штодня.",
+    "chatAppsEntrySubtitle": "Размаўляй з cutstone record у праграмах, якімі карыстаешся штодня.",
     "chatAppsConnectedAs": "Падключана: {handle}",
     "chatAppsProPerkSave": "Захоўвай памяці і кіруй задачамі проста з чата",
-    "chatAppsConnectIMessageTitle": "Напішы Omi, каб падключыць",
-    "chatAppsWaitingMessage": "Адпраў паведамленне ў Паведамленнях. Гэты экран абновіцца, як толькі Omi яго атрымае.",
-    "chatAppsShowInApp": "Паказваць гэтыя чаты ў праграме Omi",
+    "chatAppsConnectIMessageTitle": "Напішы cutstone record, каб падключыць",
+    "chatAppsWaitingMessage": "Адпраў паведамленне ў Паведамленнях. Гэты экран абновіцца, як толькі cutstone record яго атрымае.",
+    "chatAppsShowInApp": "Паказваць гэтыя чаты ў праграме cutstone record",
     "chatAppsCodeExpiredMessage": "Атрымай новы код і адпраў яго з Паведамленняў.",
     "chatAppsNoMessages": "Няма паведамленняў",
-    "chatAppsHeroTitle": "Чат з Omi там, дзе ты ўжо перапісваешся",
+    "chatAppsHeroTitle": "Чат з cutstone record там, дзе ты ўжо перапісваешся",
     "chatAppsEntryRowSubtitle": "Telegram, iMessage і не толькі",
     "chatAppsCodeExpiresIn": "Код дзейнічае яшчэ {time}",
     "chatAppsNotConnectedMessage": "Гэта чат-праграма была адключана.",
-    "chatAppsRepliesOnlyNote": "Omi адказвае толькі табе. Ён ніколі не піша першым.",
-    "chatAppsDisconnectFooter": "Пры адключэнні выдаляецца гісторыя, якую Omi захоўвае для {app}.",
-    "chatAppsReplyThereAnytime": "Пішы Omi у {app} у любы час.",
+    "chatAppsRepliesOnlyNote": "cutstone record адказвае толькі табе. Ён ніколі не піша першым.",
+    "chatAppsDisconnectFooter": "Пры адключэнні выдаляецца гісторыя, якую cutstone record захоўвае для {app}.",
+    "chatAppsReplyThereAnytime": "Пішы cutstone record у {app} у любы час.",
     "chatAppsTryAsking": "Паспрабуй спытаць",
     "chatAppsTelegramStepReturn": "Вярніся сюды. Мы пацвердзім, што ўсё атрымалася.",
     "chatAppsDoesFiles": "Адпраўляе і атрымлівае файлы, фота і галасавыя паведамленні",
     "chatAppsTryWeek": "Падсумуй мой тыдзень у трох радках",
-    "chatAppsChannelFooter": "Твае чаты ў {app} застаюцца ў {app}. Omi ўсё роўна ведае, пра што вы размаўлялі ў праграме і ў іншых чат-праграмах.",
+    "chatAppsChannelFooter": "Твае чаты ў {app} застаюцца ў {app}. cutstone record ўсё роўна ведае, пра што вы размаўлялі ў праграме і ў іншых чат-праграмах.",
     "chatAppsWhatsAppTitle": "WhatsApp хутка будзе",
     "chatAppsCodeExpiredTitle": "Тэрмін дзеяння кода скончыўся",
     "chatAppsProblemUnavailable": "Чат-праграмы пакуль недаступныя для твайго акаўнта.",
-    "chatAppsWhatOmiDoes": "Што Omi робіць у чат-праграмах",
+    "chatAppsWhatOmiDoes": "Што cutstone record робіць у чат-праграмах",
     "chatAppsVoiceNotes": "Галасавыя паведамленні",
     "chatAppsNotAvailableYet": "Пакуль недаступна",
     "chatAppsOpenMessagesAgain": "Адкрыць Паведамленні яшчэ раз",
     "chatAppsConnectedOn": "Падключана {date}",
     "chatAppsWaitingTitle": "Чакаем тваё паведамленне",
-    "chatAppsEntryTitle": "Чат з Omi",
+    "chatAppsEntryTitle": "Чат з cutstone record",
     "chatAppsTelegramStepOpen": "Націсні «Адкрыць Telegram» ніжэй",
-    "chatAppsShowInAppOn": "Уключана: яны паказваюцца ў праграме Omi як чаты толькі для чытання.",
+    "chatAppsShowInAppOn": "Уключана: яны паказваюцца ў праграме cutstone record як чаты толькі для чытання.",
     "chatAppsDisconnectChannel": "Адключыць {app}",
-    "chatAppsTelegramStepStart": "Націсні «Пачаць» у чаце з Omi",
-    "chatAppsLocked": "Патрабуецца Omi Pro",
-    "chatAppsIMessageBody": "Прывітанне, Omi, код прывязкі {code}",
+    "chatAppsTelegramStepStart": "Націсні «Пачаць» у чаце з cutstone record",
+    "chatAppsLocked": "Патрабуецца cutstone record Pro",
+    "chatAppsIMessageBody": "Прывітанне, cutstone record, код прывязкі {code}",
     "chatAppsChatIn": "Чат у {app}",
     "chatAppsContactsApp": "Кантакты",
     "chatAppsCodeNote": "Код дзейнічае адзін раз і заканчваецца праз 10 хвілін.",
@@ -11444,8 +11444,8 @@
     "chatAppsPrefilled": "Запоўнена",
     "chatAppsTextThisTo": "Не адкрылася? Адпраў гэта на {address}",
     "chatAppsLinkExpired": "Тэрмін дзеяння спасылкі скончыўся. Націсні «Адкрыць Telegram», каб атрымаць новую.",
-    "chatAppsIMessageTo": "Каму: Omi · {address}",
-    "chatAppsOmiPro": "OMI PRO",
+    "chatAppsIMessageTo": "Каму: cutstone record · {address}",
+    "chatAppsOmiPro": "cutstone record PRO",
     "reviewProposalCloseTask": "Пазначыць «{task}» як выкананае?",
     "reviewProposalRetireTask": "Выдаліць задачу «{task}»?",
     "reviewProposalMergePeople": "«{name}» і «{other}» — адзін і той жа чалавек?",
@@ -11470,15 +11470,15 @@
     "paywallPlans": "Plans",
     "firstCaptureTitle": "How will you capture?",
     "firstCaptureDescription": "Choose how you want to capture your first conversation.",
-    "firstCaptureOmi": "I Have an Omi",
+    "firstCaptureOmi": "I Have an cutstone record",
     "firstCapturePhone": "This Phone",
     "firstCaptureWatch": "Apple Watch",
-    "firstCaptureConnectTitle": "Падключыце свой Omi",
-    "firstCaptureConnectDescription": "Спалучыце свой Omi, і ён будзе запісваць размовы без рук увесь дзень.",
-    "firstCaptureConnect": "Падключыць мой Omi",
-    "firstCaptureNoDevice": "У мяне яшчэ няма Omi",
+    "firstCaptureConnectTitle": "Падключыце свой cutstone record",
+    "firstCaptureConnectDescription": "Спалучыце свой cutstone record, і ён будзе запісваць размовы без рук увесь дзень.",
+    "firstCaptureConnect": "Падключыць мой cutstone record",
+    "firstCaptureNoDevice": "У мяне яшчэ няма cutstone record",
     "firstCaptureSkip": "Skip for Now",
-    "firstCapturePrompt": "Tell Omi what you're working on today, or what's on your mind. Talk for about 30 seconds.",
+    "firstCapturePrompt": "Tell cutstone record what you're working on today, or what's on your mind. Talk for about 30 seconds.",
     "firstCaptureKeepGoing": "Keep going… 30 seconds is ideal.",
     "firstCaptureReady": "You can finish now, or keep talking.",
     "firstCaptureStart": "Start Recording",
@@ -11488,31 +11488,31 @@
     "firstCaptureResult": "Your first conversation",
     "firstCaptureEmpty": "I didn't catch enough speech, try again with a few sentences",
     "watchCaptureTitle": "Record from your Apple Watch",
-    "watchCaptureOpen": "Open Omi on your Apple Watch.",
+    "watchCaptureOpen": "Open cutstone record on your Apple Watch.",
     "watchCaptureRecord": "Tap Record. Allow microphone access if asked.",
-    "watchCaptureSync": "Your recording syncs to Omi on this phone.",
+    "watchCaptureSync": "Your recording syncs to cutstone record on this phone.",
     "pairingBluetoothOff": "Turn on Bluetooth on your phone, then try again.",
-    "pairingBluetoothPermission": "Allow Bluetooth access for Omi in Settings, then try again.",
-    "pairingNearbyPermission": "Allow Nearby devices access for Omi in Settings, then try again.",
-    "pairingLocationPermission": "Allow location access for Omi in Settings so this phone can find your device, then try again.",
-    "pairingNotFoundOrDropped": "Couldn't reach your Omi. Make sure it's charged, close to your phone, and its light is blinking, then try again.",
-    "pairingBondRecovery": "Forget Omi in your phone’s Bluetooth settings, then try pairing again.",
+    "pairingBluetoothPermission": "Allow Bluetooth access for cutstone record in Settings, then try again.",
+    "pairingNearbyPermission": "Allow Nearby devices access for cutstone record in Settings, then try again.",
+    "pairingLocationPermission": "Allow location access for cutstone record in Settings so this phone can find your device, then try again.",
+    "pairingNotFoundOrDropped": "Couldn't reach your cutstone record. Make sure it's charged, close to your phone, and its light is blinking, then try again.",
+    "pairingBondRecovery": "Forget cutstone record in your phone’s Bluetooth settings, then try pairing again.",
     "pairingHowTo": "How to pair",
-    "firstCaptureWatchInstructions": "Open Omi on your Apple Watch and tap Record. Allow microphone access if asked. Your capture will sync to Omi on this phone.",
-    "firstCaptureWatchInstall": "In the Watch app on your iPhone, install Omi on your Apple Watch. Then open Omi on your watch and tap Record.",
-    "firstCaptureWatchPair": "Pair your Apple Watch with this iPhone using the Watch app, then install and open Omi on your watch.",
+    "firstCaptureWatchInstructions": "Open cutstone record on your Apple Watch and tap Record. Allow microphone access if asked. Your capture will sync to cutstone record on this phone.",
+    "firstCaptureWatchInstall": "In the Watch app on your iPhone, install cutstone record on your Apple Watch. Then open cutstone record on your watch and tap Record.",
+    "firstCaptureWatchPair": "Pair your Apple Watch with this iPhone using the Watch app, then install and open cutstone record on your watch.",
     "firstCaptureUnavailable": "Recording could not start. Check microphone access and your connection, then try again.",
     "firstCaptureDelayed": "Your recording is taking longer to process. You can check your conversations on Home or try again.",
     "firstCaptureEmptyTitle": "Let's try that again",
     "firstCaptureShortTitle": "Finish This Recording?",
-    "firstCaptureShortWarning": "A few more sentences help Omi understand you. About 30 seconds is ideal.",
+    "firstCaptureShortWarning": "A few more sentences help cutstone record understand you. About 30 seconds is ideal.",
     "firstCaptureCancelTitle": "Leave This Recording?",
-    "firstCaptureCancelWarning": "Going back stops this recording. Keep talking to give Omi a few more sentences.",
-    "firstCaptureSiriTip": "Tip: Enable Omi in Shortcuts → Siri.",
+    "firstCaptureCancelWarning": "Going back stops this recording. Keep talking to give cutstone record a few more sentences.",
+    "firstCaptureSiriTip": "Tip: Enable cutstone record in Shortcuts → Siri.",
     "paywallOutlineHeadline": "Больш не прапусціце ніводнага слова.",
     "billingRecurringPrice": "{price}{interval, select, year{/год} other{/месяц}}",
     "billingTrialPrice": "{days} дзён бясплатна, потым {price}{interval, select, year{/год} other{/месяц}}",
-    "paywallTrialBrand": "Omi Pro",
+    "paywallTrialBrand": "cutstone record Pro",
     "paywallTrialHeadline": "Вось як працуе ваша бясплатная пробная версія.",
     "paywallTrialSlideSummariesTitle": "Неабмежаваныя зводкі, захаваныя назаўжды",
     "paywallTrialSlideSummariesBody": "Кожная размова становіцца чыстай зводкай з наступнымі крокамі, каб нічога не прапусціць.",
@@ -11531,42 +11531,42 @@
     "paywallTrialTodayTitle": "Сёння",
     "paywallTrialTodayBody": "Усё ў Pro разблакіравана.",
     "paywallTrialFreeDaysTitle": "+ {days} дзён бясплатна",
-    "paywallTrialFreeDaysBody": "{days} дзён Omi Pro, за наш кошт.",
+    "paywallTrialFreeDaysBody": "{days} дзён cutstone record Pro, за наш кошт.",
     "paywallTrialInDaysTitle": "Праз {days} дзён",
     "paywallTrialEndsBody": "Пробны перыяд заканчваецца. З вас будзе спагнана плата, калі вы не адменіце падпіску.",
     "paywallTrialFeatureModels": "Найноўшыя мадэлі штучнага інтэлекту",
-    "paywallTrialFeatureAsk": "Неабмежаваны Ask Omi",
+    "paywallTrialFeatureAsk": "Неабмежаваны Ask cutstone record",
     "paywallTrialBilledMonthly": "Аплата штомесяц",
     "paywallTrialBilledYearly": "Аплата штогод",
     "paywallTrialSaveAmount": "Эканомія {amount}",
     "paywallTrialCta": "Пачаць за {price}",
     "paywallTrialCancelNote": "Адмяніць у любы час. Без камісій і штрафаў.",
-    "paywallTrialStarted": "Ваш {days}-дзённы бясплатны пробны перыяд Omi Pro пачаўся.",
+    "paywallTrialStarted": "Ваш {days}-дзённы бясплатны пробны перыяд cutstone record Pro пачаўся.",
     "paywallCancelAnytime": "Адмяняйце ў любы час.",
     "connectAnAgent": "Падключыць агента",
     "connectAnAgentSubtitle": "Атрымайце падказку для наладкі Claude, ChatGPT, Codex або любога агента",
     "syncCardSyncingAmount": "Сінхранізацыя {amount} аўдыё",
     "syncCardSyncingTitle": "Сінхранізацыя запісаў",
-    "syncStepDownloadingAmount": "Спампоўка з Omi · {done} з {total}",
+    "syncStepDownloadingAmount": "Спампоўка з cutstone record · {done} з {total}",
     "syncStepUploadingAmount": "Загрузка на сервер · {done} з {total}",
     "syncCardTranscribingAmount": "Ператварэнне {amount} у размовы",
     "syncCardTranscribedOf": "Гатова {done} з {total} · можна пакінуць гэты экран",
     "syncCardReadyAmount": "{amount} гатова да сінхранізацыі",
-    "syncStepLabelDownload": "Omi → тэлефон",
+    "syncStepLabelDownload": "cutstone record → тэлефон",
     "syncStepLabelUpload": "Загрузка",
     "syncStepLabelTranscribe": "Расшыфроўка",
     "syncDetailsTitle": "Дэталі сінхранізацыі",
     "syncDetailsRightNow": "Цяпер",
-    "syncDetailsYourOmi": "Ваш Omi",
+    "syncDetailsYourOmi": "Ваш cutstone record",
     "syncDetailsTransferSpeed": "Хуткасць перадачы",
-    "syncDetailsWaitingOnOmi": "Чакае на Omi",
+    "syncDetailsWaitingOnOmi": "Чакае на cutstone record",
     "syncDetailsWaitingOnPhone": "Чакае на гэтым тэлефоне",
-    "syncDetailsTranscribing": "Расшыфроўваецца ў Omi",
+    "syncDetailsTranscribing": "Расшыфроўваецца ў cutstone record",
     "syncDetailsForSupport": "Для падтрымкі",
     "syncDetailsAudioFiles": "Аўдыяфайлы",
     "syncDetailsServerJobs": "Заданні сервера (гатова / усяго)",
     "syncDetailsCopy": "Скапіяваць дэталі для падтрымкі",
-    "chatAppsChannelPlanRequired": "Даступна ў Omi Pro",
+    "chatAppsChannelPlanRequired": "Даступна ў cutstone record Pro",
     "chatAppsAtCapacity": "{app} цалкам запоўнены",
     "chatAppsJoinWaitlist": "Далучыцца да спісу чакання",
     "chatAppsOnWaitlist": "Вы ў спісе чакання",
@@ -11576,30 +11576,30 @@
     "onboardingActDemoTask1": "Адправіць прэзентацыю камандзе да пятніцы",
     "onboardingActDemoTask2": "Купіць малако па дарозе дадому",
     "onboardingActDemoTitle": "Абед з Сэм",
-    "onboardingActDictateBody": "Кажыце па-свойму. Астатняе зробіць Omi.",
-    "onboardingActDictateBodyOmi": "Проста гаварыце. Omi слухае.",
+    "onboardingActDictateBody": "Кажыце па-свойму. Астатняе зробіць cutstone record.",
+    "onboardingActDictateBodyOmi": "Проста гаварыце. cutstone record слухае.",
     "onboardingActDictateExample": "Толькі што паабедаў з Сэм, яна пераязджае ў Лісабон у чэрвені! Нагадай мне адправіць прэзентацыю камандзе да пятніцы і купіць малако па дарозе дадому.",
     "onboardingActDictateHint": "Націсніце галачку, калі скончыце",
-    "onboardingActDictateTitle": "Раскажыце Omi пра свой дзень",
-    "onboardingActIntro": "Паспрабуем Omi.",
+    "onboardingActDictateTitle": "Раскажыце cutstone record пра свой дзень",
+    "onboardingActIntro": "Паспрабуем cutstone record.",
     "onboardingActJustNow": "Толькі што",
     "onboardingActMicAllow": "Дазволіць мікрафон",
-    "onboardingActMicBody": "Каб Omi чуў вас, калі вы з ім размаўляеце.",
-    "onboardingActMicFallbackBody": "Omi яшчэ не перадае гук. Пакуль скарыстайцеся тэлефонам.",
-    "onboardingActMicTitle": "Omi патрэбны мікрафон",
-    "onboardingActNoAudioOmi": "Не чуваць Omi. Пераканайцеся, што ён уключаны і побач.",
+    "onboardingActMicBody": "Каб cutstone record чуў вас, калі вы з ім размаўляеце.",
+    "onboardingActMicFallbackBody": "cutstone record яшчэ не перадае гук. Пакуль скарыстайцеся тэлефонам.",
+    "onboardingActMicTitle": "cutstone record патрэбны мікрафон",
+    "onboardingActNoAudioOmi": "Не чуваць cutstone record. Пераканайцеся, што ён уключаны і побач.",
     "onboardingActNoAudioPhone": "Пакуль вас не чуваць. Паспрабуйце гаварыць крыху гучней.",
     "onboardingActNotesLabel": "Ваш дзень коратка",
     "onboardingActPhoneMic": "Мікрафон тэлефона",
-    "onboardingActRateTitle": "Як вам Omi?",
-    "onboardingActRemembers": "Omi памятае, каб вам не трэба было",
+    "onboardingActRateTitle": "Як вам cutstone record?",
+    "onboardingActRemembers": "cutstone record памятае, каб вам не трэба было",
     "onboardingActSavedToTasks": "Захавана ў вашыя справы",
-    "onboardingActTasksLabel": "Omi заўважыў вашы справы",
+    "onboardingActTasksLabel": "cutstone record заўважыў вашы справы",
     "onboardingActWriting": "Падсумоўваем…",
     "onboardingActYourWords": "Вось што вы сказалі",
-    "onboardingConnectOmi": "Падключыце Omi",
-    "onboardingConnectTapToConnect": "Націсніце на Omi, каб падключыць.",
-    "onboardingNoOmiYet": "Яшчэ няма Omi?",
+    "onboardingConnectOmi": "Падключыце cutstone record",
+    "onboardingConnectTapToConnect": "Націсніце на cutstone record, каб падключыць.",
+    "onboardingNoOmiYet": "Яшчэ няма cutstone record?",
     "onboardingOmiNotOrdered": "Яшчэ не замовіў",
     "onboardingOmiOrdered": "Я ўжо замовіў",
     "onboardingPermissionTapToFix": "Націсніце, каб выправіць",
@@ -11620,11 +11620,11 @@
     "activityAttentionUploadRecordings": "{count, plural, =1{Чакае 1 запіс} other{Чакаюць {count} запісы}}",
     "attentionSummaryFailed": "Не ўдалося падсумаваць гэту размову",
     "activityAttentionSemantics": "Актыўнасць, патрабуе ўвагі",
-    "connectAgentHeadline": "Выкарыстоўвайце памяць Omi у ChatGPT і сваіх ІІ-агентах",
+    "connectAgentHeadline": "Выкарыстоўвайце памяць cutstone record у ChatGPT і сваіх ІІ-агентах",
     "connectAgentIntro": "Падключыцеся адзін раз. Потым пытайцеся ў іх пра свае размовы, успаміны і задачы.",
     "connectAgentOneTap": "Адным націскам",
     "connectAgentComputerAgents": "Агенты з уласным камп'ютарам",
-    "connectAgentComputerAgentsSubtitle": "Скапіруйце адзін запыт. Omi стварае ключ спецыяльна для гэтага агента і бяспечна яго адпраўляе.",
+    "connectAgentComputerAgentsSubtitle": "Скапіруйце адзін запыт. cutstone record стварае ключ спецыяльна для гэтага агента і бяспечна яго адпраўляе.",
     "connectAgentOtherAgent": "Іншы агент",
     "connectAgentKeyActive": "Ключ актыўны",
     "connectAgentLastUsed": "Апошняе выкарыстанне: {time}",
@@ -11633,25 +11633,25 @@
     "connectAgentActionFailed": "Нешта пайшло не так. Паспрабуйце яшчэ раз.",
     "connectChatGptTitle": "Падключыць ChatGPT",
     "connectChatGptSubtitle": "Займае каля 30 секунд. Вы пацвярджаеце гэта ў ChatGPT, і ўсё працуе на тэлефоне і камп'ютары.",
-    "connectChatGptStepOpen": "Мы адкрываем Omi у ChatGPT",
-    "connectChatGptStepOpenBody": "ChatGPT адкрываецца адразу на старонцы праграмы Omi.",
-    "connectChatGptStepApprove": "Націсніце «Падключыць», потым увайдзіце ў Omi",
+    "connectChatGptStepOpen": "Мы адкрываем cutstone record у ChatGPT",
+    "connectChatGptStepOpenBody": "ChatGPT адкрываецца адразу на старонцы праграмы cutstone record.",
+    "connectChatGptStepApprove": "Націсніце «Падключыць», потым увайдзіце ў cutstone record",
     "connectChatGptStepApproveBody": "Выкарыстоўвайце той жа ўліковы запіс, што і тут.",
-    "connectChatGptStepReturn": "Вярніцеся ў Omi",
+    "connectChatGptStepReturn": "Вярніцеся ў cutstone record",
     "connectChatGptStepReturnBody": "Мы аўтаматычна праверым падключэнне.",
     "openChatGpt": "Адкрыць ChatGPT",
     "chatGptConnectedEverywhere": "Падключана на тэлефоне і камп'ютары",
     "tryAskingChatGpt": "Паспрабуйце спытаць у ChatGPT",
     "tryAskingChatGptFooter": "Націсніце на пытанне, каб адкрыць ChatGPT з ім.",
     "chatGptExampleMeetings": "На што я пагадзіўся на ўчорашніх сустрэчах?",
-    "chatGptExampleTasks": "Ператвары мае адкрытыя задачы ў Omi ў план на гэты тыдзень.",
-    "chatGptExampleGoals": "Што Omi ведае пра мае мэты?",
+    "chatGptExampleTasks": "Ператвары мае адкрытыя задачы ў cutstone record ў план на гэты тыдзень.",
+    "chatGptExampleGoals": "Што cutstone record ведае пра мае мэты?",
     "disconnectChatGpt": "Адключыць ChatGPT",
     "disconnectChatGptQuestion": "Адключыць ChatGPT?",
-    "disconnectChatGptMessage": "ChatGPT больш не зможа чытаць вашы ўспаміны, размовы і задачы ў Omi.",
+    "disconnectChatGptMessage": "ChatGPT больш не зможа чытаць вашы ўспаміны, размовы і задачы ў cutstone record.",
     "connectAgentNamed": "Падключыць {name}",
-    "connectAgentPromptSubtitle": "Устаўце адзін запыт. {name} наладзіць Omi на сваім камп'ютары.",
-    "connectAgentGenericPromptSubtitle": "Устаўце адзін запыт. Ваш агент наладзіць Omi на сваім камп'ютары.",
+    "connectAgentPromptSubtitle": "Устаўце адзін запыт. {name} наладзіць cutstone record на сваім камп'ютары.",
+    "connectAgentGenericPromptSubtitle": "Устаўце адзін запыт. Ваш агент наладзіць cutstone record на сваім камп'ютары.",
     "connectAgentKeyCreated": "Ключ «{name}» створаны",
     "connectAgentKeyCreatedBody": "Запыт змяшчае аднаразовую спасылку, а не сам ключ. Яна адкрываецца адзін раз і перастае дзейнічаць праз 1 гадзіну. Адклікаць ключ можна тут у любы час.",
     "connectAgentPreparing": "Ствараем ключ і бяспечную спасылку…",
@@ -11659,11 +11659,11 @@
     "copyPrompt": "Скапіраваць запыт",
     "connectAgentNewLink": "Спасылка састарэла? Стварыце новую",
     "connectAgentActiveTitle": "{name} падключаны",
-    "connectAgentActiveBody": "{name} мае ключ Omi. Адклічце яго, каб спыніць доступ. Падключыцца зноў можна ў любы час.",
+    "connectAgentActiveBody": "{name} мае ключ cutstone record. Адклічце яго, каб спыніць доступ. Падключыцца зноў можна ў любы час.",
     "revokeAgentKeyQuestion": "Адклікаць ключ {name}?",
-    "revokeAgentKeyMessage": "{name} адразу страціць доступ да вашай памяці Omi.",
+    "revokeAgentKeyMessage": "{name} адразу страціць доступ да вашай памяці cutstone record.",
     "askAboutConversation": "Спытаць пра гэту размову",
-    "askAboutConversationSubtitle": "Адкрывае ChatGPT з гатовым пытаннем. Ён знойдзе размову праз Omi, таму расшыфроўку ўстаўляць не трэба.",
+    "askAboutConversationSubtitle": "Адкрывае ChatGPT з гатовым пытаннем. Ён знойдзе размову праз cutstone record, таму расшыфроўку ўстаўляць не трэба.",
     "askYourQuestion": "Ваша пытанне",
     "askSuggestFollowUp": "Падрыхтуй ліст з вынікамі гэтай размовы.",
     "askSuggestCommitments": "Што я паабяцаў у гэтай размове?",
@@ -11676,8 +11676,8 @@
     "connectAgentWaiting": "Чакаем, пакуль агент выкарыстае свой ключ",
     "connectAgentWaitingTitle": "{name} яшчэ не падключаўся",
     "summaryNotSummarizedYet": "Яшчэ не падсумавана",
-    "summaryEmptyStateBody": "Omi можа ператварыць гэту размову ў агляд, ключавыя моманты і задачы.",
-    "summaryWithOmi": "Падсумаваць з Omi",
+    "summaryEmptyStateBody": "cutstone record можа ператварыць гэту размову ў агляд, ключавыя моманты і задачы.",
+    "summaryWithOmi": "Падсумаваць з cutstone record",
     "summaryWithTemplate": "Падсумаваць з {name}",
     "summaryUseDifferentTemplate": "Выкарыстаць іншы шаблон",
     "summaryFromTheTranscript": "З транскрыпцыі",
@@ -11689,14 +11689,14 @@
     "summaryBrowseTemplates": "Праглядзець шаблоны",
     "summaryCreateYourOwn": "Стварыць свой",
     "summaryUseForNewConversations": "Зрабіць гэта прадвызначаным",
-    "summaryTemplatesLoadFailed": "Не ўдалося загрузіць вашы шаблоны. Omi усё яшчэ працуе.",
+    "summaryTemplatesLoadFailed": "Не ўдалося загрузіць вашы шаблоны. cutstone record усё яшчэ працуе.",
     "summaryNoTemplatesYet": "Вы яшчэ не дадалі ніводнага шаблону. Праглядзіце некалькі або стварыце свой.",
     "summarySummarizingWith": "Падсумоўванне з {name}…",
     "summaryTemplateFailedTitle": "{name} не ўдалося завяршыць",
     "summaryTemplateFailedBody": "Шаблон не вярнуў падсумавання для гэтай размовы.",
-    "summaryWithOmiInstead": "Падсумаваць з Omi замест гэтага",
+    "summaryWithOmiInstead": "Падсумаваць з cutstone record замест гэтага",
     "summaryBusyTitle": "Усё яшчэ апрацоўваецца",
-    "summaryBusyBody": "Omi ужо працуе над гэтай размовай. Падсумаванне з'явіцца тут, калі будзе гатова.",
+    "summaryBusyBody": "cutstone record ужо працуе над гэтай размовай. Падсумаванне з'явіцца тут, калі будзе гатова.",
     "summaryCheckAgain": "Праверыць зноў",
     "summaryLimitTitle": "Дасягнуты ліміт падсумаванняў",
     "summaryLimitBody": "За апошнюю гадзіну вы некалькі разоў перастваралі падсумаванні. Паспрабуйце пазней.",
@@ -11708,15 +11708,15 @@
     },
     "processingTakingLonger": "Яшчэ апрацоўваецца — гэта доўжыцца даўжэй, чым звычайна.",
     "onDeviceAtCapTitle": "Вы дасягнулі ліміту гэтага месяца",
-    "onDeviceAtCapBody": "Omi працягвае запіс. Выберыце, як будзе транскрыбавацца рэшта месяца.",
+    "onDeviceAtCapBody": "cutstone record працягвае запіс. Выберыце, як будзе транскрыбавацца рэшта месяца.",
     "onDeviceLiveHoursReturn": "Вашае выкарыстанне скідаецца {date}.",
     "onDeviceTranscribeOnPhone": "Транскрыбаваць на гэтым тэлефоне",
     "onDeviceIncluded": "Уключана",
     "onDeviceOptionChargingBody": "Працуе, пакуль тэлефон зараджаецца.",
-    "onDeviceUpgradeBody": "Перайдзіце на Omi Pro для падзелу суразмоўцаў і большай дакладнасці",
+    "onDeviceUpgradeBody": "Перайдзіце на cutstone record Pro для падзелу суразмоўцаў і большай дакладнасці",
     "onDeviceAtCapFooter": "У любым выпадку нічога не страціцца. Гэта можна змяніць у Параметры › Транскрыпцыя.",
     "onDeviceStepOf": "Крок {step} з {total}",
-    "onDeviceSetupBody": "Omi аднойчы спампоўвае маўленчую мадэль. Пасля гэтага вашы запісы ператвараюцца ў тэкст прама тут і не ўлічваюцца ў выкарыстанне.",
+    "onDeviceSetupBody": "cutstone record аднойчы спампоўвае маўленчую мадэль. Пасля гэтага вашы запісы ператвараюцца ў тэкст прама тут і не ўлічваюцца ў выкарыстанне.",
     "onDeviceSpeechModel": "Маўленчая мадэль",
     "onDeviceMegabytes": "{size} МБ",
     "onDeviceDownloadingWifi": "Спампоўванне праз Wi-Fi · {percent}%",
@@ -11732,7 +11732,7 @@
     "onDeviceWifiOnly": "Спампоўваць толькі праз Wi-Fi",
     "onDeviceDownloadModel": "Спампаваць маўленчую мадэль",
     "onDeviceScheduleTitle": "Калі транскрыбаваць",
-    "onDeviceScheduleHeadline": "Калі Omi транскрыбаваць?",
+    "onDeviceScheduleHeadline": "Калі cutstone record транскрыбаваць?",
     "onDeviceScheduleBody": "Вы можаце змяніць гэта ў любы час.",
     "onDeviceScheduleCharging": "Падчас зарадкі",
     "onDeviceScheduleChargingBody": "Стэнаграмы з'яўляюцца пасля падключэння да зарадкі, звычайна за ноч.",
@@ -11741,11 +11741,11 @@
     "onDeviceScheduleHoursBody": "Даганяе кароткімі сеансамі ад батарэі, таму стэнаграмы рэдка адстаюць больш чым на некалькі гадзін.",
     "onDeviceBatteryPerDay": "Батарэя: каля {percent}% у дзень",
     "onDeviceScheduleLive": "Падчас размовы",
-    "onDeviceScheduleLiveBody": "Рэгулярна расшыфроўвае, пакуль Omi адкрыта.",
+    "onDeviceScheduleLiveBody": "Рэгулярна расшыфроўвае, пакуль cutstone record адкрыта.",
     "onDeviceBatteryPerHour": "Батарэя: каля {percent}% за гадзіну размовы",
     "onDeviceQueueWaiting": "{duration} чакае транскрыпцыі",
     "onDeviceQueueChargingBody": "Яны будуць гатовыя, калі вы падключыце тэлефон да зарадкі. Запіс працягваецца як звычайна.",
-    "onDeviceQueueHoursBody": "Omi даганяе кожныя некалькі гадзін. Запіс працягваецца як звычайна.",
+    "onDeviceQueueHoursBody": "cutstone record даганяе кожныя некалькі гадзін. Запіс працягваецца як звычайна.",
     "onDeviceQueueLowBatteryBody": "Чакаецца зарадка, бо батарэя разраджаецца. Запіс працягваецца як звычайна.",
     "onDeviceTranscribeNow": "Транскрыбаваць зараз",
     "onDeviceUsesBattery": "Расходуе батарэю",
@@ -11756,24 +11756,24 @@
     "onDeviceTranscribedOnIphone": "Транскрыбавана на гэтым iPhone",
     "onDeviceTranscribedOnPhone": "Транскрыбавана на гэтым тэлефоне",
     "onDeviceTranscribedSummarizedOnIphone": "Транскрыбавана і абагульнена на гэтым iPhone",
-    "onDeviceSummarizedByCloud": "Зводку зрабіў Omi Cloud",
+    "onDeviceSummarizedByCloud": "Зводку зрабіў cutstone record Cloud",
     "onDeviceWhyPhoneTitle": "Чаму гэта зроблена на вашым тэлефоне",
-    "onDeviceWhyLiveHoursUsed": "Вы дасягнулі ліміту гэтага месяца, таму Omi транскрыбаваў гэта на вашым тэлефоне.",
+    "onDeviceWhyLiveHoursUsed": "Вы дасягнулі ліміту гэтага месяца, таму cutstone record транскрыбаваў гэта на вашым тэлефоне.",
     "onDeviceWhySavingLiveHours": "Вы абралі транскрыбаваць на гэтым тэлефоне, каб зэканоміць выкарыстанне.",
     "onDeviceWhySummaryOnPhone": "Зводка таксама створана на гэтым iPhone.",
     "onDeviceWhyNoSummary": "Вы захоўваеце ўсё на гэтым тэлефоне, таму зводкі няма.",
-    "onDeviceWhyCloudTitle": "Чаму гэту зводку напісаў Omi Cloud",
-    "onDeviceWhyCloudIphone": "Гэты iPhone не можа сам ствараць зводкі (для гэтага патрэбны iPhone 15 Pro або навейшы). Стэнаграма створана на вашым тэлефоне, і ў Omi для зводкі адпраўлены толькі яе тэкст. Гэта не ўлічваецца ў ваша выкарыстанне.",
-    "onDeviceWhyCloudPhone": "Гэты тэлефон не можа сам ствараць зводкі. Стэнаграма створана на вашым тэлефоне, і ў Omi для зводкі адпраўлены толькі яе тэкст. Гэта не ўлічваецца ў ваша выкарыстанне.",
-    "onDeviceRedoWithCloud": "Перарабіць у Omi Cloud",
-    "onDeviceRedoHint": "Перайдзіце на Omi Pro для падзелу суразмоўцаў і большай дакладнасці",
+    "onDeviceWhyCloudTitle": "Чаму гэту зводку напісаў cutstone record Cloud",
+    "onDeviceWhyCloudIphone": "Гэты iPhone не можа сам ствараць зводкі (для гэтага патрэбны iPhone 15 Pro або навейшы). Стэнаграма створана на вашым тэлефоне, і ў cutstone record для зводкі адпраўлены толькі яе тэкст. Гэта не ўлічваецца ў ваша выкарыстанне.",
+    "onDeviceWhyCloudPhone": "Гэты тэлефон не можа сам ствараць зводкі. Стэнаграма створана на вашым тэлефоне, і ў cutstone record для зводкі адпраўлены толькі яе тэкст. Гэта не ўлічваецца ў ваша выкарыстанне.",
+    "onDeviceRedoWithCloud": "Перарабіць у cutstone record Cloud",
+    "onDeviceRedoHint": "Перайдзіце на cutstone record Pro для падзелу суразмоўцаў і большай дакладнасці",
     "onDeviceKeepEverything": "Захоўваць усё на гэтым тэлефоне",
     "onDeviceKeepEverythingSubtitle": "Толькі стэнаграмы, без зводак",
     "onDeviceAfterLiveHours": "Калі вы дасягнеце ліміту",
     "onDeviceWhen": "Калі",
     "onDeviceSummaries": "Зводкі",
     "onDeviceSummariesOnIphone": "На гэтым iPhone",
-    "onDeviceSummariesCloud": "Праз Omi Cloud",
+    "onDeviceSummariesCloud": "Праз cutstone record Cloud",
     "onDeviceSaveLiveHours": "Заўсёды транскрыбаваць на гэтым тэлефоне",
     "onDeviceSaveLiveHoursSubtitle": "Эканоміць выкарыстанне. Без пазнак дыктараў.",
     "onDeviceOnThisPhone": "На гэтым тэлефоне",
@@ -11783,7 +11783,7 @@
     "onDeviceRemoveModelMessage": "Запісы будуць чакаць на гэтым тэлефоне, пакуль вы не спампуеце яго зноў або не скінецца выкарыстанне.",
     "onDeviceRemove": "Выдаліць",
     "onDeviceFinishSetupTitle": "Завяршыце наладжванне, каб убачыць стэнаграмы",
-    "onDeviceFinishSetupBody": "Вы дасягнулі ліміту гэтага месяца. Omi працягвае запісваць і захоўваць аўдыя на вашым тэлефоне. Спампуйце маўленчую мадэль, і яна наздожа.",
+    "onDeviceFinishSetupBody": "Вы дасягнулі ліміту гэтага месяца. cutstone record працягвае запісваць і захоўваць аўдыя на вашым тэлефоне. Спампуйце маўленчую мадэль, і яна наздожа.",
     "onDeviceDownloadSize": "Спампоўка {size}",
     "onDeviceUnsupportedBody": "Гэты тэлефон пакуль не можа запускаць маўленчую мадэль. Аўдыя застаецца захаваным, пакуль не скінецца выкарыстанне або вы не абновіце план.",
     "onDeviceEntrySubtitle": "Калі дасягнеце ліміту, транскрыбуйце на гэтым тэлефоне",
@@ -11796,7 +11796,7 @@
     "heldAudioRecordingTitle": "Запіс, {time}",
     "heldAudioRecordingSubtitle": "{duration} · Чакае расшыфроўкі",
     "heldAudioLiveTitle": "Воблачная расшыфроўка прыпынена",
-    "heldAudioLiveBody": "Вы дасягнулі ліміту гэтага месяца. Omi працягвае запіс.",
+    "heldAudioLiveBody": "Вы дасягнулі ліміту гэтага месяца. cutstone record працягвае запіс.",
     "heldAudioRecordedSinceLimit": "{minutes} хв запісана пасля ліміту",
     "heldAudioTranscribesOn": "Расшыфроўка пасля скіду ліміту {date}",
     "heldAudioWaiting": "{duration} у чаканні",
@@ -11814,7 +11814,7 @@
     "processingDeferred": "Чакае апрацоўкі",
     "processingCount": "{count, plural, =1{1 размова ў чаканні} other{{count} размоў у чаканні}}",
     "playbackPartialAudioSaved": "Захавана {saved} з {total} аўдыя",
-    "activityAttentionLinkStalledSubtitle": "Omi працягвае запіс",
+    "activityAttentionLinkStalledSubtitle": "cutstone record працягвае запіс",
     "episodeNow": "Зараз",
     "episodeLiveFor": "Наўпрост · {duration}",
     "episodeMomentsCount": "{count, plural, =1{1 момант} other{{count} момантаў}}",
@@ -11830,11 +11830,11 @@
     "captureChunksPending": "Чакаюць фрагменты: {pending}",
     "episodeNotesSoon": "Нататкі з’явяцца пасля першых хвілін размовы.",
     "episodeWrapUpNow": "Завяршыць зараз",
-    "episodeWrapsUpHint": "Omi завершыць гэта, калі вы пяройдзеце да іншага",
+    "episodeWrapsUpHint": "cutstone record завершыць гэта, калі вы пяройдзеце да іншага",
     "episodeTaskCaptured": "Задача заўважана: {text}",
     "episodeReminderCaptured": "Напамін заўважаны: {text}",
     "episodeTaskSaved": "Задача захавана: {text}",
-    "episodeAddingFromOmi": "дадаецца {duration} з вашага Omi",
+    "episodeAddingFromOmi": "дадаецца {duration} з вашага cutstone record",
     "episodeListeningNow": "Слухае зараз",
     "deviceHeardToday": "Пачута сёння",
     "deviceToSync": "чакае сінхранізацыі",
@@ -11846,18 +11846,18 @@
     "deviceDisconnectedFor": "Адключаны на {duration}",
     "deviceControls": "Кіраванне",
     "homeBackgroundLine": "Таксама: {items}",
-    "deviceOnboardingPressButtonTitle": "Націсніце кнопку на Omi",
+    "deviceOnboardingPressButtonTitle": "Націсніце кнопку на cutstone record",
     "deviceOnboardingPressButtonSubtitle": "Адзін кароткі націск. Потым спытайце што заўгодна.",
     "deviceOnboardingAskNowTitle": "Задайце пытанне",
-    "deviceOnboardingAskNowSubtitle": "Скажыце ўслых. Omi слухае.",
+    "deviceOnboardingAskNowSubtitle": "Скажыце ўслых. cutstone record слухае.",
     "deviceOnboardingPressAgainHint": "Гатова? Націсніце кнопку яшчэ раз, каб адправіць.",
     "trialUpsellTitle": "Вам падоўжылі бясплатны перыяд да {days} дзён",
-    "trialUpsellBody": "{days} дзён Omi Pro за наш кошт. Нагадаем перад спісаннем. Адмяніць можна ў любы момант.",
+    "trialUpsellBody": "{days} дзён cutstone record Pro за наш кошт. Нагадаем перад спісаннем. Адмяніць можна ў любы момант.",
     "trialUpsellClaim": "Атрымаць {days} дзён пробна",
     "settingsUpgradeTrialSubtitle": "Пачніце бясплатны перыяд на {days} дзён",
-    "pairingPowerOnTitle": "Уключыце Omi",
+    "pairingPowerOnTitle": "Уключыце cutstone record",
     "pairingPowerOnSubtitle": "Націсніце кнопку адзін раз і трымайце побач з тэлефонам.",
-    "walkthroughBackgroundRecordingNote": "Гатова. Omi будзе запісваць вашы размовы ў фоне.",
+    "walkthroughBackgroundRecordingNote": "Гатова. cutstone record будзе запісваць вашы размовы ў фоне.",
     "noThanks": "Не, дзякуй",
     "recapInTheBackground": "У фоне",
     "retentionOfferAccept": "Застацца са зніжкай {percent}%",
@@ -11902,7 +11902,7 @@
     "homeNoiseFoldHide": "{count, plural, =1{Схаваць 1 кароткі запіс} other{Схаваць кароткія запісы: {count}}}",
     "deleteLocalRecordingsWarning": "{count, plural, =1{Адзін запіс яшчэ не загружаны. Калі выдаліць яго цяпер, ён будзе страчаны — пакіньце праграму адкрытай, каб завяршыць загрузку.} other{{count} запісаў яшчэ не загружаны. Калі выдаліць іх цяпер, яны будуць страчаны — пакіньце праграму адкрытай, каб завяршыць загрузку.}}",
     "deleteConfirmGraceSubtitle": "Перш чым сысці, даведайцеся, што будзе з вашымі данымі.",
-    "deletePauseConfirmation": "Omi прыпынены. Аднавіць запіс можна ў любы час.",
+    "deletePauseConfirmation": "cutstone record прыпынены. Аднавіць запіс можна ў любы час.",
     "deleteProcessingKept": "{count, plural, =1{1 запіс яшчэ апрацоўваецца. Ён будзе захоўвацца ў вашым акаўнце яшчэ } other{{count} запісаў яшчэ апрацоўваюцца. Яны будуць захоўвацца ў вашым акаўнце яшчэ }}{days, plural, =1{1 дзень.} other{{days} дзён.}}",
     "deleteDataErasedAfterDays": "{days, plural, =1{Вашы ўспаміны і размовы будуць выдалены праз 1 дзень.} other{Вашы ўспаміны і размовы будуць выдалены праз {days} дзён.}}",
     "deleteAppsDisconnectImmediately": "Вашы праграмы і інтэграцыі будуць адключаны адразу.",
@@ -11919,10 +11919,10 @@
     "deleteRestoreLessThanDayRemaining": "У вас засталося менш за дзень, каб аднавіць ваш рахунак.",
     "deleteFinishNowTitle": "Выдаліць ваш рахунак?",
     "syncHealthAlerts": "Апавяшчэнні пра стан сінхранізацыі",
-    "syncHealthAlertsDescription": "Апавяшчаць, калі запісы Omi не сінхранізуюцца больш за суткі",
-    "syncStallAlertTitle": "Omi не сінхранізуецца",
-    "syncStallAlertBody": "Запісы з вашага Omi не сінхранізаваліся больш за {hours} гадзін. Адкрыйце Omi, каб праверыць падключэнне прылады.",
-    "activityAttentionSyncStalledTitle": "Omi не сінхранізуецца",
+    "syncHealthAlertsDescription": "Апавяшчаць, калі запісы cutstone record не сінхранізуюцца больш за суткі",
+    "syncStallAlertTitle": "cutstone record не сінхранізуецца",
+    "syncStallAlertBody": "Запісы з вашага cutstone record не сінхранізаваліся больш за {hours} гадзін. Адкрыйце cutstone record, каб праверыць падключэнне прылады.",
+    "activityAttentionSyncStalledTitle": "cutstone record не сінхранізуецца",
     "activityAttentionSyncStalledSubtitle": "Запісы не сінхранізаваліся больш за {hours} гадзін",
     "dailyRecapsOnHome": "Штодзённыя рэзюмэ на галоўнай",
     "dailyRecapsOnHomeDescription": "Паказваць апошнія рэзюмэ ўверсе галоўнай.",
@@ -11941,7 +11941,7 @@
     "yearlySwitchUnavailable": "Гадавая аплата зараз недаступная для вашага плана.",
     "yearlySwitchDoneTitle": "Цяпер у вас гадавая аплата",
     "yearlySwitchDoneBody": "Сёння спісана {amount}. Падаўжэнне {date}.",
-    "chatAppsWaitingMessageIn": "Адпраў паведамленне ў праграме {app}. Гэты экран абновіцца, як толькі Omi яго атрымае.",
+    "chatAppsWaitingMessageIn": "Адпраў паведамленне ў праграме {app}. Гэты экран абновіцца, як толькі cutstone record яго атрымае.",
     "chatAppsCodeExpiredMessageIn": "Атрымай новы код і адпраў яго з праграмы {app}.",
     "episodeWritingNotes": "Пішам нататкі…",
     "episodeWritingNotesDetail": "Спачатку завяршаем транскрыпцыю. Можаце пакінуць гэту старонку.",

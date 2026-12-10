@@ -276,8 +276,8 @@ final class ProbeViewController: UIViewController {
     override func viewDidLoad() {
         super.viewDidLoad()
         view.backgroundColor = .systemBackground
-        let title = UILabel(); title.text = "Omi Mic Probe"; title.font = .preferredFont(forTextStyle: .largeTitle)
-        status.text = "Tests Omi’s native microphone lifecycle.\nAudio is counted and discarded. Nothing is uploaded.\n\nStart a run, allow microphone access, then lock the screen for 15 seconds and return."
+        let title = UILabel(); title.text = "cutstone record Mic Probe"; title.font = .preferredFont(forTextStyle: .largeTitle)
+        status.text = "Tests cutstone record’s native microphone lifecycle.\nAudio is counted and discarded. Nothing is uploaded.\n\nStart a run, allow microphone access, then lock the screen for 15 seconds and return."
         status.numberOfLines = 0; status.font = .preferredFont(forTextStyle: .body)
         let start = UIButton(type: .system); start.setTitle("Start 60-second run", for: .normal)
         start.addTarget(self, action: #selector(startRun), for: .touchUpInside)

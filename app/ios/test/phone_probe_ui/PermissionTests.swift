@@ -104,7 +104,7 @@ final class PermissionTests: XCTestCase {
         driver.launch()
         let alert = XCUIApplication(bundleIdentifier: "com.apple.springboard").alerts.firstMatch
         XCTAssertTrue(alert.waitForExistence(timeout: 10))
-        XCTAssertTrue(alert.staticTexts.containing(NSPredicate(format: "label CONTAINS %@", "Omi Audio Interrupter")).firstMatch.exists,
+        XCTAssertTrue(alert.staticTexts.containing(NSPredicate(format: "label CONTAINS %@", "cutstone record Audio Interrupter")).firstMatch.exists,
                       "Only the separate interruption driver's microphone prompt may be approved")
         let allow = alert.buttons["Allow"]
         if allow.exists { allow.tap() } else { alert.buttons["OK"].tap() }

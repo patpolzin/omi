@@ -74,13 +74,13 @@
         "en" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Open Omi on your iPhone before recording."
+            "value" : "Open cutstone record on your iPhone before recording."
           }
         },
         "ja" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "録音する前にiPhoneでOmiを開いてください。"
+            "value" : "録音する前にiPhoneでcutstone recordを開いてください。"
           }
         }
       }
@@ -90,13 +90,13 @@
         "en" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Some saved audio needs recovery. Keep Omi installed."
+            "value" : "Some saved audio needs recovery. Keep cutstone record installed."
           }
         },
         "ja" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "保存済み音声の一部に復元が必要です。Omiを削除しないでください。"
+            "value" : "保存済み音声の一部に復元が必要です。cutstone recordを削除しないでください。"
           }
         }
       }
@@ -106,13 +106,13 @@
         "en" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Recording stopped. Keep Omi installed; check storage."
+            "value" : "Recording stopped. Keep cutstone record installed; check storage."
           }
         },
         "ja" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "録音を停止しました。Omiを削除せず、空き容量を確認してください。"
+            "value" : "録音を停止しました。cutstone recordを削除せず、空き容量を確認してください。"
           }
         }
       }
