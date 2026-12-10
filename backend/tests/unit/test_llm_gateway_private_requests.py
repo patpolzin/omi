@@ -170,6 +170,16 @@ def test_strips_cache_breakpoints_and_tool_call_extras_from_messages():
     assert messages[2] == 'not-a-mapping'
 
 
+def test_a_developer_message_is_sent_as_a_system_message():
+    # OpenAI's reasoning models renamed the role; open models know only `system`.
+    original = [{'role': 'developer', 'content': 'rules'}, {'role': 'user', 'content': 'hi'}]
+
+    messages = _sanitized(_request(messages=original))['messages']
+
+    assert messages == [{'role': 'system', 'content': 'rules'}, {'role': 'user', 'content': 'hi'}]
+    assert original[0]['role'] == 'developer'
+
+
 def test_does_not_mutate_the_callers_messages():
     part = {'type': 'text', 'text': 'rules', 'prompt_cache_breakpoint': {'mode': 'explicit'}}
     original = [{'role': 'system', 'content': [part]}]

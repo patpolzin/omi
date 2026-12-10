@@ -114,10 +114,13 @@ def _fit_reasoning_effort(provider_request: dict[str, Any], *, provider: str) ->
 
 
 def _plain_message(message: Any) -> Any:
-    """Copy a message without OpenAI cache markers or Gemini tool-call extras."""
+    """Copy a message without OpenAI cache markers, Gemini tool-call extras or the `developer` role."""
     if not isinstance(message, Mapping):
         return message
     plain = dict(message)
+    if plain.get('role') == 'developer':
+        # OpenAI's name for a system message on its reasoning models; open models know only `system`.
+        plain['role'] = 'system'
     content = plain.get('content')
     if isinstance(content, list):
         plain['content'] = [
@@ -165,10 +168,6 @@ def _move_response_format_into_prompt(provider_request: dict[str, Any]) -> None:
         return
     # After the caller's own system prompt, so its instructions keep their position.
     index = 0
-    while (
-        index < len(messages)
-        and isinstance(messages[index], Mapping)
-        and messages[index].get('role') in ('system', 'developer')
-    ):
+    while index < len(messages) and isinstance(messages[index], Mapping) and messages[index].get('role') == 'system':
         index += 1
     provider_request['messages'] = [*messages[:index], {'role': 'system', 'content': instruction}, *messages[index:]]
