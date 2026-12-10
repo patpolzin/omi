@@ -1,5 +1,11 @@
 # Mobile on-device overflow
 
+A build with `OMI_ON_DEVICE_FIRST` on (the default; see `lib/env/on_device_first.dart`) opens
+this gate without the remote flag and starts the transcriber enabled. On such a build every
+recording admitted from pendant storage or a native batch file is phone-only, and a recording
+made during a live session waits for that session's verdict before the runner may take it
+(`LocalSttCustody.backgroundMayTranscribe`).
+
 Everything, including the enhanced iOS freemium provider, is behind the default-off
 `mobile-on-device-overflow` gate. A debug build can override it with
 `--dart-define=OMI_ON_DEVICE_OVERFLOW=true`. No remote flag is changed by the app.

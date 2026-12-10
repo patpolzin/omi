@@ -1,6 +1,7 @@
 import 'package:omi/models/stt_provider.dart';
 import 'package:flutter/foundation.dart';
 
+import 'package:omi/env/on_device_first.dart';
 import 'package:omi/models/custom_stt_config.dart';
 import 'package:omi/models/transcription_allowance.dart';
 import 'package:omi/services/capture/free_tier_on_device_stt_flag.dart';
@@ -51,22 +52,33 @@ class SttModeDecision {
 /// Order (flag on): persisted Custom STT → allowance `managed` → allowance
 /// `on_device` (ready ⇒ synthesize, else block) → allowance `blocked` →
 /// missing snapshot fails closed to on-device (no billed socket).
+///
+/// An on-device-first build skips the plan: without a persisted Custom STT the answer is always
+/// on-device, ready or blocked.
 class SttModeResolver {
   static const freemiumOnDeviceId = 'freemium:on-device';
 
+  static const onDeviceFirstAllowance = TranscriptionAllowanceSnapshot(
+    mode: TranscriptionAllowanceSnapshot.modeOnDevice,
+    reason: 'on_device_first',
+  );
+
   static SttModeResolver instance = SttModeResolver();
 
+  final bool Function() onDeviceFirstReader;
   final bool Function() flagReader;
   final TranscriptionAllowanceSnapshot? Function() allowanceReader;
   final Future<FreemiumReadiness> Function({String? language}) readinessReader;
   final CustomSttConfig? Function() onDeviceConfigBuilder;
 
   SttModeResolver({
+    bool Function()? onDeviceFirstReader,
     bool Function()? flagReader,
     TranscriptionAllowanceSnapshot? Function()? allowanceReader,
     Future<FreemiumReadiness> Function({String? language})? readinessReader,
     CustomSttConfig? Function()? onDeviceConfigBuilder,
-  })  : flagReader = flagReader ?? _defaultFlag,
+  })  : onDeviceFirstReader = onDeviceFirstReader ?? _defaultOnDeviceFirst,
+        flagReader = flagReader ?? _defaultFlag,
         allowanceReader = allowanceReader ?? _defaultAllowance,
         readinessReader = readinessReader ?? _defaultReadiness,
         onDeviceConfigBuilder = onDeviceConfigBuilder ?? _defaultOnDeviceConfig;
@@ -75,6 +87,8 @@ class SttModeResolver {
   static void debugResetInstance() {
     instance = SttModeResolver();
   }
+
+  static bool _defaultOnDeviceFirst() => OnDeviceFirst.enabled;
 
   static bool _defaultFlag() => FreeTierOnDeviceSttFlag.isEnabled();
 
@@ -91,8 +105,9 @@ class SttModeResolver {
 
   Future<SttModeDecision> decide({required CustomSttConfig persistedCustomStt, required BleAudioCodec codec}) async {
     FreemiumReadiness readiness = FreemiumReadiness.ready;
-    final flag = flagReader();
-    final allowance = allowanceReader();
+    final onDeviceFirst = onDeviceFirstReader();
+    final flag = onDeviceFirst || flagReader();
+    final allowance = onDeviceFirst ? onDeviceFirstAllowance : allowanceReader();
     if ((persistedCustomStt.provider == SttProvider.onDeviceWhisper &&
             !kIsWeb &&
             defaultTargetPlatform == TargetPlatform.iOS) ||

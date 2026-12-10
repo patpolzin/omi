@@ -2654,7 +2654,7 @@ class CaptureController extends ChangeNotifier
 
   bool get _nativeOmiRawAudioAllowed {
     final config = _preferences.customSttConfig;
-    return !config.isEnabled || config.sendRawAudioToOmi;
+    return config.isEnabled ? config.sendRawAudioToOmi : LocalSttCustody.managedSpeechAllowed;
   }
 
   bool get _shouldEnableNativeBackgroundStreaming =>

@@ -146,31 +146,41 @@ host, and the environment template gains the new variables.
 ### 2. Phone: on-device-first transcription
 
 A build-time switch, `OMI_ON_DEVICE_FIRST` (a dart-define, on by default in this
-fork), changes three things:
+fork), closes every route by which raw audio reaches Omi's speech service:
 
-1. `SttModeResolver` never selects Omi's cloud speech-to-text on its own. Live capture
-   uses the on-device engine. If the engine or its model is not ready, capture is
-   **blocked** with a setup prompt; it does not fall back to the cloud. A custom
-   speech-to-text provider the user configured explicitly is still honored.
-2. The on-device background transcriber runs without the PostHog experiment.
-3. Recordings are marked phone-only, so the audio is never uploaded.
+1. **Live socket.** `SttModeResolver` skips the plan allowance and always answers
+   on-device. If the engine or its model is not ready, capture is **blocked** with the
+   existing setup prompt; it does not fall back to the cloud. A custom speech-to-text
+   provider the user configured explicitly is still honored.
+2. **Native background streamer.** Background Mode's native streamer sends pendant
+   audio straight to the backend. It stays off unless the user's own provider allows
+   raw audio.
+3. **Uploads.** Live safety copies are already marked phone-only when the resolver
+   picks the on-device route. Stored recordings are covered in the next section.
 
-With the switch off, behavior is identical to upstream.
+The on-device background transcriber runs without the PostHog experiment and starts
+enabled. With the switch off, behavior is identical to upstream.
 
 ### 3. Phone: stored recordings transcribed on the phone
 
-`LocalWalSync.persistDeviceChunk` is the one seam every pendant drain passes through.
-Under the switch it marks each imported chunk `onDeviceOnly` and
-`capturedOnDeviceOnly`, skips the audio upload, and leaves the chunk for
-`OnDeviceRunner`, which transcribes it and posts the text to
+`LocalWalSync.addExternalWal` is the one seam every recording from outside the live
+session passes through: pendant storage drains (through `persistDeviceChunk`) and
+native batch files. Under the switch it marks each one `onDeviceOnly` and
+`capturedOnDeviceOnly`, which excludes it from every upload drain and leaves it for
+`OnDeviceRunner`. The runner transcribes it and posts the text to
 `/v1/conversations/from-segments` under the idempotent session id `ondevice-<wal id>`.
 
 Two invariants hold and are covered by tests:
 
-- A chunk is transcribed at most once. Audio already transcribed on the live route is
-  excluded from the runner.
-- The legacy repair `repairLegacyImportedCustody` leaves chunks alone when
-  `capturedOnDeviceOnly` is set, so an imported chunk cannot revert to cloud upload.
+- **The runner does not repeat the live route's work.** A recording made during a
+  live session belongs to that session. The runner takes it only when the session
+  judged it uncovered, or when the session is over and fifteen minutes have passed
+  with no verdict (audio captured while the engine was not ready, or a session that
+  died). The second case can repeat a transcript after a crash; the alternative is
+  audio that is never transcribed.
+- **An imported recording cannot revert to cloud upload.** The legacy repair
+  `repairLegacyImportedCustody` leaves recordings alone when `capturedOnDeviceOnly`
+  is set.
 
 On-device transcripts carry no speaker diarization; the backend's from-segments path
 already accepts that.

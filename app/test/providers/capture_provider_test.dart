@@ -16,6 +16,7 @@ import 'package:omi/backend/schema/geolocation.dart';
 import 'package:omi/backend/schema/message_event.dart';
 import 'package:omi/backend/schema/transcript_segment.dart';
 import 'package:omi/env/env.dart';
+import 'package:omi/env/on_device_first.dart';
 import 'package:omi/l10n/app_localizations.dart';
 import 'package:omi/app_globals.dart';
 import 'package:omi/models/custom_stt_config.dart';
@@ -1683,6 +1684,19 @@ void main() {
 
       expect(result, isTrue);
       expect(SharedPreferencesUtil().backgroundModeEnabled, isTrue);
+      expect(SharedPreferencesUtil().getBool('nativeBleStreamingEnabled'), isFalse);
+      provider.dispose();
+    });
+
+    test('keeps native Omi background audio disabled on an on-device-first build', () async {
+      OnDeviceFirst.debugOverride = true;
+      addTearDown(() => OnDeviceFirst.debugOverride = false);
+      final provider = CaptureProvider();
+      provider.updateRecordingDevice(_device(id: 'AA:BB:CC:DD:EE:FF', type: DeviceType.omi));
+
+      final result = await provider.setBackgroundModeEnabled(true);
+
+      expect(result, isTrue);
       expect(SharedPreferencesUtil().getBool('nativeBleStreamingEnabled'), isFalse);
       provider.dispose();
     });

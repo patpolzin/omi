@@ -16,6 +16,7 @@ import 'on_device_segment_upload.dart';
 import 'on_device_segment_snapshot.dart';
 import 'package:omi/services/experiments/client_refactor_flags.dart';
 import 'package:omi/env/env.dart';
+import 'package:omi/env/on_device_first.dart';
 import 'package:omi/services/on_device/on_device_engine.dart';
 import 'package:omi/services/on_device/on_device_projection.dart';
 import 'package:omi/services/on_device/on_device_provenance.dart';
@@ -144,13 +145,7 @@ class OnDeviceRunner with WidgetsBindingObserver {
         controller.recordProvenance(row.id, OnDeviceProvenance.fromConversation(row)!);
         if (_published.add(row.id)) publish(row);
       }
-      final pending = all
-          .where((w) =>
-              w.onDeviceOnly &&
-              w.storage == WalStorage.disk &&
-              w.status == WalStatus.miss &&
-              w.onDeviceConversation == null)
-          .toList();
+      final pending = sync.onDeviceRunnerPending(all, overflowActive: controller.shouldKeepAudioLocal);
       pendingSeconds = pending.fold(0, (sum, w) => sum + w.seconds);
       controller.setPendingSeconds(pendingSeconds);
       if (!controller.settings.enabled) return;
@@ -362,8 +357,10 @@ class OnDeviceRunner with WidgetsBindingObserver {
     json['on_device_provenance'] = {
       'engine': engine,
       'summary': summary.name,
-      'reason':
-          controller.settings.saveLiveHours ? OnDeviceReason.savingLiveHours.name : OnDeviceReason.liveHoursUsed.name
+      // On an on-device-first build the phone transcribes by choice, not because a limit was hit.
+      'reason': controller.settings.saveLiveHours || OnDeviceFirst.enabled
+          ? OnDeviceReason.savingLiveHours.name
+          : OnDeviceReason.liveHoursUsed.name
     };
     if (!await sync.persistOnDeviceConversation(wal, json, generation)) return;
     final stored = ServerConversation.fromJson(json);

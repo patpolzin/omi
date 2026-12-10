@@ -1,6 +1,7 @@
 import 'package:flutter/foundation.dart';
 
 import 'package:omi/backend/preferences.dart';
+import 'package:omi/env/on_device_first.dart';
 
 /// When recordings waiting on the phone get transcribed.
 enum OnDeviceSchedule {
@@ -96,7 +97,8 @@ class OnDeviceSettingsStore {
 
   OnDeviceSettings load() {
     return OnDeviceSettings(
-      enabled: _prefs.getBool(enabledKey, defaultValue: _defaults.enabled),
+      // On an on-device-first build the phone is the only transcriber, so it starts enabled.
+      enabled: _prefs.getBool(enabledKey, defaultValue: _defaults.enabled || OnDeviceFirst.enabled),
       saveLiveHours: _prefs.getBool(saveLiveHoursKey, defaultValue: _defaults.saveLiveHours),
       schedule: OnDeviceSchedule.fromStorage(_prefs.getString(scheduleKey)),
       wifiOnlyDownload: _prefs.getBool(wifiOnlyKey, defaultValue: _defaults.wifiOnlyDownload),
