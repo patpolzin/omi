@@ -3,6 +3,8 @@ import 'dart:typed_data';
 import 'package:opus_dart/opus_dart.dart';
 
 import 'package:omi/backend/schema/bt_device/bt_device.dart';
+import 'package:omi/utils/audio/lc3/lc3_decoder.dart';
+import 'package:omi/utils/audio/lc3/lc3_tables.dart';
 import 'package:omi/utils/audio/wav_bytes.dart';
 import 'package:omi/utils/logger.dart';
 
@@ -263,6 +265,95 @@ class OpusFramesToWavTranscoder implements IAudioTranscoder {
   String get fileExtension => 'wav';
 }
 
+/// Decodes the LC3 frames of the Friend pendant to 16 bits PCM, on the phone.
+///
+/// LC3 frames depend on the ones before them, so one transcoder serves one stream, in order. A chunk holds one
+/// frame or several whole ones (the pendant sends three to a packet). An empty chunk stands for a lost frame, and
+/// a chunk cut short ends with one: both are concealed rather than dropped, which keeps the audio in time.
+abstract class Lc3Transcoder implements IAudioTranscoder {
+  final int sampleRate;
+  final int frameDurationUs;
+  final int frameBytes;
+  final Lc3Decoder _decoder;
+
+  Lc3Transcoder({this.sampleRate = 16000, this.frameDurationUs = 10000, this.frameBytes = 30})
+      : _decoder = Lc3Decoder(sampleRate: sampleRate, frameDurationUs: frameDurationUs) {
+    if (frameBytes < lc3MinFrameBytes || frameBytes > lc3MaxFrameBytes) {
+      throw ArgumentError.value(
+          frameBytes, 'frameBytes', 'LC3 frames hold $lc3MinFrameBytes to $lc3MaxFrameBytes bytes');
+    }
+  }
+
+  /// Frames a chunk decodes to, counting the concealed one of an empty or cut short chunk.
+  int framesIn(Uint8List chunk) => chunk.isEmpty ? 1 : (chunk.length + frameBytes - 1) ~/ frameBytes;
+
+  /// Little-endian PCM of [chunks].
+  Uint8List decodeToPcm(List<Uint8List> chunks) {
+    final frames = chunks.fold<int>(0, (sum, chunk) => sum + framesIn(chunk));
+    final bytesPerFrame = _decoder.frameSamples * 2;
+    final pcm = ByteData(frames * bytesPerFrame);
+
+    var offset = 0;
+    void put(Uint8List? frame) {
+      final samples = _decoder.decode(frame);
+      for (var i = 0; i < samples.length; i++, offset += 2) {
+        pcm.setInt16(offset, samples[i], Endian.little);
+      }
+    }
+
+    for (final chunk in chunks) {
+      if (chunk.isEmpty) put(null);
+      for (var start = 0; start < chunk.length; start += frameBytes) {
+        final end = start + frameBytes;
+        put(end <= chunk.length ? Uint8List.sublistView(chunk, start, end) : null);
+      }
+    }
+
+    return pcm.buffer.asUint8List();
+  }
+}
+
+class Lc3ToWavTranscoder extends Lc3Transcoder {
+  Lc3ToWavTranscoder({super.sampleRate, super.frameDurationUs, super.frameBytes});
+
+  @override
+  Uint8List transcode(Uint8List lc3Data) => transcodeFrames([lc3Data]);
+
+  @override
+  Uint8List transcodeFrames(List<Uint8List> frames) {
+    return WavBytes.fromPcm(decodeToPcm(frames), sampleRate: sampleRate, numChannels: 1).asBytes();
+  }
+
+  @override
+  String get outputFormat => 'wav';
+
+  @override
+  String get mimeType => 'audio/wav';
+
+  @override
+  String get fileExtension => 'wav';
+}
+
+/// LC3 to raw PCM bytes (no WAV header), for the streaming APIs that expect raw audio.
+class Lc3ToRawPcmTranscoder extends Lc3Transcoder {
+  Lc3ToRawPcmTranscoder({super.sampleRate, super.frameDurationUs, super.frameBytes});
+
+  @override
+  Uint8List transcode(Uint8List lc3Data) => decodeToPcm([lc3Data]);
+
+  @override
+  Uint8List transcodeFrames(List<Uint8List> frames) => decodeToPcm(frames);
+
+  @override
+  String get outputFormat => 'pcm';
+
+  @override
+  String get mimeType => 'audio/pcm';
+
+  @override
+  String get fileExtension => 'pcm';
+}
+
 class AudioTranscoderFactory {
   static IAudioTranscoder createToWav({required BleAudioCodec sourceCodec, required int sampleRate, int channels = 1}) {
     switch (sourceCodec) {
@@ -273,6 +364,8 @@ class AudioTranscoderFactory {
       case BleAudioCodec.opus:
       case BleAudioCodec.opusFS320:
         return OpusToWavTranscoder(sampleRate: sampleRate, channels: channels);
+      case BleAudioCodec.lc3FS1030:
+        return Lc3ToWavTranscoder(sampleRate: sampleRate);
       default:
         return PcmToWavTranscoder(sampleRate: sampleRate, channels: channels);
     }
@@ -292,6 +385,8 @@ class AudioTranscoderFactory {
       case BleAudioCodec.opus:
       case BleAudioCodec.opusFS320:
         return OpusToRawPcmTranscoder(sampleRate: sampleRate, channels: channels);
+      case BleAudioCodec.lc3FS1030:
+        return Lc3ToRawPcmTranscoder(sampleRate: sampleRate);
       default:
         return RawPcmTranscoder(sampleRate: sampleRate, channels: channels);
     }
@@ -312,6 +407,7 @@ extension AudioSourceClock on IAudioTranscoder {
         transcoder is OpusFramesToWavTranscoder) {
       return opusPacketSeconds(frame);
     }
+    if (transcoder is Lc3Transcoder) return transcoder.framesIn(frame) * transcoder.frameDurationUs / 1e6;
     // Pass-through WAV inputs include their own source clock.
     if (frame.length >= 44 && frame[0] == 82 && frame[8] == 87) {
       final bytes = ByteData.sublistView(frame);
