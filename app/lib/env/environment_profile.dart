@@ -31,7 +31,8 @@ enum AppEnvironmentProfile {
   production(
     name: 'production',
     defaultApiBaseUrl: 'https://api.omi.me/',
-    firebaseProjectId: 'based-hardware',
+    // cutstone record's own Firebase project (setup/cutstone-record-firebase/).
+    firebaseProjectId: 'cutstone-record',
     authCallbackScheme: 'omi',
     usesFirebaseAuthEmulator: false,
     allowsProductionData: true,
