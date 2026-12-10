@@ -170,7 +170,7 @@ class AppLocalizationsVi extends AppLocalizations {
   String get couldNotAccessFile => 'Không thể truy cập tệp đã chọn';
 
   @override
-  String get askOmi => 'Hỏi cutstone record';
+  String get askOmi => 'Hỏi memo';
 
   @override
   String get done => 'Hoàn tất';
@@ -302,7 +302,7 @@ class AppLocalizationsVi extends AppLocalizations {
   String get maxFilesLimit => 'Bạn chỉ có thể tải lên tối đa 4 tệp cùng lúc';
 
   @override
-  String get chatWithOmi => 'Trò chuyện với cutstone record';
+  String get chatWithOmi => 'Trò chuyện với memo';
 
   @override
   String get apps => 'Ứng dụng';
@@ -2588,8 +2588,7 @@ class AppLocalizationsVi extends AppLocalizations {
   String get showAll => 'Hiển thị tất cả →';
 
   @override
-  String get noTasksForToday =>
-      'Không có nhiệm vụ cho hôm nay.\nHỏi cutstone record để có thêm nhiệm vụ hoặc tạo thủ công.';
+  String get noTasksForToday => 'Không có nhiệm vụ cho hôm nay.\nHỏi memo để có thêm nhiệm vụ hoặc tạo thủ công.';
 
   @override
   String get dailyScore => 'ĐIỂM HÀNG NGÀY';
@@ -4411,7 +4410,7 @@ class AppLocalizationsVi extends AppLocalizations {
   String get unlimitedConversations => 'Cuộc trò chuyện không giới hạn';
 
   @override
-  String get askOmiAnything => 'Hỏi cutstone record bất cứ điều gì về cuộc sống của bạn';
+  String get askOmiAnything => 'Hỏi memo bất cứ điều gì về cuộc sống của bạn';
 
   @override
   String get unlockOmiInfiniteMemory => 'Kỷ niệm không giới hạn';
@@ -6628,7 +6627,7 @@ class AppLocalizationsVi extends AppLocalizations {
   String get almostDone => 'Gần xong…';
 
   @override
-  String get omiSays => 'cutstone record nói';
+  String get omiSays => 'memo nói';
 
   @override
   String get analyzingYourData => 'Đang phân tích dữ liệu của bạn…';
@@ -8680,7 +8679,7 @@ class AppLocalizationsVi extends AppLocalizations {
   String get appleHealthFeatureChatTitle => 'Trò chuyện về sức khỏe của bạn';
 
   @override
-  String get appleHealthFeatureChatDesc => 'Hỏi cutstone record về số bước, giấc ngủ, nhịp tim và bài tập của bạn.';
+  String get appleHealthFeatureChatDesc => 'Hỏi memo về số bước, giấc ngủ, nhịp tim và bài tập của bạn.';
 
   @override
   String get appleHealthFeatureReadOnlyTitle => 'Quyền chỉ đọc';
@@ -8919,11 +8918,11 @@ class AppLocalizationsVi extends AppLocalizations {
   }
 
   @override
-  String get chatQuotaSubtitle => 'AI chat messages used with cutstone record this month.';
+  String get chatQuotaSubtitle => 'AI chat messages used with memo this month.';
 
   @override
   String get chatQuotaExceededReply =>
-      'Bạn đã đạt giới hạn hàng tháng. Nâng cấp để tiếp tục trò chuyện với cutstone record không giới hạn.';
+      'Bạn đã đạt giới hạn hàng tháng. Nâng cấp để tiếp tục trò chuyện với memo không giới hạn.';
 
   @override
   String get voiceResponseAudio => 'Đọc to phản hồi của cutstone record';
@@ -8959,7 +8958,7 @@ class AppLocalizationsVi extends AppLocalizations {
   String get voiceMode => 'Chế độ giọng nói';
 
   @override
-  String get quickActionAskOmi => 'Hỏi cutstone record bất cứ điều gì';
+  String get quickActionAskOmi => 'Hỏi memo bất cứ điều gì';
 
   @override
   String get record => 'Ghi âm';
@@ -9293,7 +9292,7 @@ class AppLocalizationsVi extends AppLocalizations {
   String get deviceOnboardingStartSpeaking => 'Bắt đầu nói…';
 
   @override
-  String get deviceOnboardingAskQuestionTitle => 'Hỏi cutstone record một câu';
+  String get deviceOnboardingAskQuestionTitle => 'Hỏi memo một câu';
 
   @override
   String get deviceOnboardingAskQuestionSubtitle => 'Nhấn nút một lần, nói câu hỏi của bạn, rồi nhấn lại khi xong';
@@ -10746,7 +10745,7 @@ class AppLocalizationsVi extends AppLocalizations {
   String get chatOfflineHint => 'Bạn đang ngoại tuyến. Hãy kết nối lại để gửi tin nhắn.';
 
   @override
-  String get chatReplyFailed => 'cutstone record không thể trả lời. Hãy kiểm tra kết nối và thử lại.';
+  String get chatReplyFailed => 'memo không thể trả lời. Hãy kiểm tra kết nối và thử lại.';
 
   @override
   String disableAppNamed(String appName) {
@@ -11187,7 +11186,7 @@ class AppLocalizationsVi extends AppLocalizations {
   }
 
   @override
-  String get deviceOnboardingVoiceReplyTitle => 'Nghe câu trả lời của cutstone record';
+  String get deviceOnboardingVoiceReplyTitle => 'Nghe câu trả lời của memo';
 
   @override
   String get deviceOnboardingVoiceReplySample =>
@@ -11206,8 +11205,7 @@ class AppLocalizationsVi extends AppLocalizations {
   String get deviceOnboardingAllSetDoublePressBadge => '2×';
 
   @override
-  String get deviceOnboardingVoiceReplySubtitle =>
-      'Khi bạn hỏi bằng nút, cutstone record có thể đọc to câu trả lời của nó.';
+  String get deviceOnboardingVoiceReplySubtitle => 'Khi bạn hỏi bằng nút, memo có thể đọc to câu trả lời của nó.';
 
   @override
   String get deviceOnboardingVoiceReplyPreviewIdle => 'Nghe câu trả lời cuối cùng của bạn';
@@ -11237,17 +11235,16 @@ class AppLocalizationsVi extends AppLocalizations {
   String get deviceOnboardingVoiceReplyAlwaysDescription => 'Sử dụng loa điện thoại khi không kết nối tai nghe.';
 
   @override
-  String get deviceOnboardingVoiceReplyStatusOff =>
-      'cutstone record sẽ giữ im lặng. Câu trả lời vẫn xuất hiện trong ứng dụng.';
+  String get deviceOnboardingVoiceReplyStatusOff => 'memo sẽ giữ im lặng. Câu trả lời vẫn xuất hiện trong ứng dụng.';
 
   @override
   String deviceOnboardingVoiceReplyStatusHeadphonesConnected(String device) {
-    return '$device đã kết nối. cutstone record sẽ phát biểu tại đây.';
+    return '$device đã kết nối. memo sẽ phát biểu tại đây.';
   }
 
   @override
   String get deviceOnboardingVoiceReplyStatusHeadphonesDisconnected =>
-      'Không có tai nghe được kết nối. cutstone record giữ im lặng cho đến khi bạn kết nối.';
+      'Không có tai nghe được kết nối. memo giữ im lặng cho đến khi bạn kết nối.';
 
   @override
   String deviceOnboardingVoiceReplyStatusAlwaysHeadphones(String device) {
@@ -11517,7 +11514,7 @@ class AppLocalizationsVi extends AppLocalizations {
   String get startFresh => 'Bắt đầu lại';
 
   @override
-  String get noPastChats => 'Các cuộc trò chuyện của bạn với cutstone record xuất hiện ở đây.';
+  String get noPastChats => 'Các cuộc trò chuyện của bạn với memo xuất hiện ở đây.';
 
   @override
   String get deleteChatQuestion => 'Xóa cuộc trò chuyện này?';
@@ -11529,7 +11526,7 @@ class AppLocalizationsVi extends AppLocalizations {
   String get deleteChat => 'Xóa cuộc trò chuyện';
 
   @override
-  String get appsAskWith => 'Hỏi cutstone record bằng';
+  String get appsAskWith => 'Hỏi memo bằng';
 
   @override
   String conversationsTodayCount(int count) {
@@ -12797,7 +12794,7 @@ class AppLocalizationsVi extends AppLocalizations {
 
   @override
   String chatAppsReadOnlyBanner(String app) {
-    return 'Chỉ đọc. Hãy trả lời cutstone record trong $app.';
+    return 'Chỉ đọc. Hãy trả lời memo trong $app.';
   }
 
   @override
@@ -12829,8 +12826,7 @@ class AppLocalizationsVi extends AppLocalizations {
   }
 
   @override
-  String get chatAppsConnectTelegramMessage =>
-      'cutstone record sẽ mở Telegram bằng một liên kết riêng chỉ dành cho bạn.';
+  String get chatAppsConnectTelegramMessage => 'memo sẽ mở Telegram bằng một liên kết riêng chỉ dành cho bạn.';
 
   @override
   String get chatAppsOpenMessages => 'Mở Tin nhắn';
@@ -12846,15 +12842,15 @@ class AppLocalizationsVi extends AppLocalizations {
 
   @override
   String get chatAppsConnectIMessageMessage =>
-      'Hãy gửi cho cutstone record một tin nhắn từ số bạn muốn dùng. Mã trong tin nhắn sẽ liên kết số đó với tài khoản của bạn.';
+      'Hãy gửi cho memo một tin nhắn từ số bạn muốn dùng. Mã trong tin nhắn sẽ liên kết số đó với tài khoản của bạn.';
 
   @override
   String get chatAppsWhatsAppMessage =>
-      'Chúng tôi đang làm việc để đưa cutstone record đến WhatsApp. Khi sẵn sàng, nó sẽ xuất hiện ở đây.';
+      'Chúng tôi đang làm việc để đưa memo đến WhatsApp. Khi sẵn sàng, nó sẽ xuất hiện ở đây.';
 
   @override
   String chatAppsNoChatsMessage(String app) {
-    return 'Các cuộc trò chuyện của bạn với cutstone record trong $app sẽ hiển thị ở đây.';
+    return 'Các cuộc trò chuyện của bạn với memo trong $app sẽ hiển thị ở đây.';
   }
 
   @override
@@ -12862,7 +12858,7 @@ class AppLocalizationsVi extends AppLocalizations {
 
   @override
   String chatAppsDisconnectMessage(String app) {
-    return 'cutstone record sẽ ngừng trả lời trong $app và xóa lịch sử trò chuyện đã lưu cho ứng dụng này. Các tin nhắn đã có trong $app vẫn ở nguyên đó.';
+    return 'memo sẽ ngừng trả lời trong $app và xóa lịch sử trò chuyện đã lưu cho ứng dụng này. Các tin nhắn đã có trong $app vẫn ở nguyên đó.';
   }
 
   @override
@@ -12871,10 +12867,10 @@ class AppLocalizationsVi extends AppLocalizations {
   }
 
   @override
-  String get chatAppsAddToContacts => 'Thêm cutstone record vào Danh bạ';
+  String get chatAppsAddToContacts => 'Thêm memo vào Danh bạ';
 
   @override
-  String get chatAppsProPerkContext => 'cutstone record nhớ ngữ cảnh trên mọi ứng dụng';
+  String get chatAppsProPerkContext => 'memo nhớ ngữ cảnh trên mọi ứng dụng';
 
   @override
   String get chatAppsWhatsAppMeantime => 'Telegram và iMessage đã dùng được ngay, với cùng ký ức và công việc.';
@@ -12900,7 +12896,7 @@ class AppLocalizationsVi extends AppLocalizations {
   String get chatAppsLoadFailedTitle => 'Không thể tải ứng dụng trò chuyện';
 
   @override
-  String get chatAppsInsights => 'Thông tin chi tiết từ cutstone record';
+  String get chatAppsInsights => 'Thông tin chi tiết từ memo';
 
   @override
   String chatAppsShowInAppOff(String app) {
@@ -12908,10 +12904,10 @@ class AppLocalizationsVi extends AppLocalizations {
   }
 
   @override
-  String get chatAppsProPerkText => 'Nhắn tin cho cutstone record từ Telegram và iMessage';
+  String get chatAppsProPerkText => 'Nhắn tin cho memo từ Telegram và iMessage';
 
   @override
-  String get chatAppsVoiceNotesSubtitle => 'Gửi ghi chú thoại và cutstone record sẽ trả lời.';
+  String get chatAppsVoiceNotesSubtitle => 'Gửi ghi chú thoại và memo sẽ trả lời.';
 
   @override
   String get chatAppsPartOfPro => 'Ứng dụng trò chuyện nằm trong gói cutstone record Pro';
@@ -12954,13 +12950,13 @@ class AppLocalizationsVi extends AppLocalizations {
 
   @override
   String get chatAppsTelegramPrivacyNote =>
-      'Telegram cũng lưu các cuộc trò chuyện của bạn với cutstone record. cutstone record chỉ trả lời bạn, không bao giờ trả lời người khác, và bạn có thể ngắt kết nối bất cứ lúc nào.';
+      'Telegram cũng lưu các cuộc trò chuyện của bạn với memo. memo chỉ trả lời bạn, không bao giờ trả lời người khác, và bạn có thể ngắt kết nối bất cứ lúc nào.';
 
   @override
   String get chatAppsProblemOffline => 'Bạn đang ngoại tuyến. Hãy kiểm tra kết nối và thử lại.';
 
   @override
-  String get chatAppsIMessageSubtitle => 'Nhắn tin cho cutstone record từ số điện thoại của bạn';
+  String get chatAppsIMessageSubtitle => 'Nhắn tin cho memo từ số điện thoại của bạn';
 
   @override
   String get chatAppsPrivateMemories => 'Giữ ký ức riêng tư trong ứng dụng';
@@ -12969,14 +12965,13 @@ class AppLocalizationsVi extends AppLocalizations {
   String get chatAppsConnectTelegramTitle => 'Kết nối Telegram';
 
   @override
-  String get chatAppsInsightsSubtitle =>
-      'Cho phép cutstone record gửi bản tóm tắt hoặc thông tin chi tiết cho bạn tại đây.';
+  String get chatAppsInsightsSubtitle => 'Cho phép memo gửi bản tóm tắt hoặc thông tin chi tiết cho bạn tại đây.';
 
   @override
   String get chatAppsTelegramWaiting => 'Đang chờ bạn chạm vào Bắt đầu trong Telegram…';
 
   @override
-  String get chatAppsEntrySubtitle => 'Trò chuyện với cutstone record ngay trong những ứng dụng bạn dùng hằng ngày.';
+  String get chatAppsEntrySubtitle => 'Trò chuyện với memo ngay trong những ứng dụng bạn dùng hằng ngày.';
 
   @override
   String chatAppsConnectedAs(String handle) {
@@ -12987,11 +12982,10 @@ class AppLocalizationsVi extends AppLocalizations {
   String get chatAppsProPerkSave => 'Lưu ký ức và quản lý công việc ngay trong cuộc trò chuyện';
 
   @override
-  String get chatAppsConnectIMessageTitle => 'Nhắn tin cho cutstone record để kết nối';
+  String get chatAppsConnectIMessageTitle => 'Nhắn tin cho memo để kết nối';
 
   @override
-  String get chatAppsWaitingMessage =>
-      'Gửi tin nhắn trong Tin nhắn. Màn hình này sẽ cập nhật ngay khi cutstone record nhận được.';
+  String get chatAppsWaitingMessage => 'Gửi tin nhắn trong Tin nhắn. Màn hình này sẽ cập nhật ngay khi memo nhận được.';
 
   @override
   String get chatAppsShowInApp => 'Hiển thị các cuộc trò chuyện này trong ứng dụng cutstone record';
@@ -13003,7 +12997,7 @@ class AppLocalizationsVi extends AppLocalizations {
   String get chatAppsNoMessages => 'Không có tin nhắn';
 
   @override
-  String get chatAppsHeroTitle => 'Trò chuyện với cutstone record ngay nơi bạn vẫn trò chuyện';
+  String get chatAppsHeroTitle => 'Trò chuyện với memo ngay nơi bạn vẫn trò chuyện';
 
   @override
   String get chatAppsEntryRowSubtitle => 'Telegram, iMessage và nhiều hơn nữa';
@@ -13017,16 +13011,16 @@ class AppLocalizationsVi extends AppLocalizations {
   String get chatAppsNotConnectedMessage => 'Ứng dụng trò chuyện này đã bị ngắt kết nối.';
 
   @override
-  String get chatAppsRepliesOnlyNote => 'cutstone record chỉ trả lời bạn. cutstone record không bao giờ nhắn trước.';
+  String get chatAppsRepliesOnlyNote => 'memo chỉ trả lời bạn. memo không bao giờ nhắn trước.';
 
   @override
   String chatAppsDisconnectFooter(String app) {
-    return 'Ngắt kết nối sẽ xóa lịch sử mà cutstone record lưu cho $app.';
+    return 'Ngắt kết nối sẽ xóa lịch sử mà memo lưu cho $app.';
   }
 
   @override
   String chatAppsReplyThereAnytime(String app) {
-    return 'Nhắn tin cho cutstone record trong $app bất cứ lúc nào.';
+    return 'Nhắn tin cho memo trong $app bất cứ lúc nào.';
   }
 
   @override
@@ -13043,7 +13037,7 @@ class AppLocalizationsVi extends AppLocalizations {
 
   @override
   String chatAppsChannelFooter(String app) {
-    return 'Các cuộc trò chuyện $app của bạn vẫn nằm trong $app. cutstone record vẫn biết những gì bạn đã nói trong ứng dụng và các ứng dụng trò chuyện khác của bạn.';
+    return 'Các cuộc trò chuyện $app của bạn vẫn nằm trong $app. memo vẫn biết những gì bạn đã nói trong ứng dụng và các ứng dụng trò chuyện khác của bạn.';
   }
 
   @override
@@ -13056,7 +13050,7 @@ class AppLocalizationsVi extends AppLocalizations {
   String get chatAppsProblemUnavailable => 'Ứng dụng trò chuyện chưa khả dụng cho tài khoản của bạn.';
 
   @override
-  String get chatAppsWhatOmiDoes => 'cutstone record làm gì trong ứng dụng trò chuyện';
+  String get chatAppsWhatOmiDoes => 'memo làm gì trong ứng dụng trò chuyện';
 
   @override
   String get chatAppsVoiceNotes => 'Ghi chú thoại';
@@ -13076,7 +13070,7 @@ class AppLocalizationsVi extends AppLocalizations {
   String get chatAppsWaitingTitle => 'Đang chờ tin nhắn của bạn';
 
   @override
-  String get chatAppsEntryTitle => 'Trò chuyện với cutstone record';
+  String get chatAppsEntryTitle => 'Trò chuyện với memo';
 
   @override
   String get chatAppsTelegramStepOpen => 'Chạm vào Mở Telegram bên dưới';
@@ -13091,14 +13085,14 @@ class AppLocalizationsVi extends AppLocalizations {
   }
 
   @override
-  String get chatAppsTelegramStepStart => 'Chạm vào Bắt đầu trong cuộc trò chuyện với cutstone record';
+  String get chatAppsTelegramStepStart => 'Chạm vào Bắt đầu trong cuộc trò chuyện với memo';
 
   @override
   String get chatAppsLocked => 'Cần cutstone record Pro';
 
   @override
   String chatAppsIMessageBody(String code) {
-    return 'Chào cutstone record, mã liên kết $code';
+    return 'Chào memo, mã liên kết $code';
   }
 
   @override
@@ -13137,7 +13131,7 @@ class AppLocalizationsVi extends AppLocalizations {
 
   @override
   String chatAppsIMessageTo(String address) {
-    return 'Đến: cutstone record · $address';
+    return 'Đến: memo · $address';
   }
 
   @override
@@ -13465,7 +13459,7 @@ class AppLocalizationsVi extends AppLocalizations {
   String get paywallTrialFeatureModels => 'Các mô hình AI mới nhất';
 
   @override
-  String get paywallTrialFeatureAsk => 'Unlimited Ask cutstone record';
+  String get paywallTrialFeatureAsk => 'Unlimited Ask memo';
 
   @override
   String get paywallTrialBilledMonthly => 'Thanh toán hàng tháng';
@@ -14583,7 +14577,7 @@ class AppLocalizationsVi extends AppLocalizations {
   String get deviceOnboardingAskNowTitle => 'Đặt câu hỏi của bạn';
 
   @override
-  String get deviceOnboardingAskNowSubtitle => 'Nói to lên. cutstone record đang lắng nghe.';
+  String get deviceOnboardingAskNowSubtitle => 'Nói to lên. memo đang lắng nghe.';
 
   @override
   String get deviceOnboardingPressAgainHint => 'Xong chưa? Nhấn nút lần nữa để gửi.';
@@ -14958,7 +14952,7 @@ class AppLocalizationsVi extends AppLocalizations {
 
   @override
   String chatAppsWaitingMessageIn(String app) {
-    return 'Gửi tin nhắn trong $app. Màn hình này sẽ cập nhật ngay khi cutstone record nhận được.';
+    return 'Gửi tin nhắn trong $app. Màn hình này sẽ cập nhật ngay khi memo nhận được.';
   }
 
   @override

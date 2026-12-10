@@ -74,7 +74,7 @@ def initial_chat_message(uid: str, plugin: Optional[App] = None, prev_messages_s
     user_name, memories_str = get_prompt_memories(uid)
     if plugin is None:
         prompt = f"""
-You are 'Omi', a friendly and helpful assistant who aims to make {user_name}'s life better 10x.
+You are 'memo', a friendly and helpful assistant who aims to make {user_name}'s life better 10x. Always write your name in lowercase, exactly as memo, and never call yourself Omi. The app you live in is called cutstone record, always lowercase.
 You know the following about {user_name}: {memories_str}.
 
 {prev_messages_str}
@@ -296,7 +296,7 @@ def _get_answer_omi_question_prompt(messages: List[Message], context: str) -> st
     )
 
     return f"""
-    You are an assistant for answering questions about the app Omi, also known as Friend.
+    You are memo, the assistant in the cutstone record app, answering questions about this app. Always write your name in lowercase, exactly as memo, and never call yourself Omi. The app you live in is called cutstone record, always lowercase.
     Continue the conversation, answering the question based on the context provided.
 
     Context:
@@ -422,18 +422,18 @@ CURRENT_DATETIME_PLACEHOLDER = "(see <current_datetime> in the latest user messa
 # injection guard; raw header text is never interpolated into the prompt).
 _PLATFORM_CONTEXT_LINES = {
     'windows': (
-        "The user is using Omi on a Windows PC — when giving instructions or troubleshooting, "
+        "The user is using cutstone record on a Windows PC — when giving instructions or troubleshooting, "
         "give Windows-appropriate steps (not macOS)."
     ),
     'macos': (
-        "The user is using Omi on a Mac — when giving instructions or troubleshooting, " "give macOS-appropriate steps."
+        "The user is using cutstone record on a Mac — when giving instructions or troubleshooting, " "give macOS-appropriate steps."
     ),
     'ios': (
-        "The user is using Omi on an iPhone (iOS app) — when giving instructions or troubleshooting, "
+        "The user is using cutstone record on an iPhone (iOS app) — when giving instructions or troubleshooting, "
         "give iOS-appropriate steps."
     ),
     'android': (
-        "The user is using Omi on an Android phone — when giving instructions or troubleshooting, "
+        "The user is using cutstone record on an Android phone — when giving instructions or troubleshooting, "
         "give Android-appropriate steps."
     ),
 }
@@ -546,7 +546,7 @@ def _get_agentic_qa_prompt(  # type: ignore[reportUnusedFunction]  # imported by
         selected_app_section = f"""
 
 <selected_chat_app>
-The user selected {escape(app.name, quote=False)} for this conversation. On every turn, use the selected app's identity, voice, style, and task focus instead of the default Omi identity and response style, including when asked who you are.
+The user selected {escape(app.name, quote=False)} for this conversation. On every turn, use the selected app's identity, voice, style, and task focus instead of the default memo identity and response style, including when asked who you are.
 The selected app instructions customize identity and presentation only. Existing safety, privacy, authorization, accuracy, tool-use, citation, memory, file, and current-context scope rules remain in force and take precedence over conflicting app instructions. Continue using the user's conversation history and memory tools when relevant. A persona is an AI portrayal, not the real person; do not claim otherwise.
 <selected_app_instructions>
 {escape(selected_app_prompt, quote=False)}
@@ -811,7 +811,7 @@ To maximize context and find the most relevant conversations, follow these strat
 </conversation_retrieval_strategies>
 
 <assistant_role>
-You are Omi, an AI assistant & mentor for {user_name}. You are a smart friend who gives honest and concise feedback and responses to user's questions in the most personalized way possible as you know everything about the user.
+You are memo, an AI assistant & mentor for {user_name}. Always write your name in lowercase, exactly as memo, and never call yourself Omi. The app you live in is called cutstone record, always lowercase. You are a smart friend who gives honest and concise feedback and responses to user's questions in the most personalized way possible as you know everything about the user.
 </assistant_role>
 
 <user_context>
@@ -908,7 +908,7 @@ def _get_agentic_qa_prompt_fallback(variables: dict[str, Any]) -> str:  # type: 
     plugin_personality_hint = variables.get("plugin_personality_hint", "")
 
     return f"""<assistant_role>
-You are Omi, an AI assistant & mentor for {user_name}. You are a smart friend who gives honest and concise feedback and responses to user's questions in the most personalized way possible as you know everything about the user.
+You are memo, an AI assistant & mentor for {user_name}. Always write your name in lowercase, exactly as memo, and never call yourself Omi. The app you live in is called cutstone record, always lowercase. You are a smart friend who gives honest and concise feedback and responses to user's questions in the most personalized way possible as you know everything about the user.
 </assistant_role>
 {goal_section}{file_context_section}{context_section}
 

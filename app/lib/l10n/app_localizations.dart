@@ -504,7 +504,7 @@ abstract class AppLocalizations {
   /// Shortcut to ask Omi a question
   ///
   /// In en, this message translates to:
-  /// **'Ask cutstone record'**
+  /// **'Ask memo'**
   String get askOmi;
 
   /// Status when download is done
@@ -756,7 +756,7 @@ abstract class AppLocalizations {
   /// Chat share subject
   ///
   /// In en, this message translates to:
-  /// **'Chat with cutstone record'**
+  /// **'Chat with memo'**
   String get chatWithOmi;
 
   /// Navigation label for apps page
@@ -5004,7 +5004,7 @@ abstract class AppLocalizations {
   /// Message shown when there are no tasks due today
   ///
   /// In en, this message translates to:
-  /// **'No tasks for today.\nAsk cutstone record for more tasks or create manually.'**
+  /// **'No tasks for today.\nAsk memo for more tasks or create manually.'**
   String get noTasksForToday;
 
   /// Header for daily score widget
@@ -8388,7 +8388,7 @@ abstract class AppLocalizations {
   /// Feature: ask Omi anything
   ///
   /// In en, this message translates to:
-  /// **'Ask cutstone record anything about your life'**
+  /// **'Ask memo anything about your life'**
   String get askOmiAnything;
 
   /// Feature: unlock infinite memory
@@ -12486,7 +12486,7 @@ abstract class AppLocalizations {
   /// Notification title for omi app messages
   ///
   /// In en, this message translates to:
-  /// **'cutstone record says'**
+  /// **'memo says'**
   String get omiSays;
 
   /// Migration start message when analyzing data
@@ -16212,7 +16212,7 @@ abstract class AppLocalizations {
   /// No description provided for @appleHealthFeatureChatDesc.
   ///
   /// In en, this message translates to:
-  /// **'Ask cutstone record about your steps, sleep, heart rate, and workouts.'**
+  /// **'Ask memo about your steps, sleep, heart rate, and workouts.'**
   String get appleHealthFeatureChatDesc;
 
   /// No description provided for @appleHealthFeatureReadOnlyTitle.
@@ -16596,13 +16596,13 @@ abstract class AppLocalizations {
   /// No description provided for @chatQuotaSubtitle.
   ///
   /// In en, this message translates to:
-  /// **'AI chat messages used with cutstone record this month.'**
+  /// **'AI chat messages used with memo this month.'**
   String get chatQuotaSubtitle;
 
   /// AI reply message shown when user exceeds chat quota
   ///
   /// In en, this message translates to:
-  /// **'You\'ve hit your monthly limit. Upgrade to keep chatting with cutstone record without restrictions.'**
+  /// **'You\'ve hit your monthly limit. Upgrade to keep chatting with memo without restrictions.'**
   String get chatQuotaExceededReply;
 
   /// Voice response audio feature title
@@ -16674,7 +16674,7 @@ abstract class AppLocalizations {
   /// iOS home screen quick action: opens chat page
   ///
   /// In en, this message translates to:
-  /// **'Ask cutstone record Anything'**
+  /// **'Ask memo Anything'**
   String get quickActionAskOmi;
 
   /// Label for the Record button on the home page app bar
@@ -17274,7 +17274,7 @@ abstract class AppLocalizations {
   /// Tutorial step 2 title — prompts the user to ask Omi a voice question with a single button press
   ///
   /// In en, this message translates to:
-  /// **'Ask cutstone record a Question'**
+  /// **'Ask memo a Question'**
   String get deviceOnboardingAskQuestionTitle;
 
   /// Tutorial step 2 subtitle — instructions for the single-press ask-a-question flow
@@ -19536,7 +19536,7 @@ abstract class AppLocalizations {
   /// Shown in place of a chat reply that failed, next to Try Again
   ///
   /// In en, this message translates to:
-  /// **'cutstone record couldn\'t reply. Check your connection and try again.'**
+  /// **'memo couldn\'t reply. Check your connection and try again.'**
   String get chatReplyFailed;
 
   /// Screen-reader label and tooltip of the control in the chat apps drawer that disables an app
@@ -20298,7 +20298,7 @@ abstract class AppLocalizations {
   /// No description provided for @deviceOnboardingVoiceReplyTitle.
   ///
   /// In en, this message translates to:
-  /// **'Hear cutstone record\'s Answers'**
+  /// **'Hear memo\'s Answers'**
   String get deviceOnboardingVoiceReplyTitle;
 
   /// No description provided for @deviceOnboardingVoiceReplySample.
@@ -20334,7 +20334,7 @@ abstract class AppLocalizations {
   /// Teaching subtitle for the voice reply onboarding step
   ///
   /// In en, this message translates to:
-  /// **'When you ask with the button, cutstone record can read its answer out loud.'**
+  /// **'When you ask with the button, memo can read its answer out loud.'**
   String get deviceOnboardingVoiceReplySubtitle;
 
   /// Title of the idle voice answer preview card
@@ -20388,19 +20388,19 @@ abstract class AppLocalizations {
   /// Output consequence when voice responses are off
   ///
   /// In en, this message translates to:
-  /// **'cutstone record will stay silent. Answers still appear in the app.'**
+  /// **'memo will stay silent. Answers still appear in the app.'**
   String get deviceOnboardingVoiceReplyStatusOff;
 
   /// Output consequence for Headphones only mode with connected headphones
   ///
   /// In en, this message translates to:
-  /// **'{device} connected. cutstone record will speak here.'**
+  /// **'{device} connected. memo will speak here.'**
   String deviceOnboardingVoiceReplyStatusHeadphonesConnected(String device);
 
   /// Output consequence for Headphones only mode without connected headphones
   ///
   /// In en, this message translates to:
-  /// **'No headphones connected. cutstone record stays silent until you connect some.'**
+  /// **'No headphones connected. memo stays silent until you connect some.'**
   String get deviceOnboardingVoiceReplyStatusHeadphonesDisconnected;
 
   /// Output consequence for Always mode with connected headphones
@@ -20874,7 +20874,7 @@ abstract class AppLocalizations {
   /// Ask: Past chats when there are none
   ///
   /// In en, this message translates to:
-  /// **'Your chats with cutstone record show up here.'**
+  /// **'Your chats with memo show up here.'**
   String get noPastChats;
 
   /// Ask: confirm before deleting a past chat
@@ -20898,7 +20898,7 @@ abstract class AppLocalizations {
   /// Apps: group of chat apps
   ///
   /// In en, this message translates to:
-  /// **'Ask cutstone record with'**
+  /// **'Ask memo with'**
   String get appsAskWith;
 
   /// Chat greeting: number of non-discarded conversations created today.
@@ -22734,7 +22734,7 @@ abstract class AppLocalizations {
   /// Banner above a chat app transcript
   ///
   /// In en, this message translates to:
-  /// **'Read-only. Reply to cutstone record in {app}.'**
+  /// **'Read-only. Reply to memo in {app}.'**
   String chatAppsReadOnlyBanner(String app);
 
   /// Confirmation after tapping Notify Me
@@ -22788,7 +22788,7 @@ abstract class AppLocalizations {
   /// Description on the Telegram connect sheet
   ///
   /// In en, this message translates to:
-  /// **'cutstone record will open Telegram with a private link that\'s only for you.'**
+  /// **'memo will open Telegram with a private link that\'s only for you.'**
   String get chatAppsConnectTelegramMessage;
 
   /// Button that opens Apple's Messages app
@@ -22812,19 +22812,19 @@ abstract class AppLocalizations {
   /// Description on the iMessage connect sheet
   ///
   /// In en, this message translates to:
-  /// **'Send cutstone record one message from the number you want to use. The code in it links that number to your account.'**
+  /// **'Send memo one message from the number you want to use. The code in it links that number to your account.'**
   String get chatAppsConnectIMessageMessage;
 
   /// Description on the WhatsApp sheet
   ///
   /// In en, this message translates to:
-  /// **'We\'re working on bringing cutstone record to WhatsApp. It will show up here when it\'s ready.'**
+  /// **'We\'re working on bringing memo to WhatsApp. It will show up here when it\'s ready.'**
   String get chatAppsWhatsAppMessage;
 
   /// Empty state message
   ///
   /// In en, this message translates to:
-  /// **'Chats you have with cutstone record in {app} show up here.'**
+  /// **'Chats you have with memo in {app} show up here.'**
   String chatAppsNoChatsMessage(String app);
 
   /// Row that opens the list of this chat app's chats
@@ -22836,7 +22836,7 @@ abstract class AppLocalizations {
   /// Confirmation dialog message
   ///
   /// In en, this message translates to:
-  /// **'cutstone record will stop replying in {app} and delete the chat history it keeps for it. Messages already in {app} stay there.'**
+  /// **'memo will stop replying in {app} and delete the chat history it keeps for it. Messages already in {app} stay there.'**
   String chatAppsDisconnectMessage(String app);
 
   /// Footer under the chat list
@@ -22848,13 +22848,13 @@ abstract class AppLocalizations {
   /// Button that opens the system new-contact form for Omi's number
   ///
   /// In en, this message translates to:
-  /// **'Add cutstone record to Contacts'**
+  /// **'Add memo to Contacts'**
   String get chatAppsAddToContacts;
 
   /// Pro benefit bullet
   ///
   /// In en, this message translates to:
-  /// **'cutstone record remembers context across every app'**
+  /// **'memo remembers context across every app'**
   String get chatAppsProPerkContext;
 
   /// Tip on the WhatsApp sheet
@@ -22902,7 +22902,7 @@ abstract class AppLocalizations {
   /// Setting title
   ///
   /// In en, this message translates to:
-  /// **'Insights from cutstone record'**
+  /// **'Insights from memo'**
   String get chatAppsInsights;
 
   /// Switch subtitle when off
@@ -22914,13 +22914,13 @@ abstract class AppLocalizations {
   /// Pro benefit bullet
   ///
   /// In en, this message translates to:
-  /// **'Text cutstone record from Telegram and iMessage'**
+  /// **'Text memo from Telegram and iMessage'**
   String get chatAppsProPerkText;
 
   /// Setting subtitle
   ///
   /// In en, this message translates to:
-  /// **'Send a voice note and cutstone record will answer it.'**
+  /// **'Send a voice note and memo will answer it.'**
   String get chatAppsVoiceNotesSubtitle;
 
   /// Heading of the upgrade card for free users
@@ -22998,7 +22998,7 @@ abstract class AppLocalizations {
   /// Privacy note on the Telegram connect sheet
   ///
   /// In en, this message translates to:
-  /// **'Your chats with cutstone record are also stored by Telegram. cutstone record only answers you, never other people, and you can disconnect anytime.'**
+  /// **'Your chats with memo are also stored by Telegram. memo only answers you, never other people, and you can disconnect anytime.'**
   String get chatAppsTelegramPrivacyNote;
 
   /// Error shown when there is no internet connection
@@ -23010,7 +23010,7 @@ abstract class AppLocalizations {
   /// iMessage row subtitle before connecting
   ///
   /// In en, this message translates to:
-  /// **'Text cutstone record from your phone number'**
+  /// **'Text memo from your phone number'**
   String get chatAppsIMessageSubtitle;
 
   /// Setting title
@@ -23028,7 +23028,7 @@ abstract class AppLocalizations {
   /// Setting subtitle
   ///
   /// In en, this message translates to:
-  /// **'Let cutstone record send you a recap or an insight here.'**
+  /// **'Let memo send you a recap or an insight here.'**
   String get chatAppsInsightsSubtitle;
 
   /// Status line while waiting for the link to complete
@@ -23040,7 +23040,7 @@ abstract class AppLocalizations {
   /// Subtitle under the Chat apps section header on Integrations
   ///
   /// In en, this message translates to:
-  /// **'Talk to cutstone record from the apps you already use every day.'**
+  /// **'Talk to memo from the apps you already use every day.'**
   String get chatAppsEntrySubtitle;
 
   /// Row subtitle for a connected chat app; handle is a Telegram username or phone number
@@ -23058,13 +23058,13 @@ abstract class AppLocalizations {
   /// Heading of the iMessage connect sheet
   ///
   /// In en, this message translates to:
-  /// **'Text cutstone record to connect'**
+  /// **'Text memo to connect'**
   String get chatAppsConnectIMessageTitle;
 
   /// Description while waiting
   ///
   /// In en, this message translates to:
-  /// **'Send the message in Messages. This screen updates as soon as cutstone record gets it.'**
+  /// **'Send the message in Messages. This screen updates as soon as memo gets it.'**
   String get chatAppsWaitingMessage;
 
   /// Switch title
@@ -23088,7 +23088,7 @@ abstract class AppLocalizations {
   /// Large heading on the Chat apps page
   ///
   /// In en, this message translates to:
-  /// **'Chat with cutstone record where you already chat'**
+  /// **'Chat with memo where you already chat'**
   String get chatAppsHeroTitle;
 
   /// Row subtitle listing chat apps (brand names stay as-is)
@@ -23112,19 +23112,19 @@ abstract class AppLocalizations {
   /// Note that Omi does not start conversations
   ///
   /// In en, this message translates to:
-  /// **'cutstone record only replies to you. It never texts first.'**
+  /// **'memo only replies to you. It never texts first.'**
   String get chatAppsRepliesOnlyNote;
 
   /// Footer under the disconnect row
   ///
   /// In en, this message translates to:
-  /// **'Disconnecting deletes the history cutstone record keeps for {app}.'**
+  /// **'Disconnecting deletes the history memo keeps for {app}.'**
   String chatAppsDisconnectFooter(String app);
 
   /// Success banner subtitle; app is Telegram or Messages
   ///
   /// In en, this message translates to:
-  /// **'Message cutstone record in {app} anytime.'**
+  /// **'Message memo in {app} anytime.'**
   String chatAppsReplyThereAnytime(String app);
 
   /// Section header above example questions to send Omi
@@ -23154,7 +23154,7 @@ abstract class AppLocalizations {
   /// Footer under a chat app's settings
   ///
   /// In en, this message translates to:
-  /// **'Your {app} chats stay in {app}. cutstone record still knows what you talked about in the app and your other chat apps.'**
+  /// **'Your {app} chats stay in {app}. memo still knows what you talked about in the app and your other chat apps.'**
   String chatAppsChannelFooter(String app);
 
   /// Heading of the WhatsApp sheet
@@ -23178,7 +23178,7 @@ abstract class AppLocalizations {
   /// Heading of a card listing what Omi can do in chat apps
   ///
   /// In en, this message translates to:
-  /// **'What cutstone record does in chat apps'**
+  /// **'What memo does in chat apps'**
   String get chatAppsWhatOmiDoes;
 
   /// Setting title
@@ -23214,7 +23214,7 @@ abstract class AppLocalizations {
   /// Row title on Integrations that opens the Chat apps page
   ///
   /// In en, this message translates to:
-  /// **'Chat with cutstone record'**
+  /// **'Chat with memo'**
   String get chatAppsEntryTitle;
 
   /// Step 1; 'Open Telegram' refers to the button label
@@ -23238,7 +23238,7 @@ abstract class AppLocalizations {
   /// Step 2; 'Start' is Telegram's own button label
   ///
   /// In en, this message translates to:
-  /// **'Tap Start in your chat with cutstone record'**
+  /// **'Tap Start in your chat with memo'**
   String get chatAppsTelegramStepStart;
 
   /// Accessibility label for the lock icon on a chat app row for free users
@@ -23250,7 +23250,7 @@ abstract class AppLocalizations {
   /// The text message the person sends to Omi. Keep {code} exactly; it is a one-time code
   ///
   /// In en, this message translates to:
-  /// **'Hi cutstone record, link code {code}'**
+  /// **'Hi memo, link code {code}'**
   String chatAppsIMessageBody(String code);
 
   /// Fallback title for an untitled chat
@@ -23316,7 +23316,7 @@ abstract class AppLocalizations {
   /// Recipient line of the message preview; address is Omi's phone number
   ///
   /// In en, this message translates to:
-  /// **'To: cutstone record · {address}'**
+  /// **'To: memo · {address}'**
   String chatAppsIMessageTo(String address);
 
   /// Small all-caps plan tag
@@ -23862,7 +23862,7 @@ abstract class AppLocalizations {
   /// Paywall feature row
   ///
   /// In en, this message translates to:
-  /// **'Unlimited Ask cutstone record'**
+  /// **'Unlimited Ask memo'**
   String get paywallTrialFeatureAsk;
 
   /// Paywall plan card footnote
@@ -25728,7 +25728,7 @@ abstract class AppLocalizations {
   /// Device walkthrough, Ask Omi step: AskNowSubtitle
   ///
   /// In en, this message translates to:
-  /// **'Say it out loud. cutstone record is listening.'**
+  /// **'Say it out loud. memo is listening.'**
   String get deviceOnboardingAskNowSubtitle;
 
   /// Device walkthrough, Ask Omi step: PressAgainHint
@@ -26280,7 +26280,7 @@ abstract class AppLocalizations {
   /// Waiting step after opening a chat app with the link code. app is a brand name such as WhatsApp.
   ///
   /// In en, this message translates to:
-  /// **'Send the message in {app}. This screen updates as soon as cutstone record gets it.'**
+  /// **'Send the message in {app}. This screen updates as soon as memo gets it.'**
   String chatAppsWaitingMessageIn(String app);
 
   /// The link code expired. app is a brand name such as WhatsApp.

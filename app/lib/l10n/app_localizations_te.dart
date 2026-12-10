@@ -171,7 +171,7 @@ class AppLocalizationsTe extends AppLocalizations {
   String get couldNotAccessFile => 'ఎంచుకున్న ఫైల్‌ను యాక్సెస్ చేయలేకపోయాము';
 
   @override
-  String get askOmi => 'cutstone recordని అడగండి';
+  String get askOmi => 'memoని అడగండి';
 
   @override
   String get done => 'పూర్తి';
@@ -301,7 +301,7 @@ class AppLocalizationsTe extends AppLocalizations {
   String get maxFilesLimit => 'మీరు ఒక సమయంలో 4 ఫైల్‌లను మాత్రమే అప్‌లోడ్ చేయవచ్చు';
 
   @override
-  String get chatWithOmi => 'cutstone recordతో చ్యాట్ చేయండి';
+  String get chatWithOmi => 'memoతో చ్యాట్ చేయండి';
 
   @override
   String get apps => 'అనువర్తనాలు';
@@ -2600,8 +2600,7 @@ class AppLocalizationsTe extends AppLocalizations {
   String get showAll => 'అందరూ చూపించు';
 
   @override
-  String get noTasksForToday =>
-      'ఈ రోజుకు పనులు లేవు.\ncutstone record నుండి మరిన్ని పనులను అడగండి లేదా మానవీయంగా సృష్టించండి.';
+  String get noTasksForToday => 'ఈ రోజుకు పనులు లేవు.\nmemo నుండి మరిన్ని పనులను అడగండి లేదా మానవీయంగా సృష్టించండి.';
 
   @override
   String get dailyScore => 'రోజువారీ స్కోర్';
@@ -4431,7 +4430,7 @@ class AppLocalizationsTe extends AppLocalizations {
   String get unlimitedConversations => 'అన్‌లిమిటెడ్ సంభాషణలు';
 
   @override
-  String get askOmiAnything => 'మీ జీవితం గురించి cutstone record కి ఏదైనా అడగండి';
+  String get askOmiAnything => 'మీ జీవితం గురించి memo కి ఏదైనా అడగండి';
 
   @override
   String get unlockOmiInfiniteMemory => 'అపరిమిత జ్ఞాపకాలు';
@@ -6665,7 +6664,7 @@ class AppLocalizationsTe extends AppLocalizations {
   String get almostDone => 'దాదాపు పూర్తియైంది…';
 
   @override
-  String get omiSays => 'cutstone record చెప్పింది';
+  String get omiSays => 'memo చెప్పింది';
 
   @override
   String get analyzingYourData => 'మీ డేటాను విశ్లేషించుచున్నారు…';
@@ -8731,8 +8730,7 @@ class AppLocalizationsTe extends AppLocalizations {
   String get appleHealthFeatureChatTitle => 'మీ ఆరోగ్యం గురించి చాట్ చేయండి';
 
   @override
-  String get appleHealthFeatureChatDesc =>
-      'cutstone record ను మీ అడుగులు, నిద్ర, గుండె రేటు మరియు వర్కవుట్‌ల గురించి అడగండి.';
+  String get appleHealthFeatureChatDesc => 'memo ను మీ అడుగులు, నిద్ర, గుండె రేటు మరియు వర్కవుట్‌ల గురించి అడగండి.';
 
   @override
   String get appleHealthFeatureReadOnlyTitle => 'చదవడానికి మాత్రమే యాక్సెస్';
@@ -8970,11 +8968,11 @@ class AppLocalizationsTe extends AppLocalizations {
   }
 
   @override
-  String get chatQuotaSubtitle => 'AI chat messages used with cutstone record this month.';
+  String get chatQuotaSubtitle => 'AI chat messages used with memo this month.';
 
   @override
   String get chatQuotaExceededReply =>
-      'మీరు మీ నెలవారీ పరిమితిని చేరుకున్నారు. పరిమితులు లేకుండా cutstone record తో చాట్ కొనసాగించడానికి అప్‌గ్రేడ్ చేయండి.';
+      'మీరు మీ నెలవారీ పరిమితిని చేరుకున్నారు. పరిమితులు లేకుండా memo తో చాట్ కొనసాగించడానికి అప్‌గ్రేడ్ చేయండి.';
 
   @override
   String get voiceResponseAudio => 'cutstone record ప్రతిస్పందనను బిగ్గరగా చదవండి';
@@ -9010,7 +9008,7 @@ class AppLocalizationsTe extends AppLocalizations {
   String get voiceMode => 'వాయిస్ మోడ్';
 
   @override
-  String get quickActionAskOmi => 'cutstone record ని ఏమైనా అడగండి';
+  String get quickActionAskOmi => 'memo ని ఏమైనా అడగండి';
 
   @override
   String get record => 'రికార్డ్';
@@ -9345,7 +9343,7 @@ class AppLocalizationsTe extends AppLocalizations {
   String get deviceOnboardingStartSpeaking => 'మాట్లాడటం ప్రారంభించండి…';
 
   @override
-  String get deviceOnboardingAskQuestionTitle => 'cutstone recordని ఒక ప్రశ్న అడగండి';
+  String get deviceOnboardingAskQuestionTitle => 'memoని ఒక ప్రశ్న అడగండి';
 
   @override
   String get deviceOnboardingAskQuestionSubtitle => 'బటన్‌ను ఒకసారి నొక్కి, మీ ప్రశ్న అడిగి, పూర్తయ్యాక మళ్లీ నొక్కండి';
@@ -10801,8 +10799,7 @@ class AppLocalizationsTe extends AppLocalizations {
   String get chatOfflineHint => 'మీరు ఆఫ్‌లైన్‌లో ఉన్నారు. సందేశాలు పంపడానికి మళ్లీ కనెక్ట్ అవ్వండి.';
 
   @override
-  String get chatReplyFailed =>
-      'cutstone record సమాధానం ఇవ్వలేకపోయింది. మీ కనెక్షన్‌ను తనిఖీ చేసి మళ్లీ ప్రయత్నించండి.';
+  String get chatReplyFailed => 'memo సమాధానం ఇవ్వలేకపోయింది. మీ కనెక్షన్‌ను తనిఖీ చేసి మళ్లీ ప్రయత్నించండి.';
 
   @override
   String disableAppNamed(String appName) {
@@ -11243,7 +11240,7 @@ class AppLocalizationsTe extends AppLocalizations {
   }
 
   @override
-  String get deviceOnboardingVoiceReplyTitle => 'cutstone record సమాధానాలను వినండి';
+  String get deviceOnboardingVoiceReplyTitle => 'memo సమాధానాలను వినండి';
 
   @override
   String get deviceOnboardingVoiceReplySample => 'అర్థమైంది. మీ తదుపరి సమావేశం ఇరవై నిమిషాల్లో ప్రారంభమవుతుంది.';
@@ -11261,8 +11258,7 @@ class AppLocalizationsTe extends AppLocalizations {
   String get deviceOnboardingAllSetDoublePressBadge => '2×';
 
   @override
-  String get deviceOnboardingVoiceReplySubtitle =>
-      'మీరు బటన్‌తో అడిగినప్పుడు, cutstone record దాని సమాధానాన్ని బిగ్గరగా చదవగలదు.';
+  String get deviceOnboardingVoiceReplySubtitle => 'మీరు బటన్‌తో అడిగినప్పుడు, memo దాని సమాధానాన్ని బిగ్గరగా చదవగలదు.';
 
   @override
   String get deviceOnboardingVoiceReplyPreviewIdle => 'మీ చివరి సమాధానం వినండి';
@@ -11293,17 +11289,16 @@ class AppLocalizationsTe extends AppLocalizations {
       'హెడ్‌ఫోన్‌లు కనెక్ట్ కానప్పుడు ఫోన్ స్పీకర్‌ని ఉపయోగిస్తుంది.';
 
   @override
-  String get deviceOnboardingVoiceReplyStatusOff =>
-      'cutstone record మౌనంగా ఉంటుంది. సమాధానాలు ఇప్పటికీ యాప్‌లో కనిపిస్తాయి.';
+  String get deviceOnboardingVoiceReplyStatusOff => 'memo మౌనంగా ఉంటుంది. సమాధానాలు ఇప్పటికీ యాప్‌లో కనిపిస్తాయి.';
 
   @override
   String deviceOnboardingVoiceReplyStatusHeadphonesConnected(String device) {
-    return '$device కనెక్ట్ చేయబడింది. cutstone record ఇక్కడ మాట్లాడతారు.';
+    return '$device కనెక్ట్ చేయబడింది. memo ఇక్కడ మాట్లాడతారు.';
   }
 
   @override
   String get deviceOnboardingVoiceReplyStatusHeadphonesDisconnected =>
-      'హెడ్‌ఫోన్‌లు కనెక్ట్ కాలేదు. మీరు కొన్నింటిని కనెక్ట్ చేసే వరకు cutstone record నిశ్శబ్దంగా ఉంటుంది.';
+      'హెడ్‌ఫోన్‌లు కనెక్ట్ కాలేదు. మీరు కొన్నింటిని కనెక్ట్ చేసే వరకు memo నిశ్శబ్దంగా ఉంటుంది.';
 
   @override
   String deviceOnboardingVoiceReplyStatusAlwaysHeadphones(String device) {
@@ -11573,7 +11568,7 @@ class AppLocalizationsTe extends AppLocalizations {
   String get startFresh => 'కొత్తగా మొదలుపెట్టండి';
 
   @override
-  String get noPastChats => 'cutstone record తో మీ చాట్‌లు ఇక్కడ కనిపిస్తాయి.';
+  String get noPastChats => 'memo తో మీ చాట్‌లు ఇక్కడ కనిపిస్తాయి.';
 
   @override
   String get deleteChatQuestion => 'ఈ చాట్‌ను తొలగించాలా?';
@@ -11585,7 +11580,7 @@ class AppLocalizationsTe extends AppLocalizations {
   String get deleteChat => 'చాట్ తొలగించండి';
 
   @override
-  String get appsAskWith => 'వీటితో cutstone record ని అడగండి';
+  String get appsAskWith => 'వీటితో memo ని అడగండి';
 
   @override
   String conversationsTodayCount(int count) {
@@ -12856,7 +12851,7 @@ class AppLocalizationsTe extends AppLocalizations {
 
   @override
   String chatAppsReadOnlyBanner(String app) {
-    return 'చదవడానికి-మాత్రమే. cutstone recordకి $appలో సమాధానమివ్వండి.';
+    return 'చదవడానికి-మాత్రమే. memoకి $appలో సమాధానమివ్వండి.';
   }
 
   @override
@@ -12888,8 +12883,7 @@ class AppLocalizationsTe extends AppLocalizations {
   }
 
   @override
-  String get chatAppsConnectTelegramMessage =>
-      'cutstone record మీకు మాత్రమే ఉద్దేశించిన ప్రైవేట్ లింక్‌తో Telegram తెరుస్తుంది.';
+  String get chatAppsConnectTelegramMessage => 'memo మీకు మాత్రమే ఉద్దేశించిన ప్రైవేట్ లింక్‌తో Telegram తెరుస్తుంది.';
 
   @override
   String get chatAppsOpenMessages => 'సందేశాలు తెరవండి';
@@ -12905,15 +12899,15 @@ class AppLocalizationsTe extends AppLocalizations {
 
   @override
   String get chatAppsConnectIMessageMessage =>
-      'మీరు వాడాలనుకునే నంబర్ నుండి cutstone recordకి ఒక మెసేజ్ పంపండి. అందులోని కోడ్ ఆ నంబర్‌ను మీ ఖాతాకు లింక్ చేస్తుంది.';
+      'మీరు వాడాలనుకునే నంబర్ నుండి memoకి ఒక మెసేజ్ పంపండి. అందులోని కోడ్ ఆ నంబర్‌ను మీ ఖాతాకు లింక్ చేస్తుంది.';
 
   @override
   String get chatAppsWhatsAppMessage =>
-      'cutstone recordని WhatsAppకు తీసుకురావడానికి కృషి చేస్తున్నాం. సిద్ధమైనప్పుడు ఇక్కడ కనిపిస్తుంది.';
+      'memoని WhatsAppకు తీసుకురావడానికి కృషి చేస్తున్నాం. సిద్ధమైనప్పుడు ఇక్కడ కనిపిస్తుంది.';
 
   @override
   String chatAppsNoChatsMessage(String app) {
-    return '$appలో cutstone recordతో మీరు చేసే చాట్‌లు ఇక్కడ కనిపిస్తాయి.';
+    return '$appలో memoతో మీరు చేసే చాట్‌లు ఇక్కడ కనిపిస్తాయి.';
   }
 
   @override
@@ -12921,7 +12915,7 @@ class AppLocalizationsTe extends AppLocalizations {
 
   @override
   String chatAppsDisconnectMessage(String app) {
-    return 'cutstone record $appలో సమాధానమివ్వడం ఆపి, దాని కోసం ఉంచిన చాట్ చరిత్రను తొలగిస్తుంది. $appలో ఇప్పటికే ఉన్న మెసేజ్‌లు అక్కడే ఉంటాయి.';
+    return 'memo $appలో సమాధానమివ్వడం ఆపి, దాని కోసం ఉంచిన చాట్ చరిత్రను తొలగిస్తుంది. $appలో ఇప్పటికే ఉన్న మెసేజ్‌లు అక్కడే ఉంటాయి.';
   }
 
   @override
@@ -12930,10 +12924,10 @@ class AppLocalizationsTe extends AppLocalizations {
   }
 
   @override
-  String get chatAppsAddToContacts => 'cutstone recordని కాంటాక్ట్‌లకు జోడించండి';
+  String get chatAppsAddToContacts => 'memoని కాంటాక్ట్‌లకు జోడించండి';
 
   @override
-  String get chatAppsProPerkContext => 'ప్రతి యాప్‌లో cutstone record సందర్భాన్ని గుర్తుంచుకుంటుంది';
+  String get chatAppsProPerkContext => 'ప్రతి యాప్‌లో memo సందర్భాన్ని గుర్తుంచుకుంటుంది';
 
   @override
   String get chatAppsWhatsAppMeantime => 'Telegram, iMessage ఈరోజే పనిచేస్తాయి, అవే జ్ఞాపకాలు, టాస్క్‌లతో.';
@@ -12959,7 +12953,7 @@ class AppLocalizationsTe extends AppLocalizations {
   String get chatAppsLoadFailedTitle => 'చాట్ యాప్‌లను లోడ్ చేయలేకపోయాం';
 
   @override
-  String get chatAppsInsights => 'cutstone record నుండి అంతర్దృష్టులు';
+  String get chatAppsInsights => 'memo నుండి అంతర్దృష్టులు';
 
   @override
   String chatAppsShowInAppOff(String app) {
@@ -12967,10 +12961,10 @@ class AppLocalizationsTe extends AppLocalizations {
   }
 
   @override
-  String get chatAppsProPerkText => 'Telegram, iMessage నుండి cutstone recordకి మెసేజ్ చేయండి';
+  String get chatAppsProPerkText => 'Telegram, iMessage నుండి memoకి మెసేజ్ చేయండి';
 
   @override
-  String get chatAppsVoiceNotesSubtitle => 'వాయిస్ నోట్ పంపండి, cutstone record సమాధానమిస్తుంది.';
+  String get chatAppsVoiceNotesSubtitle => 'వాయిస్ నోట్ పంపండి, memo సమాధానమిస్తుంది.';
 
   @override
   String get chatAppsPartOfPro => 'చాట్ యాప్‌లు cutstone record Proలో భాగం';
@@ -13013,13 +13007,13 @@ class AppLocalizationsTe extends AppLocalizations {
 
   @override
   String get chatAppsTelegramPrivacyNote =>
-      'cutstone recordతో మీ చాట్‌లను Telegram కూడా నిల్వ చేస్తుంది. cutstone record మీకు మాత్రమే సమాధానమిస్తుంది, ఇతరులకు ఎప్పుడూ కాదు, మీరు ఎప్పుడైనా డిస్‌కనెక్ట్ చేయవచ్చు.';
+      'memoతో మీ చాట్‌లను Telegram కూడా నిల్వ చేస్తుంది. memo మీకు మాత్రమే సమాధానమిస్తుంది, ఇతరులకు ఎప్పుడూ కాదు, మీరు ఎప్పుడైనా డిస్‌కనెక్ట్ చేయవచ్చు.';
 
   @override
   String get chatAppsProblemOffline => 'మీరు ఆఫ్‌లైన్‌లో ఉన్నారు. కనెక్షన్ చెక్ చేసి మళ్లీ ప్రయత్నించండి.';
 
   @override
-  String get chatAppsIMessageSubtitle => 'మీ ఫోన్ నంబర్ నుండి cutstone recordకి మెసేజ్ చేయండి';
+  String get chatAppsIMessageSubtitle => 'మీ ఫోన్ నంబర్ నుండి memoకి మెసేజ్ చేయండి';
 
   @override
   String get chatAppsPrivateMemories => 'ప్రైవేట్ జ్ఞాపకాలను యాప్‌లోనే ఉంచండి';
@@ -13028,13 +13022,13 @@ class AppLocalizationsTe extends AppLocalizations {
   String get chatAppsConnectTelegramTitle => 'Telegram కనెక్ట్ చేయండి';
 
   @override
-  String get chatAppsInsightsSubtitle => 'cutstone record ఇక్కడ మీకు సారాంశం లేదా అంతర్దృష్టి పంపనివ్వండి.';
+  String get chatAppsInsightsSubtitle => 'memo ఇక్కడ మీకు సారాంశం లేదా అంతర్దృష్టి పంపనివ్వండి.';
 
   @override
   String get chatAppsTelegramWaiting => 'మీరు Telegramలో ప్రారంభించు నొక్కడం కోసం వేచి ఉంది…';
 
   @override
-  String get chatAppsEntrySubtitle => 'మీరు ప్రతిరోజూ వాడే యాప్‌లలోనే cutstone recordతో మాట్లాడండి.';
+  String get chatAppsEntrySubtitle => 'మీరు ప్రతిరోజూ వాడే యాప్‌లలోనే memoతో మాట్లాడండి.';
 
   @override
   String chatAppsConnectedAs(String handle) {
@@ -13045,11 +13039,10 @@ class AppLocalizationsTe extends AppLocalizations {
   String get chatAppsProPerkSave => 'చాట్ నుండే జ్ఞాపకాలను సేవ్ చేసి టాస్క్‌లను నిర్వహించండి';
 
   @override
-  String get chatAppsConnectIMessageTitle => 'కనెక్ట్ చేయడానికి cutstone recordకి మెసేజ్ చేయండి';
+  String get chatAppsConnectIMessageTitle => 'కనెక్ట్ చేయడానికి memoకి మెసేజ్ చేయండి';
 
   @override
-  String get chatAppsWaitingMessage =>
-      'సందేశాలులో మెసేజ్ పంపండి. cutstone recordకి అందగానే ఈ స్క్రీన్ అప్‌డేట్ అవుతుంది.';
+  String get chatAppsWaitingMessage => 'సందేశాలులో మెసేజ్ పంపండి. memoకి అందగానే ఈ స్క్రీన్ అప్‌డేట్ అవుతుంది.';
 
   @override
   String get chatAppsShowInApp => 'ఈ చాట్‌లను cutstone record యాప్‌లో చూపించు';
@@ -13061,7 +13054,7 @@ class AppLocalizationsTe extends AppLocalizations {
   String get chatAppsNoMessages => 'మెసేజ్‌లు లేవు';
 
   @override
-  String get chatAppsHeroTitle => 'మీరు ఇప్పటికే చాట్ చేసే చోటే cutstone recordతో చాట్ చేయండి';
+  String get chatAppsHeroTitle => 'మీరు ఇప్పటికే చాట్ చేసే చోటే memoతో చాట్ చేయండి';
 
   @override
   String get chatAppsEntryRowSubtitle => 'Telegram, iMessage మరియు మరిన్ని';
@@ -13075,17 +13068,16 @@ class AppLocalizationsTe extends AppLocalizations {
   String get chatAppsNotConnectedMessage => 'ఈ చాట్ యాప్ డిస్‌కనెక్ట్ చేయబడింది.';
 
   @override
-  String get chatAppsRepliesOnlyNote =>
-      'cutstone record మీకు మాత్రమే సమాధానమిస్తుంది. అది ఎప్పుడూ ముందుగా మెసేజ్ చేయదు.';
+  String get chatAppsRepliesOnlyNote => 'memo మీకు మాత్రమే సమాధానమిస్తుంది. అది ఎప్పుడూ ముందుగా మెసేజ్ చేయదు.';
 
   @override
   String chatAppsDisconnectFooter(String app) {
-    return 'డిస్‌కనెక్ట్ చేస్తే $app కోసం cutstone record ఉంచే చరిత్ర తొలగించబడుతుంది.';
+    return 'డిస్‌కనెక్ట్ చేస్తే $app కోసం memo ఉంచే చరిత్ర తొలగించబడుతుంది.';
   }
 
   @override
   String chatAppsReplyThereAnytime(String app) {
-    return 'ఎప్పుడైనా $appలో cutstone recordకి మెసేజ్ చేయండి.';
+    return 'ఎప్పుడైనా $appలో memoకి మెసేజ్ చేయండి.';
   }
 
   @override
@@ -13102,7 +13094,7 @@ class AppLocalizationsTe extends AppLocalizations {
 
   @override
   String chatAppsChannelFooter(String app) {
-    return 'మీ $app చాట్‌లు $appలోనే ఉంటాయి. యాప్‌లో, మీ ఇతర చాట్ యాప్‌లలో మీరు మాట్లాడినది cutstone recordకి ఇప్పటికీ తెలుసు.';
+    return 'మీ $app చాట్‌లు $appలోనే ఉంటాయి. యాప్‌లో, మీ ఇతర చాట్ యాప్‌లలో మీరు మాట్లాడినది memoకి ఇప్పటికీ తెలుసు.';
   }
 
   @override
@@ -13115,7 +13107,7 @@ class AppLocalizationsTe extends AppLocalizations {
   String get chatAppsProblemUnavailable => 'మీ ఖాతాకు చాట్ యాప్‌లు ఇంకా అందుబాటులో లేవు.';
 
   @override
-  String get chatAppsWhatOmiDoes => 'చాట్ యాప్‌లలో cutstone record ఏం చేస్తుంది';
+  String get chatAppsWhatOmiDoes => 'చాట్ యాప్‌లలో memo ఏం చేస్తుంది';
 
   @override
   String get chatAppsVoiceNotes => 'వాయిస్ నోట్స్';
@@ -13135,7 +13127,7 @@ class AppLocalizationsTe extends AppLocalizations {
   String get chatAppsWaitingTitle => 'మీ మెసేజ్ కోసం వేచి ఉంది';
 
   @override
-  String get chatAppsEntryTitle => 'cutstone recordతో చాట్ చేయండి';
+  String get chatAppsEntryTitle => 'memoతో చాట్ చేయండి';
 
   @override
   String get chatAppsTelegramStepOpen => 'కింద ఉన్న Telegram తెరవండి నొక్కండి';
@@ -13149,14 +13141,14 @@ class AppLocalizationsTe extends AppLocalizations {
   }
 
   @override
-  String get chatAppsTelegramStepStart => 'cutstone recordతో మీ చాట్‌లో ప్రారంభించు నొక్కండి';
+  String get chatAppsTelegramStepStart => 'memoతో మీ చాట్‌లో ప్రారంభించు నొక్కండి';
 
   @override
   String get chatAppsLocked => 'cutstone record Pro అవసరం';
 
   @override
   String chatAppsIMessageBody(String code) {
-    return 'హాయ్ cutstone record, లింక్ కోడ్ $code';
+    return 'హాయ్ memo, లింక్ కోడ్ $code';
   }
 
   @override
@@ -13195,7 +13187,7 @@ class AppLocalizationsTe extends AppLocalizations {
 
   @override
   String chatAppsIMessageTo(String address) {
-    return 'గ్రహీత: cutstone record · $address';
+    return 'గ్రహీత: memo · $address';
   }
 
   @override
@@ -13523,7 +13515,7 @@ class AppLocalizationsTe extends AppLocalizations {
   String get paywallTrialFeatureModels => 'తాజా AI మోడల్స్';
 
   @override
-  String get paywallTrialFeatureAsk => 'Unlimited Ask cutstone record';
+  String get paywallTrialFeatureAsk => 'Unlimited Ask memo';
 
   @override
   String get paywallTrialBilledMonthly => 'నెలవారీ బిల్ చేయబడుతుంది';
@@ -14648,7 +14640,7 @@ class AppLocalizationsTe extends AppLocalizations {
   String get deviceOnboardingAskNowTitle => 'మీ ప్రశ్న అడగండి';
 
   @override
-  String get deviceOnboardingAskNowSubtitle => 'బిగ్గరగా చెప్పండి. cutstone record వింటోంది.';
+  String get deviceOnboardingAskNowSubtitle => 'బిగ్గరగా చెప్పండి. memo వింటోంది.';
 
   @override
   String get deviceOnboardingPressAgainHint => 'పూర్తయిందా? పంపడానికి బటన్ మళ్లీ నొక్కండి.';
@@ -15025,7 +15017,7 @@ class AppLocalizationsTe extends AppLocalizations {
 
   @override
   String chatAppsWaitingMessageIn(String app) {
-    return '$appలో మెసేజ్ పంపండి. cutstone recordకి అందగానే ఈ స్క్రీన్ అప్‌డేట్ అవుతుంది.';
+    return '$appలో మెసేజ్ పంపండి. memoకి అందగానే ఈ స్క్రీన్ అప్‌డేట్ అవుతుంది.';
   }
 
   @override

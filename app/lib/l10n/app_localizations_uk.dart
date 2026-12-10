@@ -170,7 +170,7 @@ class AppLocalizationsUk extends AppLocalizations {
   String get couldNotAccessFile => 'Не вдалося отримати доступ до вибраного файлу';
 
   @override
-  String get askOmi => 'Запитати cutstone record';
+  String get askOmi => 'Запитати memo';
 
   @override
   String get done => 'Готово';
@@ -301,7 +301,7 @@ class AppLocalizationsUk extends AppLocalizations {
   String get maxFilesLimit => 'Ви можете завантажити лише 4 файли за раз';
 
   @override
-  String get chatWithOmi => 'Чат з cutstone record';
+  String get chatWithOmi => 'Чат з memo';
 
   @override
   String get apps => 'Додатки';
@@ -2586,8 +2586,7 @@ class AppLocalizationsUk extends AppLocalizations {
   String get showAll => 'Показати все →';
 
   @override
-  String get noTasksForToday =>
-      'Немає завдань на сьогодні.\nЗапитайте cutstone record про більше завдань або створіть вручну.';
+  String get noTasksForToday => 'Немає завдань на сьогодні.\nЗапитайте memo про більше завдань або створіть вручну.';
 
   @override
   String get dailyScore => 'ДЕННИЙ РАХУНОК';
@@ -4410,7 +4409,7 @@ class AppLocalizationsUk extends AppLocalizations {
   String get unlimitedConversations => 'Необмежені розмови';
 
   @override
-  String get askOmiAnything => 'Запитайте cutstone record будь-що про своє життя';
+  String get askOmiAnything => 'Запитайте memo будь-що про своє життя';
 
   @override
   String get unlockOmiInfiniteMemory => 'Необмежені спогади';
@@ -6638,7 +6637,7 @@ class AppLocalizationsUk extends AppLocalizations {
   String get almostDone => 'Майже готово…';
 
   @override
-  String get omiSays => 'cutstone record каже';
+  String get omiSays => 'memo каже';
 
   @override
   String get analyzingYourData => 'Аналіз ваших даних…';
@@ -8699,7 +8698,7 @@ class AppLocalizationsUk extends AppLocalizations {
   String get appleHealthFeatureChatTitle => 'Говоріть про своє здоров\'я';
 
   @override
-  String get appleHealthFeatureChatDesc => 'Запитайте cutstone record про кроки, сон, пульс і тренування.';
+  String get appleHealthFeatureChatDesc => 'Запитайте memo про кроки, сон, пульс і тренування.';
 
   @override
   String get appleHealthFeatureReadOnlyTitle => 'Доступ лише для читання';
@@ -8936,11 +8935,11 @@ class AppLocalizationsUk extends AppLocalizations {
   }
 
   @override
-  String get chatQuotaSubtitle => 'AI chat messages used with cutstone record this month.';
+  String get chatQuotaSubtitle => 'AI chat messages used with memo this month.';
 
   @override
   String get chatQuotaExceededReply =>
-      'Ви досягли місячного ліміту. Оновіть, щоб продовжити спілкування з cutstone record без обмежень.';
+      'Ви досягли місячного ліміту. Оновіть, щоб продовжити спілкування з memo без обмежень.';
 
   @override
   String get voiceResponseAudio => 'Читати відповідь cutstone record вголос';
@@ -8976,7 +8975,7 @@ class AppLocalizationsUk extends AppLocalizations {
   String get voiceMode => 'Голосовий режим';
 
   @override
-  String get quickActionAskOmi => 'Запитайте cutstone record що завгодно';
+  String get quickActionAskOmi => 'Запитайте memo що завгодно';
 
   @override
   String get record => 'Запис';
@@ -9317,7 +9316,7 @@ class AppLocalizationsUk extends AppLocalizations {
   String get deviceOnboardingStartSpeaking => 'Почніть говорити…';
 
   @override
-  String get deviceOnboardingAskQuestionTitle => 'Запитайте щось в cutstone record';
+  String get deviceOnboardingAskQuestionTitle => 'Запитайте щось в memo';
 
   @override
   String get deviceOnboardingAskQuestionSubtitle =>
@@ -10776,7 +10775,7 @@ class AppLocalizationsUk extends AppLocalizations {
   String get chatOfflineHint => 'Немає з\'єднання. Підключіться, щоб надсилати повідомлення.';
 
   @override
-  String get chatReplyFailed => 'cutstone record не зміг відповісти. Перевірте з\'єднання й повторіть спробу.';
+  String get chatReplyFailed => 'memo не зміг відповісти. Перевірте з\'єднання й повторіть спробу.';
 
   @override
   String disableAppNamed(String appName) {
@@ -11216,7 +11215,7 @@ class AppLocalizationsUk extends AppLocalizations {
   }
 
   @override
-  String get deviceOnboardingVoiceReplyTitle => 'Слухайте відповіді cutstone record';
+  String get deviceOnboardingVoiceReplyTitle => 'Слухайте відповіді memo';
 
   @override
   String get deviceOnboardingVoiceReplySample => 'Зрозуміло. Ваша наступна зустріч почнеться за двадцять хвилин.';
@@ -11235,7 +11234,7 @@ class AppLocalizationsUk extends AppLocalizations {
 
   @override
   String get deviceOnboardingVoiceReplySubtitle =>
-      'Коли ви запитуєте за допомогою кнопки, cutstone record може прочитати свою відповідь вголос.';
+      'Коли ви запитуєте за допомогою кнопки, memo може прочитати свою відповідь вголос.';
 
   @override
   String get deviceOnboardingVoiceReplyPreviewIdle => 'Почуй свою останню відповідь';
@@ -11266,17 +11265,16 @@ class AppLocalizationsUk extends AppLocalizations {
       'Використовує динамік телефону, коли навушники не підключені.';
 
   @override
-  String get deviceOnboardingVoiceReplyStatusOff =>
-      'cutstone record буде мовчати. Відповіді все ще відображаються в додатку.';
+  String get deviceOnboardingVoiceReplyStatusOff => 'memo буде мовчати. Відповіді все ще відображаються в додатку.';
 
   @override
   String deviceOnboardingVoiceReplyStatusHeadphonesConnected(String device) {
-    return '$device підключено. Тут говоритиме cutstone record.';
+    return '$device підключено. Тут говоритиме memo.';
   }
 
   @override
   String get deviceOnboardingVoiceReplyStatusHeadphonesDisconnected =>
-      'Навушники не підключено. cutstone record мовчить, доки ви не підключите кілька.';
+      'Навушники не підключено. memo мовчить, доки ви не підключите кілька.';
 
   @override
   String deviceOnboardingVoiceReplyStatusAlwaysHeadphones(String device) {
@@ -11546,7 +11544,7 @@ class AppLocalizationsUk extends AppLocalizations {
   String get startFresh => 'Почати заново';
 
   @override
-  String get noPastChats => 'Тут з\'являться ваші чати з cutstone record.';
+  String get noPastChats => 'Тут з\'являться ваші чати з memo.';
 
   @override
   String get deleteChatQuestion => 'Видалити цей чат?';
@@ -11558,7 +11556,7 @@ class AppLocalizationsUk extends AppLocalizations {
   String get deleteChat => 'Видалити чат';
 
   @override
-  String get appsAskWith => 'Питати cutstone record з';
+  String get appsAskWith => 'Питати memo з';
 
   @override
   String conversationsTodayCount(int count) {
@@ -12829,7 +12827,7 @@ class AppLocalizationsUk extends AppLocalizations {
 
   @override
   String chatAppsReadOnlyBanner(String app) {
-    return 'Лише для читання. Відповідайте cutstone record в $app.';
+    return 'Лише для читання. Відповідайте memo в $app.';
   }
 
   @override
@@ -12862,7 +12860,7 @@ class AppLocalizationsUk extends AppLocalizations {
 
   @override
   String get chatAppsConnectTelegramMessage =>
-      'cutstone record відкриє Telegram за приватним посиланням, призначеним лише для вас.';
+      'memo відкриє Telegram за приватним посиланням, призначеним лише для вас.';
 
   @override
   String get chatAppsOpenMessages => 'Відкрити Повідомлення';
@@ -12878,15 +12876,15 @@ class AppLocalizationsUk extends AppLocalizations {
 
   @override
   String get chatAppsConnectIMessageMessage =>
-      'Надішліть cutstone record одне повідомлення з номера, який хочете використовувати. Код у ньому прив\'яже цей номер до вашого облікового запису.';
+      'Надішліть memo одне повідомлення з номера, який хочете використовувати. Код у ньому прив\'яже цей номер до вашого облікового запису.';
 
   @override
   String get chatAppsWhatsAppMessage =>
-      'Ми працюємо над тим, щоб cutstone record з\'явився у WhatsApp. Щойно він буде готовий, він з\'явиться тут.';
+      'Ми працюємо над тим, щоб memo з\'явився у WhatsApp. Щойно він буде готовий, він з\'явиться тут.';
 
   @override
   String chatAppsNoChatsMessage(String app) {
-    return 'Ваші чати з cutstone record в $app з\'являться тут.';
+    return 'Ваші чати з memo в $app з\'являться тут.';
   }
 
   @override
@@ -12894,7 +12892,7 @@ class AppLocalizationsUk extends AppLocalizations {
 
   @override
   String chatAppsDisconnectMessage(String app) {
-    return 'cutstone record припинить відповідати в $app і видалить збережену для нього історію чатів. Повідомлення, що вже є в $app, там і залишаться.';
+    return 'memo припинить відповідати в $app і видалить збережену для нього історію чатів. Повідомлення, що вже є в $app, там і залишаться.';
   }
 
   @override
@@ -12903,10 +12901,10 @@ class AppLocalizationsUk extends AppLocalizations {
   }
 
   @override
-  String get chatAppsAddToContacts => 'Додати cutstone record до контактів';
+  String get chatAppsAddToContacts => 'Додати memo до контактів';
 
   @override
-  String get chatAppsProPerkContext => 'cutstone record пам\'ятає контекст у кожному застосунку';
+  String get chatAppsProPerkContext => 'memo пам\'ятає контекст у кожному застосунку';
 
   @override
   String get chatAppsWhatsAppMeantime =>
@@ -12933,7 +12931,7 @@ class AppLocalizationsUk extends AppLocalizations {
   String get chatAppsLoadFailedTitle => 'Не вдалося завантажити застосунки для чату';
 
   @override
-  String get chatAppsInsights => 'Інсайти від cutstone record';
+  String get chatAppsInsights => 'Інсайти від memo';
 
   @override
   String chatAppsShowInAppOff(String app) {
@@ -12941,10 +12939,10 @@ class AppLocalizationsUk extends AppLocalizations {
   }
 
   @override
-  String get chatAppsProPerkText => 'Пишіть cutstone record з Telegram та iMessage';
+  String get chatAppsProPerkText => 'Пишіть memo з Telegram та iMessage';
 
   @override
-  String get chatAppsVoiceNotesSubtitle => 'Надішліть голосову нотатку, і cutstone record відповість.';
+  String get chatAppsVoiceNotesSubtitle => 'Надішліть голосову нотатку, і memo відповість.';
 
   @override
   String get chatAppsPartOfPro => 'Застосунки для чату входять у cutstone record Pro';
@@ -12987,13 +12985,13 @@ class AppLocalizationsUk extends AppLocalizations {
 
   @override
   String get chatAppsTelegramPrivacyNote =>
-      'Ваші чати з cutstone record також зберігаються в Telegram. cutstone record відповідає лише вам, ніколи іншим людям, і ви можете відключитися будь-коли.';
+      'Ваші чати з memo також зберігаються в Telegram. memo відповідає лише вам, ніколи іншим людям, і ви можете відключитися будь-коли.';
 
   @override
   String get chatAppsProblemOffline => 'Ви офлайн. Перевірте з\'єднання й спробуйте ще раз.';
 
   @override
-  String get chatAppsIMessageSubtitle => 'Пишіть cutstone record зі свого номера телефону';
+  String get chatAppsIMessageSubtitle => 'Пишіть memo зі свого номера телефону';
 
   @override
   String get chatAppsPrivateMemories => 'Залишати приватні спогади в застосунку';
@@ -13002,13 +13000,13 @@ class AppLocalizationsUk extends AppLocalizations {
   String get chatAppsConnectTelegramTitle => 'Підключити Telegram';
 
   @override
-  String get chatAppsInsightsSubtitle => 'Дозвольте cutstone record надсилати вам тут підсумок або інсайт.';
+  String get chatAppsInsightsSubtitle => 'Дозвольте memo надсилати вам тут підсумок або інсайт.';
 
   @override
   String get chatAppsTelegramWaiting => 'Чекаємо, поки ви натиснете «Почати» в Telegram…';
 
   @override
-  String get chatAppsEntrySubtitle => 'Спілкуйтеся з cutstone record у застосунках, якими ви вже користуєтеся щодня.';
+  String get chatAppsEntrySubtitle => 'Спілкуйтеся з memo у застосунках, якими ви вже користуєтеся щодня.';
 
   @override
   String chatAppsConnectedAs(String handle) {
@@ -13019,11 +13017,11 @@ class AppLocalizationsUk extends AppLocalizations {
   String get chatAppsProPerkSave => 'Зберігайте спогади й керуйте завданнями просто з чату';
 
   @override
-  String get chatAppsConnectIMessageTitle => 'Напишіть cutstone record, щоб підключити';
+  String get chatAppsConnectIMessageTitle => 'Напишіть memo, щоб підключити';
 
   @override
   String get chatAppsWaitingMessage =>
-      'Надішліть повідомлення в застосунку «Повідомлення». Цей екран оновиться, щойно cutstone record його отримає.';
+      'Надішліть повідомлення в застосунку «Повідомлення». Цей екран оновиться, щойно memo його отримає.';
 
   @override
   String get chatAppsShowInApp => 'Показувати ці чати в застосунку cutstone record';
@@ -13035,7 +13033,7 @@ class AppLocalizationsUk extends AppLocalizations {
   String get chatAppsNoMessages => 'Немає повідомлень';
 
   @override
-  String get chatAppsHeroTitle => 'Спілкуйтеся з cutstone record там, де вже спілкуєтеся';
+  String get chatAppsHeroTitle => 'Спілкуйтеся з memo там, де вже спілкуєтеся';
 
   @override
   String get chatAppsEntryRowSubtitle => 'Telegram, iMessage та інші';
@@ -13049,16 +13047,16 @@ class AppLocalizationsUk extends AppLocalizations {
   String get chatAppsNotConnectedMessage => 'Цей застосунок для чату відключено.';
 
   @override
-  String get chatAppsRepliesOnlyNote => 'cutstone record відповідає лише вам. Він ніколи не пише першим.';
+  String get chatAppsRepliesOnlyNote => 'memo відповідає лише вам. Він ніколи не пише першим.';
 
   @override
   String chatAppsDisconnectFooter(String app) {
-    return 'Після відключення буде видалено історію, яку cutstone record зберігає для $app.';
+    return 'Після відключення буде видалено історію, яку memo зберігає для $app.';
   }
 
   @override
   String chatAppsReplyThereAnytime(String app) {
-    return 'Пишіть cutstone record в $app будь-коли.';
+    return 'Пишіть memo в $app будь-коли.';
   }
 
   @override
@@ -13075,7 +13073,7 @@ class AppLocalizationsUk extends AppLocalizations {
 
   @override
   String chatAppsChannelFooter(String app) {
-    return 'Ваші чати $app залишаються в $app. cutstone record все одно знає, про що ви говорили в застосунку та інших застосунках для чату.';
+    return 'Ваші чати $app залишаються в $app. memo все одно знає, про що ви говорили в застосунку та інших застосунках для чату.';
   }
 
   @override
@@ -13088,7 +13086,7 @@ class AppLocalizationsUk extends AppLocalizations {
   String get chatAppsProblemUnavailable => 'Застосунки для чату ще недоступні для вашого облікового запису.';
 
   @override
-  String get chatAppsWhatOmiDoes => 'Що cutstone record робить у застосунках для чату';
+  String get chatAppsWhatOmiDoes => 'Що memo робить у застосунках для чату';
 
   @override
   String get chatAppsVoiceNotes => 'Голосові нотатки';
@@ -13108,7 +13106,7 @@ class AppLocalizationsUk extends AppLocalizations {
   String get chatAppsWaitingTitle => 'Чекаємо на ваше повідомлення';
 
   @override
-  String get chatAppsEntryTitle => 'Чат з cutstone record';
+  String get chatAppsEntryTitle => 'Чат з memo';
 
   @override
   String get chatAppsTelegramStepOpen => 'Натисніть «Відкрити Telegram» нижче';
@@ -13123,14 +13121,14 @@ class AppLocalizationsUk extends AppLocalizations {
   }
 
   @override
-  String get chatAppsTelegramStepStart => 'У чаті з cutstone record натисніть «Почати»';
+  String get chatAppsTelegramStepStart => 'У чаті з memo натисніть «Почати»';
 
   @override
   String get chatAppsLocked => 'Потрібен cutstone record Pro';
 
   @override
   String chatAppsIMessageBody(String code) {
-    return 'Привіт, cutstone record, код прив\'язки $code';
+    return 'Привіт, memo, код прив\'язки $code';
   }
 
   @override
@@ -13169,7 +13167,7 @@ class AppLocalizationsUk extends AppLocalizations {
 
   @override
   String chatAppsIMessageTo(String address) {
-    return 'Кому: cutstone record · $address';
+    return 'Кому: memo · $address';
   }
 
   @override
@@ -13498,7 +13496,7 @@ class AppLocalizationsUk extends AppLocalizations {
   String get paywallTrialFeatureModels => 'Найновіші моделі ШІ';
 
   @override
-  String get paywallTrialFeatureAsk => 'Unlimited Ask cutstone record';
+  String get paywallTrialFeatureAsk => 'Unlimited Ask memo';
 
   @override
   String get paywallTrialBilledMonthly => 'Оплата щомісяця';
@@ -14615,7 +14613,7 @@ class AppLocalizationsUk extends AppLocalizations {
   String get deviceOnboardingAskNowTitle => 'Поставте запитання';
 
   @override
-  String get deviceOnboardingAskNowSubtitle => 'Скажіть уголос. cutstone record слухає.';
+  String get deviceOnboardingAskNowSubtitle => 'Скажіть уголос. memo слухає.';
 
   @override
   String get deviceOnboardingPressAgainHint => 'Готово? Натисніть кнопку ще раз, щоб надіслати.';
@@ -14990,7 +14988,7 @@ class AppLocalizationsUk extends AppLocalizations {
 
   @override
   String chatAppsWaitingMessageIn(String app) {
-    return 'Надішліть повідомлення в застосунку «$app». Цей екран оновиться, щойно cutstone record його отримає.';
+    return 'Надішліть повідомлення в застосунку «$app». Цей екран оновиться, щойно memo його отримає.';
   }
 
   @override

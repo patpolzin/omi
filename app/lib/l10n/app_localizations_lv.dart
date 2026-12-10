@@ -170,7 +170,7 @@ class AppLocalizationsLv extends AppLocalizations {
   String get couldNotAccessFile => 'Nevarēja piekļūt atlasītajam failam';
 
   @override
-  String get askOmi => 'Jautāt cutstone record';
+  String get askOmi => 'Jautāt memo';
 
   @override
   String get done => 'Pabeigts';
@@ -301,7 +301,7 @@ class AppLocalizationsLv extends AppLocalizations {
   String get maxFilesLimit => 'Vienlaikus var augšupielādēt tikai 4 failus';
 
   @override
-  String get chatWithOmi => 'Tērzēt ar cutstone record';
+  String get chatWithOmi => 'Tērzēt ar memo';
 
   @override
   String get apps => 'Lietotnes';
@@ -2590,7 +2590,7 @@ class AppLocalizationsLv extends AppLocalizations {
 
   @override
   String get noTasksForToday =>
-      'Šodien nav uzdevumu.\nJautājiet cutstone record par vairāk uzdevumiem vai izveidojiet tos manuāli.';
+      'Šodien nav uzdevumu.\nJautājiet memo par vairāk uzdevumiem vai izveidojiet tos manuāli.';
 
   @override
   String get dailyScore => 'DIENAS REZULTĀTS';
@@ -4414,7 +4414,7 @@ class AppLocalizationsLv extends AppLocalizations {
   String get unlimitedConversations => 'Neierobežotas sarunas';
 
   @override
-  String get askOmiAnything => 'Jautājiet cutstone record jebko par savu dzīvi';
+  String get askOmiAnything => 'Jautājiet memo jebko par savu dzīvi';
 
   @override
   String get unlockOmiInfiniteMemory => 'Neierobežotas atmiņas';
@@ -6640,7 +6640,7 @@ class AppLocalizationsLv extends AppLocalizations {
   String get almostDone => 'Gandrīz pabeigts…';
 
   @override
-  String get omiSays => 'cutstone record saka';
+  String get omiSays => 'memo saka';
 
   @override
   String get analyzingYourData => 'Analizējam jūsu datus…';
@@ -8703,8 +8703,7 @@ class AppLocalizationsLv extends AppLocalizations {
   String get appleHealthFeatureChatTitle => 'Runājiet par savu veselību';
 
   @override
-  String get appleHealthFeatureChatDesc =>
-      'Jautājiet cutstone record par saviem soļiem, miegu, sirdsdarbību un treniņiem.';
+  String get appleHealthFeatureChatDesc => 'Jautājiet memo par saviem soļiem, miegu, sirdsdarbību un treniņiem.';
 
   @override
   String get appleHealthFeatureReadOnlyTitle => 'Tikai lasīšanas piekļuve';
@@ -8941,11 +8940,11 @@ class AppLocalizationsLv extends AppLocalizations {
   }
 
   @override
-  String get chatQuotaSubtitle => 'AI chat messages used with cutstone record this month.';
+  String get chatQuotaSubtitle => 'AI chat messages used with memo this month.';
 
   @override
   String get chatQuotaExceededReply =>
-      'Jūs esat sasniedzis savu mēneša limitu. Jauniniet, lai turpinātu tērzēt ar cutstone record bez ierobežojumiem.';
+      'Jūs esat sasniedzis savu mēneša limitu. Jauniniet, lai turpinātu tērzēt ar memo bez ierobežojumiem.';
 
   @override
   String get voiceResponseAudio => 'Lasīt cutstone record atbildi skaļi';
@@ -8981,7 +8980,7 @@ class AppLocalizationsLv extends AppLocalizations {
   String get voiceMode => 'Balss režīms';
 
   @override
-  String get quickActionAskOmi => 'Jautājiet cutstone record jebko';
+  String get quickActionAskOmi => 'Jautājiet memo jebko';
 
   @override
   String get record => 'Ierakstīt';
@@ -9321,7 +9320,7 @@ class AppLocalizationsLv extends AppLocalizations {
   String get deviceOnboardingStartSpeaking => 'Sāc runāt…';
 
   @override
-  String get deviceOnboardingAskQuestionTitle => 'Uzdod cutstone record jautājumu';
+  String get deviceOnboardingAskQuestionTitle => 'Uzdod memo jautājumu';
 
   @override
   String get deviceOnboardingAskQuestionSubtitle =>
@@ -10781,7 +10780,7 @@ class AppLocalizationsLv extends AppLocalizations {
   String get chatOfflineHint => 'Jūs esat bezsaistē. Lai sūtītu ziņas, izveidojiet savienojumu.';
 
   @override
-  String get chatReplyFailed => 'cutstone record nevarēja atbildēt. Pārbaudiet savienojumu un mēģiniet vēlreiz.';
+  String get chatReplyFailed => 'memo nevarēja atbildēt. Pārbaudiet savienojumu un mēģiniet vēlreiz.';
 
   @override
   String disableAppNamed(String appName) {
@@ -11220,7 +11219,7 @@ class AppLocalizationsLv extends AppLocalizations {
   }
 
   @override
-  String get deviceOnboardingVoiceReplyTitle => 'Klausieties cutstone record atbildes';
+  String get deviceOnboardingVoiceReplyTitle => 'Klausieties memo atbildes';
 
   @override
   String get deviceOnboardingVoiceReplySample => 'Sapratu. Jūsu nākamā sapulce sāksies pēc divdesmit minūtēm.';
@@ -11238,7 +11237,7 @@ class AppLocalizationsLv extends AppLocalizations {
   String get deviceOnboardingAllSetDoublePressBadge => '2×';
 
   @override
-  String get deviceOnboardingVoiceReplySubtitle => 'Kad jautā ar pogu, cutstone record var nolasīt savu atbildi skaļi.';
+  String get deviceOnboardingVoiceReplySubtitle => 'Kad jautā ar pogu, memo var nolasīt savu atbildi skaļi.';
 
   @override
   String get deviceOnboardingVoiceReplyPreviewIdle => 'Klausieties savu pēdējo atbildi';
@@ -11268,16 +11267,16 @@ class AppLocalizationsLv extends AppLocalizations {
   String get deviceOnboardingVoiceReplyAlwaysDescription => 'Lieto tālruņa skaļruni, ja nav pievienotas austiņas.';
 
   @override
-  String get deviceOnboardingVoiceReplyStatusOff => 'cutstone record klusēs. Atbildes joprojām tiek rādītas lietotnē.';
+  String get deviceOnboardingVoiceReplyStatusOff => 'memo klusēs. Atbildes joprojām tiek rādītas lietotnē.';
 
   @override
   String deviceOnboardingVoiceReplyStatusHeadphonesConnected(String device) {
-    return '$device savienots. Šeit runās cutstone record.';
+    return '$device savienots. Šeit runās memo.';
   }
 
   @override
   String get deviceOnboardingVoiceReplyStatusHeadphonesDisconnected =>
-      'Nav pievienotas austiņas. cutstone record klusē, līdz pievienojat dažus.';
+      'Nav pievienotas austiņas. memo klusē, līdz pievienojat dažus.';
 
   @override
   String deviceOnboardingVoiceReplyStatusAlwaysHeadphones(String device) {
@@ -11547,7 +11546,7 @@ class AppLocalizationsLv extends AppLocalizations {
   String get startFresh => 'Sākt no jauna';
 
   @override
-  String get noPastChats => 'Jūsu tērzēšanas ar cutstone record parādās šeit.';
+  String get noPastChats => 'Jūsu tērzēšanas ar memo parādās šeit.';
 
   @override
   String get deleteChatQuestion => 'Dzēst šo tērzēšanu?';
@@ -11559,7 +11558,7 @@ class AppLocalizationsLv extends AppLocalizations {
   String get deleteChat => 'Dzēst tērzēšanu';
 
   @override
-  String get appsAskWith => 'Jautājiet cutstone record ar';
+  String get appsAskWith => 'Jautājiet memo ar';
 
   @override
   String conversationsTodayCount(int count) {
@@ -12827,7 +12826,7 @@ class AppLocalizationsLv extends AppLocalizations {
 
   @override
   String chatAppsReadOnlyBanner(String app) {
-    return 'Tikai lasīšanai. Atbildiet cutstone record lietotnē $app.';
+    return 'Tikai lasīšanai. Atbildiet memo lietotnē $app.';
   }
 
   @override
@@ -12859,8 +12858,7 @@ class AppLocalizationsLv extends AppLocalizations {
   }
 
   @override
-  String get chatAppsConnectTelegramMessage =>
-      'cutstone record atvērs Telegram ar privātu saiti, kas paredzēta tikai jums.';
+  String get chatAppsConnectTelegramMessage => 'memo atvērs Telegram ar privātu saiti, kas paredzēta tikai jums.';
 
   @override
   String get chatAppsOpenMessages => 'Atvērt lietotni Ziņas';
@@ -12876,15 +12874,15 @@ class AppLocalizationsLv extends AppLocalizations {
 
   @override
   String get chatAppsConnectIMessageMessage =>
-      'Nosūtiet cutstone record vienu ziņu no numura, ko vēlaties izmantot. Tajā esošais kods saista šo numuru ar jūsu kontu.';
+      'Nosūtiet memo vienu ziņu no numura, ko vēlaties izmantot. Tajā esošais kods saista šo numuru ar jūsu kontu.';
 
   @override
   String get chatAppsWhatsAppMessage =>
-      'Mēs strādājam, lai cutstone record nonāktu WhatsApp. Kad tas būs gatavs, tas parādīsies šeit.';
+      'Mēs strādājam, lai memo nonāktu WhatsApp. Kad tas būs gatavs, tas parādīsies šeit.';
 
   @override
   String chatAppsNoChatsMessage(String app) {
-    return 'Sarunas ar cutstone record lietotnē $app parādīsies šeit.';
+    return 'Sarunas ar memo lietotnē $app parādīsies šeit.';
   }
 
   @override
@@ -12892,7 +12890,7 @@ class AppLocalizationsLv extends AppLocalizations {
 
   @override
   String chatAppsDisconnectMessage(String app) {
-    return 'cutstone record pārstās atbildēt lietotnē $app un izdzēsīs tai glabāto sarunu vēsturi. Ziņas, kas jau ir lietotnē $app, tur paliks.';
+    return 'memo pārstās atbildēt lietotnē $app un izdzēsīs tai glabāto sarunu vēsturi. Ziņas, kas jau ir lietotnē $app, tur paliks.';
   }
 
   @override
@@ -12901,10 +12899,10 @@ class AppLocalizationsLv extends AppLocalizations {
   }
 
   @override
-  String get chatAppsAddToContacts => 'Pievienot cutstone record kontaktiem';
+  String get chatAppsAddToContacts => 'Pievienot memo kontaktiem';
 
   @override
-  String get chatAppsProPerkContext => 'cutstone record atceras kontekstu visās lietotnēs';
+  String get chatAppsProPerkContext => 'memo atceras kontekstu visās lietotnēs';
 
   @override
   String get chatAppsWhatsAppMeantime => 'Telegram un iMessage darbojas jau tagad, ar tām pašām atmiņām un uzdevumiem.';
@@ -12930,7 +12928,7 @@ class AppLocalizationsLv extends AppLocalizations {
   String get chatAppsLoadFailedTitle => 'Neizdevās ielādēt tērzēšanas lietotnes';
 
   @override
-  String get chatAppsInsights => 'cutstone record ieskati';
+  String get chatAppsInsights => 'memo ieskati';
 
   @override
   String chatAppsShowInAppOff(String app) {
@@ -12938,10 +12936,10 @@ class AppLocalizationsLv extends AppLocalizations {
   }
 
   @override
-  String get chatAppsProPerkText => 'Rakstiet cutstone record no Telegram un iMessage';
+  String get chatAppsProPerkText => 'Rakstiet memo no Telegram un iMessage';
 
   @override
-  String get chatAppsVoiceNotesSubtitle => 'Nosūtiet balss ziņu, un cutstone record uz to atbildēs.';
+  String get chatAppsVoiceNotesSubtitle => 'Nosūtiet balss ziņu, un memo uz to atbildēs.';
 
   @override
   String get chatAppsPartOfPro => 'Tērzēšanas lietotnes ir daļa no cutstone record Pro';
@@ -12984,13 +12982,13 @@ class AppLocalizationsLv extends AppLocalizations {
 
   @override
   String get chatAppsTelegramPrivacyNote =>
-      'Jūsu sarunas ar cutstone record glabā arī Telegram. cutstone record atbild tikai jums, nekad citiem cilvēkiem, un jūs jebkurā laikā varat atvienot.';
+      'Jūsu sarunas ar memo glabā arī Telegram. memo atbild tikai jums, nekad citiem cilvēkiem, un jūs jebkurā laikā varat atvienot.';
 
   @override
   String get chatAppsProblemOffline => 'Jūs esat bezsaistē. Pārbaudiet savienojumu un mēģiniet vēlreiz.';
 
   @override
-  String get chatAppsIMessageSubtitle => 'Rakstiet cutstone record no sava tālruņa numura';
+  String get chatAppsIMessageSubtitle => 'Rakstiet memo no sava tālruņa numura';
 
   @override
   String get chatAppsPrivateMemories => 'Privātās atmiņas paturēt lietotnē';
@@ -12999,13 +12997,13 @@ class AppLocalizationsLv extends AppLocalizations {
   String get chatAppsConnectTelegramTitle => 'Pievienot Telegram';
 
   @override
-  String get chatAppsInsightsSubtitle => 'Ļaujiet cutstone record šeit nosūtīt kopsavilkumu vai ieskatu.';
+  String get chatAppsInsightsSubtitle => 'Ļaujiet memo šeit nosūtīt kopsavilkumu vai ieskatu.';
 
   @override
   String get chatAppsTelegramWaiting => 'Gaidām, kamēr pieskarsieties Sākt Telegram…';
 
   @override
-  String get chatAppsEntrySubtitle => 'Runājiet ar cutstone record lietotnēs, ko jau izmantojat katru dienu.';
+  String get chatAppsEntrySubtitle => 'Runājiet ar memo lietotnēs, ko jau izmantojat katru dienu.';
 
   @override
   String chatAppsConnectedAs(String handle) {
@@ -13016,11 +13014,10 @@ class AppLocalizationsLv extends AppLocalizations {
   String get chatAppsProPerkSave => 'Saglabājiet atmiņas un pārvaldiet uzdevumus tieši tērzēšanā';
 
   @override
-  String get chatAppsConnectIMessageTitle => 'Uzrakstiet cutstone record, lai pievienotu';
+  String get chatAppsConnectIMessageTitle => 'Uzrakstiet memo, lai pievienotu';
 
   @override
-  String get chatAppsWaitingMessage =>
-      'Nosūtiet ziņu lietotnē Ziņas. Šis ekrāns atjaunosies, tiklīdz cutstone record to saņems.';
+  String get chatAppsWaitingMessage => 'Nosūtiet ziņu lietotnē Ziņas. Šis ekrāns atjaunosies, tiklīdz memo to saņems.';
 
   @override
   String get chatAppsShowInApp => 'Rādīt šīs sarunas cutstone record lietotnē';
@@ -13032,7 +13029,7 @@ class AppLocalizationsLv extends AppLocalizations {
   String get chatAppsNoMessages => 'Nav ziņu';
 
   @override
-  String get chatAppsHeroTitle => 'Tērzējiet ar cutstone record tur, kur jau tērzējat';
+  String get chatAppsHeroTitle => 'Tērzējiet ar memo tur, kur jau tērzējat';
 
   @override
   String get chatAppsEntryRowSubtitle => 'Telegram, iMessage un citas';
@@ -13046,16 +13043,16 @@ class AppLocalizationsLv extends AppLocalizations {
   String get chatAppsNotConnectedMessage => 'Šī tērzēšanas lietotne tika atvienota.';
 
   @override
-  String get chatAppsRepliesOnlyNote => 'cutstone record atbild tikai jums. Pirmā nekad nerakstīs.';
+  String get chatAppsRepliesOnlyNote => 'memo atbild tikai jums. Pirmā nekad nerakstīs.';
 
   @override
   String chatAppsDisconnectFooter(String app) {
-    return 'Atvienojot tiek dzēsta vēsture, ko cutstone record glabā par $app.';
+    return 'Atvienojot tiek dzēsta vēsture, ko memo glabā par $app.';
   }
 
   @override
   String chatAppsReplyThereAnytime(String app) {
-    return 'Rakstiet cutstone record lietotnē $app jebkurā laikā.';
+    return 'Rakstiet memo lietotnē $app jebkurā laikā.';
   }
 
   @override
@@ -13072,7 +13069,7 @@ class AppLocalizationsLv extends AppLocalizations {
 
   @override
   String chatAppsChannelFooter(String app) {
-    return 'Jūsu $app sarunas paliek lietotnē $app. cutstone record tāpat zina, par ko runājāt šajā un citās tērzēšanas lietotnēs.';
+    return 'Jūsu $app sarunas paliek lietotnē $app. memo tāpat zina, par ko runājāt šajā un citās tērzēšanas lietotnēs.';
   }
 
   @override
@@ -13085,7 +13082,7 @@ class AppLocalizationsLv extends AppLocalizations {
   String get chatAppsProblemUnavailable => 'Tērzēšanas lietotnes jūsu kontam vēl nav pieejamas.';
 
   @override
-  String get chatAppsWhatOmiDoes => 'Ko cutstone record dara tērzēšanas lietotnēs';
+  String get chatAppsWhatOmiDoes => 'Ko memo dara tērzēšanas lietotnēs';
 
   @override
   String get chatAppsVoiceNotes => 'Balss ziņas';
@@ -13105,7 +13102,7 @@ class AppLocalizationsLv extends AppLocalizations {
   String get chatAppsWaitingTitle => 'Gaidām jūsu ziņu';
 
   @override
-  String get chatAppsEntryTitle => 'Tērzējiet ar cutstone record';
+  String get chatAppsEntryTitle => 'Tērzējiet ar memo';
 
   @override
   String get chatAppsTelegramStepOpen => 'Zemāk pieskarieties Atvērt Telegram';
@@ -13119,14 +13116,14 @@ class AppLocalizationsLv extends AppLocalizations {
   }
 
   @override
-  String get chatAppsTelegramStepStart => 'Sarunā ar cutstone record pieskarieties Sākt';
+  String get chatAppsTelegramStepStart => 'Sarunā ar memo pieskarieties Sākt';
 
   @override
   String get chatAppsLocked => 'Nepieciešams cutstone record Pro';
 
   @override
   String chatAppsIMessageBody(String code) {
-    return 'Sveiks, cutstone record, saistīšanas kods $code';
+    return 'Sveiks, memo, saistīšanas kods $code';
   }
 
   @override
@@ -13166,7 +13163,7 @@ class AppLocalizationsLv extends AppLocalizations {
 
   @override
   String chatAppsIMessageTo(String address) {
-    return 'Kam: cutstone record · $address';
+    return 'Kam: memo · $address';
   }
 
   @override
@@ -13495,7 +13492,7 @@ class AppLocalizationsLv extends AppLocalizations {
   String get paywallTrialFeatureModels => 'Jaunākie AI modeļi';
 
   @override
-  String get paywallTrialFeatureAsk => 'Unlimited Ask cutstone record';
+  String get paywallTrialFeatureAsk => 'Unlimited Ask memo';
 
   @override
   String get paywallTrialBilledMonthly => 'Rēķins katru mēnesi';
@@ -14617,7 +14614,7 @@ class AppLocalizationsLv extends AppLocalizations {
   String get deviceOnboardingAskNowTitle => 'Uzdodiet jautājumu';
 
   @override
-  String get deviceOnboardingAskNowSubtitle => 'Sakiet skaļi. cutstone record klausās.';
+  String get deviceOnboardingAskNowSubtitle => 'Sakiet skaļi. memo klausās.';
 
   @override
   String get deviceOnboardingPressAgainHint => 'Gatavs? Nospiediet pogu vēlreiz, lai nosūtītu.';
@@ -14994,7 +14991,7 @@ class AppLocalizationsLv extends AppLocalizations {
 
   @override
   String chatAppsWaitingMessageIn(String app) {
-    return 'Nosūtiet ziņu lietotnē $app. Šis ekrāns atjaunosies, tiklīdz cutstone record to saņems.';
+    return 'Nosūtiet ziņu lietotnē $app. Šis ekrāns atjaunosies, tiklīdz memo to saņems.';
   }
 
   @override

@@ -172,7 +172,7 @@ class AppLocalizationsHu extends AppLocalizations {
   String get couldNotAccessFile => 'Nem sikerült hozzáférni a kiválasztott fájlhoz';
 
   @override
-  String get askOmi => 'Kérdezd meg cutstone recordt';
+  String get askOmi => 'Kérdezd meg memot';
 
   @override
   String get done => 'Kész';
@@ -303,7 +303,7 @@ class AppLocalizationsHu extends AppLocalizations {
   String get maxFilesLimit => 'Egyszerre csak 4 fájlt tölthetsz fel';
 
   @override
-  String get chatWithOmi => 'Csevegés cutstone record-val';
+  String get chatWithOmi => 'Csevegés memo-val';
 
   @override
   String get apps => 'Alkalmazások';
@@ -2599,8 +2599,7 @@ class AppLocalizationsHu extends AppLocalizations {
   String get showAll => 'Összes megjelenítése →';
 
   @override
-  String get noTasksForToday =>
-      'Nincs feladat mára.\nKérdezzen cutstone recordt több feladatért, vagy hozzon létre manuálisan.';
+  String get noTasksForToday => 'Nincs feladat mára.\nKérdezzen memot több feladatért, vagy hozzon létre manuálisan.';
 
   @override
   String get dailyScore => 'NAPI PONTSZÁM';
@@ -4430,7 +4429,7 @@ class AppLocalizationsHu extends AppLocalizations {
   String get unlimitedConversations => 'Korlátlan beszélgetések';
 
   @override
-  String get askOmiAnything => 'Kérdezzen cutstone record-tól bármit az életéről';
+  String get askOmiAnything => 'Kérdezzen memo-tól bármit az életéről';
 
   @override
   String get unlockOmiInfiniteMemory => 'Korlátlan emlék';
@@ -6660,7 +6659,7 @@ class AppLocalizationsHu extends AppLocalizations {
   String get almostDone => 'Majdnem kész…';
 
   @override
-  String get omiSays => 'cutstone record says';
+  String get omiSays => 'memo says';
 
   @override
   String get analyzingYourData => 'Adataid elemzése…';
@@ -8722,8 +8721,7 @@ class AppLocalizationsHu extends AppLocalizations {
   String get appleHealthFeatureChatTitle => 'Beszélj az egészségedről';
 
   @override
-  String get appleHealthFeatureChatDesc =>
-      'Kérdezd az cutstone recordt a lépéseidről, alvásodról, pulzusodról és edzéseidről.';
+  String get appleHealthFeatureChatDesc => 'Kérdezd az memot a lépéseidről, alvásodról, pulzusodról és edzéseidről.';
 
   @override
   String get appleHealthFeatureReadOnlyTitle => 'Csak olvasási hozzáférés';
@@ -8962,11 +8960,11 @@ class AppLocalizationsHu extends AppLocalizations {
   }
 
   @override
-  String get chatQuotaSubtitle => 'AI chat messages used with cutstone record this month.';
+  String get chatQuotaSubtitle => 'AI chat messages used with memo this month.';
 
   @override
   String get chatQuotaExceededReply =>
-      'Elérted a havi limitedet. Frissíts, hogy korlátozás nélkül folytasd a csevegést az cutstone recordval.';
+      'Elérted a havi limitedet. Frissíts, hogy korlátozás nélkül folytasd a csevegést az memoval.';
 
   @override
   String get voiceResponseAudio => 'cutstone record válaszának felolvasása';
@@ -9002,7 +9000,7 @@ class AppLocalizationsHu extends AppLocalizations {
   String get voiceMode => 'Hangmód';
 
   @override
-  String get quickActionAskOmi => 'Kérdezz meg bármit cutstone recordtól';
+  String get quickActionAskOmi => 'Kérdezz meg bármit memotól';
 
   @override
   String get record => 'Felvétel';
@@ -9340,7 +9338,7 @@ class AppLocalizationsHu extends AppLocalizations {
   String get deviceOnboardingStartSpeaking => 'Kezdj el beszélni…';
 
   @override
-  String get deviceOnboardingAskQuestionTitle => 'Tegyél fel kérdést az cutstone recordnak';
+  String get deviceOnboardingAskQuestionTitle => 'Tegyél fel kérdést az memonak';
 
   @override
   String get deviceOnboardingAskQuestionSubtitle =>
@@ -10800,7 +10798,7 @@ class AppLocalizationsHu extends AppLocalizations {
   String get chatOfflineHint => 'Offline vagy. Üzenetek küldéséhez csatlakozz újra.';
 
   @override
-  String get chatReplyFailed => 'Az cutstone record nem tudott válaszolni. Ellenőrizd a kapcsolatot, és próbáld újra.';
+  String get chatReplyFailed => 'Az memo nem tudott válaszolni. Ellenőrizd a kapcsolatot, és próbáld újra.';
 
   @override
   String disableAppNamed(String appName) {
@@ -11241,7 +11239,7 @@ class AppLocalizationsHu extends AppLocalizations {
   }
 
   @override
-  String get deviceOnboardingVoiceReplyTitle => 'Hallgasd meg cutstone record válaszait';
+  String get deviceOnboardingVoiceReplyTitle => 'Hallgasd meg memo válaszait';
 
   @override
   String get deviceOnboardingVoiceReplySample => 'Rendben. A következő megbeszélésed húsz perc múlva kezdődik.';
@@ -11259,8 +11257,7 @@ class AppLocalizationsHu extends AppLocalizations {
   String get deviceOnboardingAllSetDoublePressBadge => '2×';
 
   @override
-  String get deviceOnboardingVoiceReplySubtitle =>
-      'Ha a gombbal kérdez, a cutstone record fel tudja olvasni a választ.';
+  String get deviceOnboardingVoiceReplySubtitle => 'Ha a gombbal kérdez, a memo fel tudja olvasni a választ.';
 
   @override
   String get deviceOnboardingVoiceReplyPreviewIdle => 'Hallgassa meg utolsó válaszát';
@@ -11292,16 +11289,16 @@ class AppLocalizationsHu extends AppLocalizations {
 
   @override
   String get deviceOnboardingVoiceReplyStatusOff =>
-      'cutstone record néma marad. A válaszok továbbra is megjelennek az alkalmazásban.';
+      'memo néma marad. A válaszok továbbra is megjelennek az alkalmazásban.';
 
   @override
   String deviceOnboardingVoiceReplyStatusHeadphonesConnected(String device) {
-    return '$device csatlakoztatva. cutstone record fog itt beszélni.';
+    return '$device csatlakoztatva. memo fog itt beszélni.';
   }
 
   @override
   String get deviceOnboardingVoiceReplyStatusHeadphonesDisconnected =>
-      'Nincs csatlakoztatva fejhallgató. cutstone record néma marad, amíg nem csatlakoztat néhányat.';
+      'Nincs csatlakoztatva fejhallgató. memo néma marad, amíg nem csatlakoztat néhányat.';
 
   @override
   String deviceOnboardingVoiceReplyStatusAlwaysHeadphones(String device) {
@@ -11571,7 +11568,7 @@ class AppLocalizationsHu extends AppLocalizations {
   String get startFresh => 'Kezdj tiszta lappal';
 
   @override
-  String get noPastChats => 'Az cutstone recordval folytatott csevegéseid itt jelennek meg.';
+  String get noPastChats => 'Az memoval folytatott csevegéseid itt jelennek meg.';
 
   @override
   String get deleteChatQuestion => 'Törlöd ezt a csevegést?';
@@ -11583,7 +11580,7 @@ class AppLocalizationsHu extends AppLocalizations {
   String get deleteChat => 'Csevegés törlése';
 
   @override
-  String get appsAskWith => 'Kérdezd az cutstone recordt ezzel';
+  String get appsAskWith => 'Kérdezd az memot ezzel';
 
   @override
   String conversationsTodayCount(int count) {
@@ -12854,7 +12851,7 @@ class AppLocalizationsHu extends AppLocalizations {
 
   @override
   String chatAppsReadOnlyBanner(String app) {
-    return 'Csak olvasható. Válaszolj cutstone recordnak a(z) $app alkalmazásban.';
+    return 'Csak olvasható. Válaszolj memonak a(z) $app alkalmazásban.';
   }
 
   @override
@@ -12886,8 +12883,7 @@ class AppLocalizationsHu extends AppLocalizations {
   }
 
   @override
-  String get chatAppsConnectTelegramMessage =>
-      'cutstone record megnyitja a Telegramot egy privát linkkel, amely csak a tiéd.';
+  String get chatAppsConnectTelegramMessage => 'memo megnyitja a Telegramot egy privát linkkel, amely csak a tiéd.';
 
   @override
   String get chatAppsOpenMessages => 'Üzenetek megnyitása';
@@ -12903,15 +12899,15 @@ class AppLocalizationsHu extends AppLocalizations {
 
   @override
   String get chatAppsConnectIMessageMessage =>
-      'Küldj cutstone recordnak egy üzenetet arról a számról, amelyet használni szeretnél. Az abban lévő kód összekapcsolja a számot a fiókoddal.';
+      'Küldj memonak egy üzenetet arról a számról, amelyet használni szeretnél. Az abban lévő kód összekapcsolja a számot a fiókoddal.';
 
   @override
   String get chatAppsWhatsAppMessage =>
-      'Azon dolgozunk, hogy cutstone record a WhatsAppban is elérhető legyen. Itt jelenik meg, amint elkészül.';
+      'Azon dolgozunk, hogy memo a WhatsAppban is elérhető legyen. Itt jelenik meg, amint elkészül.';
 
   @override
   String chatAppsNoChatsMessage(String app) {
-    return 'Az cutstone recordval a(z) $app alkalmazásban folytatott csevegéseid itt jelennek meg.';
+    return 'Az memoval a(z) $app alkalmazásban folytatott csevegéseid itt jelennek meg.';
   }
 
   @override
@@ -12919,7 +12915,7 @@ class AppLocalizationsHu extends AppLocalizations {
 
   @override
   String chatAppsDisconnectMessage(String app) {
-    return 'cutstone record nem válaszol többé a(z) $app alkalmazásban, és törli a hozzá tárolt csevegési előzményeket. A(z) $app alkalmazásban már meglévő üzenetek ott maradnak.';
+    return 'memo nem válaszol többé a(z) $app alkalmazásban, és törli a hozzá tárolt csevegési előzményeket. A(z) $app alkalmazásban már meglévő üzenetek ott maradnak.';
   }
 
   @override
@@ -12928,10 +12924,10 @@ class AppLocalizationsHu extends AppLocalizations {
   }
 
   @override
-  String get chatAppsAddToContacts => 'cutstone record hozzáadása a Névjegyekhez';
+  String get chatAppsAddToContacts => 'memo hozzáadása a Névjegyekhez';
 
   @override
-  String get chatAppsProPerkContext => 'cutstone record minden alkalmazásban emlékszik a kontextusra';
+  String get chatAppsProPerkContext => 'memo minden alkalmazásban emlékszik a kontextusra';
 
   @override
   String get chatAppsWhatsAppMeantime =>
@@ -12958,7 +12954,7 @@ class AppLocalizationsHu extends AppLocalizations {
   String get chatAppsLoadFailedTitle => 'Nem sikerült betölteni a csevegőalkalmazásokat';
 
   @override
-  String get chatAppsInsights => 'cutstone record meglátásai';
+  String get chatAppsInsights => 'memo meglátásai';
 
   @override
   String chatAppsShowInAppOff(String app) {
@@ -12966,10 +12962,10 @@ class AppLocalizationsHu extends AppLocalizations {
   }
 
   @override
-  String get chatAppsProPerkText => 'Írj cutstone recordnak Telegramról és iMessage-ből';
+  String get chatAppsProPerkText => 'Írj memonak Telegramról és iMessage-ből';
 
   @override
-  String get chatAppsVoiceNotesSubtitle => 'Küldj egy hangüzenetet, és cutstone record válaszol rá.';
+  String get chatAppsVoiceNotesSubtitle => 'Küldj egy hangüzenetet, és memo válaszol rá.';
 
   @override
   String get chatAppsPartOfPro => 'A csevegőalkalmazások a cutstone record Pro részei';
@@ -13012,13 +13008,13 @@ class AppLocalizationsHu extends AppLocalizations {
 
   @override
   String get chatAppsTelegramPrivacyNote =>
-      'Az cutstone recordval folytatott csevegéseidet a Telegram is tárolja. cutstone record csak neked válaszol, soha másoknak, és bármikor leválaszthatod.';
+      'Az memoval folytatott csevegéseidet a Telegram is tárolja. memo csak neked válaszol, soha másoknak, és bármikor leválaszthatod.';
 
   @override
   String get chatAppsProblemOffline => 'Offline vagy. Ellenőrizd a kapcsolatot, és próbáld újra.';
 
   @override
-  String get chatAppsIMessageSubtitle => 'Írj cutstone recordnak a telefonszámodról';
+  String get chatAppsIMessageSubtitle => 'Írj memonak a telefonszámodról';
 
   @override
   String get chatAppsPrivateMemories => 'Privát emlékek megtartása az alkalmazásban';
@@ -13027,13 +13023,13 @@ class AppLocalizationsHu extends AppLocalizations {
   String get chatAppsConnectTelegramTitle => 'Telegram csatlakoztatása';
 
   @override
-  String get chatAppsInsightsSubtitle => 'Engedd, hogy cutstone record itt küldjön összefoglalót vagy meglátást.';
+  String get chatAppsInsightsSubtitle => 'Engedd, hogy memo itt küldjön összefoglalót vagy meglátást.';
 
   @override
   String get chatAppsTelegramWaiting => 'Várakozás arra, hogy az Indításra koppints a Telegramban…';
 
   @override
-  String get chatAppsEntrySubtitle => 'Beszélgess cutstone recordval a mindennap használt alkalmazásaidból.';
+  String get chatAppsEntrySubtitle => 'Beszélgess memoval a mindennap használt alkalmazásaidból.';
 
   @override
   String chatAppsConnectedAs(String handle) {
@@ -13044,11 +13040,11 @@ class AppLocalizationsHu extends AppLocalizations {
   String get chatAppsProPerkSave => 'Mentsd az emlékeket és kezeld a feladatokat közvetlenül a csevegésből';
 
   @override
-  String get chatAppsConnectIMessageTitle => 'Írj cutstone recordnak a csatlakozáshoz';
+  String get chatAppsConnectIMessageTitle => 'Írj memonak a csatlakozáshoz';
 
   @override
   String get chatAppsWaitingMessage =>
-      'Küldd el az üzenetet az Üzenetek alkalmazásban. Ez a képernyő azonnal frissül, amint cutstone record megkapja.';
+      'Küldd el az üzenetet az Üzenetek alkalmazásban. Ez a képernyő azonnal frissül, amint memo megkapja.';
 
   @override
   String get chatAppsShowInApp => 'Csevegések megjelenítése az cutstone record alkalmazásban';
@@ -13060,7 +13056,7 @@ class AppLocalizationsHu extends AppLocalizations {
   String get chatAppsNoMessages => 'Nincsenek üzenetek';
 
   @override
-  String get chatAppsHeroTitle => 'Csevegj cutstone recordval ott, ahol amúgy is csevegsz';
+  String get chatAppsHeroTitle => 'Csevegj memoval ott, ahol amúgy is csevegsz';
 
   @override
   String get chatAppsEntryRowSubtitle => 'Telegram, iMessage és más';
@@ -13074,16 +13070,16 @@ class AppLocalizationsHu extends AppLocalizations {
   String get chatAppsNotConnectedMessage => 'Ezt a csevegőalkalmazást leválasztották.';
 
   @override
-  String get chatAppsRepliesOnlyNote => 'cutstone record csak neked válaszol. Soha nem ír elsőként.';
+  String get chatAppsRepliesOnlyNote => 'memo csak neked válaszol. Soha nem ír elsőként.';
 
   @override
   String chatAppsDisconnectFooter(String app) {
-    return 'A leválasztás törli az előzményeket, amelyeket cutstone record a(z) $app alkalmazáshoz tárol.';
+    return 'A leválasztás törli az előzményeket, amelyeket memo a(z) $app alkalmazáshoz tárol.';
   }
 
   @override
   String chatAppsReplyThereAnytime(String app) {
-    return 'Írj cutstone recordnak a(z) $app alkalmazásban bármikor.';
+    return 'Írj memonak a(z) $app alkalmazásban bármikor.';
   }
 
   @override
@@ -13100,7 +13096,7 @@ class AppLocalizationsHu extends AppLocalizations {
 
   @override
   String chatAppsChannelFooter(String app) {
-    return 'A(z) $app csevegéseid a(z) $app alkalmazásban maradnak. cutstone record így is tudja, miről beszélgettetek az alkalmazásban és a többi csevegőalkalmazásodban.';
+    return 'A(z) $app csevegéseid a(z) $app alkalmazásban maradnak. memo így is tudja, miről beszélgettetek az alkalmazásban és a többi csevegőalkalmazásodban.';
   }
 
   @override
@@ -13113,7 +13109,7 @@ class AppLocalizationsHu extends AppLocalizations {
   String get chatAppsProblemUnavailable => 'A csevegőalkalmazások még nem érhetők el a fiókodhoz.';
 
   @override
-  String get chatAppsWhatOmiDoes => 'Mit csinál cutstone record a csevegőalkalmazásokban';
+  String get chatAppsWhatOmiDoes => 'Mit csinál memo a csevegőalkalmazásokban';
 
   @override
   String get chatAppsVoiceNotes => 'Hangüzenetek';
@@ -13133,7 +13129,7 @@ class AppLocalizationsHu extends AppLocalizations {
   String get chatAppsWaitingTitle => 'Várakozás az üzenetedre';
 
   @override
-  String get chatAppsEntryTitle => 'Csevegés cutstone recordval';
+  String get chatAppsEntryTitle => 'Csevegés memoval';
 
   @override
   String get chatAppsTelegramStepOpen => 'Koppints lent a Telegram megnyitása gombra';
@@ -13147,14 +13143,14 @@ class AppLocalizationsHu extends AppLocalizations {
   }
 
   @override
-  String get chatAppsTelegramStepStart => 'Koppints az Indítás gombra az cutstone recordval folytatott csevegésedben';
+  String get chatAppsTelegramStepStart => 'Koppints az Indítás gombra az memoval folytatott csevegésedben';
 
   @override
   String get chatAppsLocked => 'cutstone record Pro szükséges';
 
   @override
   String chatAppsIMessageBody(String code) {
-    return 'Szia cutstone record, összekapcsolási kód: $code';
+    return 'Szia memo, összekapcsolási kód: $code';
   }
 
   @override
@@ -13193,7 +13189,7 @@ class AppLocalizationsHu extends AppLocalizations {
 
   @override
   String chatAppsIMessageTo(String address) {
-    return 'Címzett: cutstone record · $address';
+    return 'Címzett: memo · $address';
   }
 
   @override
@@ -13521,7 +13517,7 @@ class AppLocalizationsHu extends AppLocalizations {
   String get paywallTrialFeatureModels => 'A legújabb AI modellek';
 
   @override
-  String get paywallTrialFeatureAsk => 'Unlimited Ask cutstone record';
+  String get paywallTrialFeatureAsk => 'Unlimited Ask memo';
 
   @override
   String get paywallTrialBilledMonthly => 'Havi számlázás';
@@ -14644,7 +14640,7 @@ class AppLocalizationsHu extends AppLocalizations {
   String get deviceOnboardingAskNowTitle => 'Tedd fel a kérdésed';
 
   @override
-  String get deviceOnboardingAskNowSubtitle => 'Mondd ki hangosan. Az cutstone record figyel.';
+  String get deviceOnboardingAskNowSubtitle => 'Mondd ki hangosan. Az memo figyel.';
 
   @override
   String get deviceOnboardingPressAgainHint => 'Kész? Nyomd meg újra a gombot a küldéshez.';
@@ -15020,7 +15016,7 @@ class AppLocalizationsHu extends AppLocalizations {
 
   @override
   String chatAppsWaitingMessageIn(String app) {
-    return 'Küldd el az üzenetet az $app alkalmazásban. Ez a képernyő azonnal frissül, amint cutstone record megkapja.';
+    return 'Küldd el az üzenetet az $app alkalmazásban. Ez a képernyő azonnal frissül, amint memo megkapja.';
   }
 
   @override

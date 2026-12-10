@@ -873,7 +873,7 @@ async def _async_trigger_realtime_integrations(
             redis_db.publish_proactive_message,
             uid,
             key,
-            app_name_by_id.get(key, 'Omi'),
+            app_name_by_id.get(key, 'memo'),
             message,
             conversation_id,
         )

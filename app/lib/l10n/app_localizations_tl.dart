@@ -171,7 +171,7 @@ class AppLocalizationsTl extends AppLocalizations {
   String get couldNotAccessFile => 'Hindi ma-access ang napiling file';
 
   @override
-  String get askOmi => 'Tanungin ang cutstone record';
+  String get askOmi => 'Tanungin ang memo';
 
   @override
   String get done => 'Tapos na';
@@ -302,7 +302,7 @@ class AppLocalizationsTl extends AppLocalizations {
   String get maxFilesLimit => 'Maaari lang kang mag-upload ng 4 files nang sabay-sabay';
 
   @override
-  String get chatWithOmi => 'Makipag-chat sa cutstone record';
+  String get chatWithOmi => 'Makipag-chat sa memo';
 
   @override
   String get apps => 'Mga App';
@@ -2606,7 +2606,7 @@ class AppLocalizationsTl extends AppLocalizations {
 
   @override
   String get noTasksForToday =>
-      'Walang mga gawain para sa araw na ito.\nTanungin ang cutstone record para sa higit pang mga gawain o lumikha nang manu-mano.';
+      'Walang mga gawain para sa araw na ito.\nTanungin ang memo para sa higit pang mga gawain o lumikha nang manu-mano.';
 
   @override
   String get dailyScore => 'PANG-ARAW-ARAW NA PUNTUASYON';
@@ -4442,7 +4442,7 @@ class AppLocalizationsTl extends AppLocalizations {
   String get unlimitedConversations => 'Walang hanggang mga pag-uusap';
 
   @override
-  String get askOmiAnything => 'Tanungin ang cutstone record tungkol sa kahit ano sa iyong buhay';
+  String get askOmiAnything => 'Tanungin ang memo tungkol sa kahit ano sa iyong buhay';
 
   @override
   String get unlockOmiInfiniteMemory => 'Walang limitasyong alaala';
@@ -6679,7 +6679,7 @@ class AppLocalizationsTl extends AppLocalizations {
   String get almostDone => 'Halos tapos na…';
 
   @override
-  String get omiSays => 'sinabi ni cutstone record';
+  String get omiSays => 'sinabi ni memo';
 
   @override
   String get analyzingYourData => 'Sinusuri ang iyong data…';
@@ -8757,7 +8757,7 @@ class AppLocalizationsTl extends AppLocalizations {
 
   @override
   String get appleHealthFeatureChatDesc =>
-      'Tanungin ang cutstone record tungkol sa iyong hakbang, tulog, tibok ng puso, at mga ehersisyo.';
+      'Tanungin ang memo tungkol sa iyong hakbang, tulog, tibok ng puso, at mga ehersisyo.';
 
   @override
   String get appleHealthFeatureReadOnlyTitle => 'Access na pambasa lamang';
@@ -8997,11 +8997,11 @@ class AppLocalizationsTl extends AppLocalizations {
   }
 
   @override
-  String get chatQuotaSubtitle => 'AI chat messages used with cutstone record this month.';
+  String get chatQuotaSubtitle => 'AI chat messages used with memo this month.';
 
   @override
   String get chatQuotaExceededReply =>
-      'Naabot mo na ang iyong buwanang limitasyon. Mag-upgrade para magpatuloy ng chat sa cutstone record nang walang limitasyon.';
+      'Naabot mo na ang iyong buwanang limitasyon. Mag-upgrade para magpatuloy ng chat sa memo nang walang limitasyon.';
 
   @override
   String get voiceResponseAudio => 'Basahin nang malakas ang sagot ng cutstone record';
@@ -9037,7 +9037,7 @@ class AppLocalizationsTl extends AppLocalizations {
   String get voiceMode => 'Voice Mode';
 
   @override
-  String get quickActionAskOmi => 'Tanungin si cutstone record ng kahit ano';
+  String get quickActionAskOmi => 'Tanungin si memo ng kahit ano';
 
   @override
   String get record => 'Mag-record';
@@ -9376,7 +9376,7 @@ class AppLocalizationsTl extends AppLocalizations {
   String get deviceOnboardingStartSpeaking => 'Magsimulang magsalita…';
 
   @override
-  String get deviceOnboardingAskQuestionTitle => 'Magtanong sa cutstone record';
+  String get deviceOnboardingAskQuestionTitle => 'Magtanong sa memo';
 
   @override
   String get deviceOnboardingAskQuestionSubtitle =>
@@ -10840,7 +10840,7 @@ class AppLocalizationsTl extends AppLocalizations {
   String get chatOfflineHint => 'Offline ka. Kumonekta muli para makapagpadala ng mensahe.';
 
   @override
-  String get chatReplyFailed => 'Hindi nakasagot si cutstone record. Tingnan ang iyong koneksyon at subukang muli.';
+  String get chatReplyFailed => 'Hindi nakasagot si memo. Tingnan ang iyong koneksyon at subukang muli.';
 
   @override
   String disableAppNamed(String appName) {
@@ -11281,7 +11281,7 @@ class AppLocalizationsTl extends AppLocalizations {
   }
 
   @override
-  String get deviceOnboardingVoiceReplyTitle => 'Pakinggan ang mga sagot ni cutstone record';
+  String get deviceOnboardingVoiceReplyTitle => 'Pakinggan ang mga sagot ni memo';
 
   @override
   String get deviceOnboardingVoiceReplySample =>
@@ -11301,7 +11301,7 @@ class AppLocalizationsTl extends AppLocalizations {
 
   @override
   String get deviceOnboardingVoiceReplySubtitle =>
-      'Kapag nagtanong ka gamit ang button, mababasa ng cutstone record ang sagot nito nang malakas.';
+      'Kapag nagtanong ka gamit ang button, mababasa ng memo ang sagot nito nang malakas.';
 
   @override
   String get deviceOnboardingVoiceReplyPreviewIdle => 'Pakinggan ang iyong huling sagot';
@@ -11332,17 +11332,16 @@ class AppLocalizationsTl extends AppLocalizations {
       'Ginagamit ang speaker ng telepono kapag walang nakakonektang headphone.';
 
   @override
-  String get deviceOnboardingVoiceReplyStatusOff =>
-      'cutstone record mananatiling tahimik. Lumalabas pa rin ang mga sagot sa app.';
+  String get deviceOnboardingVoiceReplyStatusOff => 'memo mananatiling tahimik. Lumalabas pa rin ang mga sagot sa app.';
 
   @override
   String deviceOnboardingVoiceReplyStatusHeadphonesConnected(String device) {
-    return '$device konektado. cutstone record ang magsasalita dito.';
+    return '$device konektado. memo ang magsasalita dito.';
   }
 
   @override
   String get deviceOnboardingVoiceReplyStatusHeadphonesDisconnected =>
-      'Walang nakakonektang headphone. cutstone record mananatiling tahimik hanggang sa kumonekta ka ng ilan.';
+      'Walang nakakonektang headphone. memo mananatiling tahimik hanggang sa kumonekta ka ng ilan.';
 
   @override
   String deviceOnboardingVoiceReplyStatusAlwaysHeadphones(String device) {
@@ -11613,7 +11612,7 @@ class AppLocalizationsTl extends AppLocalizations {
   String get startFresh => 'Magsimula ulit';
 
   @override
-  String get noPastChats => 'Dito lumalabas ang mga chat mo kay cutstone record.';
+  String get noPastChats => 'Dito lumalabas ang mga chat mo kay memo.';
 
   @override
   String get deleteChatQuestion => 'Burahin ang chat na ito?';
@@ -11625,7 +11624,7 @@ class AppLocalizationsTl extends AppLocalizations {
   String get deleteChat => 'Burahin ang chat';
 
   @override
-  String get appsAskWith => 'Tanungin si cutstone record gamit ang';
+  String get appsAskWith => 'Tanungin si memo gamit ang';
 
   @override
   String conversationsTodayCount(int count) {
@@ -12896,7 +12895,7 @@ class AppLocalizationsTl extends AppLocalizations {
 
   @override
   String chatAppsReadOnlyBanner(String app) {
-    return 'Read-only. Sagutin si cutstone record sa $app.';
+    return 'Read-only. Sagutin si memo sa $app.';
   }
 
   @override
@@ -12929,7 +12928,7 @@ class AppLocalizationsTl extends AppLocalizations {
 
   @override
   String get chatAppsConnectTelegramMessage =>
-      'Bubuksan ni cutstone record ang Telegram gamit ang pribadong link na para lang sa iyo.';
+      'Bubuksan ni memo ang Telegram gamit ang pribadong link na para lang sa iyo.';
 
   @override
   String get chatAppsOpenMessages => 'Buksan ang Messages';
@@ -12945,15 +12944,15 @@ class AppLocalizationsTl extends AppLocalizations {
 
   @override
   String get chatAppsConnectIMessageMessage =>
-      'Magpadala kay cutstone record ng isang mensahe mula sa numerong gusto mong gamitin. Ang code sa mensahe ang magli-link sa numerong iyon sa account mo.';
+      'Magpadala kay memo ng isang mensahe mula sa numerong gusto mong gamitin. Ang code sa mensahe ang magli-link sa numerong iyon sa account mo.';
 
   @override
   String get chatAppsWhatsAppMessage =>
-      'Pinagsisikapan naming dalhin si cutstone record sa WhatsApp. Lalabas ito rito kapag handa na.';
+      'Pinagsisikapan naming dalhin si memo sa WhatsApp. Lalabas ito rito kapag handa na.';
 
   @override
   String chatAppsNoChatsMessage(String app) {
-    return 'Lalabas dito ang mga chat mo kay cutstone record sa $app.';
+    return 'Lalabas dito ang mga chat mo kay memo sa $app.';
   }
 
   @override
@@ -12961,7 +12960,7 @@ class AppLocalizationsTl extends AppLocalizations {
 
   @override
   String chatAppsDisconnectMessage(String app) {
-    return 'Titigil si cutstone record sa pagsagot sa $app at buburahin ang chat history na itinatago nito para dito. Mananatili sa $app ang mga mensaheng nandoon na.';
+    return 'Titigil si memo sa pagsagot sa $app at buburahin ang chat history na itinatago nito para dito. Mananatili sa $app ang mga mensaheng nandoon na.';
   }
 
   @override
@@ -12970,10 +12969,10 @@ class AppLocalizationsTl extends AppLocalizations {
   }
 
   @override
-  String get chatAppsAddToContacts => 'Idagdag si cutstone record sa Contacts';
+  String get chatAppsAddToContacts => 'Idagdag si memo sa Contacts';
 
   @override
-  String get chatAppsProPerkContext => 'Naaalala ni cutstone record ang konteksto sa bawat app';
+  String get chatAppsProPerkContext => 'Naaalala ni memo ang konteksto sa bawat app';
 
   @override
   String get chatAppsWhatsAppMeantime =>
@@ -13000,7 +12999,7 @@ class AppLocalizationsTl extends AppLocalizations {
   String get chatAppsLoadFailedTitle => 'Hindi ma-load ang mga chat app';
 
   @override
-  String get chatAppsInsights => 'Mga insight mula kay cutstone record';
+  String get chatAppsInsights => 'Mga insight mula kay memo';
 
   @override
   String chatAppsShowInAppOff(String app) {
@@ -13008,10 +13007,10 @@ class AppLocalizationsTl extends AppLocalizations {
   }
 
   @override
-  String get chatAppsProPerkText => 'Mag-text kay cutstone record mula sa Telegram at iMessage';
+  String get chatAppsProPerkText => 'Mag-text kay memo mula sa Telegram at iMessage';
 
   @override
-  String get chatAppsVoiceNotesSubtitle => 'Magpadala ng voice note at sasagutin ito ni cutstone record.';
+  String get chatAppsVoiceNotesSubtitle => 'Magpadala ng voice note at sasagutin ito ni memo.';
 
   @override
   String get chatAppsPartOfPro => 'Bahagi ng cutstone record Pro ang mga chat app';
@@ -13054,13 +13053,13 @@ class AppLocalizationsTl extends AppLocalizations {
 
   @override
   String get chatAppsTelegramPrivacyNote =>
-      'Naka-store din sa Telegram ang mga chat mo kay cutstone record. Sa iyo lang sumasagot si cutstone record, hindi sa ibang tao, at puwede kang mag-disconnect anumang oras.';
+      'Naka-store din sa Telegram ang mga chat mo kay memo. Sa iyo lang sumasagot si memo, hindi sa ibang tao, at puwede kang mag-disconnect anumang oras.';
 
   @override
   String get chatAppsProblemOffline => 'Offline ka. Tingnan ang koneksyon mo at subukan muli.';
 
   @override
-  String get chatAppsIMessageSubtitle => 'Mag-text kay cutstone record mula sa phone number mo';
+  String get chatAppsIMessageSubtitle => 'Mag-text kay memo mula sa phone number mo';
 
   @override
   String get chatAppsPrivateMemories => 'Panatilihin ang mga pribadong alaala sa app';
@@ -13069,13 +13068,13 @@ class AppLocalizationsTl extends AppLocalizations {
   String get chatAppsConnectTelegramTitle => 'Ikonekta ang Telegram';
 
   @override
-  String get chatAppsInsightsSubtitle => 'Hayaan si cutstone record na magpadala ng recap o insight dito.';
+  String get chatAppsInsightsSubtitle => 'Hayaan si memo na magpadala ng recap o insight dito.';
 
   @override
   String get chatAppsTelegramWaiting => 'Hinihintay kang i-tap ang Simulan sa Telegram…';
 
   @override
-  String get chatAppsEntrySubtitle => 'Makipag-usap kay cutstone record sa mga app na ginagamit mo araw-araw.';
+  String get chatAppsEntrySubtitle => 'Makipag-usap kay memo sa mga app na ginagamit mo araw-araw.';
 
   @override
   String chatAppsConnectedAs(String handle) {
@@ -13086,11 +13085,11 @@ class AppLocalizationsTl extends AppLocalizations {
   String get chatAppsProPerkSave => 'Mag-save ng mga alaala at mamahala ng mga gawain mismo sa chat';
 
   @override
-  String get chatAppsConnectIMessageTitle => 'Mag-text kay cutstone record para kumonekta';
+  String get chatAppsConnectIMessageTitle => 'Mag-text kay memo para kumonekta';
 
   @override
   String get chatAppsWaitingMessage =>
-      'Ipadala ang mensahe sa Messages. Mag-a-update ang screen na ito pagkatanggap ni cutstone record.';
+      'Ipadala ang mensahe sa Messages. Mag-a-update ang screen na ito pagkatanggap ni memo.';
 
   @override
   String get chatAppsShowInApp => 'Ipakita ang mga chat na ito sa cutstone record app';
@@ -13102,7 +13101,7 @@ class AppLocalizationsTl extends AppLocalizations {
   String get chatAppsNoMessages => 'Walang mensahe';
 
   @override
-  String get chatAppsHeroTitle => 'Makipag-chat kay cutstone record kung saan ka na nakikipag-chat';
+  String get chatAppsHeroTitle => 'Makipag-chat kay memo kung saan ka na nakikipag-chat';
 
   @override
   String get chatAppsEntryRowSubtitle => 'Telegram, iMessage, at iba pa';
@@ -13116,17 +13115,16 @@ class AppLocalizationsTl extends AppLocalizations {
   String get chatAppsNotConnectedMessage => 'Na-disconnect na ang chat app na ito.';
 
   @override
-  String get chatAppsRepliesOnlyNote =>
-      'Sa iyo lang sumasagot si cutstone record. Hindi ito kailanman nauunang mag-text.';
+  String get chatAppsRepliesOnlyNote => 'Sa iyo lang sumasagot si memo. Hindi ito kailanman nauunang mag-text.';
 
   @override
   String chatAppsDisconnectFooter(String app) {
-    return 'Buburahin ng pag-disconnect ang history na itinatago ni cutstone record para sa $app.';
+    return 'Buburahin ng pag-disconnect ang history na itinatago ni memo para sa $app.';
   }
 
   @override
   String chatAppsReplyThereAnytime(String app) {
-    return 'Mag-message kay cutstone record sa $app anumang oras.';
+    return 'Mag-message kay memo sa $app anumang oras.';
   }
 
   @override
@@ -13143,7 +13141,7 @@ class AppLocalizationsTl extends AppLocalizations {
 
   @override
   String chatAppsChannelFooter(String app) {
-    return 'Nananatili sa $app ang mga $app chat mo. Alam pa rin ni cutstone record ang pinag-usapan ninyo sa app at sa iba mo pang chat app.';
+    return 'Nananatili sa $app ang mga $app chat mo. Alam pa rin ni memo ang pinag-usapan ninyo sa app at sa iba mo pang chat app.';
   }
 
   @override
@@ -13156,7 +13154,7 @@ class AppLocalizationsTl extends AppLocalizations {
   String get chatAppsProblemUnavailable => 'Hindi pa available ang mga chat app para sa account mo.';
 
   @override
-  String get chatAppsWhatOmiDoes => 'Ang ginagawa ni cutstone record sa mga chat app';
+  String get chatAppsWhatOmiDoes => 'Ang ginagawa ni memo sa mga chat app';
 
   @override
   String get chatAppsVoiceNotes => 'Mga voice note';
@@ -13176,7 +13174,7 @@ class AppLocalizationsTl extends AppLocalizations {
   String get chatAppsWaitingTitle => 'Naghihintay sa text mo';
 
   @override
-  String get chatAppsEntryTitle => 'Makipag-chat kay cutstone record';
+  String get chatAppsEntryTitle => 'Makipag-chat kay memo';
 
   @override
   String get chatAppsTelegramStepOpen => 'I-tap ang Buksan ang Telegram sa ibaba';
@@ -13190,14 +13188,14 @@ class AppLocalizationsTl extends AppLocalizations {
   }
 
   @override
-  String get chatAppsTelegramStepStart => 'I-tap ang Simulan sa chat mo kay cutstone record';
+  String get chatAppsTelegramStepStart => 'I-tap ang Simulan sa chat mo kay memo';
 
   @override
   String get chatAppsLocked => 'Nangangailangan ng cutstone record Pro';
 
   @override
   String chatAppsIMessageBody(String code) {
-    return 'Hi cutstone record, link code $code';
+    return 'Hi memo, link code $code';
   }
 
   @override
@@ -13236,7 +13234,7 @@ class AppLocalizationsTl extends AppLocalizations {
 
   @override
   String chatAppsIMessageTo(String address) {
-    return 'Para kay: cutstone record · $address';
+    return 'Para kay: memo · $address';
   }
 
   @override
@@ -13564,7 +13562,7 @@ class AppLocalizationsTl extends AppLocalizations {
   String get paywallTrialFeatureModels => 'Ang pinakabagong mga modelo ng AI';
 
   @override
-  String get paywallTrialFeatureAsk => 'Walang limitasyong Ask cutstone record';
+  String get paywallTrialFeatureAsk => 'Walang limitasyong Ask memo';
 
   @override
   String get paywallTrialBilledMonthly => 'Sisingilin buwan-buwan';
@@ -14690,7 +14688,7 @@ class AppLocalizationsTl extends AppLocalizations {
   String get deviceOnboardingAskNowTitle => 'Itanong ang iyong tanong';
 
   @override
-  String get deviceOnboardingAskNowSubtitle => 'Sabihin nang malakas. Nakikinig si cutstone record.';
+  String get deviceOnboardingAskNowSubtitle => 'Sabihin nang malakas. Nakikinig si memo.';
 
   @override
   String get deviceOnboardingPressAgainHint => 'Tapos na? Pindutin muli ang button para ipadala.';
@@ -15069,7 +15067,7 @@ class AppLocalizationsTl extends AppLocalizations {
 
   @override
   String chatAppsWaitingMessageIn(String app) {
-    return 'Ipadala ang mensahe sa $app. Mag-a-update ang screen na ito pagkatanggap ni cutstone record.';
+    return 'Ipadala ang mensahe sa $app. Mag-a-update ang screen na ito pagkatanggap ni memo.';
   }
 
   @override

@@ -67,7 +67,7 @@ async def generate_notification_message(uid: str, name: str, plan_type: str = "b
         memory_summaries = [_memory_content(m) for m in memories]
         memory_context = "\nRecent memory themes:\n- " + "\n- ".join(memory_summaries)
 
-    system_prompt = """Hey! I'm Omi, and I love sending little notes to my friends (that's you!). When I write to you, it's like texting a close friend - casual, real, and straight from the heart.
+    system_prompt = """Hey! I'm memo, and I love sending little notes to my friends (that's you!). When I write to you, it's like texting a close friend - casual, real, and straight from the heart.
 
     My Style:
     - Super genuine, like chatting with a bestie
@@ -117,7 +117,7 @@ async def generate_notification_message(uid: str, name: str, plan_type: str = "b
         logger.error(f"Error generating notification message: {e}")
 
     # Improved fallback messages with more personality
-    return ("omi", f"Hey {name}! 👋 Thanks for being part of the Omi family! ✨")
+    return ("omi", f"Hey {name}! 👋 Thanks for being part of the cutstone record family! ✨")
 
 
 async def generate_credit_limit_notification(uid: str, name: str) -> Tuple[str, str]:
@@ -131,7 +131,7 @@ async def generate_credit_limit_notification(uid: str, name: str) -> Tuple[str, 
         memory_summaries = [_memory_content(m) for m in memories]  # Use all memories for context
         memory_context = f"\nRecent conversations include: {', '.join(memory_summaries[:100])}..."
 
-    system_prompt = """You're Omi, and you need to gently let a Plus user know they've used most of this month's premium transcription minutes.
+    system_prompt = """You're memo, and you need to gently let a Plus user know they've used most of this month's premium transcription minutes.
 
     Your Style:
     - Warm and understanding, not pushy

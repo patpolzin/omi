@@ -221,7 +221,7 @@
     "@couldNotAccessFile": {
         "description": "Error when file access fails"
     },
-    "askOmi": "Ask cutstone record",
+    "askOmi": "Ask memo",
     "@askOmi": {
         "description": "Shortcut to ask Omi a question"
     },
@@ -399,7 +399,7 @@
     "@maxFilesLimit": {
         "description": "Max files upload warning"
     },
-    "chatWithOmi": "Chat with cutstone record",
+    "chatWithOmi": "Chat with memo",
     "@chatWithOmi": {
         "description": "Chat share subject"
     },
@@ -2922,7 +2922,7 @@
     "@showAll": {
         "description": "Button text to show all items"
     },
-    "noTasksForToday": "No tasks for today.\nAsk cutstone record for more tasks or create manually.",
+    "noTasksForToday": "No tasks for today.\nAsk memo for more tasks or create manually.",
     "@noTasksForToday": {
         "description": "Message shown when there are no tasks due today"
     },
@@ -5172,7 +5172,7 @@
     "@unlimitedConversations": {
         "description": "Feature: unlimited conversations"
     },
-    "askOmiAnything": "Ask cutstone record anything about your life",
+    "askOmiAnything": "Ask memo anything about your life",
     "@askOmiAnything": {
         "description": "Feature: ask Omi anything"
     },
@@ -8184,7 +8184,7 @@
     "@almostDone": {
         "description": "Migration is almost complete"
     },
-    "omiSays": "cutstone record says",
+    "omiSays": "memo says",
     "@omiSays": {
         "description": "Notification title for omi app messages"
     },
@@ -10363,7 +10363,7 @@
     "appleHealthDisconnectCta": "Disconnect Apple Health",
     "appleHealthConnectedBadge": "Connected",
     "appleHealthFeatureChatTitle": "Chat about your health",
-    "appleHealthFeatureChatDesc": "Ask cutstone record about your steps, sleep, heart rate, and workouts.",
+    "appleHealthFeatureChatDesc": "Ask memo about your steps, sleep, heart rate, and workouts.",
     "appleHealthFeatureReadOnlyTitle": "Read-only access",
     "appleHealthFeatureReadOnlyDesc": "cutstone record never writes to Apple Health or modifies your data.",
     "appleHealthFeatureSecureTitle": "Secure sync",
@@ -10644,8 +10644,8 @@
             }
         }
     },
-    "chatQuotaSubtitle": "AI chat messages used with cutstone record this month.",
-    "chatQuotaExceededReply": "You've hit your monthly limit. Upgrade to keep chatting with cutstone record without restrictions.",
+    "chatQuotaSubtitle": "AI chat messages used with memo this month.",
+    "chatQuotaExceededReply": "You've hit your monthly limit. Upgrade to keep chatting with memo without restrictions.",
     "@chatQuotaExceededReply": {
         "description": "AI reply message shown when user exceeds chat quota"
     },
@@ -10689,7 +10689,7 @@
     "@voiceMode": {
         "description": "iOS home screen quick action: opens chat in voice mode"
     },
-    "quickActionAskOmi": "Ask cutstone record Anything",
+    "quickActionAskOmi": "Ask memo Anything",
     "@quickActionAskOmi": {
         "description": "iOS home screen quick action: opens chat page"
     },
@@ -11046,7 +11046,7 @@
     "@deviceOnboardingStartSpeaking": {
         "description": "Tutorial step 1 placeholder in the live transcript area before any speech is detected"
     },
-    "deviceOnboardingAskQuestionTitle": "Ask cutstone record a Question",
+    "deviceOnboardingAskQuestionTitle": "Ask memo a Question",
     "@deviceOnboardingAskQuestionTitle": {
         "description": "Tutorial step 2 title — prompts the user to ask Omi a voice question with a single button press"
     },
@@ -12712,7 +12712,7 @@
     "@chatOfflineHint": {
         "description": "Shown above the chat composer while the phone is offline; Send is disabled"
     },
-    "chatReplyFailed": "cutstone record couldn't reply. Check your connection and try again.",
+    "chatReplyFailed": "memo couldn't reply. Check your connection and try again.",
     "@chatReplyFailed": {
         "description": "Shown in place of a chat reply that failed, next to Try Again"
     },
@@ -13304,13 +13304,13 @@
             }
         }
     },
-    "deviceOnboardingVoiceReplyTitle": "Hear cutstone record's Answers",
+    "deviceOnboardingVoiceReplyTitle": "Hear memo's Answers",
     "deviceOnboardingVoiceReplySample": "I've got it. Your next meeting starts in twenty minutes.",
     "deviceOnboardingAllSetTitle": "You're All Set",
     "deviceOnboardingAllSetSubtitle": "Tap a row to review or change it.",
     "deviceOnboardingAllSetSinglePressBadge": "1×",
     "deviceOnboardingAllSetDoublePressBadge": "2×",
-    "deviceOnboardingVoiceReplySubtitle": "When you ask with the button, cutstone record can read its answer out loud.",
+    "deviceOnboardingVoiceReplySubtitle": "When you ask with the button, memo can read its answer out loud.",
     "@deviceOnboardingVoiceReplySubtitle": {
         "description": "Teaching subtitle for the voice reply onboarding step"
     },
@@ -13351,11 +13351,11 @@
     "@deviceOnboardingVoiceReplyAlwaysDescription": {
         "description": "Description of the Always voice response mode"
     },
-    "deviceOnboardingVoiceReplyStatusOff": "cutstone record will stay silent. Answers still appear in the app.",
+    "deviceOnboardingVoiceReplyStatusOff": "memo will stay silent. Answers still appear in the app.",
     "@deviceOnboardingVoiceReplyStatusOff": {
         "description": "Output consequence when voice responses are off"
     },
-    "deviceOnboardingVoiceReplyStatusHeadphonesConnected": "{device} connected. cutstone record will speak here.",
+    "deviceOnboardingVoiceReplyStatusHeadphonesConnected": "{device} connected. memo will speak here.",
     "@deviceOnboardingVoiceReplyStatusHeadphonesConnected": {
         "description": "Output consequence for Headphones only mode with connected headphones",
         "placeholders": {
@@ -13364,7 +13364,7 @@
             }
         }
     },
-    "deviceOnboardingVoiceReplyStatusHeadphonesDisconnected": "No headphones connected. cutstone record stays silent until you connect some.",
+    "deviceOnboardingVoiceReplyStatusHeadphonesDisconnected": "No headphones connected. memo stays silent until you connect some.",
     "@deviceOnboardingVoiceReplyStatusHeadphonesDisconnected": {
         "description": "Output consequence for Headphones only mode without connected headphones"
     },
@@ -13719,7 +13719,7 @@
     "@startFresh": {
         "description": "Ask: under New chat"
     },
-    "noPastChats": "Your chats with cutstone record show up here.",
+    "noPastChats": "Your chats with memo show up here.",
     "@noPastChats": {
         "description": "Ask: Past chats when there are none"
     },
@@ -13735,7 +13735,7 @@
     "@deleteChat": {
         "description": "Ask: the confirm button"
     },
-    "appsAskWith": "Ask cutstone record with",
+    "appsAskWith": "Ask memo with",
     "@appsAskWith": {
         "description": "Apps: group of chat apps"
     },
@@ -15326,7 +15326,7 @@
     "@chatAppsMessage": {
         "description": "Noun used in the copy confirmation, e.g. 'Message copied'"
     },
-    "chatAppsReadOnlyBanner": "Read-only. Reply to cutstone record in {app}.",
+    "chatAppsReadOnlyBanner": "Read-only. Reply to memo in {app}.",
     "chatAppsWaitlistConfirmed": "Thanks. WhatsApp will show up here when it's ready.",
     "chatAppsUseTelegramForNow": "Use Telegram for Now",
     "@chatAppsProblemFailed": {
@@ -15365,19 +15365,19 @@
     "@chatAppsNotifyMe": {
         "description": "Button/chip: ask to be told when WhatsApp is available"
     },
-    "chatAppsConnectTelegramMessage": "cutstone record will open Telegram with a private link that's only for you.",
+    "chatAppsConnectTelegramMessage": "memo will open Telegram with a private link that's only for you.",
     "chatAppsOpenMessages": "Open Messages",
     "chatAppsDisconnectTitle": "Disconnect {app}?",
     "@chatAppsRefreshFailed": {
         "description": "Notice when a refresh failed but earlier data is still shown"
     },
     "chatAppsPrivateMemoriesSubtitle": "Health, money, and anything you marked private stay out of chat apps.",
-    "chatAppsConnectIMessageMessage": "Send cutstone record one message from the number you want to use. The code in it links that number to your account.",
-    "chatAppsWhatsAppMessage": "We're working on bringing cutstone record to WhatsApp. It will show up here when it's ready.",
+    "chatAppsConnectIMessageMessage": "Send memo one message from the number you want to use. The code in it links that number to your account.",
+    "chatAppsWhatsAppMessage": "We're working on bringing memo to WhatsApp. It will show up here when it's ready.",
     "@chatAppsHeroMessage": {
         "description": "Description under the Chat apps heading"
     },
-    "chatAppsNoChatsMessage": "Chats you have with cutstone record in {app} show up here.",
+    "chatAppsNoChatsMessage": "Chats you have with memo in {app} show up here.",
     "@chatAppsWhatsAppMessage": {
         "description": "Description on the WhatsApp sheet"
     },
@@ -15391,7 +15391,7 @@
     "@chatAppsIMessageSubtitle": {
         "description": "iMessage row subtitle before connecting"
     },
-    "chatAppsDisconnectMessage": "cutstone record will stop replying in {app} and delete the chat history it keeps for it. Messages already in {app} stay there.",
+    "chatAppsDisconnectMessage": "memo will stop replying in {app} and delete the chat history it keeps for it. Messages already in {app} stay there.",
     "chatAppsReadOnlyFooter": "These chats are read-only here. Reply in {app}.",
     "@chatAppsWhatsAppTitle": {
         "description": "Heading of the WhatsApp sheet"
@@ -15399,7 +15399,7 @@
     "@chatAppsProblemUnavailable": {
         "description": "Error when the server refuses to start linking"
     },
-    "chatAppsAddToContacts": "Add cutstone record to Contacts",
+    "chatAppsAddToContacts": "Add memo to Contacts",
     "@chatAppsWaitlistConfirmed": {
         "description": "Confirmation after tapping Notify Me"
     },
@@ -15418,7 +15418,7 @@
     "@chatAppsGetNewCode": {
         "description": "Button to create a new one-time code"
     },
-    "chatAppsProPerkContext": "cutstone record remembers context across every app",
+    "chatAppsProPerkContext": "memo remembers context across every app",
     "@chatAppsWaitingTitle": {
         "description": "Heading while waiting for the person's text to arrive"
     },
@@ -15507,7 +15507,7 @@
         "description": "Description while waiting"
     },
     "chatAppsLoadFailedTitle": "Couldn't load chat apps",
-    "chatAppsInsights": "Insights from cutstone record",
+    "chatAppsInsights": "Insights from memo",
     "@chatAppsIsConnected": {
         "description": "Success banner title after linking; app is Telegram or iMessage",
         "placeholders": {
@@ -15533,8 +15533,8 @@
     "@chatAppsMoreComing": {
         "description": "Footnote under the list of chat apps"
     },
-    "chatAppsProPerkText": "Text cutstone record from Telegram and iMessage",
-    "chatAppsVoiceNotesSubtitle": "Send a voice note and cutstone record will answer it.",
+    "chatAppsProPerkText": "Text memo from Telegram and iMessage",
+    "chatAppsVoiceNotesSubtitle": "Send a voice note and memo will answer it.",
     "chatAppsPartOfPro": "Chat apps are part of cutstone record Pro",
     "chatAppsMessagesApp": "Messages",
     "@chatAppsShowInApp": {
@@ -15559,9 +15559,9 @@
     },
     "chatAppsNeverMessagesOthers": "Never messages other people for you",
     "chatAppsNotConnectedTitle": "Not connected",
-    "chatAppsTelegramPrivacyNote": "Your chats with cutstone record are also stored by Telegram. cutstone record only answers you, never other people, and you can disconnect anytime.",
+    "chatAppsTelegramPrivacyNote": "Your chats with memo are also stored by Telegram. memo only answers you, never other people, and you can disconnect anytime.",
     "chatAppsProblemOffline": "You're offline. Check your connection and try again.",
-    "chatAppsIMessageSubtitle": "Text cutstone record from your phone number",
+    "chatAppsIMessageSubtitle": "Text memo from your phone number",
     "@chatAppsReadOnlyFooter": {
         "description": "Footer under the chat list",
         "placeholders": {
@@ -15585,7 +15585,7 @@
     },
     "chatAppsPrivateMemories": "Keep private memories in the app",
     "chatAppsConnectTelegramTitle": "Connect Telegram",
-    "chatAppsInsightsSubtitle": "Let cutstone record send you a recap or an insight here.",
+    "chatAppsInsightsSubtitle": "Let memo send you a recap or an insight here.",
     "@chatAppsViewChats": {
         "description": "Row that opens the list of this chat app's chats"
     },
@@ -15599,7 +15599,7 @@
         }
     },
     "chatAppsTelegramWaiting": "Waiting for you to tap Start in Telegram…",
-    "chatAppsEntrySubtitle": "Talk to cutstone record from the apps you already use every day.",
+    "chatAppsEntrySubtitle": "Talk to memo from the apps you already use every day.",
     "chatAppsConnectedAs": "Connected as {handle}",
     "chatAppsProPerkSave": "Save memories and manage tasks right from the chat",
     "@chatAppsOpenApp": {
@@ -15611,8 +15611,8 @@
             }
         }
     },
-    "chatAppsConnectIMessageTitle": "Text cutstone record to connect",
-    "chatAppsWaitingMessage": "Send the message in Messages. This screen updates as soon as cutstone record gets it.",
+    "chatAppsConnectIMessageTitle": "Text memo to connect",
+    "chatAppsWaitingMessage": "Send the message in Messages. This screen updates as soon as memo gets it.",
     "chatAppsShowInApp": "Show these chats in the cutstone record app",
     "@chatAppsDisconnectTitle": {
         "description": "Confirmation dialog title",
@@ -15628,7 +15628,7 @@
         "description": "Shown before a Copy link button on the Telegram connect sheet"
     },
     "chatAppsNoMessages": "No messages",
-    "chatAppsHeroTitle": "Chat with cutstone record where you already chat",
+    "chatAppsHeroTitle": "Chat with memo where you already chat",
     "@chatAppsCodeExpiredTitle": {
         "description": "Heading when the one-time code expired"
     },
@@ -15647,15 +15647,15 @@
     },
     "chatAppsCodeExpiresIn": "Code expires in {time}",
     "chatAppsNotConnectedMessage": "This chat app was disconnected.",
-    "chatAppsRepliesOnlyNote": "cutstone record only replies to you. It never texts first.",
+    "chatAppsRepliesOnlyNote": "memo only replies to you. It never texts first.",
     "@chatAppsCodeNote": {
         "description": "Note about the one-time code"
     },
     "@chatAppsNeverMessagesOthers": {
         "description": "Capability bullet with a cross: something Omi never does"
     },
-    "chatAppsDisconnectFooter": "Disconnecting deletes the history cutstone record keeps for {app}.",
-    "chatAppsReplyThereAnytime": "Message cutstone record in {app} anytime.",
+    "chatAppsDisconnectFooter": "Disconnecting deletes the history memo keeps for {app}.",
+    "chatAppsReplyThereAnytime": "Message memo in {app} anytime.",
     "@chatAppsLocked": {
         "description": "Accessibility label for the lock icon on a chat app row for free users"
     },
@@ -15681,7 +15681,7 @@
     "@chatAppsProPerkText": {
         "description": "Pro benefit bullet"
     },
-    "chatAppsChannelFooter": "Your {app} chats stay in {app}. cutstone record still knows what you talked about in the app and your other chat apps.",
+    "chatAppsChannelFooter": "Your {app} chats stay in {app}. memo still knows what you talked about in the app and your other chat apps.",
     "chatAppsWhatsAppTitle": "WhatsApp is coming",
     "@chatAppsTryRemind": {
         "description": "Example request to send Omi"
@@ -15709,7 +15709,7 @@
     "@chatAppsConnectIMessageMessage": {
         "description": "Description on the iMessage connect sheet"
     },
-    "chatAppsWhatOmiDoes": "What cutstone record does in chat apps",
+    "chatAppsWhatOmiDoes": "What memo does in chat apps",
     "@chatAppsContactsApp": {
         "description": "Name of the system Contacts app"
     },
@@ -15763,7 +15763,7 @@
         "description": "Title of a tip"
     },
     "chatAppsWaitingTitle": "Waiting for your text",
-    "chatAppsEntryTitle": "Chat with cutstone record",
+    "chatAppsEntryTitle": "Chat with memo",
     "@chatAppsProPerkContext": {
         "description": "Pro benefit bullet"
     },
@@ -15788,9 +15788,9 @@
     "@chatAppsDoesAnswer": {
         "description": "Capability bullet"
     },
-    "chatAppsTelegramStepStart": "Tap Start in your chat with cutstone record",
+    "chatAppsTelegramStepStart": "Tap Start in your chat with memo",
     "chatAppsLocked": "Requires cutstone record Pro",
-    "chatAppsIMessageBody": "Hi cutstone record, link code {code}",
+    "chatAppsIMessageBody": "Hi memo, link code {code}",
     "@chatAppsChatIn": {
         "description": "Fallback title for an untitled chat",
         "placeholders": {
@@ -15855,7 +15855,7 @@
         "description": "Heading of the Telegram connect sheet"
     },
     "chatAppsLinkExpired": "That link expired. Tap Open Telegram for a new one.",
-    "chatAppsIMessageTo": "To: cutstone record · {address}",
+    "chatAppsIMessageTo": "To: memo · {address}",
     "@chatAppsIncludedWithPro": {
         "description": "Small all-caps tag: chat apps come with the Omi Pro plan"
     },
@@ -16167,7 +16167,7 @@
     "@paywallTrialFeatureModels": {
         "description": "Paywall feature row"
     },
-    "paywallTrialFeatureAsk": "Unlimited Ask cutstone record",
+    "paywallTrialFeatureAsk": "Unlimited Ask memo",
     "@paywallTrialFeatureAsk": {
         "description": "Paywall feature row"
     },
@@ -17751,7 +17751,7 @@
     "@deviceOnboardingAskNowTitle": {
         "description": "Device walkthrough, Ask Omi step: AskNowTitle"
     },
-    "deviceOnboardingAskNowSubtitle": "Say it out loud. cutstone record is listening.",
+    "deviceOnboardingAskNowSubtitle": "Say it out loud. memo is listening.",
     "@deviceOnboardingAskNowSubtitle": {
         "description": "Device walkthrough, Ask Omi step: AskNowSubtitle"
     },
@@ -18246,7 +18246,7 @@
             }
         }
     },
-    "chatAppsWaitingMessageIn": "Send the message in {app}. This screen updates as soon as cutstone record gets it.",
+    "chatAppsWaitingMessageIn": "Send the message in {app}. This screen updates as soon as memo gets it.",
     "@chatAppsWaitingMessageIn": {
         "description": "Waiting step after opening a chat app with the link code. app is a brand name such as WhatsApp.",
         "placeholders": {
