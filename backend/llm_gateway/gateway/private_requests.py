@@ -55,8 +55,16 @@ _REASONING_LEVELS = {
 _JSON_ONLY_INSTRUCTION = 'Respond with a single JSON object and nothing else: no prose and no Markdown code fences.'
 
 
-def sanitize_private_request(provider_request: dict[str, Any], *, provider: str, structured_output: str) -> None:
-    """Reduce ``provider_request`` in place to what a private provider accepts."""
+def sanitize_private_request(
+    provider_request: dict[str, Any], *, provider: str, structured_output: str, vision_model: str | None = None
+) -> None:
+    """Reduce ``provider_request`` in place to what a private provider accepts.
+
+    A request that carries images is sent to ``vision_model`` whatever its route says.
+    Routes are chosen by feature, and a text feature can still be handed images:
+    conversation notes take screen frames when a conversation has them. The heavy model
+    of a private provider is often text-only and would refuse the whole request.
+    """
     if 'max_completion_tokens' in provider_request:
         limit = provider_request.pop('max_completion_tokens')
         provider_request.setdefault('max_tokens', limit)
@@ -64,6 +72,10 @@ def sanitize_private_request(provider_request: dict[str, Any], *, provider: str,
     for key in [key for key in provider_request if key not in _WIRE_FIELDS and key not in _GATEWAY_FIELDS]:
         del provider_request[key]
 
+    if vision_model and _carries_images(provider_request.get('messages')):
+        provider_request['model'] = vision_model
+
+    # After the model is settled: the level depends on it.
     _fit_reasoning_effort(provider_request, provider=provider)
 
     messages = provider_request.get('messages')
@@ -72,6 +84,18 @@ def sanitize_private_request(provider_request: dict[str, Any], *, provider: str,
 
     if structured_output == STRUCTURED_OUTPUT_PROMPT:
         _move_response_format_into_prompt(provider_request)
+
+
+def _carries_images(messages: Any) -> bool:
+    if not isinstance(messages, list):
+        return False
+    for message in messages:
+        content = message.get('content') if isinstance(message, Mapping) else None
+        if isinstance(content, list) and any(
+            isinstance(part, Mapping) and part.get('type') == 'image_url' for part in content
+        ):
+            return True
+    return False
 
 
 def _fit_reasoning_effort(provider_request: dict[str, Any], *, provider: str) -> None:

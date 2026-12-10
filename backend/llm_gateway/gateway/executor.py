@@ -908,6 +908,7 @@ def _provider_request(
             provider_request,
             provider=provider_ref.provider,
             structured_output=settings.structured_output if settings else STRUCTURED_OUTPUT_JSON_SCHEMA,
+            vision_model=settings.vision_model if settings else None,
         )
     return provider_request
 

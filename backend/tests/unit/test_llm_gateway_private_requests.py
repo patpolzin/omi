@@ -225,6 +225,61 @@ def test_prompt_mode_leaves_a_text_response_format_alone():
     assert 'response_format' not in request
 
 
+# --- A request that carries images goes to the model that can read them ---
+
+IMAGE_MESSAGE = {
+    'role': 'user',
+    'content': [
+        {'type': 'text', 'text': 'What is on the screen?'},
+        {'type': 'image_url', 'image_url': {'url': 'data:image/jpeg;base64,AAAA'}},
+    ],
+}
+
+
+def _sanitized_with_vision(request, *, vision_model='glm-5-3-flash'):
+    sanitize_private_request(request, provider='maple', structured_output='json_schema', vision_model=vision_model)
+    return request
+
+
+def test_a_request_with_images_goes_to_the_vision_model():
+    request = _sanitized_with_vision(_request(messages=[{'role': 'system', 'content': 'Write notes.'}, IMAGE_MESSAGE]))
+
+    assert request['model'] == 'glm-5-3-flash'
+    assert request['messages'][1] == IMAGE_MESSAGE
+
+
+def test_a_text_request_keeps_its_model_when_a_vision_model_is_known():
+    request = _sanitized_with_vision(_request(messages=[{'role': 'user', 'content': [{'type': 'text', 'text': 'hi'}]}]))
+
+    assert request['model'] == 'gpt-oss-120b'
+
+
+def test_a_request_already_on_the_vision_model_is_left_there():
+    request = _sanitized_with_vision(_request(model='glm-5-3-flash', messages=[IMAGE_MESSAGE]))
+
+    assert request['model'] == 'glm-5-3-flash'
+
+
+def test_images_stay_on_the_route_model_when_no_vision_model_is_given():
+    request = _sanitized(_request(messages=[IMAGE_MESSAGE]))
+
+    assert request['model'] == 'gpt-oss-120b'
+
+
+def test_reasoning_effort_is_fitted_to_the_model_that_serves_the_request():
+    # The level was meant for gpt-oss; the vision model that takes the request documents none.
+    request = _sanitized_with_vision(_request(messages=[IMAGE_MESSAGE], reasoning_effort='high'))
+
+    assert 'reasoning_effort' not in request
+
+
+def test_an_image_in_a_tool_result_counts():
+    tool_result = {'role': 'tool', 'tool_call_id': 'call_1', 'content': IMAGE_MESSAGE['content']}
+    request = _sanitized_with_vision(_request(messages=[{'role': 'user', 'content': 'Look.'}, tool_result]))
+
+    assert request['model'] == 'glm-5-3-flash'
+
+
 # --- The gateway applies the allowlist to every request it builds for a private route ---
 
 
@@ -283,3 +338,21 @@ def test_gateway_uses_the_configured_structured_output_mode():
     assert 'response_format' not in provider_request
     assert [message['role'] for message in provider_request['messages']] == ['system', 'system', 'user']
     assert '"discard"' in provider_request['messages'][1]['content']
+
+
+def test_gateway_sends_conversation_notes_with_screen_frames_to_the_vision_model():
+    from tests.unit.private_llm_mode import MAPLE_ENV, private_llm_mode
+
+    request = {
+        'model': 'omi:auto:conv-structure',
+        'messages': [{'role': 'system', 'content': 'Write the notes.'}, copy.deepcopy(IMAGE_MESSAGE)],
+        'max_completion_tokens': 800,
+    }
+    with private_llm_mode(MAPLE_ENV):
+        with_frames = _provider_request_on('maple', 'gpt-oss-120b', request)
+        text_only = _provider_request_on(
+            'maple', 'gpt-oss-120b', {**request, 'messages': [{'role': 'user', 'content': 'We talked about coffee.'}]}
+        )
+
+    assert with_frames['model'] == 'glm-5-3-flash'
+    assert text_only['model'] == 'gpt-oss-120b'
