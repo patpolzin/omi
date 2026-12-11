@@ -1,4 +1,4 @@
-FROM gcr.io/based-hardware-dev/python:3.11-slim-forky AS builder
+FROM python:3.11-slim AS builder
 
 ENV PATH="/opt/venv/bin:$PATH"
 RUN python -m venv /opt/venv
@@ -6,7 +6,7 @@ RUN python -m venv /opt/venv
 COPY backend/diarizer/requirements.txt /tmp/requirements.txt
 RUN pip install --no-cache-dir -r /tmp/requirements.txt
 
-FROM gcr.io/based-hardware-dev/python:3.11-slim-forky
+FROM python:3.11-slim
 # Python 3.11 on Debian 14 (Forky)
 
 WORKDIR /app
